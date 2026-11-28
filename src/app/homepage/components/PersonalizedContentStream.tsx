@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 33,
+      title: "MacBook Neo 13-inch",
+      excerpt: "A18 Pro, 8GB of memory, and a 256GB SSD. Who should buy it, and who should get a MacBook Air instead.",
+      category: "Review",
+      image: "/assets/illustrations/laptop.svg",
+      alt: "Apple MacBook Neo 13-inch",
+      author: "Gadgets Finds",
+      publishedDate: "November 28, 2026",
+      readTime: "6 min read",
+      tags: ["Apple", "MacBook", "Laptop"],
+      fit: "contain",
+    },
+    {
       id: 32,
       title: "Black Friday deals at 50% off",
       excerpt: "Headphones, TVs, smart home, vacuums and kitchen gear, only while Amazon shows 50% off or more. Filter by category.",
@@ -387,6 +400,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    33: "/macbook-neo-13-article",
     32: "/black-friday-50-off",
     31: "/samsung-9100-pro-2tb-article",
     30: "/iphone-18-pro-max",
@@ -444,7 +458,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const filteredItems = getFilteredItems();
 
-  const guideIds = [32, 31, 30, 29, 28, 27, 26, 25, 24];
+  const guideIds = [33, 32, 31, 30, 29, 28, 27, 26, 25, 24];
   const guideItems = guideIds
     .map((id) => contentItems.find((item) => item.id === id))
     .filter((item): item is ContentItem => Boolean(item));
