@@ -29,6 +29,7 @@ export default function ProductArticle({
   title,
   description,
   updated = "November 2026",
+  showSourceNote = true,
   answer,
   image,
   cta,
@@ -50,6 +51,8 @@ export default function ProductArticle({
   title: string;
   description: string;
   updated?: string;
+  /** Hide "Specs from maker pages and Amazon listings". Other articles keep it. */
+  showSourceNote?: boolean;
   answer: ReactNode;
   image: { src: string; alt: string; tight?: boolean };
   cta?: { href: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; hidePrice?: boolean };
@@ -93,7 +96,7 @@ export default function ProductArticle({
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={H1}>{title}</h1>
-          <p className="text-sm text-muted-foreground mb-4">Updated {updated} · Specs from maker pages and Amazon listings</p>
+          <p className="text-sm text-muted-foreground mb-4">Updated {updated}{showSourceNote ? " · Specs from maker pages and Amazon listings" : ""}</p>
           <p className={LEAD}>{answer}</p>
           {ctaButton}
           <ProductPhoto url={cta?.href} asin={cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
