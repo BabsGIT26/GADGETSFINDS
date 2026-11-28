@@ -34,9 +34,9 @@ export default function Page() {
       title={TITLE}
       description={DESCRIPTION}
       topics={["computing"]}
-      answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming. Skip it if you need more than 8GB of memory, Touch ID, or a machine for games and large video files."
+      answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming."
       image={{ src: illustrationPath("laptop"), alt: "Apple MacBook Neo 13-inch", tight: true }}
-      cta={{ href: URL, asin: ASIN, hidePrice: true, note: "256GB model. Silver, Blush, Citrus, and Indigo share these specs." }}
+      cta={{ href: URL, asin: ASIN, hidePrice: true }}
       bestFor="School, writing, browsing, and streaming, if 8GB and 256GB are enough"
       glance={[
         ["Chip", "A18 Pro, 6-core CPU, 5-core GPU"],
@@ -49,10 +49,6 @@ export default function Page() {
       why={[
         "Apple built this as the small, cheaper Mac. The A18 Pro has a 6-core CPU (2 performance cores and 4 efficiency cores), a 5-core GPU, a 16-core Neural Engine, and a media engine that decodes AV1. The 13-inch Liquid Retina panel is 2408 by 1506, 219 pixels per inch, and 500 nits, in the sRGB range. A 1080p FaceTime camera, Wi-Fi 6E, and Bluetooth 6 are included.",
         "The body is recycled aluminum, about 2.7 pounds and 0.50 inch thick. Apple rates the 36.5-watt-hour battery at up to 16 hours of video streaming or 11 hours of wireless web, and the box includes a 20W USB-C adapter.",
-      ]}
-      skip={[
-        "Skip the 256GB model if you want Touch ID. Apple leaves Touch ID off this storage size. Logging in and Apple Pay use your password. The 512GB Neo is the one with Touch ID.",
-        "Skip it if 8GB of memory or 256GB of storage is tight. Neither can be upgraded later. A large photo library or local video will fill the drive. Games are a poor fit: this is not a graphics machine. For 16GB of memory, look at a MacBook Air instead.",
       ]}
       sections={[
         {
