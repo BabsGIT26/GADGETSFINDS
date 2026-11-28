@@ -35,8 +35,8 @@ export default function Page() {
       description={DESCRIPTION}
       topics={["computing"]}
       answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming. Skip it if you need more than 8GB of memory, Touch ID, or a machine for games and large video files."
-      image={{ src: illustrationPath("laptop"), alt: "Apple MacBook Neo 13-inch" }}
-      cta={{ href: URL, asin: ASIN, note: "256GB model. Silver, Blush, Citrus, and Indigo share these specs. The price shown is the Citrus listing." }}
+      image={{ src: illustrationPath("laptop"), alt: "Apple MacBook Neo 13-inch", tight: true }}
+      cta={{ href: URL, asin: ASIN, hidePrice: true, note: "256GB model. Silver, Blush, Citrus, and Indigo share these specs." }}
       bestFor="School, writing, browsing, and streaming, if 8GB and 256GB are enough"
       glance={[
         ["Chip", "A18 Pro, 6-core CPU, 5-core GPU"],
