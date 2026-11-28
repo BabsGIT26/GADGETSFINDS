@@ -35,6 +35,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/black-friday-gaming-pc": "B0H4X2M3NY",
   "/iphone-18-pro-max": "B0HJHXTRFQ",
   "/samsung-9100-pro-2tb-article": "B0DX2DPJZ5",
+  "/macbook-neo-13-article": "B0GR6BVYS5",
   "/black-friday-robot-vacuums": "B0GXF7ZQPY",
   "/black-friday-smartwatches": "B0HJB1CGR3",
   "/genz-semi-automatic-slingshot-article": "B0HB4HCB8L",
@@ -43,7 +44,6 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/roborock-vs-roomba-2026": "B0GGRSMXKN",
   "/samsung-65-s85h-oled-article": "B0GQ6YWP33",
   "/samsung-990-pro-4tb-article": "B0CHGT1KFJ",
-  // Mini gadgets
   "/ytt-touchscreen-cleaner": "B07MB8P28S",
   "/outlet-extender-stick": "B0H3P79YX2",
   "/ultra-slim-magnetic-power-bank": "B0F6NFHB31",
