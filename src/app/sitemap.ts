@@ -73,6 +73,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/samsung-65-s85h-oled-article',
     '/samsung-990-pro-4tb-article',
     '/samsung-9100-pro-2tb-article',
+    '/macbook-neo-13-article',
     '/amazon-outlet-guide',
     '/outlet-extender-stick',
   ];
@@ -81,7 +82,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return allPages.map((path) => ({
     url: `${baseUrl}${path}`,
-    // Real last-change dates per page (from git history), not the build time.
     lastModified: PAGE_DATES[path] ?? SITE_UPDATED,
     changeFrequency: path === '' || path === '/best-amazon-deals-this-week' ? 'daily' : 'weekly',
     priority: path === '' ? 1.0 : buyingGuides.includes(path) ? 0.9 : path.includes('article') ? 0.7 : 0.8,
