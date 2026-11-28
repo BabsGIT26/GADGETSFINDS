@@ -47,22 +47,22 @@ export function AmazonPhotoFrame({
   alt: string;
   variant: Variant;
   priority?: boolean;
-  /** Crop the white margin so the frame sits close to the product. One article only. */
+  /** Homepage-card size, full photo, no crop and no scale. One article only. */
   tight?: boolean;
   className?: string;
 }) {
   if (tight) {
     return (
-      <div className={`relative mx-auto my-6 aspect-[8/5] w-full max-w-3xl overflow-hidden rounded-2xl border border-zinc-200 bg-white ${className}`}>
+      <div className={`relative mx-auto my-6 aspect-[4/3] w-full max-w-[300px] overflow-hidden rounded-xl border border-zinc-200 bg-white ${className}`}>
         <Image
           src={src}
           alt={alt}
           fill
-          sizes="(min-width: 768px) 768px, 100vw"
+          sizes="300px"
           priority={priority}
           loading={priority ? undefined : "lazy"}
           unoptimized
-          className="object-cover object-center scale-[1.18]"
+          className="object-contain p-3"
         />
       </div>
     );
