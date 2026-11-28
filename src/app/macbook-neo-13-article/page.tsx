@@ -33,6 +33,7 @@ export default function Page() {
       eyebrow="Laptops"
       title={TITLE}
       description={DESCRIPTION}
+      showSourceNote={false}
       topics={["computing"]}
       answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming."
       image={{ src: illustrationPath("laptop"), alt: "Apple MacBook Neo 13-inch", tight: true }}
