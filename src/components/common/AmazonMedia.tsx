@@ -40,14 +40,33 @@ export function AmazonPhotoFrame({
   alt,
   variant,
   priority = false,
+  tight = false,
   className = "",
 }: {
   src: string;
   alt: string;
   variant: Variant;
   priority?: boolean;
+  /** Crop the white margin so the frame sits close to the product. One article only. */
+  tight?: boolean;
   className?: string;
 }) {
+  if (tight) {
+    return (
+      <div className={`relative mx-auto my-6 aspect-[8/5] w-full max-w-3xl overflow-hidden rounded-2xl border border-zinc-200 bg-white ${className}`}>
+        <Image
+          src={src}
+          alt={alt}
+          fill
+          sizes="(min-width: 768px) 768px, 100vw"
+          priority={priority}
+          loading={priority ? undefined : "lazy"}
+          unoptimized
+          className="object-cover object-center scale-[1.18]"
+        />
+      </div>
+    );
+  }
   return (
     <div className={`relative overflow-hidden bg-white border border-zinc-200 ${FRAME[variant]} ${className}`}>
       <Image
@@ -72,6 +91,7 @@ export async function ProductPhoto({
   alt,
   variant = "product",
   priority = false,
+  tight = false,
   className = "",
 }: {
   asin?: string | null;
@@ -80,13 +100,17 @@ export async function ProductPhoto({
   alt: string;
   variant?: Variant;
   priority?: boolean;
+  tight?: boolean;
   className?: string;
 }) {
   const item = await amazonItemFor({ asin, url });
   if (item?.image) {
-    return <AmazonPhotoFrame src={item.image.url} alt={alt} variant={variant} priority={priority} className={className} />;
+    return <AmazonPhotoFrame src={item.image.url} alt={alt} variant={variant} priority={priority} tight={tight} className={className} />;
   }
   if (!fallback) return null;
+  if (tight) {
+    return <AmazonPhotoFrame src={fallback} alt={alt} variant={variant} priority={priority} tight className={className} />;
+  }
   if (variant === "hero") return <HeroImage src={fallback} alt={alt} priority={priority} className={className} />;
   if (variant === "card") return <CardImage src={fallback} alt={alt} priority={priority} className={className} />;
   if (variant === "thumb") {
