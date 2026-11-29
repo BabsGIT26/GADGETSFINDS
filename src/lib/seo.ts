@@ -13,19 +13,23 @@ export function pageMetadata({
   description,
   kind,
   ogImage,
+  ogWidth,
+  ogHeight,
 }: {
   path: string;
   title: string;
   description: string;
   kind?: IllustrationKind;
   ogImage?: string;
+  ogWidth?: number;
+  ogHeight?: number;
 }): Metadata {
   const url = `${BASE}${path}`;
   const raw = ogImage ?? (kind ? illustrationOg(kind) : undefined);
   // Product photos are not 1200x630. Social sites crop them and cut the product off.
   // Local /og images are already composed. Everything else is framed first.
-  // Some CDNs block our server. Those files are already 16:9, so social sites can load them directly.
-  const direct = raw ? (() => { try { return new URL(raw).hostname === "lvdneng.rosselcdn.net"; } catch { return false; } })() : false;
+  // Some CDNs block our server. Those files are already composed, so social sites can load them directly.
+  const direct = raw ? (() => { try { const host = new URL(raw).hostname; return host === "lvdneng.rosselcdn.net" || host === "i.ibb.co"; } catch { return false; } })() : false;
   const image = raw && /^https?:\/\//.test(raw) && !raw.startsWith(`${BASE}/og`) && !direct ? `${BASE}/og/frame?src=${encodeURIComponent(raw)}` : raw;
   const full = `${title} | Gadgets Finds`;
   return {
@@ -39,7 +43,7 @@ export function pageMetadata({
       url,
       type: "article",
       siteName: "Gadgets Finds",
-      ...(image ? { images: [{ url: image, width: 1200, height: 630, alt: title }] } : {}),
+      ...(image ? { images: [{ url: image, width: ogWidth ?? 1200, height: ogHeight ?? 630, alt: title }] } : {}),
     },
     twitter: { card: "summary_large_image", title, description, ...(image ? { images: [image] } : {}) },
   };
