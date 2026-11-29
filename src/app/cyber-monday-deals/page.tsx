@@ -33,9 +33,17 @@ const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "
   Tablets: "tablet",
 };
 
-const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-red.jpg";
+const OG_IMAGE = "https://i.ibb.co/Kc5jHCS2/Screenshot-2026-11-29-123017.png";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "deals", ogImage: OG_IMAGE });
+export const metadata: Metadata = pageMetadata({
+  path: PATH,
+  title: SEO_TITLE,
+  description: DESCRIPTION,
+  kind: "deals",
+  ogImage: OG_IMAGE,
+  ogWidth: 1076,
+  ogHeight: 675,
+});
 
 function priceValue(price: string | null): number {
   if (!price) return 0;
