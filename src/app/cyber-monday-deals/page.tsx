@@ -16,10 +16,10 @@ import { CyberMondayEnds } from "./CyberMondayEnds";
 export const revalidate = 3600;
 
 const PATH = "/cyber-monday-deals";
-const SEO_TITLE = "The Best Cyber Monday Tech Deals, 40% Off and More";
-const TITLE = "The Best Cyber Monday Tech Deals, 40% Off and More";
+const SEO_TITLE = "The Best Cyber Monday Tech Deals, Starting at 40% Off";
+const TITLE = "The Best Cyber Monday Tech Deals, Starting at 40% Off";
 const DESCRIPTION =
-  "The best Cyber Monday tech deals, 40% off and more: headphones, TVs, tablets, smart home and vacuums. Filter by category, then check today's Amazon price.";
+  "The best Cyber Monday tech deals, starting at 40% off: headphones, TVs, tablets, smart home and vacuums. Filter by category, then check today's Amazon price.";
 const MIN_OFF = 40;
 
 const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "tablet" | "laptop"> = {
@@ -60,7 +60,7 @@ export default async function Page() {
             </p>
             <p className={EYEBROW}>Cyber Monday</p>
             <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
-            <ProductListJsonLd name="The Best Cyber Monday Tech Deals, 40% Off and More" url={PATH} products={live.map((deal) => deal.name)} />
+            <ProductListJsonLd name="The Best Cyber Monday Tech Deals, Starting at 40% Off" url={PATH} products={live.map((deal) => deal.name)} />
             {live.length === 0 ? (
               <>
                 <CyberMondayEnds />

@@ -50,7 +50,7 @@ export async function GET() {
         >
           Tech Deals
         </div>
-        <div style={{ fontSize: 48, fontWeight: 800, color: "#fbbf24", marginTop: 12 }}>40% Off and More</div>
+        <div style={{ fontSize: 48, fontWeight: 800, color: "#fbbf24", marginTop: 12 }}>Starting at 40% Off</div>
         <div style={{ fontSize: 26, marginTop: 36, color: "#cbd5e1" }}>www.gadgets-finds.com</div>
       </div>
     ),

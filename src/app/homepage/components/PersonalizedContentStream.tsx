@@ -42,11 +42,11 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     },
     {
       id: 32,
-      title: "The Best Cyber Monday Tech Deals, 40% Off and More",
+      title: "The Best Cyber Monday Tech Deals, Starting at 40% Off",
       excerpt: "Headphones, TVs, tablets, smart home, vacuums and kitchen gear, only while Amazon shows 40% off or more. Filter by category.",
       category: "Deals",
       image: "/assets/illustrations/deals.svg",
-      alt: "The Best Cyber Monday Tech Deals, 40% Off and More",
+      alt: "The Best Cyber Monday Tech Deals, Starting at 40% Off",
       author: "Gadgets Finds",
       publishedDate: "November 29, 2026",
       readTime: "8 min read",
