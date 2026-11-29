@@ -6,16 +6,18 @@ const FilterContext = createContext("All");
 
 export function DealFilter({
   categories,
+  afterChips,
   children,
 }: {
   categories: string[];
+  afterChips?: ReactNode;
   children: ReactNode;
 }) {
   const [category, setCategory] = useState("All");
   const chips = ["All", ...categories];
   return (
     <FilterContext.Provider value={category}>
-      <div className="flex flex-wrap gap-2 mb-3">
+      <div className="mb-3 flex flex-wrap gap-2">
         {chips.map((chip) => {
           const on = chip === category;
           return (
@@ -30,6 +32,7 @@ export function DealFilter({
           );
         })}
       </div>
+      {afterChips}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2 sm:gap-4">{children}</div>
     </FilterContext.Provider>
   );

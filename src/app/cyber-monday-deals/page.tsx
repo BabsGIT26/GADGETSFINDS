@@ -16,10 +16,10 @@ import { CyberMondayEnds } from "./CyberMondayEnds";
 export const revalidate = 3600;
 
 const PATH = "/cyber-monday-deals";
-const SEO_TITLE = "Cyber Monday Deals at 40% Off";
-const TITLE = "Cyber Monday Deals at 40% Off or More";
+const SEO_TITLE = "The Best Cyber Monday Tech Deals, 40% Off and More";
+const TITLE = "The Best Cyber Monday Tech Deals, 40% Off and More";
 const DESCRIPTION =
-  "Cyber Monday deals at 40% off or more on headphones, TVs, tablets, smart home, vacuums and chargers. Filter by category, then check today's Amazon price.";
+  "The best Cyber Monday tech deals, 40% off and more: headphones, TVs, tablets, smart home and vacuums. Filter by category, then check today's Amazon price.";
 const MIN_OFF = 40;
 
 const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "tablet" | "laptop"> = {
@@ -58,14 +58,16 @@ export default async function Page() {
               <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn
               from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
-            <CyberMondayEnds />
             <p className={EYEBROW}>Cyber Monday</p>
             <h1 className={H1}>{TITLE}</h1>
-            <ProductListJsonLd name="Cyber Monday deals at 40% off or more" url={PATH} products={live.map((deal) => deal.name)} />
+            <ProductListJsonLd name="The Best Cyber Monday Tech Deals, 40% Off and More" url={PATH} products={live.map((deal) => deal.name)} />
             {live.length === 0 ? (
-              <p className={P}>None of the tracked listings are at 40% off on Amazon right now. The page checks again within an hour.</p>
+              <>
+                <CyberMondayEnds />
+                <p className={P}>None of the tracked listings are at 40% off on Amazon right now. The page checks again within an hour.</p>
+              </>
             ) : (
-              <DealFilter categories={categories}>
+              <DealFilter categories={categories} afterChips={<CyberMondayEnds />}>
                 {live.map((deal) => (
                   <DealCard key={deal.asin} category={deal.category}>
                     <ProductPhoto asin={deal.asin} fallback={illustrationPath(ART[deal.category])} alt={deal.name} variant="deal" />

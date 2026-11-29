@@ -31,16 +31,26 @@ export async function GET() {
         </div>
         <div
           style={{
-            fontSize: 72,
+            fontSize: 56,
             fontWeight: 800,
-            letterSpacing: -2,
+            letterSpacing: -1.5,
             marginTop: 24,
-            lineHeight: 1.1,
+            lineHeight: 1.12,
           }}
         >
-          Cyber Monday Deals
+          The Best Cyber Monday
         </div>
-        <div style={{ fontSize: 64, fontWeight: 800, color: "#fbbf24", marginTop: 8 }}>40% Off or More</div>
+        <div
+          style={{
+            fontSize: 56,
+            fontWeight: 800,
+            letterSpacing: -1.5,
+            lineHeight: 1.12,
+          }}
+        >
+          Tech Deals
+        </div>
+        <div style={{ fontSize: 48, fontWeight: 800, color: "#fbbf24", marginTop: 12 }}>40% Off and More</div>
         <div style={{ fontSize: 26, marginTop: 36, color: "#cbd5e1" }}>www.gadgets-finds.com</div>
       </div>
     ),

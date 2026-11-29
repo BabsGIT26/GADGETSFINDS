@@ -133,6 +133,45 @@
     ]
   },
   {
+    "id": "app/black-friday-50-off/deals.ts#0",
+    "asins": [
+      "B0C8PT7DF5",
+      "B0HH1BM4D5",
+      "B0DHLTCYWH",
+      "B0BTYCRJSS",
+      "B0764HS4SL",
+      "B0F334DN9J",
+      "B015TKUPIC",
+      "B09B8V1LZ3",
+      "B0H3QW8DF2",
+      "B0DJGDC3BD"
+    ]
+  },
+  {
+    "id": "app/black-friday-50-off/deals.ts#1",
+    "asins": [
+      "B0DXM9Y8J1",
+      "B0CNY1F31S",
+      "B0FWDSZ6Q2",
+      "B0DX6KZR9T",
+      "B0BS1PRC4L",
+      "B0DC8ZMR1P",
+      "B0D9B96TBX",
+      "B08R9LK9K3",
+      "B0GHY4PR3N",
+      "B0BCR7M9KX"
+    ]
+  },
+  {
+    "id": "app/black-friday-50-off/deals.ts#2",
+    "asins": [
+      "B0DZHR44J9",
+      "B0H6KDLQFL",
+      "B0D2XRXNGY",
+      "B0H42R2J7M"
+    ]
+  },
+  {
     "id": "app/black-friday-gaming-pc/page.tsx#0",
     "asins": [
       "B0GLLCT2H9",
@@ -203,42 +242,58 @@
   {
     "id": "app/cyber-monday-deals/deals.ts#0",
     "asins": [
-      "B0C8PT7DF5",
-      "B0HH1BM4D5",
-      "B0DHLTCYWH",
-      "B0BTYCRJSS",
-      "B0764HS4SL",
-      "B0F334DN9J",
-      "B015TKUPIC",
-      "B09B8V1LZ3",
-      "B0H3QW8DF2",
-      "B0DJGDC3BD"
+      "B091BGMKYS",
+      "B0C54ZH8WW",
+      "B0FQFB8FMG",
+      "B0CRTR3PMF",
+      "B0C1QWWZR4",
+      "B0C2W1KLSS",
+      "B0CXZTT4MT",
+      "B0DY1Z934F",
+      "B0D1JNW26R",
+      "B0BFC7WQ6R"
     ]
   },
   {
     "id": "app/cyber-monday-deals/deals.ts#1",
     "asins": [
-      "B0DXM9Y8J1",
-      "B0CNY1F31S",
-      "B0FWDSZ6Q2",
-      "B0DX6KZR9T",
-      "B0BS1PRC4L",
-      "B0DC8ZMR1P",
-      "B0D9B96TBX",
-      "B08R9LK9K3",
-      "B0GHY4PR3N",
-      "B0BCR7M9KX"
+      "B0CB9PF1N6",
+      "B09B2SRGXH",
+      "B0FD44PTYN",
+      "B0CS3V8M9H",
+      "B0CNY1YVDD",
+      "B00MVWGQX0",
+      "B09715G57M",
+      "B0BRDJ28B7",
+      "B08R6KMBQT",
+      "B01ALYD1WI"
     ]
   },
   {
     "id": "app/cyber-monday-deals/deals.ts#2",
     "asins": [
-      "B0DZHR44J9",
-      "B0H6KDLQFL",
-      "B0D2XRXNGY",
-      "B0H42R2J7M",
-      "B091BGMKYS",
-      "B0C54ZH8WW"
+      "B00IJ0ALYS",
+      "B0D5TTKNZD",
+      "B0CB3W9FRD",
+      "B07DLZXZV1",
+      "B0CS3B7MD8",
+      "B0DCNKDS5B",
+      "B0DRC7PPFZ",
+      "B09YM3V7NX",
+      "B08HNBHSQV",
+      "B0CW9249DK"
+    ]
+  },
+  {
+    "id": "app/cyber-monday-deals/deals.ts#3",
+    "asins": [
+      "B08Z6X4NK3",
+      "B0BXGFFSL1",
+      "B0BHJJ9Y77",
+      "B0FLB3D1M9",
+      "B0DN6YJH4S",
+      "B0F44PWZGD",
+      "B0HB9M388Y"
     ]
   },
   {
