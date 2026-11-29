@@ -16,9 +16,9 @@ import { illustrationPath } from '@/lib/illustrations';
 export const revalidate = 3600;
 
 const SALE_META = {
-  title: 'Black Friday Gadget Deals 2026',
+  title: 'Cyber Monday Gadget Deals 2026',
   description:
-    "Black Friday and Cyber Monday 2026 gadget guides: robot vacuums, Fire TV and smartwatches, often discounted this week. Check today's live price on Amazon.",
+    "Cyber Monday 2026 deals and guides: robot vacuums, SSDs, headphones, and laptops, with live Amazon prices as of the time we checked. See today's listings.",
 };
 
 const EVERGREEN_META = {
@@ -71,8 +71,8 @@ function BlackFridayWeekBanner() {
       aria-label="Black Friday week deals"
       className="mt-10 md:mt-14 rounded-2xl border-2 border-red-800 bg-red-800 p-4 md:p-6"
     >
-      <p className="text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Black Friday week 2026</p>
-      <h2 className="text-xl md:text-2xl font-bold text-white mb-2">Black Friday and Cyber Monday deals</h2>
+      <p className="text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Cyber Monday 2026</p>
+      <h2 className="text-xl md:text-2xl font-bold text-white mb-2">Cyber Monday tech deals</h2>
       <p className="text-sm md:text-base text-white leading-relaxed mb-3">
         Black Friday is November 27 and Cyber Monday is November 30. These gadgets are often discounted this week — check
         today's price on Amazon. We do not list sale prices here because they change.

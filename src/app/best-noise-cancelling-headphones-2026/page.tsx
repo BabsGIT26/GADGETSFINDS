@@ -26,7 +26,7 @@ const products: RoundupProduct[] = [
       ["Battery (maker rating)", "Up to 30 hours with noise cancelling"],
       ["Noise cancelling", "QN3 processor, 12 microphones"],
       ["Design", "Over-ear, folds"],
-      ["Launched", "May 2025, $449.99"],
+      ["Launched", "May 2025"],
     ],
     body: [
       "Sony's 2025 flagship uses its QN3 processor and 12 microphones for noise cancelling and calls. Unlike the XM5, it folds flat into a smaller case, which matters if you fly often.",

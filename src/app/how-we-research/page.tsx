@@ -70,7 +70,7 @@ export default function HowWeResearchPage() {
             <li>We do not hands-on test every product. Unless a page says we used it, a guide is research, not a lab test.</li>
             <li>We do not invent star ratings, test scores, or reviewer names.</li>
             <li>Many pages use simple illustrations instead of product photos. Those images are marked as illustrations.</li>
-            <li>We do not post live prices. Amazon prices change often, so every product links to the listing for the current price.</li>
+            <li>When we show an Amazon price, it comes from Amazon's Creators API, with the time we fetched it (in UTC) and Amazon's price disclaimer. If that data is more than 24 hours old, we hide the price and leave the link to the listing.</li>
           </ul>
         </section>
 

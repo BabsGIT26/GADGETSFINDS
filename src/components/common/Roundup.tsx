@@ -21,7 +21,7 @@ export type RoundupProduct = {
   /** One line for the Quick picks box. */
   why: string;
   specs: [string, string][];
-  /** "Why we picked it" paragraphs. */
+  /** "Why it is on this list" paragraphs. */
   body: string[];
   /** "Who should skip it". */
   skip?: string;
@@ -117,7 +117,17 @@ export default async function Roundup({
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={titleClassName ?? H1}>{title}</h1>
           {hideDeck ? null : (
-            <p className="text-sm text-muted-foreground mb-4">Updated {updated} · Specs from maker pages and Amazon listings</p>
+            <p className="text-sm text-muted-foreground mb-4">
+              Updated {updated} · Specs from maker pages and Amazon listings
+              {" · "}
+              <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+                How we research
+              </a>
+              {" · "}
+              <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+                About us
+              </a>
+            </p>
           )}
           {hideDeck ? null : <p className={LEAD}>{answer}</p>}
           <TopPicks picks={picks} note={picksNote} plainLabels={plainLabels} compactMobile={compactPicks} />
@@ -194,7 +204,7 @@ export default async function Roundup({
                     </li>
                   ))}
                 </ul>
-                <h3 className={H3}>Why we picked it</h3>
+                <h3 className={H3}>Why it is on this list</h3>
                 {product.body.map((paragraph) => (
                   <p key={paragraph.slice(0, 40)} className={P}>
                     {paragraph}

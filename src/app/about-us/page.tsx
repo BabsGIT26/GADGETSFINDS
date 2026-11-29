@@ -4,8 +4,8 @@ import Header from '@/components/common/Header';
 import Footer from '@/app/homepage/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'About Gadgets Finds — Tech Reviews & Honest Recommendations',
-  description: 'How Gadgets Finds researches gadgets: manufacturer specs, verified owner reviews, and expert reviews, with a clear affiliate disclosure on every guide.',
+  title: 'About Gadgets Finds: Research-Based Guides',
+  description: 'Gadgets Finds publishes research-based gadget buying guides from manufacturer specs, owner reviews, and published expert reviews. We do not run a test lab. Read how we research.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
     canonical: 'https://www.gadgets-finds.com/about-us'
@@ -54,7 +54,7 @@ const AboutPage = () => {
             About Gadgets Finds
           </h1>
           <p className="text-xl text-brand-text-secondary max-w-3xl">
-            Your source for honest and detailed tech reviews and recommendations.
+            Research-based gadget buying guides. We compare specs and published reviews, and we do not claim hands-on tests we did not do.
           </p>
         </div>
       </section>
@@ -86,7 +86,11 @@ const AboutPage = () => {
               Gadgets Finds was created to offer straightforward, research-based buying guides. Many review sites prioritize affiliate revenue over honesty — we aim to do things differently.
             </p>
             <p>
-              We do not run a test lab. Our picks come from manufacturer specs and documentation, verified owner reviews, and published expert reviews, and we say plainly when a number is the maker's claim rather than something we measured.
+              We do not run a test lab. Our picks come from manufacturer specs and documentation, verified owner reviews, and published expert reviews, and we say plainly when a number is the maker's claim rather than something we measured. The full process is on{" "}
+              <Link href="/how-we-research" className="text-brand-primary underline">
+                How we research
+              </Link>
+              .
             </p>
             <p>
               We maintain editorial independence and are transparent about our affiliate relationships when they exist.
@@ -97,7 +101,7 @@ const AboutPage = () => {
       {/* Review Methodology */}
       <section className="py-16 border-b border-slate-800">
         <div className="container mx-auto px-4 max-w-4xl">
-          <h2 className="text-3xl font-bold text-brand-text-primary mb-6">Our Review Methodology</h2>
+          <h2 className="text-3xl font-bold text-brand-text-primary mb-6">How we research</h2>
           <div className="space-y-6">
             <div className="bg-slate-900 p-6 rounded-lg border border-slate-800">
               <h3 className="text-xl font-bold text-brand-text-primary mb-3">How We Research</h3>
@@ -108,7 +112,7 @@ const AboutPage = () => {
             <div className="bg-slate-900 p-6 rounded-lg border border-slate-800">
               <h3 className="text-xl font-bold text-brand-text-primary mb-3">Editorial Independence</h3>
               <p className="text-brand-text-secondary">
-                Our reviews are not influenced by advertisers or manufacturers. Affiliate relationships are clearly disclosed and do not affect our editorial decisions.
+                Advertisers and manufacturers do not pay to be included in a guide. Affiliate relationships are disclosed and do not decide which product we recommend.
               </p>
             </div>
             <div className="bg-slate-900 p-6 rounded-lg border border-slate-800">

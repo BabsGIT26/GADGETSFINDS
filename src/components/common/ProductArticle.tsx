@@ -96,7 +96,18 @@ export default function ProductArticle({
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={H1}>{title}</h1>
-          <p className="text-sm text-muted-foreground mb-4">Updated {updated}{showSourceNote ? " · Specs from maker pages and Amazon listings" : ""}</p>
+          <p className="text-sm text-muted-foreground mb-4">
+            Updated {updated}
+            {showSourceNote ? " · Specs from maker pages and Amazon listings" : ""}
+            {" · "}
+            <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+              How we research
+            </a>
+            {" · "}
+            <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+              About us
+            </a>
+          </p>
           <p className={LEAD}>{answer}</p>
           {ctaButton}
           <ProductPhoto url={cta?.href} asin={cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
@@ -123,7 +134,7 @@ export default function ProductArticle({
               ) : null}
               {why ? (
                 <>
-                  <h3 className={H3}>Why we picked it</h3>
+                  <h3 className={H3}>Why it is on this list</h3>
                   {why.map((w, i) => (typeof w === "string" ? <p key={i} className={P}>{w}</p> : <div key={i}>{w}</div>))}
                 </>
               ) : null}

@@ -5,7 +5,7 @@ import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/samsung-990-pro-4tb-article";
 const URL = "https://www.amazon.com/dp/B0CHGT1KFJ?tag=gadgetsfindswebsite-20";
-const SEO_TITLE = "Samsung 990 PRO 4TB SSD: Specs and Verdict";
+const SEO_TITLE = "Samsung 990 PRO 4TB: Who Should Buy It";
 const TITLE = "Samsung 990 PRO 4TB SSD: Specs, PS5 Fit and Who Should Buy It";
 const DESCRIPTION =
   "Samsung 990 PRO 4TB SSD: PCIe 4.0 NVMe at 7,450 MB/s, 4GB DRAM and 2,400 TBW. What it suits, PS5 heatsink rules and who should skip it. Check today's price.";

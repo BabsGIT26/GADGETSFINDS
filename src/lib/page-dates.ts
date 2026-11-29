@@ -1,16 +1,16 @@
 // Last real content change for each page in the sitemap (YYYY-MM-DD), taken
 // from git history. Update the date when you change a page; new pages fall
 // back to SITE_UPDATED.
-export const SITE_UPDATED = '2026-11-23';
+export const SITE_UPDATED = '2026-11-29';
 
 export const PAGE_DATES: Record<string, string> = {
-  '': '2026-11-23',
-  '/about-us': '2026-11-22',
+  '': '2026-11-29',
+  '/about-us': '2026-11-29',
   '/privacy-policy': '2026-11-22',
   '/terms-of-service': '2026-11-22',
   '/cookies': '2026-09-22',
   '/contact-us': '2026-11-22',
-  '/how-we-research': '2026-11-22',
+  '/how-we-research': '2026-11-29',
   '/affiliate-disclosure': '2026-11-22',
   '/best-laptops-developers-2026': '2026-11-22',
   '/smart-home-security-systems-article': '2026-11-22',
@@ -36,9 +36,8 @@ export const PAGE_DATES: Record<string, string> = {
   '/black-friday-smartwatches': '2026-11-23',
   '/black-friday-gaming-pc': '2026-11-27',
   '/iphone-18-pro-max': '2026-11-27',
-  '/samsung-9100-pro-2tb-article': '2026-11-27',
-  '/macbook-neo-13-article': '2026-11-28',
-  '/hisense-75-u6-pro-article': '2026-11-29',
+  '/samsung-9100-pro-2tb-article': '2026-11-29',
+  '/macbook-neo-13-article': '2026-11-29',
   '/cyber-monday-deals': '2026-11-29',
   '/black-friday-smartwatches/apple-watch-se-3-40mm': '2026-11-23',
   '/black-friday-smartwatches/apple-watch-series-12-42mm': '2026-11-23',
@@ -49,15 +48,17 @@ export const PAGE_DATES: Record<string, string> = {
   '/black-friday-smartwatches/carbinox-edge': '2026-11-23',
   '/roborock-vs-roomba-2026': '2026-11-22',
   '/best-foldable-phones-2026': '2026-11-22',
-  '/best-macbooks-2026': '2026-11-22',
+  '/best-macbooks-2026': '2026-11-29',
   '/best-graphics-cards-2026': '2026-11-22',
   '/best-gaming-consoles-2026': '2026-11-22',
   '/best-phones-2026': '2026-11-22',
-  '/best-noise-cancelling-headphones-2026': '2026-11-22',
+  '/best-noise-cancelling-headphones-2026': '2026-11-29',
   '/iphone-duo-cases': '2026-11-22',
   '/roborock-saros-z70-article': '2026-11-22',
   '/samsung-65-s85h-oled-article': '2026-11-22',
-  '/samsung-990-pro-4tb-article': '2026-11-22',
+  '/samsung-990-pro-4tb-article': '2026-11-29',
   '/amazon-outlet-guide': '2026-11-22',
   '/outlet-extender-stick': '2026-11-22',
+  '/macbook-neo-vs-air-m5': '2026-11-29',
+  '/samsung-990-pro-vs-9100-pro': '2026-11-29',
 };

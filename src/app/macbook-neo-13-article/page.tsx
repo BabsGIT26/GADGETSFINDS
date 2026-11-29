@@ -7,10 +7,10 @@ import { getAmazonItem } from "@/lib/amazon/catalog";
 const PATH = "/macbook-neo-13-article";
 const URL = "https://link.amazon/B05zjvyJZ";
 const ASIN = "B0GR6BVYS5";
-const SEO_TITLE = "MacBook Neo 13-inch: Specs and Verdict";
+const SEO_TITLE = "MacBook Neo 13: Who Should Buy It";
 const TITLE = "MacBook Neo 13-inch: A18 Pro, 8GB Memory and Who Should Buy It";
 const DESCRIPTION =
-  "MacBook Neo 13-inch with the A18 Pro, 8GB memory and a 256GB SSD. Display, ports, battery, and who should buy a MacBook Air instead.";
+  "MacBook Neo 13-inch with the A18 Pro, 8GB memory, and a 256GB SSD: display, ports, battery, and when a MacBook Air is the better buy. Check today's price.";
 const PRODUCT_PHOTO = "https://m.media-amazon.com/images/I/61yHzuw8VBL.jpg";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -71,6 +71,7 @@ export default function Page() {
             "Buy it for a student or anyone whose files live in iCloud, Google Drive, or a school account. Writing, slides, spreadsheets, and video calls are the job. Silver, Blush, Citrus, and Indigo are the same computer. Pick the color. Do not expect the color to change the chip or the memory.",
             <>
               If you want 16GB of memory, Touch ID, and a brighter everyday Mac, start with the{" "}
+              <a href="/macbook-neo-vs-air-m5" className={link}>Neo vs Air comparison</a> or the{" "}
               <a href="/best-macbooks-2026" className={link}>MacBook Air on our MacBook guide</a>.
             </>,
           ],

@@ -33,7 +33,7 @@ const products: RoundupProduct[] = [
       ["Battery (Apple rating)", "Up to 18 hours video"],
     ],
     body: [
-      "The everyday thin-and-light Mac. It has no fan, so it is silent, and the M5 handles browsing, office work, photo edits, and light video without trouble. Apple lists this configuration at $1,299; Amazon's price moves, so read the live listing.",
+      "The everyday thin-and-light Mac. It has no fan, so it is silent, and the M5 handles browsing, office work, photo edits, and light video without trouble. Apple publishes a starting price for this configuration; Amazon's price moves, so use the live listing below.",
       "It supports up to two external displays. Fast charging needs a 70W or higher USB-C charger; the US box ships with a smaller adapter.",
     ],
     skip: "you need HDMI, an SD slot, or long 4K exports. That is a MacBook Pro.",
@@ -116,6 +116,7 @@ export default function Page() {
       buyingGuide={{
         heading: "How to choose the right MacBook",
         points: [
+          { title: "Neo or Air", body: "The MacBook Neo 13 is Apple's lower-cost 13-inch Mac, with an A18 Pro chip and 8GB of memory on the common 256GB listing. If those two 13-inch models are the only ones you are deciding between, read our MacBook Neo vs Air M5 comparison." },
           { title: "Air or Pro", body: "The Air has no fan and two Thunderbolt ports. The Pro adds a fan for long sustained loads, a brighter XDR screen, HDMI, an SD card slot and a third Thunderbolt port. If you do not know you need those, buy the Air." },
           { title: "Memory", body: "16GB is enough for browsing, office apps, coding and photo work. Pick 24GB or more only if you already run out of memory today with virtual machines, large Xcode or Docker builds, or local AI models." },
           { title: "Storage", body: "512GB is the practical minimum if you keep photos or projects on the Mac. External SSDs are cheap, but they are one more thing to carry." },

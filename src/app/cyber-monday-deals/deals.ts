@@ -1,3 +1,5 @@
+import { SHORT_LINKS } from "./short-links";
+
 export type DealCategory =
   | "Audio"
   | "TV & streaming"
@@ -114,5 +116,5 @@ export const MORE_SAVINGS: Deal[] = [
 ];
 
 export function amazonUrl(asin: string) {
-  return `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
+  return SHORT_LINKS[asin] ?? `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 }

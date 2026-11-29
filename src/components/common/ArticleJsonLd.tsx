@@ -30,6 +30,7 @@ export default function ArticleJsonLd({
       ...(description ? { description } : {}),
       url,
       mainEntityOfPage: url,
+      datePublished: PAGE_DATES[path] ?? SITE_UPDATED,
       dateModified: PAGE_DATES[path] ?? SITE_UPDATED,
       author: { '@type': 'Organization', name: 'Gadgets Finds', url: BASE },
       publisher: {

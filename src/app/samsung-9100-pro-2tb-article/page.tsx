@@ -7,10 +7,10 @@ import { getAmazonItem } from "@/lib/amazon/catalog";
 const PATH = "/samsung-9100-pro-2tb-article";
 const URL = "https://link.amazon/B06vnd9Xw";
 const ASIN = "B0DX2DPJZ5";
-const SEO_TITLE = "Samsung 9100 PRO 2TB: Specs and Verdict";
+const SEO_TITLE = "Samsung 9100 PRO 2TB: Who Should Buy It";
 const TITLE = "Samsung 9100 PRO 2TB SSD: Specs, PCIe 5.0 and Who Should Buy It";
 const DESCRIPTION =
-  "Samsung 9100 PRO 2TB: PCIe 5.0 NVMe at 14,700 MB/s, 2GB DRAM and 1,200 TBW. When it beats the 990 PRO, and who should skip it.";
+  "Samsung 9100 PRO 2TB is a PCIe 5.0 NVMe SSD rated up to 14,700 MB/s. See when it beats the 990 PRO, who should skip it, and check today's Amazon price.";
 const PRODUCT_PHOTO = "https://m.media-amazon.com/images/I/3137jN3vkqL._SL500_.jpg";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -67,7 +67,8 @@ export default function Page() {
             "Use a CPU-linked M.2 slot that the board manual marks as PCIe 5.0. A chipset slot is often PCIe 4.0 even on a new board, and the drive will not hit 14,700 MB/s there. Fit the board's M.2 cover. Leave the factory label on; peeling it off can affect the warranty.",
             <>
               On a PCIe 4.0 board, look at the{" "}
-              <a href="/samsung-990-pro-4tb-article" className={link}>Samsung 990 PRO 4TB</a> instead if you also want more space. The parts list on our{" "}
+              <a href="/samsung-990-pro-vs-9100-pro" className={link}>990 PRO vs 9100 PRO comparison</a> if you are choosing between the two families, or the{" "}
+              <a href="/samsung-990-pro-4tb-article" className={link}>Samsung 990 PRO 4TB</a> if you also want more space. The parts list on our{" "}
               <a href="/black-friday-gaming-pc" className={link}>gaming PC deals page</a> includes both drives.
             </>,
           ],
