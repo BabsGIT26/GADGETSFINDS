@@ -8,7 +8,7 @@ const PATH = "/hisense-75-u6-pro-article";
 const URL = "https://link.amazon/B0bXRiFmi";
 const ASIN = "B0GT4Q3LCV";
 const SEO_TITLE = "Hisense 75U6 Pro: 144Hz Mini-LED TV";
-const TITLE = "Hisense 75-inch U6 Pro Mini-LED Fire TV: 144Hz and Dolby Vision";
+const TITLE = "Hisense 75-inch U6 Pro Mini-LED Fire TV";
 const DESCRIPTION =
   "Hisense 75-inch U6 Pro Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen. Check today's price on Amazon now.";
 
@@ -34,7 +34,7 @@ export default function Page() {
       description={DESCRIPTION}
       showSourceNote={false}
       topics={["gaming", "home"]}
-      answer="The Hisense 75U6SF Pro is a 75-inch Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen. Buy it for a bright room, sports, and console or PC gaming."
+      answer="The Hisense 75U6SF Pro is a 75-inch Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen."
       image={{ src: illustrationPath("tv"), alt: "Hisense 75-inch U6 Pro Mini-LED Fire TV" }}
       cta={{ href: URL, asin: ASIN }}
       bestFor="A bright living room, sports, and 4K gaming on a PS5, Xbox, or PC"
