@@ -18,6 +18,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/best-portable-chargers-for-travel", title: "Best portable chargers for travel", topics: ["mobile", "travel"] },
   { href: "/best-mini-gadgets-under-30", title: "Best tech gadgets under $30", topics: ["travel", "deals", "computing"] },
   { href: "/best-noise-cancelling-headphones-2026", title: "Best noise-cancelling headphones", topics: ["audio", "travel"] },
+  { href: "/hisense-75-u6-pro-article", title: "Hisense 75-inch U6 Pro review", topics: ["gaming", "home"] },
   { href: "/macbook-neo-13-article", title: "MacBook Neo 13-inch review", topics: ["computing"] },
   { href: "/best-macbooks-2026", title: "Best MacBooks of 2026", topics: ["computing"] },
   { href: "/best-laptops-developers-2026", title: "Best laptops for programming", topics: ["computing"] },
