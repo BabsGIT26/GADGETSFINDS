@@ -6,7 +6,7 @@ import GuideFaq, { ProductListJsonLd } from "@/components/common/GuideFaq";
 import { LivePrice, PriceDisclaimer, ProductPhoto } from "@/components/common/AmazonMedia";
 import { getAmazonItem } from "@/lib/amazon/catalog";
 import { illustrationPath } from "@/lib/illustrations";
-import { CONTAINER, DISCLOSURE, EYEBROW, H1, H2, P, PAGE } from "@/lib/layout";
+import { CONTAINER, DISCLOSURE, EYEBROW, H2, P, PAGE } from "@/lib/layout";
 import { pageMetadata } from "@/lib/seo";
 import { CATEGORIES, DEALS, amazonUrl, type Deal, type DealCategory } from "./deals";
 import { DealCard, DealFilter } from "./filter";
@@ -59,7 +59,7 @@ export default async function Page() {
               from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
             <p className={EYEBROW}>Cyber Monday</p>
-            <h1 className={H1}>{TITLE}</h1>
+            <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
             <ProductListJsonLd name="The Best Cyber Monday Tech Deals, 40% Off and More" url={PATH} products={live.map((deal) => deal.name)} />
             {live.length === 0 ? (
               <>
