@@ -33,7 +33,7 @@ const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "
   Tablets: "tablet",
 };
 
-const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-v2.jpg";
+const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-v3.jpg";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
