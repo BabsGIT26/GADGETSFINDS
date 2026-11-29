@@ -15,6 +15,7 @@ export function pageMetadata({
   ogImage,
   ogWidth,
   ogHeight,
+  cardTitle,
 }: {
   path: string;
   title: string;
@@ -23,6 +24,7 @@ export function pageMetadata({
   ogImage?: string;
   ogWidth?: number;
   ogHeight?: number;
+  cardTitle?: string;
 }): Metadata {
   const url = `${BASE}${path}`;
   const raw = ogImage ?? (kind ? illustrationOg(kind) : undefined);
@@ -38,14 +40,14 @@ export function pageMetadata({
     metadataBase: new URL(BASE),
     alternates: { canonical: url },
     openGraph: {
-      title,
+      title: cardTitle ?? title,
       description,
       url,
       type: "article",
       siteName: "Gadgets Finds",
-      ...(image ? { images: [{ url: image, width: ogWidth ?? 1200, height: ogHeight ?? 630, alt: title }] } : {}),
+      ...(image ? { images: [{ url: image, width: ogWidth ?? 1200, height: ogHeight ?? 630, alt: cardTitle ?? title }] } : {}),
     },
-    twitter: { card: "summary_large_image", title, description, ...(image ? { images: [image] } : {}) },
+    twitter: { card: "summary_large_image", title: cardTitle ?? title, description, ...(image ? { images: [image] } : {}) },
   };
 }
 
