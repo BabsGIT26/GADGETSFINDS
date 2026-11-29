@@ -33,7 +33,7 @@ const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "
   Tablets: "tablet",
 };
 
-const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-v4.jpg";
+const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-v5.jpg";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
@@ -43,6 +43,7 @@ export const metadata: Metadata = pageMetadata({
   ogImage: OG_IMAGE,
   ogWidth: 1200,
   ogHeight: 600,
+  cardTitle: "Cyber Monday",
 });
 
 function priceValue(price: string | null): number {
