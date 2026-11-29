@@ -36,7 +36,7 @@ export default function Page() {
       topics={["gaming", "home"]}
       answer="The Hisense 75U6SF Pro is a 75-inch Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen."
       image={{ src: illustrationPath("tv"), alt: "Hisense 75-inch U6 Pro Mini-LED Fire TV" }}
-      cta={{ href: URL, asin: ASIN }}
+      cta={{ href: URL, asin: ASIN, hidePrice: true }}
       bestFor="A bright living room, sports, and 4K gaming on a PS5, Xbox, or PC"
       glance={[
         ["Screen", "75-inch class, 74.5-inch viewable, 3840 by 2160"],
