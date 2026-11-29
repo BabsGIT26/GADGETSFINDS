@@ -96,6 +96,18 @@ function arrangeDeals(live: PricedDeal[]): Deal[] {
   return arranged.map((entry) => entry.deal);
 }
 
+/** Keep these two cards, and only these two, in each other's spots. */
+const SWAP_ASINS = ["B0CXZTT4MT", "B0FQFB8FMG"];
+
+function swapPair(deals: Deal[]): Deal[] {
+  const i = deals.findIndex((deal) => deal.asin === SWAP_ASINS[0]);
+  const j = deals.findIndex((deal) => deal.asin === SWAP_ASINS[1]);
+  if (i < 0 || j < 0) return deals;
+  const next = deals.slice();
+  [next[i], next[j]] = [next[j], next[i]];
+  return next;
+}
+
 async function DealBody({ deal, eyebrow }: { deal: Deal; eyebrow: string }) {
   return (
     <>
@@ -129,7 +141,7 @@ export default async function Page() {
       live.push({ deal, price: priceValue(item.price) });
     }
   }
-  const deals = arrangeDeals(live);
+  const deals = swapPair(arrangeDeals(live));
   const categories = CATEGORIES.filter((category) => deals.some((deal) => deal.category === category));
 
   const more: Deal[] = [];
