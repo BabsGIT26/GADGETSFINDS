@@ -133,7 +133,7 @@ export default function Page() {
         { q: "What is the best foldable phone in 2026?", a: "The Google Pixel 11 Pro Fold for most people, thanks to IP68 protection and a 5x telephoto. The Galaxy Z Fold 8 is the lightest and easiest to carry." },
         { q: "Are foldable phones durable?", a: "They are much sturdier than early models, but the inner screen is still softer than glass. Use a case, avoid sand and pockets with keys, and consider the maker's protection plan." },
         { q: "Is a foldable phone worth it?", a: "Worth it if you read, multitask or watch video on your phone a lot and value the bigger screen. If you mainly take photos and message, a regular flagship costs less and zooms better." },
-        { q: "Does Apple make a foldable iPhone?", a: "Yes. The iPhone Duo is Apple's first foldable, with a 7.6-inch inner display and a 5.4-inch cover screen." },
+        { q: "Does Apple make a foldable iPhone?", a: "Yes. The iPhone Duo is Apple's first foldable, with a 7.6-inch inner display and a 5.4-inch cover screen. If you already have one, see our iPhone Duo cases guide. For regular flagships, see the 2026 phone guide." },
       ]}
       dealBox={{ productName: "Top Foldable Phones 2026", href: `https://www.amazon.com/s?k=foldable+phones&tag=${TAG}` }}
     />

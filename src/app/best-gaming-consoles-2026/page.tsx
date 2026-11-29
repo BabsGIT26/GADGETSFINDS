@@ -139,6 +139,8 @@ export default function Page() {
         { q: "Is the PS5 Pro worth it over the standard PS5?", a: "On a 4K TV with games that are PS5 Pro Enhanced, yes. On a 1080p TV, or for older games, the standard PS5 is enough." },
         { q: "Does the PS5 Pro have a disc drive?", a: "No. Sony sells the disc drive separately." },
         { q: "Should I buy a renewed console?", a: "Only when the price gap is large and the warranty is clear. A new console sold by Amazon or the maker is the safer buy." },
+        { q: "What PS5 should I buy in 2026?", a: "Buy the standard PS5 if you play on a 1080p or ordinary 4K TV and want the cheaper option. Buy the PS5 Pro if you have a 4K TV and play games with PS5 Pro Enhanced modes. Remember the Pro has no disc drive unless you add Sony's drive separately." },
+        { q: "What is the best Xbox console in 2026?", a: "The Xbox Series X Digital if you want the more powerful Xbox and you are comfortable buying games without a disc drive. The Series S is the cheaper, less powerful option when you mainly use Game Pass." },
       ]}
     />
   );

@@ -5,10 +5,10 @@ import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-ps5-accessories-2026";
-const SEO_TITLE = "Best PS5 Accessories Worth Buying in 2026";
+const SEO_TITLE = "Best PS5 Accessories 2026: Cooling & SSD";
 const TITLE = "Best PS5 Accessories Worth Buying in 2026";
 const DESCRIPTION =
-  "The best PS5 accessories in 2026: WD_BLACK SN850P SSD, DualSense Edge, PULSE Elite headset, charging station and more, ranked by what to buy first. Shop now.";
+  "The best PS5 accessories in 2026: cooling stand with a fan dock, WD_BLACK SN850P SSD, DualSense Edge and a charger, ranked by what to buy first. Shop now.";
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
@@ -189,6 +189,8 @@ export default function Page() {
         { q: "Does a USB hard drive play PS5 games?", a: "No. USB storage can hold PS4 games and parked installs. PS5 games have to run from the internal SSD or an M.2 drive in the expansion bay." },
         { q: "What SSD is compatible with the PS5?", a: "A PCIe Gen4 x4 M.2 NVMe SSD with at least 5,500 MB/s sequential read and a heatsink no larger than 25mm wide and 11.25mm tall. The WD_BLACK SN850P is officially licensed and ready to install." },
         { q: "Is the DualSense Edge worth it?", a: "Only if you want back buttons, trigger stops and stick modules you can replace. Its battery is shorter than a standard DualSense." },
+        { q: "Do I need a PS5 docking station with a fan?", a: "Only for convenience. A third-party cooling stand with a fan and DualSense docks tidies the setup, but clearing space around the console vents does more for heat than an extra fan. See the cooling station section on this page." },
+        { q: "Is a PS5 cooling stand with a controller charger worth it?", a: "Yes if you want one base that stands the console, adds a fan, and charges two standard DualSense controllers. Skip it if you own a DualSense Edge, which that style of dock usually cannot charge, or if you are only trying to fix overheating." },
       ]}
       dealBox={{ productName: "PS5 Accessories", href: `https://www.amazon.com/s?k=ps5+accessories&tag=${TAG}` }}
     />

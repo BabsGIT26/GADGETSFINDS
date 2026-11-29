@@ -5,10 +5,10 @@ import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-budget-robot-vacuums-under-300";
-const SEO_TITLE = "Best Robot Vacuums Under $300 in 2026";
+const SEO_TITLE = "Best Cheap Robot Vacuums Under $300 (2026)";
 const TITLE = "Best Robot Vacuums Under $300 in 2026: Budget Picks";
 const DESCRIPTION =
-  "The best robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR and a mop, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.";
+  "The best cheap robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.";
 const IMG = illustrationPath("vacuum");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
@@ -115,6 +115,7 @@ export default function Page() {
       ]}
       faqTitle="Budget robot vacuum questions"
       faq={[
+        { q: "What is the best cheap robot vacuum?", a: "The Roborock Q7 L5 for most homes under $300. It has LiDAR mapping, 8,000Pa of suction and a mop pad. If you want a self-empty dock in this budget, look at the eufy C10." },
         { q: "What is the best robot vacuum under $300?", a: "The Roborock Q7 L5 for most homes. It has LiDAR mapping, 8,000Pa of suction and a mop." },
         { q: "Is a cheap robot vacuum worth it?", a: "Yes, for daily upkeep. A budget robot keeps dust and hair under control between deep cleans. It will not replace an upright vacuum on stairs or thick rugs." },
         { q: "Do I need LiDAR on a robot vacuum?", a: "For more than one or two rooms, yes. LiDAR lets the robot map the home, clean efficiently and skip areas you block off." },

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-phones-2026";
-const SEO_TITLE = "Best Phones to Buy in 2026: Android & iPhone";
-const TITLE = "Best Phones to Buy in 2026: Android and iPhone Picks";
+const SEO_TITLE = "Best Phones 2026: iPhone 17 vs Galaxy S26";
+const TITLE = "Best Phones to Buy in 2026: iPhone 17 vs Galaxy S26 Ultra";
 const DESCRIPTION =
-  "The best phones to buy in 2026, compared: Galaxy S26 Ultra, Pixel 11 Pro XL, Galaxy S26 FE and iPhone 17 by screen, camera and value. See today's price.";
+  "Best phones to buy in 2026, including iPhone 17 vs Galaxy S26 Ultra: size, cameras, S Pen, and who should pick Apple or Samsung. Check today's prices.";
 const IMG = illustrationPath("phone");
 
 export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "phone" });
@@ -108,8 +109,14 @@ export default function Page() {
           id: "iphone-17-vs-galaxy-s26-ultra",
           heading: "iPhone 17 vs Galaxy S26 Ultra",
           body: [
-            "These are not twins. The iPhone 17 is the smaller phone: 6.3 inches, two rear cameras, and a launch price from $799. The S26 Ultra is a 6.9-inch phone with an S Pen and telephoto cameras, from $1,299 at launch.",
-            "Buy the iPhone 17 if you already use iMessage, an Apple Watch or AirPods and want a lighter phone. Buy the Ultra if you take a lot of zoom photos, want the S Pen, or want the biggest screen.",
+            "These are not twins. The iPhone 17 is the smaller phone, with a 6.3-inch screen and two rear cameras. The Galaxy S26 Ultra is a 6.9-inch phone with an S Pen and telephoto cameras, and it costs more. Check today's prices on the listings above rather than old launch figures.",
+            <>
+              Buy the iPhone 17 if you already use iMessage, an Apple Watch or AirPods and want a lighter phone. Buy the Ultra if you take a lot of zoom photos, want the S Pen, or want the biggest screen. If you want Samsung's software and cameras without the Ultra's size, look at the Galaxy S26 FE in this guide. For book-style foldables, see our{" "}
+              <Link href="/best-foldable-phones-2026" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+                foldable phones guide
+              </Link>
+              .
+            </>,
           ],
         },
       ]}
@@ -132,6 +139,7 @@ export default function Page() {
         { q: "Is the Galaxy S26 Ultra worth it over the S26 FE?", a: "Only if you will use the S Pen, the telephoto cameras or the larger QHD screen. For calls, apps and everyday photos, the FE is the better value." },
         { q: "Is it better to buy an unlocked phone?", a: "Usually. Unlocked phones work on the major US carriers and are easier to resell. Confirm your carrier supports the exact model first." },
         { q: "Why is there no Amazon button for the iPhone 17?", a: "We could not confirm a new, unlocked iPhone 17 sold by Amazon. Buy it from Apple or your carrier." },
+        { q: "iPhone 17 vs Galaxy S26 Ultra: which should I buy?", a: "Buy the iPhone 17 if you are already in Apple's ecosystem and want a smaller phone. Buy the Galaxy S26 Ultra if you want a 6.9-inch screen, an S Pen, and stronger zoom cameras, and you are happy on Android." },
       ]}
     />
   );

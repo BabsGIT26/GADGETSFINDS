@@ -5,7 +5,7 @@ import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-noise-cancelling-headphones-2026";
-const SEO_TITLE = "Best Noise-Cancelling Headphones 2026";
+const SEO_TITLE = "Best ANC Headphones 2026: Sony XM6 vs Bose";
 const TITLE = "Best Noise-Cancelling Headphones in 2026";
 const DESCRIPTION =
   "The best noise-cancelling headphones in 2026: Sony WH-1000XM6 vs Bose QuietComfort Ultra (2nd Gen), plus a budget Sony pair, by battery and comfort. Shop now.";

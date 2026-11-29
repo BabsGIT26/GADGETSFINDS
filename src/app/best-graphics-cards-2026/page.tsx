@@ -5,7 +5,7 @@ import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-graphics-cards-2026";
-const SEO_TITLE = "Best Graphics Cards for Gaming in 2026";
+const SEO_TITLE = "Best Graphics Cards 2026: RTX 5090 Guide";
 const TITLE = "Best Graphics Cards for Gaming in 2026: RTX 50 and Arc";
 const DESCRIPTION =
   "The best graphics cards for gaming in 2026: RTX 5090, 5080, 5070 Ti, 5070, 5060 Ti and Intel Arc B580, matched to 1080p, 1440p and 4K. Check today's price.";
@@ -152,6 +152,16 @@ export default function Page() {
       tableTitle="RTX 50 and Arc graphics cards compared"
       tableColumns={["Memory", "Board power (maker rating)", "Launch price (maker)"]}
       products={products.map((product) => ({ ...product, image: IMG }))}
+      extra={[
+        {
+          id: "rtx-5090-ti",
+          heading: "Is there an RTX 5090 Ti?",
+          body: [
+            "No. As of November 29, 2026, NVIDIA has not announced a GeForce RTX 5090 Ti. The flagship in the GeForce RTX 50 series is still the RTX 5090 with 32GB of GDDR7. NVIDIA's GeForce pages list 5050 through 5090, including 5060 Ti and 5070 Ti, but not a 5090 Ti.",
+            "The name keeps showing up in leaks and forum threads because NVIDIA has used Ti for faster mid-range cards, and because some people want a halo model above the 5090. Those rumors are not a product you can buy. If you need the fastest current GeForce card, look at the RTX 5090 section on this page. Partner cards often cost more than NVIDIA's Founders Edition launch price, so check today's listing.",
+          ],
+        },
+      ]}
       buyingGuide={{
         heading: "How to choose a graphics card",
         points: [
@@ -169,7 +179,7 @@ export default function Page() {
       faq={[
         { q: "What is the best graphics card for 1440p gaming?", a: "The RTX 5070 Ti 16GB for high-refresh 1440p, or the RTX 5070 if you want to spend less and play at medium-to-high settings." },
         { q: "Is 8GB of video memory enough in 2026?", a: "For esports at 1080p, yes. For new big-budget games at high settings, 12GB to 16GB is the safer choice." },
-        { q: "Is there an RTX 5090 Ti?", a: "No. The RTX 5090 is NVIDIA's top GeForce card in the RTX 50 series." },
+        { q: "Is there an RTX 5090 Ti?", a: "No, not as of November 29, 2026. NVIDIA has not announced a GeForce RTX 5090 Ti. The flagship is the RTX 5090 with 32GB of GDDR7. See the RTX 5090 Ti section on this page for what that rumor is — and is not." },
         { q: "What power supply do I need for an RTX 5090?", a: "NVIDIA rates the card at 575W. Plan for a quality high-wattage power supply with the right 16-pin connector, and check the card maker's recommendation." },
       ]}
     />

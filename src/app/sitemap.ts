@@ -19,6 +19,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const articlePages = [
     '/smart-home-security-systems-article',
     '/genz-semi-automatic-slingshot-article',
+    '/tech-trends-2026',
+    '/tech-trends-2026/6g-networks-begin-global-rollout',
+    '/tesla-optimus-gen-3-article',
+    '/apple-vision-pro-2-article',
   ];
 
   const buyingGuides = [

@@ -5,7 +5,7 @@ import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/samsung-990-pro-4tb-article";
 const URL = "https://www.amazon.com/dp/B0CHGT1KFJ?tag=gadgetsfindswebsite-20";
-const SEO_TITLE = "Samsung 990 PRO 4TB: Who Should Buy It";
+const SEO_TITLE = "Samsung 990 PRO 4TB SSD: Who Should Buy It";
 const TITLE = "Samsung 990 PRO 4TB SSD: Specs, PS5 Fit and Who Should Buy It";
 const DESCRIPTION =
   "Samsung 990 PRO 4TB SSD: PCIe 4.0 NVMe at 7,450 MB/s, 4GB DRAM and 2,400 TBW. What it suits, PS5 heatsink rules and who should skip it. Check today's price.";
@@ -47,7 +47,9 @@ export default function Page() {
             "Install Samsung Magician to update the firmware and watch temperature and health. Early 990 PRO units had a firmware bug that inflated the wear reading; Samsung fixed it, so update a new drive before moving your files onto it.",
             <>
               If the board has a PCIe 5.0 M.2 slot and 2TB is enough, the faster drive is the{" "}
-              <a href="/samsung-9100-pro-2tb-article" className={link}>Samsung 9100 PRO 2TB</a>.
+              <a href="/samsung-9100-pro-2tb-article" className={link}>Samsung 9100 PRO 2TB</a>
+              . We also keep a full{" "}
+              <a href="/samsung-990-pro-vs-9100-pro" className={link}>990 PRO vs 9100 PRO comparison</a>.
             </>,
           ],
         },

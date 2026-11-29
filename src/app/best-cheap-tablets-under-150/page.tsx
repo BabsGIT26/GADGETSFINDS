@@ -5,7 +5,7 @@ import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-cheap-tablets-under-150";
-const SEO_TITLE = "Best Cheap Tablets Under $150 (2026 Picks)";
+const SEO_TITLE = "Best Cheap Tablets Under $150 in 2026";
 const TITLE = "Best Cheap Tablets Under $150 in 2026";
 const DESCRIPTION =
   "The best cheap tablets under $150 in 2026: Fire HD 8, Lenovo Tab One and Amazon Kids Tablet 8 compared by screen, apps and storage. Check today's price.";
@@ -155,6 +155,7 @@ export default function Page() {
         { q: "Can you install Google Play on a Fire tablet?", a: "Not officially. Sideloading Google services is unsupported and can break after an update. Buy an Android tablet if you need Play Store apps." },
         { q: "Is the Galaxy Tab A9+ still worth buying?", a: "Yes, when a new US unit is back at or under $150. On November 22, 2026 Amazon had no featured new offer, so the Lenovo Tab One is the Android pick until then." },
         { q: "Is a cheap tablet good for kids?", a: "Yes, with a case and parental controls. The Amazon Kids Tablet 8 includes both, plus a year of Kids+ that auto-renews unless you cancel." },
+        { q: "What are the best budget tablets in 2026?", a: "Under $150, the Fire HD 8 for Prime Video, Kindle and Alexa, and the Lenovo Tab One if you need the Google Play Store. The Fire HD 10 is the better shared-screen option when a new unit is in stock at this budget." },
       ]}
       dealBox={{ productName: "Tablets Under $150", href: `https://www.amazon.com/s?k=tablets+under+150&tag=${TAG}` }}
     />

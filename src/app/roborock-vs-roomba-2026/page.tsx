@@ -136,7 +136,7 @@ export default function Page() {
         { q: "Is Roborock or Roomba better in 2026?", a: "Roborock, for most people. The Qrevo S Pro has LiDAR, higher rated suction and a dock that washes the mops, usually for less than the Roomba Combo 10 Max." },
         { q: "When is a Roomba the better buy?", a: "When you want the simpler iRobot app, camera avoidance for cords and pet waste, and a sale that closes the price gap." },
         { q: "Is LiDAR better than a camera on a robot vacuum?", a: "For mapping, yes: LiDAR works in the dark and keeps a stable map. Cameras are better at recognizing specific objects on the floor." },
-        { q: "What is the best Roborock or Roomba under $300?", a: "The Roborock Q7 L5. It has LiDAR mapping and a mop pad. Neither dock robot here is under $300." },
+        { q: "What is the best Roborock or Roomba under $300?", a: "The Roborock Q7 L5. It has LiDAR mapping and a mop pad. Neither dock robot on this page is under $300; see our cheap robot vacuums under $300 guide for those models." },
       ]}
       dealBox={{ productName: "Roborock and Roomba Robot Vacuums", href: `https://www.amazon.com/s?k=roborock+roomba&tag=${TAG}` }}
     />
