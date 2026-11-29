@@ -74,6 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/samsung-990-pro-4tb-article',
     '/samsung-9100-pro-2tb-article',
     '/macbook-neo-13-article',
+    '/hisense-75-u6-pro-article',
     '/amazon-outlet-guide',
     '/outlet-extender-stick',
   ];
