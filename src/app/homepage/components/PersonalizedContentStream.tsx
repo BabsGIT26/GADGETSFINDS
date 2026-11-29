@@ -42,15 +42,15 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     },
     {
       id: 32,
-      title: "Black Friday deals at 50% off",
-      excerpt: "Headphones, TVs, smart home, vacuums and kitchen gear, only while Amazon shows 50% off or more. Filter by category.",
+      title: "Cyber Monday deals at 40% off",
+      excerpt: "Headphones, TVs, tablets, smart home, vacuums and chargers, only while Amazon shows 40% off or more. Filter by category.",
       category: "Deals",
       image: "/assets/illustrations/deals.svg",
-      alt: "Black Friday deals at 50% off",
+      alt: "Cyber Monday deals at 40% off",
       author: "Gadgets Finds",
-      publishedDate: "November 27, 2026",
+      publishedDate: "November 29, 2026",
       readTime: "8 min read",
-      tags: ["Black Friday", "Deals"],
+      tags: ["Cyber Monday", "Deals"],
       fit: "contain",
     },
     {
@@ -401,7 +401,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const articleRoutes: { [key: number]: string } = {
     33: "/macbook-neo-13-article",
-    32: "/black-friday-50-off",
+    32: "/cyber-monday-deals",
     31: "/samsung-9100-pro-2tb-article",
     30: "/iphone-18-pro-max",
     29: "/black-friday-gaming-pc",

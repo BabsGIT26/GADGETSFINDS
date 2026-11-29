@@ -133,6 +133,49 @@
     ]
   },
   {
+    "id": "app/black-friday-gaming-pc/page.tsx#0",
+    "asins": [
+      "B0GLLCT2H9",
+      "B0DXVFR2MP",
+      "B0DXVK2SLY",
+      "B0H4X2M3NY",
+      "B0DS6WPTLL",
+      "B0DS2WQZ2M",
+      "B0BGT61797",
+      "B0DKFMSMYK",
+      "B0GMLJCBBM",
+      "B09VCHQHZ6"
+    ]
+  },
+  {
+    "id": "app/black-friday-gaming-pc/page.tsx#1",
+    "asins": [
+      "B083TZ68H1",
+      "B0DQLHVQSF",
+      "B0FH7MB8WV",
+      "B0F8KWHK5B",
+      "B0CCK6P1HR",
+      "B0H1NH99GX",
+      "B0DX2DPJZ5",
+      "B0CHGT1KFJ",
+      "B0FF7TGMD2",
+      "B0DJ6DGHCP"
+    ]
+  },
+  {
+    "id": "app/black-friday-gaming-pc/page.tsx#2",
+    "asins": [
+      "B0FFQN6344",
+      "B0FBXX1D17",
+      "B0D8RZ65XJ",
+      "B07H25DYM3",
+      "B0GD1CJ71R",
+      "B0FJ2Y9GK1",
+      "B0FKZ5FVG1",
+      "B0H7FZY8GW"
+    ]
+  },
+  {
     "id": "app/black-friday-robot-vacuums/vacuums.ts#0",
     "asins": [
       "B0GXF7ZQPY",
@@ -158,9 +201,68 @@
     ]
   },
   {
+    "id": "app/cyber-monday-deals/deals.ts#0",
+    "asins": [
+      "B0C8PT7DF5",
+      "B0HH1BM4D5",
+      "B0DHLTCYWH",
+      "B0BTYCRJSS",
+      "B0764HS4SL",
+      "B0F334DN9J",
+      "B015TKUPIC",
+      "B09B8V1LZ3",
+      "B0H3QW8DF2",
+      "B0DJGDC3BD"
+    ]
+  },
+  {
+    "id": "app/cyber-monday-deals/deals.ts#1",
+    "asins": [
+      "B0DXM9Y8J1",
+      "B0CNY1F31S",
+      "B0FWDSZ6Q2",
+      "B0DX6KZR9T",
+      "B0BS1PRC4L",
+      "B0DC8ZMR1P",
+      "B0D9B96TBX",
+      "B08R9LK9K3",
+      "B0GHY4PR3N",
+      "B0BCR7M9KX"
+    ]
+  },
+  {
+    "id": "app/cyber-monday-deals/deals.ts#2",
+    "asins": [
+      "B0DZHR44J9",
+      "B0H6KDLQFL",
+      "B0D2XRXNGY",
+      "B0H42R2J7M",
+      "B091BGMKYS",
+      "B0C54ZH8WW"
+    ]
+  },
+  {
     "id": "app/genz-semi-automatic-slingshot-article/page.tsx#0",
     "asins": [
       "B0HB4HCB8L"
+    ]
+  },
+  {
+    "id": "app/hp-67-black-tri-color-ink/page.tsx#0",
+    "asins": [
+      "B08412HXK9"
+    ]
+  },
+  {
+    "id": "app/ipad-pro-13-m5/page.tsx#0",
+    "asins": [
+      "B0FWD1MS82"
+    ]
+  },
+  {
+    "id": "app/iphone-18-pro-max/page.tsx#0",
+    "asins": [
+      "B0HJHXTRFQ"
     ]
   },
   {
@@ -181,15 +283,15 @@
     ]
   },
   {
-    "id": "app/mini-gan-charger-65w/page.tsx#0",
+    "id": "app/macbook-neo-13-article/page.tsx#0",
     "asins": [
-      "B091BGMKYS"
+      "B0GR6BVYS5"
     ]
   },
   {
-    "id": "app/olight-imini-2-flashlight/page.tsx#0",
+    "id": "app/macbook-pro-16-proled-xdr-m5-pro/page.tsx#0",
     "asins": [
-      "B0C54ZH8WW"
+      "B0HPM9B9Q4"
     ]
   },
   {
@@ -202,6 +304,12 @@
     "id": "app/phone-cooler-ice-card/page.tsx#0",
     "asins": [
       "B0DYTYJ7WJ"
+    ]
+  },
+  {
+    "id": "app/roborock-qrevo-edge-3-pro/page.tsx#0",
+    "asins": [
+      "B0H1WCKGPX"
     ]
   },
   {
@@ -224,9 +332,15 @@
     ]
   },
   {
-    "id": "app/samsung-990-pro-4tb-article/page.tsx#0",
+    "id": "app/selore-usb-c-dual-hdmi-dock/page.tsx#0",
     "asins": [
-      "B0CHGT1KFJ"
+      "B0BTD871Y3"
+    ]
+  },
+  {
+    "id": "app/starlink-mini-kit/page.tsx#0",
+    "asins": [
+      "B0DH3PLZ6N"
     ]
   },
   {
@@ -260,147 +374,12 @@
     ]
   },
   {
-    "id": "app/roborock-qrevo-edge-3-pro/page.tsx#0",
-    "asins": [
-      "B0H1WCKGPX"
-    ]
-  },
-  {
-    "id": "app/ipad-pro-13-m5/page.tsx#0",
-    "asins": [
-      "B0FWD1MS82"
-    ]
-  },
-  {
-    "id": "app/whoop-5-mg-screenless/page.tsx#0",
-    "asins": [
-      "B0DY2SWV16"
-    ]
-  },
-  {
-    "id": "app/hp-67-black-tri-color-ink/page.tsx#0",
-    "asins": [
-      "B08412HXK9"
-    ]
-  },
-  {
-    "id": "app/starlink-mini-kit/page.tsx#0",
-    "asins": [
-      "B0DH3PLZ6N"
-    ]
-  },
-  {
     "id": "lib/amazon-affiliate.ts#0",
     "asins": [
       "B0CD1JTBSC",
       "B0CP4F9J4W",
       "B0DVS6MSP9",
       "B0D18SMB1X"
-    ]
-  },
-  {
-    "id": "app/black-friday-gaming-pc/page.tsx#0",
-    "asins": [
-      "B09VCHQHZ6",
-      "B0GMLJCBBM",
-      "B0DKFMSMYK",
-      "B083TZ68H1",
-      "B0DQLHVQSF",
-      "B0FH7MB8WV",
-      "B0F8KWHK5B",
-      "B0H1NH99GX",
-      "B0DX2DPJZ5",
-      "B0DJ6DGHCP"
-    ]
-  },
-  {
-    "id": "app/black-friday-gaming-pc/page.tsx#1",
-    "asins": [
-      "B0FFQN6344",
-      "B0FF7TGMD2",
-      "B0FBXX1D17",
-      "B0D8RZ65XJ",
-      "B07H25DYM3",
-      "B0GD1CJ71R",
-      "B0FJ2Y9GK1",
-      "B0FKZ5FVG1",
-      "B0H7FZY8GW",
-      "B0CCK6P1HR"
-    ]
-  },
-  {
-    "id": "app/black-friday-gaming-pc/page.tsx#2",
-    "asins": [
-      "B0H4X2M3NY",
-      "B0DS2WQZ2M",
-      "B0BGT61797",
-      "B0DS6WPTLL",
-      "B0DXVK2SLY",
-      "B0DXVFR2MP",
-      "B0GLLCT2H9"
-    ]
-  },
-  {
-    "id": "app/iphone-18-pro-max/page.tsx#0",
-    "asins": [
-      "B0HJHXTRFQ"
-    ]
-  },
-  {
-    "id": "app/samsung-9100-pro-2tb-article/page.tsx#0",
-    "asins": [
-      "B0DX2DPJZ5"
-    ]
-  },
-  {
-    "id": "app/black-friday-50-off/page.tsx#0",
-    "asins": [
-      "B0C8PT7DF5",
-      "B0H7Z164PJ",
-      "B0H3QW8DF2",
-      "B0BS1PRC4L",
-      "B0GHY4PR3N",
-      "B0DZHR44J9",
-      "B0D2XRXNGY",
-      "B0HH1BM4D5",
-      "B0DJGDC3BD",
-      "B0DHLTCYWH"
-    ]
-  },
-  {
-    "id": "app/black-friday-50-off/page.tsx#1",
-    "asins": [
-      "B0DXM9Y8J1",
-      "B0DC8ZMR1P",
-      "B0BCR7M9KX",
-      "B0H6KDLQFL",
-      "B0H42R2J7M",
-      "B0764HS4SL",
-      "B0CNY1F31S",
-      "B0D9B96TBX",
-      "B0F334DN9J",
-      "B0DX6KZR9T"
-    ]
-  },
-  {
-    "id": "app/black-friday-50-off/page.tsx#2",
-    "asins": [
-      "B08R9LK9K3",
-      "B0BTYCRJSS",
-      "B015TKUPIC"
-    ]
-  },
-  {
-    "id": "app/black-friday-50-off/page.tsx#extra",
-    "asins": [
-      "B09B8V1LZ3",
-      "B0FWDSZ6Q2"
-    ]
-  },
-  {
-    "id": "app/macbook-neo-13-article/page.tsx#0",
-    "asins": [
-      "B0GR6BVYS5"
     ]
   }
 ]

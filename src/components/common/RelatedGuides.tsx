@@ -5,7 +5,7 @@ export type Topic = "home" | "mobile" | "computing" | "gaming" | "deals" | "audi
 
 function guides(): { href: string; title: string; topics: Topic[] }[] {
   return [
-  { href: "/black-friday-50-off", title: "Black Friday deals at 50% off", topics: ["deals", "computing", "gaming", "home"] },
+  { href: "/cyber-monday-deals", title: "Cyber Monday deals at 40% off", topics: ["deals", "computing", "gaming", "home"] },
   { href: "/best-budget-robot-vacuums-under-300", title: "Best robot vacuums under $300", topics: ["home", "deals"] },
   { href: "/roborock-vs-roomba-2026", title: "Roborock vs Roomba: which to buy", topics: ["home"] },
   { href: "/black-friday-robot-vacuums", title: isSaleSeason() ? "Black Friday robot vacuum deals" : "Robot vacuum deals worth buying", topics: ["home", "deals"] },

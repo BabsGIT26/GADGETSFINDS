@@ -94,6 +94,7 @@ const nextConfig = {
     { source: '/samsung-galaxy-z-fold-6-article', destination: '/best-foldable-phones-2026#older-models', statusCode: 301 },
     { source: '/sony-wh-2000xm6-review-article', destination: '/best-noise-cancelling-headphones-2026#sony-wh-1000xm6', statusCode: 301 },
     { source: '/article-detail-page', destination: '/', statusCode: 301 },
+    { source: '/black-friday-50-off', destination: '/cyber-monday-deals', statusCode: 301 },
   ];
 },
 };
