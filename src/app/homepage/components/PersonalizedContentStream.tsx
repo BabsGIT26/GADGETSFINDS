@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 34,
+      title: "Hisense 75-inch U6 Pro",
+      excerpt: "Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen.",
+      category: "Review",
+      image: "/assets/illustrations/tv.svg",
+      alt: "Hisense 75-inch U6 Pro Mini-LED Fire TV",
+      author: "Gadgets Finds",
+      publishedDate: "November 29, 2026",
+      readTime: "6 min read",
+      tags: ["Hisense", "TV", "Mini-LED"],
+      fit: "contain",
+    },
+    {
       id: 33,
       title: "MacBook Neo 13-inch",
       excerpt: "A18 Pro, 8GB of memory, and a 256GB SSD. Who should buy it, and who should get a MacBook Air instead.",
@@ -400,6 +413,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    34: "/hisense-75-u6-pro-article",
     33: "/macbook-neo-13-article",
     32: "/cyber-monday-deals",
     31: "/samsung-9100-pro-2tb-article",
@@ -458,7 +472,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const filteredItems = getFilteredItems();
 
-  const guideIds = [33, 32, 31, 30, 29, 28, 27, 26, 25, 24];
+  const guideIds = [34, 33, 32, 31, 30, 29, 28, 27, 26, 25];
   const guideItems = guideIds
     .map((id) => contentItems.find((item) => item.id === id))
     .filter((item): item is ContentItem => Boolean(item));
