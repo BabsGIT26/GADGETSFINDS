@@ -56,7 +56,7 @@ export function MoreDeals() {
           <p className="mt-2 max-w-md text-sm leading-relaxed text-red-100">
             {time?.done
               ? "The timed window has closed. Amazon’s larger 50% off list is still open."
-              : "Amazon’s larger list. The clock stops at the end of Cyber Monday."}
+              : "See Amazon’s larger 50% off list. The clock stops at the end of Cyber Monday."}
           </p>
         </div>
         {time?.done ? null : (
