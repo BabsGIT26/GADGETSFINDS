@@ -47,6 +47,55 @@ function hasDiscount(item: AmazonItem): boolean {
   return (item.savingsPercent != null && item.savingsPercent > 0) || Boolean(item.savingsAmount);
 }
 
+type PricedDeal = { deal: Deal; price: number };
+
+/** First-row groups for the All grid: one high-ticket item from four different types. */
+const LEAD_GROUPS: { id: string; match: (deal: Deal) => boolean; fallback?: (deal: Deal) => boolean }[] = [
+  { id: "vacuum", match: (deal) => deal.category === "Vacuums" },
+  { id: "computer", match: (deal) => deal.category === "Computers" },
+  {
+    id: "headphones",
+    match: (deal) => deal.category === "Audio" && /\bbose\b|\bbeats\b/i.test(`${deal.name} ${deal.detail}`),
+    fallback: (deal) => deal.category === "Audio",
+  },
+  {
+    id: "display-stream",
+    match: (deal) =>
+      deal.category === "TV & streaming" ||
+      (deal.category === "Smart home" && /echo show|echo hub|echo spot/i.test(deal.name)),
+  },
+];
+
+function pickHighest(pool: PricedDeal[]): PricedDeal | null {
+  if (!pool.length) return null;
+  return pool.reduce((best, entry) => (entry.price > best.price ? entry : best));
+}
+
+/** Highest-priced 40%+ item from each lead group, then price-descending, then no back-to-back same category. */
+function arrangeDeals(live: PricedDeal[]): Deal[] {
+  const used = new Set<string>();
+  const leads: PricedDeal[] = [];
+  for (const group of LEAD_GROUPS) {
+    const primary = live.filter((entry) => !used.has(entry.deal.asin) && group.match(entry.deal));
+    const pool = primary.length ? primary : group.fallback ? live.filter((entry) => !used.has(entry.deal.asin) && group.fallback!(entry.deal)) : [];
+    const top = pickHighest(pool);
+    if (!top) continue;
+    leads.push(top);
+    used.add(top.deal.asin);
+  }
+  leads.sort((a, b) => b.price - a.price);
+  const rest = live.filter((entry) => !used.has(entry.deal.asin)).sort((a, b) => b.price - a.price);
+  const arranged: PricedDeal[] = [...leads];
+  const pool = [...rest];
+  while (pool.length) {
+    const prev = arranged.at(-1)?.deal.category;
+    const idx = prev ? pool.findIndex((entry) => entry.deal.category !== prev) : 0;
+    const take = idx === -1 ? 0 : idx;
+    arranged.push(pool.splice(take, 1)[0]);
+  }
+  return arranged.map((entry) => entry.deal);
+}
+
 async function DealBody({ deal, eyebrow }: { deal: Deal; eyebrow: string }) {
   return (
     <>
@@ -80,8 +129,7 @@ export default async function Page() {
       live.push({ deal, price: priceValue(item.price) });
     }
   }
-  live.sort((a, b) => b.price - a.price);
-  const deals = live.map((entry) => entry.deal);
+  const deals = arrangeDeals(live);
   const categories = CATEGORIES.filter((category) => deals.some((deal) => deal.category === category));
 
   const more: Deal[] = [];
