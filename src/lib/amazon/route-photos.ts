@@ -36,6 +36,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/iphone-18-pro-max": "B0HJHXTRFQ",
   "/samsung-9100-pro-2tb-article": "B0DX2DPJZ5",
   "/macbook-neo-13-article": "B0GR6BVYS5",
+  "/hisense-75-u6-pro-article": "B0GT4Q3LCV",
   "/black-friday-robot-vacuums": "B0GXF7ZQPY",
   "/black-friday-smartwatches": "B0HJB1CGR3",
   "/genz-semi-automatic-slingshot-article": "B0HB4HCB8L",
