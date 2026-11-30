@@ -46,6 +46,9 @@ export const metadata: Metadata = {
       "msvalidate.01": "5371D550AD732A7DAF35159E9641D9D6",
     },
   },
+  other: {
+    "google-adsense-account": "ca-pub-9296171356976476",
+  },
 };
 
 const organizationSchema = {
@@ -104,6 +107,11 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9296171356976476"
+          crossOrigin="anonymous"
         />
       </head>
       <body>
