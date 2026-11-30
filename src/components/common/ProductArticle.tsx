@@ -65,7 +65,7 @@ export default function ProductArticle({
     /** Two or more Amazon photos, e.g. a comparison. */
     photos?: { asin?: string | null; url?: string | null; alt: string }[];
   };
-  cta?: { href: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; hidePrice?: boolean };
+  cta?: { href: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; amountOff?: boolean; hidePrice?: boolean };
   glance?: [string, string][];
   bestFor?: string;
   why?: ReactNode[];
@@ -83,7 +83,7 @@ export default function ProductArticle({
   const ctaButton = cta ? (
     <div className="my-6">
       {cta.hidePrice ? null : (
-        <LivePrice url={cta.href} asin={cta.asin} percentOnly={cta.percentOnly} className="mb-3" />
+        <LivePrice url={cta.href} asin={cta.asin} percentOnly={cta.percentOnly} amountOff={cta.amountOff} className="mb-3" />
       )}
       <a href={go(cta.href)} rel="nofollow sponsored noopener noreferrer" className={CTA}>
         {cta.label ?? "Check price on Amazon"}
