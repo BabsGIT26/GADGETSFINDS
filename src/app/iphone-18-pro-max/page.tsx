@@ -24,10 +24,11 @@ export default function Page() {
       eyebrow="Phones"
       title={TITLE}
       description={DESCRIPTION}
+      showSourceNote={false}
       topics={["mobile"]}
-      answer="The iPhone 18 Pro Max in Black, with 512GB, unlocked, is Apple's largest non-folding phone. The main camera has a mechanical variable aperture, the chip is the A20 Pro, and Apple rates the battery as the longest in an iPhone. The price on Amazon is the one that counts."
-      image={{ src: illustrationPath("phone"), alt: "Apple iPhone 18 Pro Max in Black" }}
-      cta={{ href: URL, asin: ASIN, note: "Black, 512GB, factory unlocked. Price and stock change on Amazon." }}
+      answer="The iPhone 18 Pro Max in Black, with 512GB, unlocked, is Apple's largest non-folding phone. The main camera has a mechanical variable aperture, the chip is the A20 Pro, and Apple rates the battery as the longest in an iPhone."
+      image={{ src: illustrationPath("phone"), alt: "Apple iPhone 18 Pro Max in Black", tight: true }}
+      cta={{ href: URL, asin: ASIN, hidePrice: true }}
       bestFor="Someone who wants the biggest iPhone, 512GB of storage, and a phone that is not locked to one carrier"
       glance={[
         ["Display", "6.9-inch OLED, 2868 × 1320, 1–120Hz, 3,000 nits"],
@@ -44,9 +45,6 @@ export default function Page() {
       why={[
         "Apple's main 24 mm Fusion camera is 48MP and, for the first time on an iPhone, uses a six-blade variable aperture that moves between f/1.48, f/1.8, f/2.8 and f/4. That is hardware control of depth of field and low-light exposure, not a portrait mode. The ultra wide is 48MP at 13 mm. The telephoto is 48MP, listed at 8x optical-quality zoom, with a wider optical-quality range up to 16x and digital zoom up to 40x. The front camera is an 18MP Center Stage camera with Face ID.",
         "The A20 Pro has a 6-core CPU, a 7-core GPU and a dual 16-core Neural Engine, with 12GB of RAM. Apple pairs it with a new vapor chamber so the phone can hold speed during 4K/120 fps ProRes, games and on-device Apple Intelligence on iOS 27. Video includes 4K Dolby Vision up to 120 fps, ProRes and ProRes RAW, Apple Log 2 and Genlock. 512GB is the useful size if you keep 4K video and RAW photos on the phone.",
-      ]}
-      skip={[
-        "Skip it if you want a phone you can use in one hand. It weighs 249 g and the screen is 6.9 inches. The 6.3-inch iPhone 18 Pro in 512GB has the same A20 Pro and the same three rear cameras in a smaller body.",
         "U.S. unlocked models are eSIM only. There is no nano-SIM tray. The phone can store eight or more eSIM profiles, with two active at once. Check that your carrier supports eSIM before you switch.",
       ]}
       sections={[
