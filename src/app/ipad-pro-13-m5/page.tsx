@@ -1,35 +1,25 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/ipad-pro-13-m5";
 const AMAZON = "https://link.amazon/B0hCxFtQ4";
 const PHOTO = "https://www.amazon.com/dp/B0FWD1MS82?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "iPad Pro 13-inch (M5, 256GB) Review — Gadgets Finds",
-  description:
-    "Apple's 13-inch iPad Pro with M5, a tandem OLED display, 12GB of memory, and Wi-Fi 7. The 256GB Space Black Wi-Fi model.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/ipad-pro-13-m5" },
-  openGraph: {
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
     title: "iPad Pro 13-inch (M5, 256GB) Review",
-    description: "Ultra-thin 13-inch iPad Pro with tandem OLED, M5, and Wi-Fi 7.",
-    url: "https://www.gadgets-finds.com/ipad-pro-13-m5",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: "/assets/images/ipad-pro-13-m5-og.jpg", alt: "Space Black 13-inch iPad Pro" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "iPad Pro 13-inch (M5, 256GB) Review",
-    description: "Ultra-thin 13-inch iPad Pro with tandem OLED, M5, and Wi-Fi 7.",
-    images: ["/assets/images/ipad-pro-13-m5-og.jpg"],
-  },
-};
+    description: "Apple's 13-inch iPad Pro with M5, a tandem OLED display, 12GB of memory, and Wi-Fi 7. The 256GB Space Black Wi-Fi model.",
+    kind: "tablet",
+  });
+}
+
 
 const buttonClass =
   "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
@@ -65,7 +55,7 @@ export default function Page() {
           <div className="mb-10 flex justify-center">
             <ProductPhoto
               url={PHOTO}
-              fallback="/assets/images/ipad-pro-13-m5-amazon.jpg"
+              fallback={illustrationPath("tablet")}
               alt="Space Black 13-inch iPad Pro"
             />
           </div>

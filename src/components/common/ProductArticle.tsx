@@ -54,7 +54,17 @@ export default function ProductArticle({
   /** Hide "Specs from maker pages and Amazon listings". Other articles keep it. */
   showSourceNote?: boolean;
   answer: ReactNode;
-  image: { src: string; alt: string; tight?: boolean };
+  image: {
+    src: string;
+    alt: string;
+    tight?: boolean;
+    /** Live Amazon photo for this article, without requiring a buy button. */
+    asin?: string | null;
+    url?: string | null;
+    caption?: string;
+    /** Two or more Amazon photos, e.g. a comparison. */
+    photos?: { asin?: string | null; url?: string | null; alt: string }[];
+  };
   cta?: { href: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; hidePrice?: boolean };
   glance?: [string, string][];
   bestFor?: string;
@@ -110,7 +120,24 @@ export default function ProductArticle({
           </p>
           <p className={LEAD}>{answer}</p>
           {ctaButton}
-          <ProductPhoto url={cta?.href} asin={cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
+          {image.photos?.length ? (
+            <div className={`grid gap-4 ${image.photos.length > 1 ? "sm:grid-cols-2" : ""} my-6`}>
+              {image.photos.map((photo) => (
+                <ProductPhoto
+                  key={photo.asin ?? photo.url ?? photo.alt}
+                  asin={photo.asin}
+                  url={photo.url}
+                  fallback={image.src}
+                  alt={photo.alt}
+                  variant="hero"
+                  tight={image.tight}
+                />
+              ))}
+            </div>
+          ) : (
+            <ProductPhoto url={image.url ?? cta?.href} asin={image.asin ?? cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
+          )}
+          {image.caption ? <p className="text-sm text-muted-foreground -mt-2 mb-6">{image.caption}</p> : null}
 
           {glance || bestFor || why || skip ? (
             <section className={`${CARD} mt-8`}>

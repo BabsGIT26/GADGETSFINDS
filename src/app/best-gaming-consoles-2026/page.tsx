@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
@@ -11,7 +11,9 @@ const DESCRIPTION =
   "Which gaming console should you buy in 2026? PS5 Pro, PS5, Xbox Series X Digital and Series S compared by storage, discs and 4K. Check today's Amazon price.";
 const IMG = illustrationPath("console");
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "console" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "console" });
+}
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 

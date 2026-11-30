@@ -1,35 +1,25 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/roborock-qrevo-edge-3-pro";
 const AMAZON = "https://link.amazon/B096rib58";
 const PHOTO = "https://www.amazon.com/dp/B0H1WCKGPX?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "Roborock Qrevo Edge 3 Pro Review — Gadgets Finds",
-  description:
-    "Roborock Qrevo Edge 3 Pro with 36,000 Pa suction, threshold climbing, retractable LiDAR, and a 212°F self-cleaning dock.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/roborock-qrevo-edge-3-pro" },
-  openGraph: {
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
     title: "Roborock Qrevo Edge 3 Pro Review",
-    description: "36,000 Pa suction, threshold climbing, and a 212°F mop-washing dock.",
-    url: "https://www.gadgets-finds.com/roborock-qrevo-edge-3-pro",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: "/assets/images/qrevo-edge-3-pro-og-2.jpg", alt: "Roborock Qrevo Edge 3 Pro on its dock" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "Roborock Qrevo Edge 3 Pro Review",
-    description: "36,000 Pa suction, threshold climbing, and a 212°F mop-washing dock.",
-    images: ["/assets/images/qrevo-edge-3-pro-og-2.jpg"],
-  },
-};
+    description: "Roborock Qrevo Edge 3 Pro with 36,000 Pa suction, threshold climbing, retractable LiDAR, and a 212°F self-cleaning dock.",
+    kind: "vacuum",
+  });
+}
+
 
 const buttonClass =
   "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
@@ -68,7 +58,7 @@ export default function Page() {
           <div className="mb-10 flex justify-center">
             <ProductPhoto
               url={PHOTO}
-              fallback="/assets/images/qrevo-edge-3-pro.jpg"
+              fallback={illustrationPath("vacuum")}
               alt="Roborock Qrevo Edge 3 Pro on its dock"
             />
           </div>

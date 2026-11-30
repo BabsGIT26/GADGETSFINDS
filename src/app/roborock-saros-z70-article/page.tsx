@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/roborock-saros-z70-article";
@@ -10,7 +10,9 @@ const TITLE = "Roborock Saros Z70: Is the Robot Vacuum With an Arm Worth Buying?
 const DESCRIPTION =
   "Roborock Saros Z70: the robot vacuum and mop with an OmniGrip arm, 22,000Pa suction and a 3.14-inch body. Who it suits, who should skip it. Check today's price.";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "vacuum" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "vacuum" });
+}
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

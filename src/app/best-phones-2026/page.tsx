@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
@@ -12,7 +12,9 @@ const DESCRIPTION =
   "Best phones to buy in 2026, including iPhone 17 vs Galaxy S26 Ultra: size, cameras, S Pen, and who should pick Apple or Samsung. Check today's prices.";
 const IMG = illustrationPath("phone");
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "phone" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "phone" });
+}
 
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 

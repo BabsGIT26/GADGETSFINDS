@@ -1,42 +1,25 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Link from "next/link";
 import Header from "@/components/common/Header";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/macbook-pro-16-proled-xdr-m5-pro";
 const AMAZON = "https://www.amazon.com/dp/B0HPM9B9Q4?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver — Gadgets Finds",
-  description:
-    "The silver 16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Pro (18-core CPU, 20-core GPU), 24GB memory, and 1TB storage.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: {
-    canonical: "https://www.gadgets-finds.com/macbook-pro-16-proled-xdr-m5-pro",
-  },
-  openGraph: {
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
     title: "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver",
-    description:
-      "Touch OLED, M5 Pro, 24GB unified memory, and 1TB. This listing is the silver 16-inch, not the M5 Max.",
-    url: "https://www.gadgets-finds.com/macbook-pro-16-proled-xdr-m5-pro",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "/assets/images/macbook-pro-16-proled-og-3.jpg",
-        alt: "Silver MacBook Pro with PROLED XDR display",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver",
-    description: "M5 Pro, 24GB, 1TB, touch OLED. Confirm this exact configuration on Amazon.",
-    images: ["/assets/images/macbook-pro-16-proled-og-3.jpg"],
-  },
-};
+    description: "The silver 16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Pro (18-core CPU, 20-core GPU), 24GB memory, and 1TB storage.",
+    kind: "laptop",
+  });
+}
+
 
 export default function Page() {
   return (
@@ -71,10 +54,10 @@ export default function Page() {
           </p>
 
           <div className="w-full flex justify-center py-6 mb-10">
-            <img
-              src="/assets/images/macbook-pro-16-proled-amazon.jpg"
+            <ProductPhoto
+              url={AMAZON}
+              fallback={illustrationPath("laptop")}
               alt="Silver MacBook Pro with the PROLED XDR display"
-              className="max-h-[28rem] w-auto max-w-full object-contain"
             />
           </div>
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { DealHub } from "@/components/common/DealPages";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { seasonCopy } from "@/lib/sale-season";
 import { VACUUMS, amazonUrl } from "./vacuums";
 
@@ -36,9 +36,9 @@ const EVERGREEN_COPY = {
   },
 };
 
-export function generateMetadata(): Metadata {
+export async function generateMetadata(): Promise<Metadata> {
   const copy = seasonCopy(SALE_COPY, EVERGREEN_COPY);
-  return pageMetadata({ path: PATH, title: copy.seoTitle, description: copy.description, kind: "vacuum" });
+  return amazonPageMetadata({ path: PATH, title: copy.seoTitle, description: copy.description, kind: "vacuum" });
 }
 
 const PICKS = [

@@ -1,40 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/whoop-5-mg-screenless";
 const AMAZON = "https://www.amazon.com/dp/B0DY2SWV16?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "WHOOP 5.0/MG Review: Screenless Sleep and Recovery — Gadgets Finds",
-  description:
-    "A screenless WHOOP 5.0/MG band with a 12-month membership for sleep, recovery, and strain, with 14+ days of battery life.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/whoop-5-mg-screenless" },
-  openGraph: {
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
     title: "WHOOP 5.0/MG Review: Screenless Sleep and Recovery",
-    description:
-      "A screenless band for sleep, recovery, and strain, sold with a 12-month WHOOP membership.",
-    url: "https://www.gadgets-finds.com/whoop-5-mg-screenless",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "/assets/images/whoop-5-og.jpg",
-        alt: "Black WHOOP screenless fitness band",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "WHOOP 5.0/MG Review: Screenless Sleep and Recovery",
-    description: "Sleep, recovery, and strain on a band with no screen, plus a 12-month membership.",
-    images: ["/assets/images/whoop-5-og.jpg"],
-  },
-};
+    description: "A screenless WHOOP 5.0/MG band with a 12-month membership for sleep, recovery, and strain, with 14+ days of battery life.",
+    kind: "watch",
+  });
+}
+
 
 const buttonClass =
   "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
@@ -73,7 +57,7 @@ export default function Page() {
           <div className="mb-10 flex justify-center">
             <ProductPhoto
               url={AMAZON}
-              fallback="/assets/images/whoop-5-amazon.jpg"
+              fallback={illustrationPath("watch")}
               alt="Black WHOOP screenless fitness band"
             />
           </div>

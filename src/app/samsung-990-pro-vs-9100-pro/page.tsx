@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { LivePrice } from "@/components/common/AmazonMedia";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import { CTA } from "@/lib/layout";
 
@@ -18,12 +18,14 @@ const PRO9100_URL = "https://link.amazon/B0gbSX8yj";
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-export const metadata: Metadata = pageMetadata({
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "ssd",
 });
+}
 
 function PriceAndLink({ href, asin, label }: { href: string; asin: string; label: string }) {
   return (
@@ -47,7 +49,15 @@ export default function Page() {
       showSourceNote
       topics={["computing", "gaming"]}
       answer="Buy the Samsung 9100 PRO if your motherboard has a PCIe 5.0 x4 M.2 slot and you want the higher rated speed. Buy the Samsung 990 PRO if your slot is PCIe 4.0, you are upgrading a PS5, or you want the same work at a lower cost. On a Gen4 slot the 9100 PRO cannot deliver its 14,700 MB/s rating."
-      image={{ src: illustrationPath("ssd"), alt: "Samsung 990 PRO and 9100 PRO NVMe SSDs", tight: true }}
+      image={{
+        src: illustrationPath("ssd"),
+        alt: "Samsung 990 PRO and 9100 PRO NVMe SSDs",
+        tight: true,
+        photos: [
+          { asin: PRO990_ASIN, alt: "Samsung 990 PRO 2TB SSD" },
+          { asin: PRO9100_ASIN, alt: "Samsung 9100 PRO 2TB SSD" },
+        ],
+      }}
       bestFor="People choosing between Samsung's PCIe 4.0 990 PRO and PCIe 5.0 9100 PRO"
       glance={[
         ["990 PRO interface", "PCIe 4.0 x4, NVMe"],

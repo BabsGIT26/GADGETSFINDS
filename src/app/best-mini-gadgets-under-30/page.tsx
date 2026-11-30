@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
@@ -11,7 +11,9 @@ const DESCRIPTION =
   "The best tech gadgets under $30 in 2026: an Anker 45W charger, a 5-in-1 USB-C hub, 100W cables and the Galaxy SmartTag2, all useful every week. Check prices.";
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
+}
 
 const products: RoundupProduct[] = [
   {

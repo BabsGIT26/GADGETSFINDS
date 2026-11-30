@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/iphone-18-pro-max";
@@ -11,7 +11,9 @@ const TITLE = "iPhone 18 Pro Max (Black, 512GB, Unlocked)";
 const DESCRIPTION =
   "Apple iPhone 18 Pro Max in Black, 512GB, unlocked: variable-aperture camera, A20 Pro and a 6.9-inch display. Who should buy it. Check today's price.";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "phone" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "phone" });
+}
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

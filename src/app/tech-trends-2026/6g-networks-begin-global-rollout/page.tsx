@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/tech-trends-2026/6g-networks-begin-global-rollout";
@@ -10,12 +10,14 @@ const TITLE = "When Will the First Commercial 6G Network Arrive?";
 const DESCRIPTION =
   "6G is not a commercial service in 2026. This explainer covers the 3GPP Release 21 and ITU IMT-2030 timeline, trials, and when the first networks are expected.";
 
-export const metadata: Metadata = pageMetadata({
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "gadget",
 });
+}
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -26,11 +28,17 @@ export default function Page() {
       eyebrow="Tech explainers"
       title={TITLE}
       description={DESCRIPTION}
-      updated="November 29, 2026"
+      updated="November 30, 2026"
       showSourceNote={false}
       topics={[]}
       answer="You cannot subscribe to a commercial 6G network in 2026. The standards are still being written. 3GPP's first normative 6G release (Release 21) is scheduled to freeze in late 2028, with code and API freeze in March 2029. The ITU's IMT-2030 process aims to finish initial standardization by 2030, and operators and vendors generally point to the first commercial systems around 2029 or 2030."
-      image={{ src: illustrationPath("gadget"), alt: "Illustration for a 6G network explainer", tight: true }}
+      image={{
+        src: illustrationPath("gadget"),
+        alt: "Samsung Galaxy S26 Ultra, a current phone that uses today's 5G networks",
+        tight: true,
+        asin: "B0G4SWDH8P",
+        caption: "A current 5G phone from our 2026 phone guide. Consumer 6G phones are not for sale yet.",
+      }}
       bestFor="Readers who want a dated, sourced answer to when 6G might launch, not a product to buy today"
       glance={[
         ["Commercial 6G in 2026?", "No"],
@@ -45,7 +53,13 @@ export default function Page() {
         "We did not test radios or visit labs. Dates and requirements below come from 3GPP, the ITU, and public industry statements, with links in the sources section. Timelines can slip.",
       ]}
       skip={[
-        "You want a phone, hotspot, or plan to buy this week. Shop for a current 5G device instead; 6G handsets are not a consumer product yet.",
+        <>
+          You want a phone, hotspot, or plan to buy this week. Shop for a current 5G device instead — start with our{" "}
+          <Link href="/best-phones-2026" className={link}>
+            2026 phone buying guide
+          </Link>
+          . 6G handsets are not a consumer product yet.
+        </>,
         "You need a predicted winner among countries or vendors. That is not something the standards process has decided, and we will not invent one.",
       ]}
       sections={[
@@ -83,7 +97,13 @@ export default function Page() {
           body: [
             "If “commercial” means a carrier selling a 6G service to customers, the honest answer as of November 29, 2026 is: not this year, and not in the official standards until Release 21 is finished in early 2029. First commercial systems are widely discussed for 2029 or 2030, with broader coverage later.",
             "Trials can happen earlier. Coverage of the standards process has noted that the 2028 Summer Olympics in Los Angeles (July 14–30) may be used as a high-profile trial window. A trial at an event is not the same as a nationwide or even city-wide commercial launch.",
-            "How 6G will evolve from 5G, in practical terms, is still being specified. The industry case often cited for the first years is not only new consumer features, but carrying more traffic at a lower cost per bit, reusing 5G standalone and core investments, and adding capabilities such as sensing only where they are ready. Many early 6G radios, if the historical pattern holds, will appear first as upgrades in existing 5G markets rather than as a brand-new network in places that still lack good 5G.",
+            <>
+              How 6G will evolve from 5G, in practical terms, is still being specified. The industry case often cited for the first years is not only new consumer features, but carrying more traffic at a lower cost per bit, reusing 5G standalone and core investments, and adding capabilities such as sensing only where they are ready. Many early 6G radios, if the historical pattern holds, will appear first as upgrades in existing 5G markets rather than as a brand-new network in places that still lack good 5G. Until then, the phones you can actually buy run on today's networks; we compare current models in our{" "}
+              <Link href="/best-phones-2026" className={link}>
+                2026 phone buying guide
+              </Link>
+              .
+            </>,
           ],
         },
         {
@@ -91,6 +111,34 @@ export default function Page() {
           body: [
             "Nobody can honestly name a winner in 2026. The radio interface will be a global standard through 3GPP and the ITU, and research programs exist in many places, including China, South Korea, Japan, the United States, and Europe. Testbeds and government funding announcements are real, but they are not the same as a commercial lead.",
             "Be careful with search queries that append site: operators or mix 5G rollout stories into a 6G headline. A worldwide 5G rollout is still underway. That progress does not mean 6G is in public service.",
+          ],
+        },
+        {
+          id: "shop-for-todays-connection",
+          heading: "Shop for today's connection",
+          body: [
+            <>
+              There is no consumer 6G phone or 6G home router to buy in 2026. If you need a phone that works on the networks that exist now, start with our{" "}
+              <Link href="/best-phones-2026" className={link}>
+                2026 phone buying guide
+              </Link>
+              , which compares current iPhone and Android models. Foldable phones are covered separately in our{" "}
+              <Link href="/best-foldable-phones-2026" className={link}>
+                foldable phones guide
+              </Link>
+              .
+            </>,
+            <>
+              We do not have a dedicated Wi-Fi router or mesh-system guide. The closest related page on this site is our{" "}
+              <Link href="/starlink-mini-kit" className={link}>
+                Starlink Mini kit
+              </Link>{" "}
+              article, about a portable satellite terminal with a built-in Wi-Fi router for travel, an RV, or backup internet — not a home mesh system. For other 2026 technology status checks, see the{" "}
+              <Link href="/tech-trends-2026" className={link}>
+                tech trends hub
+              </Link>
+              .
+            </>,
           ],
         },
         {
@@ -120,11 +168,12 @@ export default function Page() {
               <Link href="/apple-vision-pro-2-article" className={link}>
                 Vision Pro 2
               </Link>
-              . For gadgets you can actually buy, start with our{" "}
-              <Link href="/best-phones-2026" className={link}>
-                2026 phone guide
+              . For phones, a related connection page, and the trends hub, see{" "}
+              <Link href="#shop-for-todays-connection" className={link}>
+                Shop for today's connection
               </Link>
-              .
+              {" "}
+              above.
             </>,
           ],
         },

@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import { getAmazonItem } from "@/lib/amazon/catalog";
 
 const PATH = "/samsung-9100-pro-2tb-article";
 const URL = "https://link.amazon/B06vnd9Xw";
@@ -11,16 +10,14 @@ const SEO_TITLE = "Samsung 9100 PRO 2TB: Who Should Buy It";
 const TITLE = "Samsung 9100 PRO 2TB SSD: Specs, PCIe 5.0 and Who Should Buy It";
 const DESCRIPTION =
   "Samsung 9100 PRO 2TB is a PCIe 5.0 NVMe SSD rated up to 14,700 MB/s. See when it beats the 990 PRO, who should skip it, and check today's Amazon price.";
-const PRODUCT_PHOTO = "https://m.media-amazon.com/images/I/3137jN3vkqL._SL500_.jpg";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const item = await getAmazonItem(ASIN);
-  return pageMetadata({
+  return amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
-    kind: "ssd",
-    ogImage: item?.image?.url || PRODUCT_PHOTO,
+    kind: 'ssd',
+    asin: ASIN,
   });
 }
 

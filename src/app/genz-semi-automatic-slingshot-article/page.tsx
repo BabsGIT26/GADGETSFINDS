@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import CommentSection from "@/components/comments/CommentSection";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/genz-semi-automatic-slingshot-article";
@@ -11,7 +11,9 @@ const TITLE = "Semi-Automatic Slingshot With a 12-Round Magazine: Is It Worth It
 const DESCRIPTION =
   "A semi-automatic slingshot with a 12-round magazine, CNC aluminum frame and fiber optic sight for adult target practice. Who it suits, what to check. See price.";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
+}
 
 export default function Page() {
   return (

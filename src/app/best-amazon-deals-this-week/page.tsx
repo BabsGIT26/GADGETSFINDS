@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import { seasonCopy } from "@/lib/sale-season";
 
@@ -38,9 +38,9 @@ const EVERGREEN_COPY = {
   },
 };
 
-export function generateMetadata(): Metadata {
+export async function generateMetadata(): Promise<Metadata> {
   const copy = seasonCopy(SALE_COPY, EVERGREEN_COPY);
-  return pageMetadata({ path: PATH, title: copy.seoTitle, description: copy.description, kind: "streaming" });
+  return amazonPageMetadata({ path: PATH, title: copy.seoTitle, description: copy.description, kind: "streaming" });
 }
 
 const products: RoundupProduct[] = [

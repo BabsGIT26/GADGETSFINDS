@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DealDetail, dealSeoTitle } from "@/components/common/DealPages";
-import { metaDescription, pageMetadata } from "@/lib/seo";
+import { metaDescription, amazonPageMetadata } from "@/lib/seo";
 import { VACUUMS, amazonUrl, vacuumBySlug } from "../vacuums";
 import { isSaleSeason } from "@/lib/sale-season";
 
@@ -19,11 +19,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const item = vacuumBySlug(slug);
   if (!item) return {};
-  return pageMetadata({
+  return amazonPageMetadata({
     path: `${HUB}/${item.slug}`,
     title: dealSeoTitle(item.name),
     description: metaDescription([isSaleSeason() ? `${item.name} Black Friday deal:` : `${item.name}:`, item.card]),
     kind: "vacuum",
+    asin: item.asin,
   });
 }
 

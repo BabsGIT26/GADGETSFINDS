@@ -1,40 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/hp-67-black-tri-color-ink";
 const AMAZON = "https://www.amazon.com/dp/B08412HXK9?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "HP 67 Black/Tri-Color Ink Cartridges (2-Pack) Review — Gadgets Finds",
-  description:
-    "Genuine HP 67 black and tri-color cartridges in one box for compatible DeskJet and ENVY home printers.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/hp-67-black-tri-color-ink" },
-  openGraph: {
-    title: "HP 67 Black/Tri-Color Ink Cartridges (2-Pack) Review: Genuine Everyday Ink for Home HP Printers",
-    description:
-      "One HP 67 black cartridge and one tri-color cartridge for compatible DeskJet and ENVY printers.",
-    url: "https://www.gadgets-finds.com/hp-67-black-tri-color-ink",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "/assets/images/hp-67-ink-og.jpg",
-        alt: "HP 67 black and tri-color ink cartridge 2-pack",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
     title: "HP 67 Black/Tri-Color Ink Cartridges (2-Pack) Review",
-    description: "Genuine black and tri-color ink for compatible HP DeskJet and ENVY printers.",
-    images: ["/assets/images/hp-67-ink-og.jpg"],
-  },
-};
+    description: "Genuine HP 67 black and tri-color cartridges in one box for compatible DeskJet and ENVY home printers.",
+    kind: "gadget",
+  });
+}
+
 
 const buttonClass =
   "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
@@ -73,7 +57,7 @@ export default function Page() {
           <div className="mb-10 flex justify-center">
             <ProductPhoto
               url={AMAZON}
-              fallback="/assets/images/hp-67-ink-amazon.jpg"
+              fallback={illustrationPath("gadget")}
               alt="HP 67 black and tri-color ink cartridge 2-pack"
             />
           </div>

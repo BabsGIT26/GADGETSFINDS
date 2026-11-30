@@ -1,10 +1,14 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 import { FaqJsonLd } from "@/components/common/GuideFaq";
 
+const PATH = "/selore-usb-c-dual-hdmi-dock";
 const AMAZON = "https://www.amazon.com/dp/B0BTD871Y3?tag=gadgetsfindswebsite-20";
 
 const TITLE = "Selore USB-C Dual HDMI Dock: Windows vs Mac";
@@ -34,32 +38,15 @@ const FAQ = [
   },
 ];
 
-export const metadata: Metadata = {
-  title: { absolute: `${TITLE} | Gadgets Finds` },
-  description: DESCRIPTION,
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/selore-usb-c-dual-hdmi-dock" },
-  openGraph: {
-    title: TITLE,
-    description: DESCRIPTION,
-    url: "https://www.gadgets-finds.com/selore-usb-c-dual-hdmi-dock",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "/assets/images/selore-usb-c-dual-hdmi-official.jpg",
-        alt: "Selore USB-C docking station with two HDMI ports",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: TITLE,
-    description: DESCRIPTION,
-    images: ["/assets/images/selore-usb-c-dual-hdmi-official.jpg"],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
+    title: "Selore USB-C Dual HDMI Dock: Windows vs Mac",
+    description: "Selore 8-in-1 USB-C hub with dual 4K 60 Hz HDMI, 100W charging, USB, and SD. Windows can extend two monitors; Macs only mirror. Check today's price on Amazon.",
+    kind: "hub",
+  });
+}
+
 
 export default function Page() {
   return (
@@ -96,10 +83,10 @@ export default function Page() {
           </p>
 
           <div className="w-full flex justify-center py-6 mb-10">
-            <img
-              src="/assets/images/selore-usb-c-dual-hdmi-official.jpg"
+            <ProductPhoto
+              url={AMAZON}
+              fallback={illustrationPath("hub")}
               alt="Selore USB-C docking station with two HDMI ports, USB ports, and SD card slots"
-              className="max-h-[28rem] w-auto max-w-full object-contain"
             />
           </div>
 <p> 

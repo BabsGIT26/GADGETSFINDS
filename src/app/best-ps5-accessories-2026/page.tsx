@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
@@ -11,7 +11,9 @@ const DESCRIPTION =
   "The best PS5 accessories in 2026: cooling stand with a fan dock, WD_BLACK SN850P SSD, DualSense Edge and a charger, ranked by what to buy first. Shop now.";
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
+}
 
 const products: RoundupProduct[] = [
   {

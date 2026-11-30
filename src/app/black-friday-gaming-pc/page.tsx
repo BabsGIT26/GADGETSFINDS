@@ -3,21 +3,22 @@ import Header from "@/components/common/Header";
 import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides from "@/components/common/RelatedGuides";
 import { LivePrice, PriceDisclaimer, ProductPhoto } from "@/components/common/AmazonMedia";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { CONTAINER, DISCLOSURE, EYEBROW, H1, H2, PAGE } from "@/lib/layout";
 
 export const revalidate = 3600;
 
 const PATH = "/black-friday-gaming-pc";
 
-export const metadata: Metadata = pageMetadata({
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
   path: PATH,
   title: "Black Friday Gaming PC Parts",
   description:
     "Black Friday gaming PC parts: CPU, graphics card, board, memory, SSD, power supply, cooler and case, with today's Amazon price and percent off.",
   kind: "deals",
-  ogImage: "https://cdn.idealo.com/folder/Product/206565/0/206565058/s4_produktbild_max/nzxt-h9-flow-rgb-white.jpg",
 });
+}
 
 type Part = { name: string; asin: string; href: string; note: string };
 

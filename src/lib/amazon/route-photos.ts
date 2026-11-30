@@ -57,6 +57,16 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/keysmart-smartcard-tracker": "B0G7NB2MH9",
   "/olight-imini-2-flashlight": "B0C54ZH8WW",
   "/ugreen-nexode-mini-30w": "B0CBJQMC9H",
+  "/starlink-mini-kit": "B0DH3PLZ6N",
+  "/selore-usb-c-dual-hdmi-dock": "B0BTD871Y3",
+  "/macbook-pro-16-proled-xdr-m5-pro": "B0HPM9B9Q4",
+  "/ipad-pro-13-m5": "B0FWD1MS82",
+  "/whoop-5-mg-screenless": "B0DY2SWV16",
+  "/roborock-qrevo-edge-3-pro": "B0H1WCKGPX",
+  "/hp-67-black-tri-color-ink": "B08412HXK9",
+  "/macbook-neo-vs-air-m5": "B0GR6BVYS5",
+  "/samsung-990-pro-vs-9100-pro": "B0DX2DPJZ5",
+  "/tech-trends-2026/6g-networks-begin-global-rollout": "B0G4SWDH8P",
 };
 
 /** Amazon photo URLs for card links, keyed by the link. Only fresh photos are returned. */

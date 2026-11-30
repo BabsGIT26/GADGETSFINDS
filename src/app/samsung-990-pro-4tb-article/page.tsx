@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/samsung-990-pro-4tb-article";
@@ -10,7 +10,9 @@ const TITLE = "Samsung 990 PRO 4TB SSD: Specs, PS5 Fit and Who Should Buy It";
 const DESCRIPTION =
   "Samsung 990 PRO 4TB SSD: PCIe 4.0 NVMe at 7,450 MB/s, 4GB DRAM and 2,400 TBW. What it suits, PS5 heatsink rules and who should skip it. Check today's price.";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "ssd" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "ssd" });
+}
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

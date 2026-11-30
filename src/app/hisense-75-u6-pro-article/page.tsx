@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import { getAmazonItem } from "@/lib/amazon/catalog";
 
 const PATH = "/hisense-75-u6-pro-article";
 const URL = "https://link.amazon/B0bXRiFmi";
@@ -13,13 +12,12 @@ const DESCRIPTION =
   "Hisense 75-inch U6 Pro Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen. Check today's price on Amazon now.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const item = await getAmazonItem(ASIN);
-  return pageMetadata({
+  return amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
-    kind: "tv",
-    ogImage: item?.image?.url,
+    kind: 'tv',
+    asin: ASIN,
   });
 }
 

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const TAG = "gadgetsfindswebsite-20";
@@ -12,7 +12,9 @@ const DESCRIPTION =
 const IMG = illustrationPath("tablet");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tablet" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tablet" });
+}
 
 const products: RoundupProduct[] = [
   {

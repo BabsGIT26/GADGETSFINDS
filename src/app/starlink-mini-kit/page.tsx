@@ -1,41 +1,25 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
+import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import CommentSection from "@/components/comments/CommentSection";
 
+const PATH = "/starlink-mini-kit";
 const AMAZON = "https://www.amazon.com/dp/B0DH3PLZ6N?tag=gadgetsfindswebsite-20";
 
-export const metadata: Metadata = {
-  title: "STARLINK Mini Kit Review: Backpack-Sized Satellite Internet — Gadgets Finds",
-  description:
-    "The STARLINK Mini Kit shrinks a satellite dish and Wi-Fi router into a backpack-sized unit for travel, RVs, and off-grid backup.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/starlink-mini-kit" },
-  openGraph: {
-    title: "STARLINK Mini Kit Review: Backpack-Sized Satellite Internet for Life on the Move",
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
+    path: PATH,
+    title: "STARLINK Mini Kit: Backpack-Sized Satellite Internet",
     description:
-      "A slim Starlink dish with a built-in Wi-Fi router for travelers, remote workers, RVers, and off-grid backup.",
-    url: "https://www.gadgets-finds.com/starlink-mini-kit",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "/assets/images/starlink-mini-kit-amazon.jpg",
-        alt: "STARLINK Mini Kit satellite dish on its kickstand",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "STARLINK Mini Kit Review: Backpack-Sized Satellite Internet for Life on the Move",
-    description:
-      "A slim Starlink dish with a built-in Wi-Fi router for travel, RVs, and off-grid backup.",
-    images: ["/assets/images/starlink-mini-kit-amazon.jpg"],
-  },
-};
+      "The STARLINK Mini Kit shrinks a satellite dish and Wi-Fi router into a backpack-sized unit for travel, RVs, and off-grid backup.",
+    kind: "gadget",
+  });
+}
+
 
 const buttonClass =
   "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
@@ -73,7 +57,7 @@ export default function Page() {
           <div className="mb-10 flex justify-center">
             <ProductPhoto
               url={AMAZON}
-              fallback="/assets/images/starlink-mini-kit-amazon.jpg"
+              fallback={illustrationPath("gadget")}
               alt="STARLINK Mini Kit satellite dish on its kickstand"
             />
           </div>

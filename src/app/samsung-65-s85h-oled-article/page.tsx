@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import CommentSection from "@/components/comments/CommentSection";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/samsung-65-s85h-oled-article";
@@ -11,7 +11,9 @@ const TITLE = "Samsung S85H 65-Inch OLED TV (2026): Is It Worth Buying?";
 const DESCRIPTION =
   "Samsung S85H 65-inch OLED TV (2026): Samsung's entry OLED with 4K 120Hz gaming, NQ4 AI Gen2 processor and HDR10+. Who it suits, who should skip it. See price.";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tv" });
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tv" });
+}
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

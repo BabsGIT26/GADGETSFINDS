@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import { getAmazonItem } from "@/lib/amazon/catalog";
 
 const PATH = "/macbook-neo-13-article";
 const URL = "https://link.amazon/B05zjvyJZ";
@@ -11,16 +10,14 @@ const SEO_TITLE = "MacBook Neo 13: Who Should Buy It";
 const TITLE = "MacBook Neo 13-inch: A18 Pro, 8GB Memory and Who Should Buy It";
 const DESCRIPTION =
   "MacBook Neo 13-inch with the A18 Pro, 8GB memory, and a 256GB SSD: display, ports, battery, and when a MacBook Air is the better buy. Check today's price.";
-const PRODUCT_PHOTO = "https://m.media-amazon.com/images/I/61yHzuw8VBL.jpg";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const item = await getAmazonItem(ASIN);
-  return pageMetadata({
+  return amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
-    kind: "laptop",
-    ogImage: item?.image?.url || PRODUCT_PHOTO,
+    kind: 'laptop',
+    asin: ASIN,
   });
 }
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { LivePrice } from "@/components/common/AmazonMedia";
-import { pageMetadata } from "@/lib/seo";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import { CTA } from "@/lib/layout";
 
@@ -18,12 +18,14 @@ const AIR_URL = "https://link.amazon/B07ZLj0pp";
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-export const metadata: Metadata = pageMetadata({
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "laptop",
 });
+}
 
 function PriceAndLink({ href, asin, label }: { href: string; asin: string; label: string }) {
   return (
@@ -47,7 +49,15 @@ export default function Page() {
       showSourceNote
       topics={["computing"]}
       answer="Buy the MacBook Air 13 with the M5 chip if you want more memory, two Thunderbolt ports, and a slightly larger display. Buy the MacBook Neo 13 if you want Apple's smaller, cheaper 13-inch Mac and 8GB of memory plus 256GB of storage are enough for school, writing, and browsing."
-      image={{ src: illustrationPath("laptop"), alt: "MacBook Neo 13 and MacBook Air 13 comparison", tight: true }}
+      image={{
+        src: illustrationPath("laptop"),
+        alt: "MacBook Neo 13 and MacBook Air 13 comparison",
+        tight: true,
+        photos: [
+          { asin: NEO_ASIN, alt: "Apple MacBook Neo 13" },
+          { asin: AIR_ASIN, alt: "Apple MacBook Air 13 with M5" },
+        ],
+      }}
       bestFor="People choosing between Apple's 13-inch Neo and the 13-inch MacBook Air with M5"
       glance={[
         ["Neo chip", "A18 Pro, 6-core CPU, 5-core GPU"],

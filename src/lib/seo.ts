@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { illustrationOg, type IllustrationKind } from "@/lib/illustrations";
+import { getAmazonItem } from "@/lib/amazon/catalog";
+import { ROUTE_ASIN } from "@/lib/amazon/route-photos";
 
 const BASE = "https://www.gadgets-finds.com";
 
@@ -65,4 +67,24 @@ export function metaDescription(parts: string[], cta = "Check today's price on A
   const room = 160 - cta.length - 1;
   const cut = base.slice(0, room).replace(/[\s,;:]+\S*$/, "");
   return `${cut.replace(/[.,;:]$/, "")}. ${cta}`;
+}
+
+
+/**
+ * Same as pageMetadata, but uses a live Amazon product photo for the share
+ * image when we have a fresh Creators API result. The photo is hotlinked,
+ * never re-hosted. Falls back to the illustration for that `kind`.
+ */
+export async function amazonPageMetadata(
+  opts: Parameters<typeof pageMetadata>[0] & { asin?: string },
+): Promise<Metadata> {
+  const { asin, ...rest } = opts;
+  if (!rest.ogImage) {
+    const photoAsin = asin ?? ROUTE_ASIN[rest.path];
+    if (photoAsin) {
+      const item = await getAmazonItem(photoAsin);
+      if (item?.image?.url) rest.ogImage = item.image.url;
+    }
+  }
+  return pageMetadata(rest);
 }
