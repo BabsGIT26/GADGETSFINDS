@@ -29,6 +29,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/samsung-990-pro-vs-9100-pro", title: "Samsung 990 PRO vs 9100 PRO", topics: ["computing", "gaming"] },
   { href: "/samsung-990-pro-4tb-article", title: "Samsung 990 PRO 4TB SSD", topics: ["computing", "gaming"] },
   { href: "/black-friday-gaming-pc", title: isSaleSeason() ? "Black Friday gaming PC parts" : "Gaming PC parts worth buying", topics: ["computing", "gaming", "deals"] },
+  { href: "/msi-aegis-r2-article", title: "MSI Aegis R2 gaming desktop", topics: ["computing", "gaming"] },
   { href: "/best-gaming-consoles-2026", title: "Best gaming consoles of 2026", topics: ["gaming"] },
   { href: "/best-ps5-accessories-2026", title: "Best PS5 accessories", topics: ["gaming", "audio"] },
   { href: "/best-mesh-wifi-systems-2026", title: "Best mesh Wi-Fi systems", topics: ["home", "computing"] },
