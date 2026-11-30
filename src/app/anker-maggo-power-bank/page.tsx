@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/anker-maggo-power-bank";
 const AMAZON = "https://www.amazon.com/Anker-Certified-Ultra-Fast-MagSafe-Compatible-Portable/dp/B0CFDQ9QH5?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/powerbank.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/powerbank";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Anker MagGo Power Bank Review — Gadgets Finds",
-  description: "Qi2 certified MagSafe power bank with smart display and foldable stand. 10,000mAh capacity.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/anker-maggo-power-bank" },
-  openGraph: {
-    title: "Anker MagGo Power Bank",
-    description: "Magnetic wireless charging with a smart display and stand.",
-    url: "https://www.gadgets-finds.com/anker-maggo-power-bank",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Anker MagGo Power Bank" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Anker MagGo Power Bank Review",
+    description: "Qi2 certified MagSafe power bank with smart display and foldable stand. 10,000mAh capacity.",
+    kind: "powerbank",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

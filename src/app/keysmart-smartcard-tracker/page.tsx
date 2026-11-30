@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/keysmart-smartcard-tracker";
 const AMAZON = "https://www.amazon.com/KeySmart-SmartCard-MFI-Certified-Compatible-Rechargeable/dp/B0G7NB2MH9?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/tracker.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/tracker";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "KeySmart SmartCard Tracker Review — Gadgets Finds",
-  description: "Ultra-thin credit card size tracker that works with Apple Find My and Google Find Hub. Recharges wirelessly.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/keysmart-smartcard-tracker" },
-  openGraph: {
-    title: "KeySmart SmartCard Tracker",
-    description: "Wallet-sized Find My tracker that recharges wirelessly.",
-    url: "https://www.gadgets-finds.com/keysmart-smartcard-tracker",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "KeySmart SmartCard Tracker" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "KeySmart SmartCard Tracker Review",
+    description: "Ultra-thin credit card size tracker that works with Apple Find My and Google Find Hub. Recharges wirelessly.",
+    kind: "tracker",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

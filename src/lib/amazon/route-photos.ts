@@ -37,7 +37,6 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/samsung-9100-pro-2tb-article": "B0DX2DPJZ5",
   "/macbook-neo-13-article": "B0GR6BVYS5",
   "/hisense-75-u6-pro-article": "B0GT4Q3LCV",
-  "/samsung-galaxy-s26-ultra-article": "B0G4SZ6SJY",
   "/black-friday-robot-vacuums": "B0GXF7ZQPY",
   "/black-friday-smartwatches": "B0HJB1CGR3",
   "/genz-semi-automatic-slingshot-article": "B0HB4HCB8L",
@@ -68,7 +67,11 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/macbook-neo-vs-air-m5": "B0GR6BVYS5",
   "/samsung-990-pro-vs-9100-pro": "B0DX2DPJZ5",
   "/tech-trends-2026/6g-networks-begin-global-rollout": "B0G4SWDH8P",
+  "/best-mesh-wifi-systems-2026": "B08ZK2BHP2",
+  "/best-mid-range-robot-vacuums-2026": "B0GGRSMXKN",
+  "/best-podcast-microphones-2026": "B0C2G4PGYS",
 };
+
 
 /** Amazon photo URLs for card links, keyed by the link. Only fresh photos are returned. */
 export async function photosForRoutes(routes: string[]): Promise<Record<string, string>> {

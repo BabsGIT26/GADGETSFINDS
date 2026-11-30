@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -7,25 +8,21 @@ import Link from "next/link";
 import CommentSection from "@/components/comments/CommentSection";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/apple-airtag";
 const AMAZON = "https://www.amazon.com/Apple-AirTag-2nd-Generation-Precision/dp/B0GJTFXNRX?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/tracker.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/tracker";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Apple AirTag Review — Gadgets Finds",
-  description: "Precision item tracker that works with the Find My network. Attach it to keys, bags, or luggage.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/apple-airtag" },
-  openGraph: {
-    title: "Apple AirTag",
-    description: "Find your keys, bag, or luggage with the Find My network.",
-    url: "https://www.gadgets-finds.com/apple-airtag",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Apple AirTag" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Apple AirTag Review",
+    description: "Precision item tracker that works with the Find My network. Attach it to keys, bags, or luggage.",
+    kind: "tracker",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

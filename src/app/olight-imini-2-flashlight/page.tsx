@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/olight-imini-2-flashlight";
 const AMAZON = "https://www.amazon.com/OLIGHT-Rechargeable-Keychain-Flashlight-Emergencies/dp/B0C54ZH8WW?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/flashlight.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/flashlight";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "OLIGHT iMini 2 Flashlight Review — Gadgets Finds",
-  description: "Tiny rechargeable keychain flashlight with magnetic base and USB charging. 50 lumens.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/olight-imini-2-flashlight" },
-  openGraph: {
-    title: "OLIGHT iMini 2 Flashlight",
-    description: "Compact keychain light that turns on when you detach the magnetic cap.",
-    url: "https://www.gadgets-finds.com/olight-imini-2-flashlight",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "OLIGHT iMini 2 Flashlight" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "OLIGHT iMini 2 Flashlight Review",
+    description: "Tiny rechargeable keychain flashlight with magnetic base and USB charging. 50 lumens.",
+    kind: "flashlight",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

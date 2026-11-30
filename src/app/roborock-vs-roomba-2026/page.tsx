@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
@@ -11,6 +12,8 @@ const DESCRIPTION =
   "Roborock vs Roomba in 2026: Qrevo S Pro vs Combo 10 Max compared on suction, LiDAR vs camera navigation, mopping, docks and price. See which one to buy.";
 const IMG = illustrationPath("vacuum");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "vacuum" });
@@ -120,6 +123,23 @@ export default function Page() {
             "The iRobot app is easier on day one: pair it, map, schedule. Roborock's app gives more room-by-room control but has more settings. Roomba still wins on parts: filters, brushes and bags are easy to find in stores. Roborock parts are available, mostly online. Winner: Roomba for simplicity and parts.",
           ],
         },
+        {
+          id: "more-guides",
+          heading: "Budget and mid-range robot vacuums",
+          body: [
+            <>
+              The Qrevo S Pro is also the lead pick in our{" "}
+              <Link href="/best-mid-range-robot-vacuums-2026" className={link}>
+                mid-range robot vacuums guide
+              </Link>
+              , where it sits beside the Qrevo 2 Pro and the eufy C28. For robots under $300, see our{" "}
+              <Link href="/best-budget-robot-vacuums-under-300" className={link}>
+                cheap robot vacuums under $300
+              </Link>{" "}
+              guide.
+            </>,
+          ],
+        },
       ]}
       buyingGuide={{
         heading: "Should you buy a Roborock or a Roomba?",
@@ -127,7 +147,7 @@ export default function Page() {
           { title: "Choose Roborock if", body: "you want stronger rated suction, a LiDAR map that works with the lights off, spinning mops that lift, and more hardware for the money." },
           { title: "Choose Roomba if", body: "you want the simpler iRobot app, camera avoidance for pet waste and cords, and parts you can find in a local store." },
           { title: "Check the listing", body: "Buy the original new listing. A renewed unit, an older Qrevo S or a Roomba without the AutoWash dock is not the robot compared here." },
-          { title: "Budget under $300", body: "Neither dock robot fits. See our budget robot vacuum guide, led by the Roborock Q7 L5." },
+          { title: "Other budgets", body: "Under $300, neither dock robot here fits; see our cheap robot vacuums guide, led by the Q7 L5. Other mid-range docks are in our mid-range robot vacuums guide." },
         ],
       }}
       verdict={[
@@ -140,6 +160,7 @@ export default function Page() {
         { q: "Is LiDAR better than a camera on a robot vacuum?", a: "For mapping, yes: LiDAR works in the dark and keeps a stable map. Cameras are better at recognizing specific objects on the floor." },
         { q: "What is the best Roborock or Roomba under $300?", a: "The Roborock Q7 L5. It has LiDAR mapping and a mop pad. Neither dock robot on this page is under $300; see our cheap robot vacuums under $300 guide for those models." },
       ]}
+      topics={["home"]}
       dealBox={{ productName: "Roborock and Roomba Robot Vacuums", href: `https://www.amazon.com/s?k=roborock+roomba&tag=${TAG}` }}
     />
   );

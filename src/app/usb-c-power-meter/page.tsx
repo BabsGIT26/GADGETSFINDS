@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/usb-c-power-meter";
 const AMAZON = "https://www.amazon.com/Eversame-Voltmeter-Ammeter-Voltage-Current/dp/B07MGQZHGM?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/meter.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/meter";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "USB-C Power Meter Review — Gadgets Finds",
-  description: "Test the real voltage, current, and wattage of your USB-C chargers, cables, and power banks.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/usb-c-power-meter" },
-  openGraph: {
-    title: "USB-C Power Meter",
-    description: "See exactly how much power your charger and cable deliver.",
-    url: "https://www.gadgets-finds.com/usb-c-power-meter",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "USB-C Power Meter" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "USB-C Power Meter Review",
+    description: "Test the real voltage, current, and wattage of your USB-C chargers, cables, and power banks.",
+    kind: "meter",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

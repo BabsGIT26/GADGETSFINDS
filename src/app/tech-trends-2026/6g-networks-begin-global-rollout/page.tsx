@@ -129,11 +129,15 @@ export default function Page() {
               .
             </>,
             <>
-              We do not have a dedicated Wi-Fi router or mesh-system guide. The closest related page on this site is our{" "}
+              For a whole-home Wi-Fi upgrade on the connection you already have, see our{" "}
+              <Link href="/best-mesh-wifi-systems-2026" className={link}>
+                mesh Wi-Fi systems guide
+              </Link>
+              , which compares eero and TP-Link Deco kits. If you need internet that travels — an RV, a cabin, or backup when the home connection fails — see the{" "}
               <Link href="/starlink-mini-kit" className={link}>
                 Starlink Mini kit
               </Link>{" "}
-              article, about a portable satellite terminal with a built-in Wi-Fi router for travel, an RV, or backup internet — not a home mesh system. For other 2026 technology status checks, see the{" "}
+              article, about a portable satellite terminal with a built-in Wi-Fi router, not a home mesh system. For other 2026 technology status checks, see the{" "}
               <Link href="/tech-trends-2026" className={link}>
                 tech trends hub
               </Link>

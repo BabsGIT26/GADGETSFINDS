@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/ultra-slim-magnetic-power-bank";
 const AMAZON = "https://www.amazon.com/UGREEN-5000mAh-Ultra-Magnetic-Power/dp/B0F6NFHB31?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/powerbank.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/powerbank";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Ultra-Slim Magnetic Power Bank Review — Gadgets Finds",
-  description: "Ultra-thin MagSafe-compatible power bank with Qi2 wireless charging. Fits in a pocket and snaps onto your phone.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/ultra-slim-magnetic-power-bank" },
-  openGraph: {
-    title: "Ultra-Slim Magnetic Power Bank",
-    description: "Qi2 magnetic wireless charging in an ultra-thin design.",
-    url: "https://www.gadgets-finds.com/ultra-slim-magnetic-power-bank",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Ultra-Slim Magnetic Power Bank" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Ultra-Slim Magnetic Power Bank Review",
+    description: "Ultra-thin MagSafe-compatible power bank with Qi2 wireless charging. Fits in a pocket and snaps onto your phone.",
+    kind: "powerbank",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

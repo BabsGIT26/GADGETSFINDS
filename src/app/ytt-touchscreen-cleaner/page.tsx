@@ -1,43 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
+const PATH = "/ytt-touchscreen-cleaner";
 const AMAZON = "https://www.amazon.com/Touchscreen-Cleaner-Versatile-Cleaners-Microfiber/dp/B07MB8P28S?tag=gadgetsfindswebsmediavid-20";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "YTT Touchscreen Screen Cleaner Spray Review — Gadgets Finds",
-  description:
-    "Portable two-in-one screen cleaner spray and microfiber cloth for phones, iPads, laptops, car touchscreens, and other devices.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: {
-    canonical: "https://www.gadgets-finds.com/ytt-touchscreen-cleaner",
-  },
-  openGraph: {
-    title: "YTT Touchscreen Screen Cleaner Spray",
-    description: "Two-in-one spray and cloth for phones, tablets, laptops, and car screens.",
-    url: "https://www.gadgets-finds.com/ytt-touchscreen-cleaner",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [
-      {
-        url: "https://www.gadgets-finds.com/og/cleaner",
-        width: 1200,
-        height: 630,
-        alt: "YTT Touchscreen Screen Cleaner",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "@Gadgets_finds",
-    title: "YTT Touchscreen Screen Cleaner Spray",
-    images: ["https://www.gadgets-finds.com/og/cleaner"],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "YTT Touchscreen Screen Cleaner Spray Review",
+    description: "Portable two-in-one screen cleaner spray and microfiber cloth for phones, iPads, laptops, car touchscreens, and other devices.",
+    kind: "cleaner",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

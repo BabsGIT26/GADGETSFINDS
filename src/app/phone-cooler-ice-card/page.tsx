@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/phone-cooler-ice-card";
 const AMAZON = "https://www.amazon.com/Phone-Cooler-Magnetic-Semiconductor-Streaming/dp/B0DYTYJ7WJ?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/gadget.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/gadget";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Phone Cooler Ice Card Review — Gadgets Finds",
-  description: "Magnetic phone cooler that attaches to the back of your phone to reduce heat during gaming or charging.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/phone-cooler-ice-card" },
-  openGraph: {
-    title: "Phone Cooler Ice Card",
-    description: "Keep your phone cool with a magnetic cooler.",
-    url: "https://www.gadgets-finds.com/phone-cooler-ice-card",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Phone Cooler Ice Card" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Phone Cooler Ice Card Review",
+    description: "Magnetic phone cooler that attaches to the back of your phone to reduce heat during gaming or charging.",
+    kind: "gadget",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

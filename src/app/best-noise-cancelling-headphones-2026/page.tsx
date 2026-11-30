@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
@@ -10,6 +11,8 @@ const TITLE = "Best Noise-Cancelling Headphones in 2026";
 const DESCRIPTION =
   "The best noise-cancelling headphones in 2026: Sony WH-1000XM6 vs Bose QuietComfort Ultra (2nd Gen), plus a budget Sony pair, by battery and comfort. Shop now.";
 const IMG = illustrationPath("headphones");
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "headphones" });
@@ -88,6 +91,21 @@ export default function Page() {
       tableTitle="Sony vs Bose noise-cancelling headphones compared"
       tableColumns={["Battery (maker rating)", "Noise cancelling", "Launched"]}
       products={products.map((product) => ({ ...product, image: IMG }))}
+      extra={[
+        {
+          id: "related-audio",
+          heading: "Recording, not just listening",
+          body: [
+            <>
+              If you need a microphone for a podcast or voiceover, see our{" "}
+              <Link href="/best-podcast-microphones-2026" className={link}>
+                podcast microphones guide
+              </Link>
+              .
+            </>,
+          ],
+        },
+      ]}
       buyingGuide={{
         heading: "How to choose noise-cancelling headphones",
         points: [
@@ -106,6 +124,7 @@ export default function Page() {
         { q: "Are cheap noise-cancelling headphones worth it?", a: "For commuting and studying, yes. For long flights, the flagships block more engine noise." },
         { q: "Is the Sony WH-2000XM6 a real model?", a: "No. Sony's current flagship is the WH-1000XM6." },
       ]}
+      topics={["audio", "travel"]}
     />
   );
 }

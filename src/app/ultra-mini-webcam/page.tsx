@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -7,25 +8,21 @@ import Link from "next/link";
 import CommentSection from "@/components/comments/CommentSection";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/ultra-mini-webcam";
 const AMAZON = "https://www.amazon.com/OBSBOT-Lightweight-Microphone-Space-Grey/dp/B0D9W7J9SK?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/webcam.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/webcam";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Ultra-Mini Webcam Review — Gadgets Finds",
-  description: "A tiny 4K webcam small enough to fit in a pocket. Ideal for travel and video calls.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/ultra-mini-webcam" },
-  openGraph: {
-    title: "Ultra-Mini Webcam",
-    description: "Pocket-sized 4K webcam for video calls.",
-    url: "https://www.gadgets-finds.com/ultra-mini-webcam",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Ultra-Mini Webcam" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Ultra-Mini Webcam Review",
+    description: "A tiny 4K webcam small enough to fit in a pocket. Ideal for travel and video calls.",
+    kind: "webcam",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (
@@ -75,6 +72,14 @@ export default function Page() {
             <li>Fewer features than full-size webcams</li>
             <li>May need a small stand for best angle</li>
           </ul>
+
+          <p className="text-muted-foreground mb-6">
+            Building a desk setup for calls or a podcast? Pair a webcam with a USB mic from our{" "}
+            <Link href="/best-podcast-microphones-2026" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+              podcast microphones guide
+            </Link>
+            .
+          </p>
 
           <AmazonDealBox productName="Ultra-Mini Webcam" href={AMAZON} />
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Header from "@/components/common/Header";
@@ -161,10 +162,17 @@ export default function Page() {
             <li>You want a compact, low-wattage emergency backup connection that can run on portable battery power during outages.</li>
           </ul>
           <p className="font-semibold text-foreground mb-2">Skip it if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-8 space-y-2">
+          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
             <li>You want a permanent home connection where affordable fiber, cable, or a full-size Standard Starlink dish is already available.</li>
             <li>You need heavy multi-user household bandwidth or Wi-Fi 6/7 router features built straight into the dish.</li>
           </ul>
+          <p className="text-muted-foreground mb-8">
+            For a whole-home mesh on fiber, cable, or existing broadband — not a travel satellite terminal — see our{" "}
+            <Link href="/best-mesh-wifi-systems-2026" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+              mesh Wi-Fi systems guide
+            </Link>
+            .
+          </p>
 
           <p className="mb-8">
             <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className={buttonClass}>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -6,25 +7,21 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/ugreen-nexode-mini-30w";
 const AMAZON = "https://www.amazon.com/UGREEN-Charger-Foldable-Compact-Adapter/dp/B0CBJQMC9H?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/charger.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/charger";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "UGREEN Nexode Mini 30W Review — Gadgets Finds",
-  description: "Ultra-compact GaN 30W USB-C charger with foldable plug. Charges phones and tablets quickly.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/ugreen-nexode-mini-30w" },
-  openGraph: {
-    title: "UGREEN Nexode Mini 30W",
-    description: "Tiny GaN charger that fits in a pocket.",
-    url: "https://www.gadgets-finds.com/ugreen-nexode-mini-30w",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "UGREEN Nexode Mini 30W" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "UGREEN Nexode Mini 30W Review",
+    description: "Ultra-compact GaN 30W USB-C charger with foldable plug. Charges phones and tablets quickly.",
+    kind: "charger",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

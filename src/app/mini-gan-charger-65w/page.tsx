@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
@@ -7,25 +8,21 @@ import Link from "next/link";
 import CommentSection from "@/components/comments/CommentSection";
 
 import { illustrationAlt } from "@/lib/illustrations";
+const PATH = "/mini-gan-charger-65w";
 const AMAZON = "https://www.amazon.com/UGREEN-Gallium-Nitride-Charger-Black/dp/B091BGMKYS?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/charger.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/charger";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Mini GaN Charger 65W Review — Gadgets Finds",
-  description: "Compact GaN wall charger with multiple ports. Charges phones and laptops without taking much space.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/mini-gan-charger-65w" },
-  openGraph: {
-    title: "Mini GaN Charger 65W",
-    description: "Small multi-port GaN charger for travel and daily use.",
-    url: "https://www.gadgets-finds.com/mini-gan-charger-65w",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Mini GaN Charger 65W" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Mini GaN Charger 65W Review",
+    description: "Compact GaN wall charger with multiple ports. Charges phones and laptops without taking much space.",
+    kind: "charger",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
+
 
 export default function Page() {
   return (

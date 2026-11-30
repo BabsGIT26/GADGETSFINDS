@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
@@ -11,6 +12,8 @@ const DESCRIPTION =
   "The best cheap robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.";
 const IMG = illustrationPath("vacuum");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "vacuum" });
@@ -100,6 +103,23 @@ export default function Page() {
             "Older guides still recommend the eufy RoboVac G30 and the iRobot Roomba 600 series. Neither has LiDAR, and we could not find a current new listing for the G30 on Amazon. The Roomba 600 series is mostly sold renewed now. For the same money, the Roborock Q7 L5 maps the home and mops.",
           ],
         },
+        {
+          id: "mid-range",
+          heading: "If you can spend more than $300",
+          body: [
+            <>
+              Mid-range docked robots that empty their bins and wash their mops live in our{" "}
+              <Link href="/best-mid-range-robot-vacuums-2026" className={link}>
+                mid-range robot vacuums guide
+              </Link>
+              , led by the Roborock Qrevo S Pro. For bigger sale discounts on those docks, see our{" "}
+              <Link href="/black-friday-robot-vacuums" className={link}>
+                robot vacuum deals
+              </Link>
+              .
+            </>,
+          ],
+        },
       ]}
       buyingGuide={{
         heading: "How to choose a cheap robot vacuum",
@@ -113,7 +133,7 @@ export default function Page() {
         ],
       }}
       verdict={[
-        "Buy the Roborock Q7 L5 unless you have a reason not to. Spend more on the eufy C10 only for the self-empty dock, and save with the Lefant M210 Pro if you live in a small space. For bigger sale discounts on docked and mopping robots, see our Black Friday robot vacuum deals.",
+        "Buy the Roborock Q7 L5 unless you have a reason not to. Spend more on the eufy C10 only for the self-empty dock, and save with the Lefant M210 Pro if you live in a small space. If you want a dock that washes mops as well as emptying the bin, see our mid-range robot vacuums guide. For sale prices on those docks, see our robot vacuum deals page.",
       ]}
       faqTitle="Budget robot vacuum questions"
       faq={[
@@ -124,6 +144,7 @@ export default function Page() {
         { q: "Which budget robot vacuum is best for pet hair?", a: "The eufy C10, because the self-empty dock handles a bin that fills fast. The Roborock Q7 L5 also has anti-tangle brushes if you do not need a dock." },
         { q: "Can a robot vacuum under $300 mop?", a: "Some can. The Roborock Q7 L5 vacuums and mops at the same time with a damp pad, which is fine for light cleaning on hard floors." },
       ]}
+      topics={["home", "deals"]}
       dealBox={{ productName: "Robot Vacuums Under $300", href: `https://www.amazon.com/s?k=robot+vacuum+under+300&tag=${TAG}` }}
     />
   );

@@ -78,6 +78,22 @@
     ]
   },
   {
+    "id": "app/best-mesh-wifi-systems-2026/page.tsx#0",
+    "asins": [
+      "B08ZK2BHP2",
+      "B0DQP4DNNJ",
+      "B0C6R9P664"
+    ]
+  },
+  {
+    "id": "app/best-mid-range-robot-vacuums-2026/page.tsx#0",
+    "asins": [
+      "B0GGRSMXKN",
+      "B0GXF7ZQPY",
+      "B0FWK41WF2"
+    ]
+  },
+  {
     "id": "app/best-mini-gadgets-under-30/page.tsx#0",
     "asins": [
       "B0DPKRC84P",
@@ -100,6 +116,14 @@
       "B0G4SWDH8P",
       "B0H83824JZ",
       "B0H7SPJHDH"
+    ]
+  },
+  {
+    "id": "app/best-podcast-microphones-2026/page.tsx#0",
+    "asins": [
+      "B0C2G4PGYS",
+      "B00MMKQOEM",
+      "B0CTJ7PVN1"
     ]
   },
   {
@@ -217,7 +241,6 @@
   {
     "id": "app/black-friday-robot-vacuums/vacuums.ts#0",
     "asins": [
-      "B0GXF7ZQPY",
       "B0GXFHY7Y2",
       "B0FXG2BDTJ",
       "B0GJ5S4V78",
@@ -304,6 +327,12 @@
     ]
   },
   {
+    "id": "app/hisense-75-u6-pro-article/page.tsx#0",
+    "asins": [
+      "B0GT4Q3LCV"
+    ]
+  },
+  {
     "id": "app/hp-67-black-tri-color-ink/page.tsx#0",
     "asins": [
       "B08412HXK9"
@@ -345,12 +374,6 @@
     ]
   },
   {
-    "id": "app/hisense-75-u6-pro-article/page.tsx#0",
-    "asins": [
-      "B0GT4Q3LCV"
-    ]
-  },
-  {
     "id": "app/macbook-pro-16-proled-xdr-m5-pro/page.tsx#0",
     "asins": [
       "B0HPM9B9Q4"
@@ -383,7 +406,6 @@
   {
     "id": "app/roborock-vs-roomba-2026/page.tsx#0",
     "asins": [
-      "B0GGRSMXKN",
       "B0D9ZRH61T"
     ]
   },
