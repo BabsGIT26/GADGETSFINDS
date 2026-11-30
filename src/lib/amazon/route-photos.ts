@@ -38,6 +38,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/macbook-neo-13-article": "B0GR6BVYS5",
   "/hisense-75-u6-pro-article": "B0GT4Q3LCV",
   "/msi-aegis-r2-article": "B0GLLCT2H9",
+  "/flashforge-creator-5-article": "B0GST9NRL4",
   "/black-friday-robot-vacuums": "B0GXF7ZQPY",
   "/black-friday-smartwatches": "B0HJB1CGR3",
   "/genz-semi-automatic-slingshot-article": "B0HB4HCB8L",
