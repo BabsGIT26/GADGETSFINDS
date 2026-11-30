@@ -132,6 +132,7 @@ export async function LivePrice({
   url,
   compact = false,
   percentOnly = false,
+  amountOff = false,
   className = "",
 }: {
   asin?: string | null;
@@ -139,11 +140,34 @@ export async function LivePrice({
   compact?: boolean;
   /** Hide the dollar prices and show only the red percent. Used on one article. */
   percentOnly?: boolean;
+  /** Dollar amount off only. No price, no as-of line, no disclaimer. */
+  amountOff?: boolean;
   className?: string;
 }) {
   const item = await amazonItemFor({ asin, url });
   if (!item) return null;
   const outOfStock = !item.price && item.availability === "OUT_OF_STOCK";
+  if (amountOff) {
+    const off = item.savingsAmount
+      ? `${item.savingsAmount} off`
+      : item.savingsPercent
+        ? `${item.savingsPercent}% off`
+        : null;
+    if (!off && !outOfStock) return null;
+    return (
+      <PriceFreshness fetchedAt={item.fetchedAt}>
+        <div className={className}>
+          {outOfStock ? (
+            <p className="text-sm font-semibold text-foreground">Currently unavailable on Amazon</p>
+          ) : (
+            <p className="leading-snug">
+              <span className={`${compact ? "text-sm" : "text-xl"} font-extrabold text-red-600 whitespace-nowrap`}>{off}</span>
+            </p>
+          )}
+        </div>
+      </PriceFreshness>
+    );
+  }
   if (!item.price && !outOfStock && !(percentOnly && item.savingsPercent)) return null;
   const asOf = formatAsOf(item.fetchedAt);
   return (
