@@ -9,7 +9,7 @@ const PATH = "/best-podcast-microphones-2026";
 const SEO_TITLE = "Best Podcast Microphones (2026)";
 const TITLE = "Best Podcast Microphones in 2026: USB Mics to Buy";
 const DESCRIPTION =
-  "The best podcast microphones in 2026: Audio-Technica AT2040USB for most home rooms, Rode NT-USB+ for quieter spaces, and the Shure MV7+ if you may add an interface later. Check today's price.";
+  "The best podcast microphones in 2026: Audio-Technica AT2040USB for most home rooms, the official Rode NT-USB+ and DS2 arm for quieter spaces, and the Shure MV7+ if you may add an interface later. Check today's price.";
 const IMG = illustrationPath("headphones");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
@@ -41,21 +41,21 @@ const products: RoundupProduct[] = [
   },
   {
     id: "rode-nt-usb-plus",
-    name: "Rode NT-USB+",
+    name: "Rode NT-USB+ with DS2 Arm",
     label: "Best in a quiet room",
-    url: amz("B00MMKQOEM"),
-    why: "A USB condenser with studio-style detail, if the room itself is under control.",
+    url: amz("B0D59VGYR7"),
+    why: "Rode's USB condenser, in the official bundle with the DS2 desk arm, for a quiet room.",
     specs: [
       ["Connection", "USB-C, computer or mobile with a compatible adapter"],
       ["Capsule", "Condenser"],
       ["Monitoring", "Zero-latency headphone monitoring"],
-      ["Recording (maker)", "24-bit / 48 kHz"],
+      ["In the box (this listing)", "NT-USB+ microphone and official Rode DS2 desk arm"],
     ],
     body: [
       "The NT-USB+ is Rode's current USB condenser for voice, streaming, and music in a treated or naturally quiet room. Condensers are more sensitive than dynamics, which is why they can sound more open — and why they also pick up fans, traffic, and echo. Rode rates it at 24-bit / 48 kHz and includes zero-latency headphone monitoring so the speaker can hear themselves without a delay.",
-      "Choose this when the desk is in a quiet office, a closet-turned-booth, or a room with soft furnishings. Skip it as a gift if you know the person records in a shared apartment or next to a noisy computer. The Amazon listing linked here is the current NT-USB+ product page, not a third-party boom-arm bundle.",
+      "The link here is Rode's official bundle of that microphone plus the DS2 desktop studio arm, not a third-party kit with a no-name stand. Amazon's product catalog does not currently return a live photo or price for the microphone-only listing, so this official variant is the one we can show. It will usually cost more than the mic alone because the arm is included. Choose it when the desk is in a quiet office, a closet-turned-booth, or a room with soft furnishings.",
     ],
-    skip: "the room is untreated or noisy, or you want a dynamic mic that can later plug into an XLR interface. The AT2040USB or the MV7+ will be easier.",
+    skip: "you already have a stand and only wanted the microphone, or the room is untreated or noisy. The AT2040USB or the MV7+ will be easier in a live room.",
     image: IMG,
   },
   {
@@ -87,7 +87,7 @@ export default function Page() {
       title={TITLE}
       updated="November 30, 2026"
       description={DESCRIPTION}
-      answer="The best podcast microphone for most people in 2026 is the Audio-Technica AT2040USB: a dynamic USB mic that plugs into a computer and is more forgiving in a normal room. Choose the Rode NT-USB+ if the room is already quiet, and the Shure MV7+ if you want USB now and XLR later."
+      answer="The best podcast microphone for most people in 2026 is the Audio-Technica AT2040USB: a dynamic USB mic that plugs into a computer and is more forgiving in a normal room. Choose the official Rode NT-USB+ and DS2 arm if the room is already quiet, and the Shure MV7+ if you want USB now and XLR later."
       intro={[
         "Google's 2026 Holiday 100, published November 9, 2026, said searches for “podcast microphone” rose 115% this year. That is a gift-season spike, not a reason to buy a complex XLR studio. The three mics below work over USB on day one. None of them needs an audio interface unless you later choose the Shure and plug it into one.",
       ]}
@@ -121,17 +121,17 @@ export default function Page() {
         points: [
           { title: "Dynamic vs condenser", body: "Dynamic mics (AT2040USB, MV7+) are usually kinder in untreated rooms. Condensers (NT-USB+) sound more open in a quiet, soft-furnished space and more harsh in a live one." },
           { title: "USB is enough to start", body: "If the goal is one voice into a laptop, USB is simpler. Choose XLR, or a USB/XLR hybrid, only if you already plan an interface or multiple mics." },
-          { title: "Watch the bundles", body: "A third-party listing that adds a no-name arm and a cloth is not always a better deal. Prefer the official microphone listing, then add a stand you trust." },
+          { title: "Watch the bundles", body: "A third-party listing that adds a no-name arm and a cloth is not always a better deal. The NT-USB+ link on this page is Rode's official microphone and DS2 arm listing, not a third-party kit." },
           { title: "Software", body: "These mics work with common recording apps on a computer. Check the maker's page if you need official mobile app support or a specific phone adapter." },
         ],
       }}
       verdict={[
-        "Buy the Audio-Technica AT2040USB for most people and most rooms. Choose the Rode NT-USB+ only if the room is already quiet, and the Shure MV7+ if USB today and XLR later is the plan.",
+        "Buy the Audio-Technica AT2040USB for most people and most rooms. Choose the official Rode NT-USB+ and DS2 arm only if the room is already quiet, and the Shure MV7+ if USB today and XLR later is the plan.",
       ]}
       faqTitle="Podcast microphone questions"
       faq={[
-        { q: "What is the best podcast microphone in 2026?", a: "The Audio-Technica AT2040USB for most people. It is a dynamic USB microphone that is more forgiving in a normal room. Pick the Rode NT-USB+ for a quiet room, or the Shure MV7+ if you want USB and XLR on the same mic." },
-        { q: "Do I need an audio interface for a podcast mic?", a: "Not for the USB models on this page. The AT2040USB and NT-USB+ plug into a computer. The MV7+ also has USB-C; its XLR jack is for a future interface or mixer." },
+        { q: "What is the best podcast microphone in 2026?", a: "The Audio-Technica AT2040USB for most people. It is a dynamic USB microphone that is more forgiving in a normal room. Pick the official Rode NT-USB+ and DS2 arm for a quiet room, or the Shure MV7+ if you want USB and XLR on the same mic." },
+        { q: "Do I need an audio interface for a podcast mic?", a: "Not for the USB models on this page. The AT2040USB and the NT-USB+ plug into a computer. The MV7+ also has USB-C; its XLR jack is for a future interface or mixer." },
         { q: "Is a USB or XLR microphone better for podcasting?", a: "USB is better for a first solo setup. XLR is better when you already have an interface, need more than one mic, or want more control over gain and processing." },
         { q: "What is the best podcast microphone for a beginner?", a: "The AT2040USB. It is plug-and-play, dynamic, and less likely to record the whole room than a condenser." },
         { q: "Can I use a podcast microphone for Zoom or streaming?", a: "Yes. Once the computer recognizes the USB mic as the input, it works in common call and streaming apps. Use headphones to avoid echo." },
