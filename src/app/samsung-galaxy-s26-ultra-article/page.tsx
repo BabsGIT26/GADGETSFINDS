@@ -33,8 +33,8 @@ export default function Page() {
       showSourceNote={false}
       topics={["mobile"]}
       answer="The unlocked Galaxy S26 Ultra 512GB is Samsung's 2026 flagship, with a built-in Privacy Display, a 200MP camera, and 60W Super Fast Charging 3.0."
-      image={{ src: illustrationPath("phone"), alt: "Samsung Galaxy S26 Ultra 512GB" }}
-      cta={{ href: URL, asin: ASIN, amountOff: true }}
+      image={{ src: illustrationPath("phone"), alt: "Samsung Galaxy S26 Ultra 512GB", tight: true }}
+      cta={{ href: URL, asin: ASIN, hidePrice: true }}
       bestFor="Someone who wants the 512GB unlocked Ultra, with the Privacy Display, for a US warranty"
       glance={[
         ["Storage", "512GB with 12GB of RAM. No memory card slot"],
