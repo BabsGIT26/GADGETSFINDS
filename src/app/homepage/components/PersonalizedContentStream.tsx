@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 37,
+      title: "Flashforge Creator 5 3D Printer",
+      excerpt: "Four toolheads, a 256 mm build volume, and travel up to 600 mm/s. Open-frame CoreXY.",
+      category: "Review",
+      image: "/assets/illustrations/gadget.svg",
+      alt: "Flashforge Creator 5 3D printer",
+      author: "Gadgets Finds",
+      publishedDate: "November 30, 2026",
+      readTime: "6 min read",
+      tags: ["Flashforge", "3D printer"],
+      fit: "contain",
+    },
+    {
       id: 36,
       title: "MSI Aegis R2 Gaming Desktop",
       excerpt: "Core Ultra 9 285, GeForce RTX 5070, 32GB of DDR5, and a 2TB SSD. Windows 11 Home.",
@@ -439,6 +452,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    37: "/flashforge-creator-5-article",
     36: "/msi-aegis-r2-article",
     35: "/samsung-galaxy-s26-ultra-article",
     34: "/hisense-75-u6-pro-article",
