@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 36,
+      title: "MSI Aegis R2 Gaming Desktop",
+      excerpt: "Core Ultra 9 285, GeForce RTX 5070, 32GB of DDR5, and a 2TB SSD. Windows 11 Home.",
+      category: "Review",
+      image: "/assets/illustrations/gpu.svg",
+      alt: "MSI Aegis R2 gaming desktop",
+      author: "Gadgets Finds",
+      publishedDate: "November 30, 2026",
+      readTime: "6 min read",
+      tags: ["MSI", "Gaming PC", "RTX 5070"],
+      fit: "contain",
+    },
+    {
       id: 35,
       title: "Samsung Galaxy S26 Ultra 512GB",
       excerpt: "Unlocked, with a Privacy Display, a 200MP camera, and 60W Super Fast Charging 3.0.",
@@ -426,6 +439,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    36: "/msi-aegis-r2-article",
     35: "/samsung-galaxy-s26-ultra-article",
     34: "/hisense-75-u6-pro-article",
     33: "/macbook-neo-13-article",
