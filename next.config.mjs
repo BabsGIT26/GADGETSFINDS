@@ -88,7 +88,6 @@ const nextConfig = {
     { source: '/playstation-5-dualsense-article', destination: '/best-ps5-accessories-2026#dualsense', statusCode: 301 },
     { source: '/ps5-cooling-station-article', destination: '/best-ps5-accessories-2026#cooling-station', statusCode: 301 },
     { source: '/logitech-g29-driving-force-article', destination: '/best-ps5-accessories-2026#racing-wheel', statusCode: 301 },
-    { source: '/samsung-galaxy-s26-ultra-article', destination: '/best-phones-2026#galaxy-s26-ultra', statusCode: 301 },
     { source: '/iphone-17-vs-galaxy-s26-ultra', destination: '/best-phones-2026#iphone-17-vs-galaxy-s26-ultra', statusCode: 301 },
     { source: '/i-phone-16-pro-vs-samsung-comparison-article', destination: '/best-phones-2026#iphone-17-vs-galaxy-s26-ultra', statusCode: 301 },
     { source: '/samsung-galaxy-z-fold-6-article', destination: '/best-foldable-phones-2026#older-models', statusCode: 301 },
