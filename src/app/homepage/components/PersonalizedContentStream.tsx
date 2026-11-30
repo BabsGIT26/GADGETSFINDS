@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 35,
+      title: "Samsung Galaxy S26 Ultra 512GB",
+      excerpt: "Unlocked, with a Privacy Display, a 200MP camera, and 60W Super Fast Charging 3.0.",
+      category: "Review",
+      image: "/assets/illustrations/phone.svg",
+      alt: "Samsung Galaxy S26 Ultra 512GB",
+      author: "Gadgets Finds",
+      publishedDate: "November 30, 2026",
+      readTime: "6 min read",
+      tags: ["Samsung", "Galaxy", "Phone"],
+      fit: "contain",
+    },
+    {
       id: 34,
       title: "Hisense 75-inch U6 Pro",
       excerpt: "Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen.",
@@ -413,6 +426,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    35: "/samsung-galaxy-s26-ultra-article",
     34: "/hisense-75-u6-pro-article",
     33: "/macbook-neo-13-article",
     32: "/cyber-monday-deals",
