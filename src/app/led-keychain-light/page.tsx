@@ -1,29 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
+import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
-import { illustrationAlt } from "@/lib/illustrations";
-const AMAZON = "https://www.amazon.com/s?k=rechargeable+LED+keychain+light&tag=gadgetsfindswebsmediavid-20";
+const PATH = "/led-keychain-light";
+const AMAZON = "https://www.amazon.com/dp/B0B74V4861?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/flashlight.svg";
-const SHARE_IMAGE = "https://www.gadgets-finds.com/og/flashlight";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "LED Keychain Light Review — Gadgets Finds",
-  description: "Bright rechargeable keychain light for everyday carry. Useful for finding keys or lighting small areas.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/led-keychain-light" },
-  openGraph: {
-    title: "LED Keychain Light",
-    description: "Small rechargeable light that lives on your keys.",
-    url: "https://www.gadgets-finds.com/led-keychain-light",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "LED Keychain Light" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "RovyVon Aurora A8 Keychain Light",
+    description: "A rechargeable RovyVon Aurora A8 keychain flashlight rated at 650 lumens, with USB-C charging. Check today's price.",
+    kind: "flashlight",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
 
 export default function Page() {
   return (
@@ -36,10 +31,12 @@ export default function Page() {
           </p>
 
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">EDC</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">LED Keychain Light</h1>
+          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">RovyVon Aurora A8 Keychain Light</h1>
           <p className="text-muted-foreground mb-6">
-            A compact rechargeable light designed to attach to a keychain for quick illumination.
+            A small USB-C rechargeable keychain flashlight from RovyVon. The 4th-generation Aurora A8 listing is rated at 650 lumens.
           </p>
+
+          <LivePrice url={AMAZON} className="mb-3" />
 
           <div className="mb-6">
             <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
@@ -48,31 +45,31 @@ export default function Page() {
           </div>
 
           <div className="mb-10 flex justify-center">
-            <img src={IMAGE} alt={illustrationAlt(IMAGE, "LED Keychain Light")} className="w-full max-w-[280px] h-auto rounded-xl" />
+            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="RovyVon Aurora A8 keychain flashlight" />
           </div>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
           <p className="text-muted-foreground mb-4">
-            These are small LED lights with a built-in battery that charge via USB-C or a magnetic contact. They clip onto keys and provide enough light to find a lock, look inside a bag, or navigate a dark room without using your phone.
+            The Aurora A8 is a pocket-sized EDC light meant to live on a key ring. This 4th-generation listing is USB-C rechargeable and rates the main beam at 650 lumens. The product title also mentions a red light mode. Those figures come from the manufacturer listing, not a lab test of our own.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
           <p className="text-muted-foreground mb-4">
-            Attach it to your keys so it is always available. Use it when you do not want to drain your phone battery or when your hands are full. Some models have multiple brightness levels.
+            Clip it to keys or a bag so you have a light without pulling out a phone. It is useful for a lock, a bag, a path to a car, or a quick look under furniture. High output on a keychain light is usually a short burst, so treat 650 lumens as a peak rating, not an all-night floodlight.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Always with your keys</li>
-            <li>Rechargeable</li>
-            <li>Saves phone battery</li>
+            <li>Known EDC brand, sized for a keychain</li>
+            <li>USB-C rechargeable</li>
+            <li>650-lumen rating is brighter than many keyhole lights</li>
           </ul>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Limited brightness</li>
-            <li>Small battery capacity</li>
+            <li>Peak brightness will not last as long as a lower mode</li>
+            <li>A 650-lumen light is still a small backup, not a work flashlight</li>
           </ul>
 
-          <AmazonDealBox productName="LED Keychain Light" href={AMAZON} />
+          <AmazonDealBox productName="RovyVon Aurora A8 Keychain Light" href={AMAZON} />
 
           <div className="flex justify-end mt-8 mb-2">
             <Link

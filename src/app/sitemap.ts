@@ -85,7 +85,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/samsung-9100-pro-2tb-article',
     '/macbook-neo-13-article',
     '/amazon-outlet-guide',
-    '/outlet-extender-stick',
     '/anker-maggo-power-bank',
     '/apple-airtag',
     '/keysmart-smartcard-tracker',

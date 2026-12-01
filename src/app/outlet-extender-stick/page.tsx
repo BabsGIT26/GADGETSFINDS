@@ -11,7 +11,8 @@ const DESCRIPTION =
   "An outlet extender stick brings outlets behind a couch, bed or desk within reach: 23 to 35 inches, 6 AC outlets plus USB and a rotating head. Check the price.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "outlet" });
+  const metadata = await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "outlet" });
+  return { ...metadata, robots: { index: false, follow: true } };
 }
 
 export default function Page() {

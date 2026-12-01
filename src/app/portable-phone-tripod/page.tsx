@@ -1,29 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
+import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
-import { illustrationAlt } from "@/lib/illustrations";
-const AMAZON = "https://www.amazon.com/s?k=mini+phone+tripod+portable&tag=gadgetsfindswebsmediavid-20";
+const PATH = "/portable-phone-tripod";
+const AMAZON = "https://www.amazon.com/dp/B01MRUMUVZ?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/tripod.svg";
-const SHARE_IMAGE = "https://www.gadgets-finds.com/og/tripod";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Portable Phone Tripod Review — Gadgets Finds",
-  description: "Foldable mini tripod with phone clamp for video calls, photos, and content creation.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/portable-phone-tripod" },
-  openGraph: {
-    title: "Portable Phone Tripod",
-    description: "Small foldable tripod that fits in a pocket.",
-    url: "https://www.gadgets-finds.com/portable-phone-tripod",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Portable Phone Tripod" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "JOBY GripTight ONE Micro Stand",
+    description: "A compact, foldable JOBY phone tripod with a spring-loaded clamp and a small ball head. Fits most smartphones with or without a case. Check today's price.",
+    kind: "tripod",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
 
 export default function Page() {
   return (
@@ -35,11 +30,13 @@ export default function Page() {
             <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn from qualifying purchases.
           </p>
 
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Video</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Portable Phone Tripod</h1>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Photo</p>
+          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">JOBY GripTight ONE Micro Stand</h1>
           <p className="text-muted-foreground mb-6">
-            A compact foldable tripod designed to hold a smartphone for hands-free photos and video.
+            A pocket-sized folding phone tripod with a spring-loaded clamp, made to sit on a desk or table for photos, video, and calls.
           </p>
+
+          <LivePrice url={AMAZON} className="mb-3" />
 
           <div className="mb-6">
             <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
@@ -48,31 +45,31 @@ export default function Page() {
           </div>
 
           <div className="mb-10 flex justify-center">
-            <img src={IMAGE} alt={illustrationAlt(IMAGE, "Portable Phone Tripod")} className="w-full max-w-[280px] h-auto rounded-xl" />
+            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="JOBY GripTight ONE Micro Stand" />
           </div>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
           <p className="text-muted-foreground mb-4">
-            These mini tripods fold down to roughly the size of a smartphone and include a clamp or magnetic mount. They are useful for video calls, group photos, content creation, or simply propping a phone at a better angle.
+            The GripTight ONE Micro Stand is JOBY&apos;s compact, foldable smartphone tripod. The listing describes a universal spring-loaded phone holder, a metal folding base with gripping feet, and a positioning ball head. It is designed to fit most phones with or without a case. Confirm the clamp width on the listing if your phone is unusually wide or in a bulky case.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
           <p className="text-muted-foreground mb-4">
-            Set it on a table for a video call or time-lapse. Attach the phone and adjust the angle. Many models also work as a handheld grip when folded.
+            Fold it out on a table for a video call, a self-timer photo, or a recipe while you cook. It is a mini tabletop stand, not a tall camera tripod, so it works best on a flat, stable surface. The ball head lets you tilt the phone for portrait or landscape.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Very portable</li>
-            <li>Hands-free phone use</li>
-            <li>Affordable</li>
+            <li>From a known camera-accessory brand</li>
+            <li>Folds small and includes a phone clamp</li>
+            <li>Ball head for portrait or landscape</li>
           </ul>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Not as stable as full-size tripods</li>
-            <li>Limited height</li>
+            <li>Tabletop height only — it will not replace a full-size tripod</li>
+            <li>Very large phones in thick cases may need a width check</li>
           </ul>
 
-          <AmazonDealBox productName="Portable Phone Tripod" href={AMAZON} />
+          <AmazonDealBox productName="JOBY GripTight ONE Micro Stand" href={AMAZON} />
 
           <div className="flex justify-end mt-8 mb-2">
             <Link

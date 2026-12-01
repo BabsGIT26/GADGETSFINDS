@@ -1,29 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
+import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
-import { illustrationAlt } from "@/lib/illustrations";
-const AMAZON = "https://www.amazon.com/s?k=electric+air+duster+compressed&tag=gadgetsfindswebsmediavid-20";
+const PATH = "/mini-electric-air-duster";
+const AMAZON = "https://www.amazon.com/dp/B0FH6PT5GC?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/gadget.svg";
-const SHARE_IMAGE = "https://www.gadgets-finds.com/og/gadget";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Mini Electric Air Duster Review — Gadgets Finds",
-  description: "Cordless compressed air duster for cleaning keyboards, electronics, and hard-to-reach areas.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/mini-electric-air-duster" },
-  openGraph: {
-    title: "Mini Electric Air Duster",
-    description: "Reusable electric air duster that replaces canned air.",
-    url: "https://www.gadgets-finds.com/mini-electric-air-duster",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Mini Electric Air Duster" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "Fanttik B10 Pro Max Electric Air Duster",
+    description: "A cordless Fanttik B10 Pro Max electric air duster with a 130,000 RPM brushless motor, six speeds, and a USB-C power-bank function. Check today's price.",
+    kind: "gadget",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
 
 export default function Page() {
   return (
@@ -35,11 +30,13 @@ export default function Page() {
             <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn from qualifying purchases.
           </p>
 
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Cleaning</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Mini Electric Air Duster</h1>
+          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Desk</p>
+          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Fanttik B10 Pro Max Electric Air Duster</h1>
           <p className="text-muted-foreground mb-6">
-            A small cordless blower that replaces disposable canned air for cleaning electronics.
+            A rechargeable electric air duster meant to replace canned compressed air for keyboards, PCs, and desk cleanup.
           </p>
+
+          <LivePrice url={AMAZON} className="mb-3" />
 
           <div className="mb-6">
             <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
@@ -48,31 +45,31 @@ export default function Page() {
           </div>
 
           <div className="mb-10 flex justify-center">
-            <img src={IMAGE} alt={illustrationAlt(IMAGE, "Mini Electric Air Duster")} className="w-full max-w-[280px] h-auto rounded-xl" />
+            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="Fanttik B10 Pro Max electric air duster" />
           </div>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
           <p className="text-muted-foreground mb-4">
-            Electric air dusters use a small high-speed fan to blow dust out of keyboards, vents, cameras, and other devices. They are rechargeable via USB-C and come with different nozzle tips. Unlike canned air, they do not run out.
+            The B10 Pro Max is Fanttik&apos;s cordless duster with a brushless motor rated at 130,000 RPM, six speed levels, and a one-tap booster on the listing. It charges over USB-C and can also act as a small power bank. The figures above come from the manufacturer listing, not a lab test of our own.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
           <p className="text-muted-foreground mb-4">
-            Clean keyboards and laptop vents regularly. Use the narrow nozzles for camera sensors or between keyboard keys. Many models have multiple speed settings.
+            Keep it in a desk drawer for keyboards, PC vents, and camera gear, or take it to a car for vents and crumbs. It is reusable, so you are not buying cans of compressed air. These tools are loud at high speed, and they blow dust around, so work near a bin or outdoors when you can.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Reusable and rechargeable</li>
-            <li>No propellant gas</li>
-            <li>Multiple nozzles</li>
+            <li>Rechargeable alternative to canned air</li>
+            <li>Six speeds plus a booster on the listing</li>
+            <li>USB-C charging and a power-bank function</li>
           </ul>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Not as strong as some canned air</li>
-            <li>Needs charging</li>
+            <li>High-speed modes are noisy</li>
+            <li>The battery is built in, so you wait on a charge when it is empty</li>
           </ul>
 
-          <AmazonDealBox productName="Mini Electric Air Duster" href={AMAZON} />
+          <AmazonDealBox productName="Fanttik B10 Pro Max Electric Air Duster" href={AMAZON} />
 
           <div className="flex justify-end mt-8 mb-2">
             <Link

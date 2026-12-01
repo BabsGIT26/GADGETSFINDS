@@ -1,29 +1,24 @@
 import type { Metadata } from "next";
+import { amazonPageMetadata } from "@/lib/seo";
 import Header from "@/components/common/Header";
+import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import Link from "next/link";
 
-import { illustrationAlt } from "@/lib/illustrations";
-const AMAZON = "https://www.amazon.com/s?k=MagSafe+SSD+enclosure+USB-C&tag=gadgetsfindswebsmediavid-20";
+const PATH = "/mini-ssd-enclosure";
+const AMAZON = "https://www.amazon.com/dp/B0DRX4X7VD?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/ssd.svg";
-const SHARE_IMAGE = "https://www.gadgets-finds.com/og/ssd";
 
-export const metadata: Metadata = {
-  robots: { index: false, follow: true },
-  title: "Mini SSD Enclosure Review — Gadgets Finds",
-  description: "Compact MagSafe-compatible enclosure for NVMe SSDs. Expand storage on your phone or laptop.",
-  metadataBase: new URL("https://www.gadgets-finds.com"),
-  alternates: { canonical: "https://www.gadgets-finds.com/mini-ssd-enclosure" },
-  openGraph: {
-    title: "Mini SSD Enclosure",
-    description: "Small magnetic enclosure for portable SSD storage.",
-    url: "https://www.gadgets-finds.com/mini-ssd-enclosure",
-    siteName: "Gadgets Finds",
-    type: "article",
-    images: [{ url: SHARE_IMAGE, width: 1200, height: 630, alt: "Mini SSD Enclosure" }],
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const metadata = await amazonPageMetadata({
+    path: PATH,
+    title: "ACASIS Magnetic NVMe SSD Enclosure",
+    description: "A magnetic 10Gbps M.2 NVMe enclosure and hub from ACASIS, with 100W USB-C PD, made to snap onto recent USB-C iPhones. The SSD is not included. Check today's price.",
+    kind: "ssd",
+  });
+  return { ...metadata, robots: { index: false, follow: true } };
+}
 
 export default function Page() {
   return (
@@ -36,10 +31,12 @@ export default function Page() {
           </p>
 
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Storage</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Mini SSD Enclosure</h1>
+          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">ACASIS Magnetic NVMe SSD Enclosure</h1>
           <p className="text-muted-foreground mb-6">
-            A compact enclosure that lets you use an NVMe SSD as portable storage, often with magnetic attachment for phones.
+            A compact magnetic M.2 NVMe enclosure that can snap to a MagSafe iPhone and also connect to a computer over USB-C. The drive is sold separately.
           </p>
+
+          <LivePrice url={AMAZON} className="mb-3" />
 
           <div className="mb-6">
             <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
@@ -48,31 +45,31 @@ export default function Page() {
           </div>
 
           <div className="mb-10 flex justify-center">
-            <img src={IMAGE} alt={illustrationAlt(IMAGE, "Mini SSD Enclosure")} className="w-full max-w-[280px] h-auto rounded-xl" />
+            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="ACASIS magnetic NVMe SSD enclosure" />
           </div>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
           <p className="text-muted-foreground mb-4">
-            These enclosures accept a small M.2 NVMe SSD and connect via USB-C. Some models include MagSafe magnets so they can attach to the back of an iPhone for direct recording or file transfer. They are useful for creators who shoot high-bitrate video.
+            This ACASIS listing is a 10Gbps USB-C M.2 NVMe enclosure with a magnetic snap and 100W PD pass-through, aimed at recent USB-C iPhones (the title lists iPhone 15 through 18 Pro and Pro Max). It is also described as an enclosure and hub. You still need to buy and install a compatible NVMe SSD; check the listing for the sizes and keys it supports.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
           <p className="text-muted-foreground mb-4">
-            Attach it to a phone to record video directly to the SSD, or use it as portable storage between a laptop and other devices. Transfer large files quickly without relying on cloud storage.
+            Snap it to a MagSafe iPhone to record or store files off the phone, or plug it into a laptop as a small external drive. It is useful when phone storage fills up during video. Heat and power draw are the usual limits on magnetic SSD enclosures, and not every drive or phone will run at the full 10Gbps rating.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Expands storage significantly</li>
-            <li>Fast USB-C speeds</li>
-            <li>Portable</li>
+            <li>Magnetic design matches a MagSafe iPhone</li>
+            <li>10Gbps USB-C NVMe enclosure with 100W PD on the listing</li>
+            <li>Also usable as a compact drive on a computer</li>
           </ul>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Requires a separate SSD</li>
-            <li>May heat up during heavy use</li>
+            <li>The SSD is not included</li>
+            <li>Performance and heat depend on the drive and the phone or computer</li>
           </ul>
 
-          <AmazonDealBox productName="Mini SSD Enclosure" href={AMAZON} />
+          <AmazonDealBox productName="ACASIS Magnetic NVMe SSD Enclosure" href={AMAZON} />
 
           <div className="flex justify-end mt-8 mb-2">
             <Link
