@@ -14,10 +14,11 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
   const hits = useMemo(() => searchSite(query, 16), [query]);
   const groups = useMemo(() => groupHits(hits), [hits]);
   const flat: SearchHit[] = useMemo(() => [...groups.products, ...groups.articles], [groups]);
+  const bestIndex = hits[0] ? Math.max(0, flat.findIndex((hit) => hit.href === hits[0].href && hit.title === hits[0].title)) : 0;
 
   useEffect(() => {
-    setActive(0);
-  }, [query]);
+    setActive(bestIndex);
+  }, [query, bestIndex]);
 
   useEffect(() => {
     const id = window.requestAnimationFrame(() => inputRef.current?.focus());
@@ -30,7 +31,7 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
   }, []);
 
   function go(href?: string) {
-    const dest = href ?? flat[active]?.href;
+    const dest = href ?? flat[active]?.href ?? hits[0]?.href;
     if (!dest) {
       const q = query.trim();
       if (q) router.push(`/search?q=${encodeURIComponent(q)}`);
