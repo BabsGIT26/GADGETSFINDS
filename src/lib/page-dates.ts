@@ -4,7 +4,7 @@
 export const SITE_UPDATED = '2026-11-29';
 
 export const PAGE_DATES: Record<string, string> = {
-  '': '2026-11-29',
+  '': '2026-12-01',
   '/about-us': '2026-11-29',
   '/privacy-policy': '2026-11-22',
   '/terms-of-service': '2026-11-22',
@@ -38,7 +38,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/iphone-18-pro-max': '2026-11-27',
   '/samsung-9100-pro-2tb-article': '2026-11-29',
   '/macbook-neo-13-article': '2026-11-29',
-  '/cyber-monday-deals': '2026-11-29',
+  '/cyber-monday-deals': '2026-12-01',
   '/black-friday-smartwatches/apple-watch-se-3-40mm': '2026-11-23',
   '/black-friday-smartwatches/apple-watch-series-12-42mm': '2026-11-23',
   '/black-friday-smartwatches/apple-watch-series-12-cellular-46mm': '2026-11-23',
@@ -61,7 +61,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/outlet-extender-stick': '2026-11-22',
   '/macbook-neo-vs-air-m5': '2026-11-30',
   '/samsung-990-pro-vs-9100-pro': '2026-11-30',
-  '/tech-trends-2026': '2026-11-29',
+  '/tech-trends-2026': '2026-12-01',
   '/tech-trends-2026/6g-networks-begin-global-rollout': '2026-11-30',
   '/tesla-optimus-gen-3-article': '2026-11-29',
   '/apple-vision-pro-2-article': '2026-11-29',

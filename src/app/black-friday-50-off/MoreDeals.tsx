@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-/** 11:59:59 p.m. Eastern on Cyber Monday, November 30, 2026. */
+/** Historic end time for the 2026 sale week (unused after the page redirected). */
 const END = Date.parse("2026-12-01T04:59:59Z");
 
 function pad(n: number) {
@@ -56,7 +56,7 @@ export function MoreDeals() {
           <p className="mt-2 max-w-md text-sm leading-relaxed text-red-100">
             {time?.done
               ? "The timed window has closed. Amazon’s larger 50% off list is still open."
-              : "See Amazon’s larger 50% off list. The clock stops at the end of Cyber Monday."}
+              : "See a larger 50% off list of current listings."}
           </p>
         </div>
         {time?.done ? null : (

@@ -109,7 +109,7 @@ export const CATEGORIES: DealCategory[] = [
   "Tablets",
 ];
 
-/** Notable price drops below the 40% line. Shown in a separate section, not in the main grid. */
+/** Extra listings shown only when the live price includes a markdown. */
 export const MORE_SAVINGS: Deal[] = [
   { asin: "B0GR6FHGXX", name: "Apple MacBook Neo 13", detail: "A18 Pro, 8GB, 256GB, Indigo", category: "Computers", note: "13-inch MacBook Neo with an A18 Pro chip, 8GB of unified memory, and 256GB of storage, in Indigo." },
   { asin: "B0GR19X8DC", name: "Apple MacBook Air 13", detail: "M5, 16GB, 512GB, Silver", category: "Computers", note: "13.6-inch MacBook Air with an M5 chip, 16GB of unified memory, and 512GB of storage, in Silver." },

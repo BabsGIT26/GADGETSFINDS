@@ -4,7 +4,7 @@ import { amazonPageMetadata } from "@/lib/seo";
 import { seasonCopy } from "@/lib/sale-season";
 import { WATCHES, amazonUrl } from "./watches";
 
-// Re-render hourly so the Black Friday copy switches to the evergreen copy after Cyber Monday.
+// Re-render hourly so seasonal sale copy can switch after the sale window ends.
 export const revalidate = 3600;
 
 const PATH = "/black-friday-smartwatches";
@@ -19,7 +19,7 @@ const SALE_COPY = {
     "The best Black Friday smartwatch deal depends on your phone. On iPhone, the Apple Watch SE 3 is the best value and the Series 12 is the upgrade. On Android, or to work with either phone, the Garmin Venu 4 is the everyday fitness pick and the Instinct 3 AMOLED is the rugged one. These watches are often discounted on Black Friday — check today's price on Amazon.",
   faqFirst: {
     q: "Is Black Friday a good time to buy a smartwatch?",
-    a: "Usually, yes. Apple Watch and Garmin models are often discounted during Black Friday and Cyber Monday. Compare the sale price with the regular price on the listing first. We do not list sale prices here because they change.",
+    a: "Usually, yes. Apple Watch and Garmin models are often discounted during holiday sale weeks. Compare the sale price with the regular price on the listing first. We do not list sale prices here because they change.",
   },
 };
 const EVERGREEN_COPY = {
@@ -32,7 +32,7 @@ const EVERGREEN_COPY = {
     "The best smartwatch deal depends on your phone. On iPhone, the Apple Watch SE 3 is the best value and the Series 12 is the upgrade. On Android, or to work with either phone, the Garmin Venu 4 is the everyday fitness pick and the Instinct 3 AMOLED is the rugged one. Check today's price on Amazon.",
   faqFirst: {
     q: "When is a good time to buy a smartwatch?",
-    a: "Sale weeks such as Black Friday and Cyber Monday are usually a good time. Apple Watch and Garmin models are often discounted then. Compare the sale price with the regular price on the listing first.",
+    a: "Holiday sale weeks are usually a good time. Apple Watch and Garmin models are often discounted then. Compare the sale price with the regular price on the listing first.",
   },
 };
 

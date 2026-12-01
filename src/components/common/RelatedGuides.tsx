@@ -5,7 +5,7 @@ export type Topic = "home" | "mobile" | "computing" | "gaming" | "deals" | "audi
 
 function guides(): { href: string; title: string; topics: Topic[] }[] {
   return [
-  { href: "/cyber-monday-deals", title: "The Best Cyber Monday Tech Deals, Starting at 40% Off", topics: ["deals", "computing", "gaming", "home"] },
+  { href: "/cyber-monday-deals", title: "Holiday Tech Deals 2026", topics: ["deals", "computing", "gaming", "home"] },
   { href: "/best-budget-robot-vacuums-under-300", title: "Best robot vacuums under $300", topics: ["home", "deals"] },
   { href: "/best-mid-range-robot-vacuums-2026", title: "Best mid-range robot vacuums", topics: ["home", "deals"] },
   { href: "/roborock-vs-roomba-2026", title: "Roborock vs Roomba: which to buy", topics: ["home"] },
@@ -29,9 +29,6 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/samsung-990-pro-vs-9100-pro", title: "Samsung 990 PRO vs 9100 PRO", topics: ["computing", "gaming"] },
   { href: "/samsung-990-pro-4tb-article", title: "Samsung 990 PRO 4TB SSD", topics: ["computing", "gaming"] },
   { href: "/black-friday-gaming-pc", title: isSaleSeason() ? "Black Friday gaming PC parts" : "Gaming PC parts worth buying", topics: ["computing", "gaming", "deals"] },
-  { href: "/msi-aegis-r2-article", title: "MSI Aegis R2 gaming desktop", topics: ["computing", "gaming"] },
-  { href: "/flashforge-creator-5-article", title: "Flashforge Creator 5 3D printer", topics: ["computing"] },
-  { href: "/samsung-odyssey-g93sc-article", title: "Samsung 49-inch Odyssey G93SC", topics: ["gaming", "computing"] },
   { href: "/best-gaming-consoles-2026", title: "Best gaming consoles of 2026", topics: ["gaming"] },
   { href: "/best-ps5-accessories-2026", title: "Best PS5 accessories", topics: ["gaming", "audio"] },
   { href: "/best-mesh-wifi-systems-2026", title: "Best mesh Wi-Fi systems", topics: ["home", "computing"] },

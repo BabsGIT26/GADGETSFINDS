@@ -4,7 +4,7 @@ import { amazonPageMetadata } from "@/lib/seo";
 import { seasonCopy } from "@/lib/sale-season";
 import { VACUUMS, amazonUrl } from "./vacuums";
 
-// Re-render hourly so the Black Friday copy switches to the evergreen copy after Cyber Monday.
+// Re-render hourly so seasonal sale copy can switch after the sale window ends.
 export const revalidate = 3600;
 
 const PATH = "/black-friday-robot-vacuums";
@@ -19,7 +19,7 @@ const SALE_COPY = {
     "The best Black Friday robot vacuum deal for most homes is the Roborock Qrevo 2 Pro: it vacuums, mops, and its dock empties the bin and washes and dries the mops. The Roborock Q7 M5+ is the value pick with a self-empty dock, and the Lefant M210 Pro is the budget robot if you are happy to empty it yourself. These robots are often discounted on Black Friday — check today's price on Amazon.",
   faqFirst: {
     q: "Is Black Friday a good time to buy a robot vacuum?",
-    a: "Usually, yes. Robot vacuums are among the most discounted categories during Black Friday and Cyber Monday. Compare the sale price with the regular price on the listing before you buy. We do not list sale prices here because they change.",
+    a: "Usually, yes. Robot vacuums are among the most discounted categories during holiday sale weeks. Compare the sale price with the regular price on the listing before you buy. We do not list sale prices here because they change.",
   },
 };
 const EVERGREEN_COPY = {
@@ -32,7 +32,7 @@ const EVERGREEN_COPY = {
     "The best robot vacuum deal for most homes is the Roborock Qrevo 2 Pro: it vacuums, mops, and its dock empties the bin and washes and dries the mops. The Roborock Q7 M5+ is the value pick with a self-empty dock, and the Lefant M210 Pro is the budget robot if you are happy to empty it yourself. Check today's price on Amazon.",
   faqFirst: {
     q: "When is a good time to buy a robot vacuum?",
-    a: "Sale weeks such as Black Friday and Cyber Monday are usually a good time. Robot vacuums are among the most discounted categories then. Compare the sale price with the regular price on the listing before you buy.",
+    a: "Holiday sale weeks are usually a good time. Robot vacuums are among the most discounted categories then. Compare the sale price with the regular price on the listing before you buy.",
   },
 };
 

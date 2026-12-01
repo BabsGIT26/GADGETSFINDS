@@ -23,8 +23,9 @@ const Footer = () => {
       { label: 'Affiliate Disclosure', href: '/affiliate-disclosure' },
     ],
     Resources: [
+      { label: 'Holiday Tech Deals', href: '/cyber-monday-deals' },
       { label: 'Robot vacuums', href: '/best-budget-robot-vacuums-under-300' },
-      { label: 'Black Friday vacuums', href: '/black-friday-robot-vacuums' },
+      { label: 'Robot vacuum deals', href: '/black-friday-robot-vacuums' },
       { label: 'Tablets under $150', href: '/best-cheap-tablets-under-150' },
       { label: 'PS5 accessories', href: '/best-ps5-accessories-2026' },
       { label: 'Gaming consoles', href: '/best-gaming-consoles-2026' },
@@ -33,7 +34,7 @@ const Footer = () => {
     Community: [
       { label: 'Travel chargers', href: '/best-portable-chargers-for-travel' },
       { label: 'Smartwatches', href: '/best-smartwatches-under-350' },
-      { label: 'Black Friday watches', href: '/black-friday-smartwatches' },
+      { label: 'Smartwatch deals', href: '/black-friday-smartwatches' },
       { label: 'Mini gadgets', href: '/best-mini-gadgets-under-30' },
       { label: 'MacBooks', href: '/best-macbooks-2026' },
       { label: 'Phones', href: '/best-phones-2026' },

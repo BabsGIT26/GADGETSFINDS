@@ -15,11 +15,10 @@ import { MoreDeals } from "./MoreDeals";
 export const revalidate = 3600;
 
 const PATH = "/cyber-monday-deals";
-const SEO_TITLE = "The Best Cyber Monday Tech Deals, Starting at 40% Off";
-const TITLE = "The Best Cyber Monday Tech Deals, Starting at 40% Off";
+const SEO_TITLE = "Holiday Tech Deals 2026";
+const TITLE = "Holiday Tech Deals 2026: Gifts and Deals This Season";
 const DESCRIPTION =
-  "The best Cyber Monday tech deals, starting at 40% off: headphones, TVs, tablets, smart home and vacuums. Filter by category, then check today's Amazon price.";
-const MIN_OFF = 40;
+  "Holiday tech deals and gifts for 2026: headphones, TVs, tablets, smart home and vacuums. Filter by category, then check today's live price and any listing discount.";
 
 const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "tablet" | "laptop"> = {
   Audio: "gadget",
@@ -33,17 +32,12 @@ const ART: Record<DealCategory, "gadget" | "deals" | "smart-home" | "vacuum" | "
   Tablets: "tablet",
 };
 
-const OG_IMAGE = "https://www.gadgets-finds.com/og-cyber-monday-v5.jpg";
-
 export const metadata: Metadata = pageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "deals",
-  ogImage: OG_IMAGE,
-  ogWidth: 1200,
-  ogHeight: 600,
-  cardTitle: "Cyber Monday",
+  cardTitle: "Holiday Tech Deals 2026",
 });
 
 function priceValue(price: string | null): number {
@@ -80,7 +74,7 @@ function pickHighest(pool: PricedDeal[]): PricedDeal | null {
   return pool.reduce((best, entry) => (entry.price > best.price ? entry : best));
 }
 
-/** Highest-priced 40%+ item from each lead group, then price-descending, then no back-to-back same category. */
+/** Highest-priced item from each lead group, then price-descending, then no back-to-back same category. */
 function arrangeDeals(live: PricedDeal[]): Deal[] {
   const used = new Set<string>();
   const leads: PricedDeal[] = [];
@@ -132,10 +126,10 @@ async function DealBody({ deal, eyebrow }: { deal: Deal; eyebrow: string }) {
         <a
           href={amazonUrl(deal.asin)}
           rel="nofollow sponsored noopener noreferrer"
-          aria-label={`Check price of ${deal.name} on Amazon`}
+          aria-label={`Check today's price of ${deal.name}`}
           className="mt-3 inline-flex items-center justify-center px-3 py-2 rounded-full bg-amber-400 text-zinc-950 text-xs sm:text-sm font-extrabold hover:bg-amber-300"
         >
-          Check on Amazon
+          Check today's price
         </a>
       </div>
     </>
@@ -146,7 +140,7 @@ export default async function Page() {
   const live: { deal: Deal; price: number }[] = [];
   for (const deal of DEALS) {
     const item = await getAmazonItem(deal.asin);
-    if (item?.savingsPercent != null && item.savingsPercent >= MIN_OFF && item.price) {
+    if (item?.price) {
       live.push({ deal, price: priceValue(item.price) });
     }
   }
@@ -169,11 +163,16 @@ export default async function Page() {
               <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn
               from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
-            <p className={EYEBROW}>Cyber Monday</p>
+            <p className={EYEBROW}>Holiday Tech Deals</p>
             <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
-            <ProductListJsonLd name="The Best Cyber Monday Tech Deals, Starting at 40% Off" url={PATH} products={deals.map((deal) => deal.name)} />
+            <ProductListJsonLd name={TITLE} url={PATH} products={deals.map((deal) => deal.name)} />
+            <p className={P}>
+              A curated set of tech gifts for the season — headphones, TVs, tablets, smart home, vacuums, and more.
+              Filter by category, then check today&apos;s live price. A markdown or percent off appears on a card only
+              when the listing itself shows a saving.
+            </p>
             {deals.length === 0 ? (
-              <p className={P}>None of the tracked listings are at 40% off on Amazon right now. The page checks again within an hour.</p>
+              <p className={P}>Live prices for these listings are not available right now. The page checks again within an hour.</p>
             ) : (
               <DealFilter categories={categories}>
                 {deals.map((deal) => (
@@ -189,7 +188,8 @@ export default async function Page() {
                   More Tech Savings
                 </h2>
                 <p className={P}>
-                  These are notable price drops below the 40% line, so they are not in the grid above.
+                  These extra listings currently show a markdown on the live price. If the discount disappears, they
+                  drop off on the next refresh.
                 </p>
                 <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                   {more.map((deal) => (
@@ -202,19 +202,25 @@ export default async function Page() {
             ) : null}
             <MoreDeals />
             <PriceDisclaimer className="mt-3" />
-            <h2 className={H2}>How the 40% line works</h2>
+            <h2 className={H2}>How prices on this page work</h2>
             <p className={P}>
-              A product stays in the grid above only when Amazon's own discount is 40% or higher. If the listing price or the sale price moves, the product drops off or comes back on the next refresh. The card shows the current price, the old listing price, and the percent.
+              The grid is a curated gift list, not a promise that every item is on sale. Each card shows the live
+              price as of the time we checked. A crossed-out list price or a percent off appears only when the
+              listing itself includes that saving. If the price or the discount moves, the card updates on the next
+              hourly refresh.
             </p>
             <p className={P}>
-              Headphones, streaming sticks and smart displays are the bulk of the list. Kitchen tools, robot vacuums, tablets, chargers and computer parts are here when they clear the same 40% line. A bundle is one Amazon listing, so the percent is for the pair, not each piece. Notable drops that fall short of 40% can appear further down the page, in More Tech Savings.
+              Headphones, streaming sticks and smart displays make up much of the list, with kitchen tools, robot
+              vacuums, tablets, chargers and computer parts mixed in. A bundle is one listing, so any percent shown
+              is for the pair, not each piece. Extra listings that currently show a markdown can appear further
+              down, in More Tech Savings.
             </p>
             <GuideFaq
-              title="Cyber Monday 40% off questions"
+              title="Holiday tech deals questions"
               items={[
-                { q: "Why did a product disappear?", a: "Amazon's discount fell under 40%, or the listing stopped sending a discount. The page reads that number about once an hour." },
-                { q: "Are these the only 40% off products on Amazon?", a: "No. This is a curated set of tech, home and kitchen electronics, not every item in Amazon's sale." },
-                { q: "Does the percent include a coupon I have to click?", a: "No. The percent is the discount Amazon attaches to the listing itself. A coupon you have to clip is separate." },
+                { q: "Is every product on this page on sale?", a: "No. These are holiday gift ideas from a curated set. A card shows a discount only when the live listing includes one, with the time we checked." },
+                { q: "Why did a price or a product change?", a: "Listings change. The page rereads live prices about once an hour. An extra markdown section only keeps items that still show a saving." },
+                { q: "Does a percent off include a coupon I have to click?", a: "No. The percent is the discount attached to the listing itself. A coupon you have to clip is separate." },
               ]}
             />
             <RelatedGuides current={PATH} />

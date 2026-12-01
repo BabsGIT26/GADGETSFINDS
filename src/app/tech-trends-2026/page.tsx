@@ -77,7 +77,7 @@ export default function Page() {
               </Link>
               , or{" "}
               <Link href="/cyber-monday-deals" className={link}>
-                current Cyber Monday tech deals
+                holiday tech deals and gifts
               </Link>
               .
             </>,
