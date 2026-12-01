@@ -3,6 +3,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { groupHits, searchSite, type SearchHit } from '@/lib/search/query';
+import { HighlightedTitle, SearchGroupLabel } from '@/components/common/SearchHighlight';
 
 export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onClose: () => void; initialQuery?: string }) {
   const router = useRouter();
@@ -73,9 +74,10 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
         role="dialog"
         aria-modal="true"
         aria-labelledby={`${listId}-title`}
-        className="relative mx-auto mt-[min(15vh,6rem)] w-[min(40rem,calc(100%-1.5rem))] rounded-2xl border border-border bg-card shadow-2xl"
+        className="relative mx-auto mt-[min(15vh,6rem)] w-[min(40rem,calc(100%-1.5rem))] overflow-hidden rounded-2xl border border-border bg-card shadow-2xl"
         onKeyDown={onKeyDown}
       >
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-[3px] bg-primary" aria-hidden="true" />
         <h2 id={`${listId}-title`} className="sr-only">
           Search Gadgets Finds
         </h2>
@@ -85,9 +87,9 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
             event.preventDefault();
             go();
           }}
-          className="flex items-center gap-2 border-b border-border px-3 py-2"
+          className="flex items-center gap-2 border-b border-border bg-primary/5 px-3 py-2"
         >
-          <svg className="h-5 w-5 flex-shrink-0 text-muted-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <svg className="h-5 w-5 flex-shrink-0 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
           <input
@@ -101,7 +103,7 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
             aria-autocomplete="list"
             aria-controls={listId}
             aria-activedescendant={activeId}
-            className="w-full bg-transparent py-2 text-base text-foreground outline-none placeholder:text-muted-foreground"
+            className="w-full rounded-md bg-transparent py-2 text-base text-foreground outline-none placeholder:text-muted-foreground focus-visible:ring-2 focus-visible:ring-primary"
           />
           <button type="button" onClick={onClose} className="rounded-md px-2 py-1 text-xs font-medium text-muted-foreground hover:bg-muted">
             Esc
@@ -113,7 +115,7 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
           ) : flat.length === 0 ? (
             <div className="px-3 py-6 text-sm text-muted-foreground">
               <p>No instant matches for “{query.trim()}”.</p>
-              <a href={`/search?q=${encodeURIComponent(query.trim())}`} className="mt-2 inline-block font-medium text-primary" onClick={onClose}>
+              <a href={`/search?q=${encodeURIComponent(query.trim())}`} className="mt-2 inline-block font-medium text-primary hover:underline" onClick={onClose}>
                 Open the search page
               </a>
             </div>
@@ -121,7 +123,8 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
             <>
               {groups.products.length > 0 && (
                 <SuggestionGroup
-                  label="Products"
+                  kind="product"
+                  query={query}
                   hits={groups.products}
                   offset={0}
                   active={active}
@@ -132,7 +135,8 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
               )}
               {groups.articles.length > 0 && (
                 <SuggestionGroup
-                  label="Articles"
+                  kind="article"
+                  query={query}
                   hits={groups.articles}
                   offset={groups.products.length}
                   active={active}
@@ -143,7 +147,7 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
               )}
               <a
                 href={`/search?q=${encodeURIComponent(query.trim())}`}
-                className="mt-1 block rounded-lg px-3 py-2 text-sm font-medium text-primary hover:bg-muted"
+                className="mt-1 block rounded-lg px-3 py-2 text-sm font-medium text-primary hover:bg-primary/10 hover:underline"
                 onClick={onClose}
               >
                 See all results
@@ -157,7 +161,8 @@ export default function SiteSearchOverlay({ onClose, initialQuery = '' }: { onCl
 }
 
 function SuggestionGroup({
-  label,
+  kind,
+  query,
   hits,
   offset,
   active,
@@ -165,7 +170,8 @@ function SuggestionGroup({
   onPick,
   onHover,
 }: {
-  label: string;
+  kind: 'product' | 'article';
+  query: string;
   hits: SearchHit[];
   offset: number;
   active: number;
@@ -175,7 +181,9 @@ function SuggestionGroup({
 }) {
   return (
     <div className="mb-2">
-      <p className="px-2 py-1 text-[11px] font-bold uppercase tracking-widest text-muted-foreground">{label}</p>
+      <p className="px-2 py-1">
+        <SearchGroupLabel kind={kind} />
+      </p>
       <ul>
         {hits.map((hit, index) => {
           const i = offset + index;
@@ -186,9 +194,13 @@ function SuggestionGroup({
                 type="button"
                 onMouseEnter={() => onHover(i)}
                 onClick={() => onPick(hit.href)}
-                className={`flex w-full items-start gap-2 rounded-lg px-3 py-2 text-left text-sm ${current ? 'bg-muted' : 'hover:bg-muted/70'}`}
+                className={`flex w-full items-start gap-2 rounded-lg border-l-2 px-3 py-2 text-left text-sm ${
+                  current
+                    ? 'border-l-primary bg-primary/10'
+                    : 'border-l-transparent hover:border-l-primary/50 hover:bg-primary/5'
+                }`}
               >
-                <span className="min-w-0 flex-1 font-medium text-foreground">{hit.title}</span>
+                <HighlightedTitle title={hit.title} query={query} className="min-w-0 flex-1 font-medium text-foreground" />
                 <span className="max-w-[45%] truncate text-xs text-muted-foreground">{hit.href}</span>
               </button>
             </li>

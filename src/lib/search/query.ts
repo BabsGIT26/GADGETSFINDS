@@ -102,3 +102,24 @@ export function groupHits(hits: SearchHit[]) {
     articles: hits.filter((hit) => hit.type === 'article'),
   };
 }
+
+export function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+export function splitHighlights(title: string, query: string): { text: string; match: boolean }[] {
+  const tokens = [...new Set(tokenize(query).filter((token) => token.length >= 2))];
+  if (!tokens.length) return [{ text: title, match: false }];
+  const re = new RegExp(`(${tokens.map(escapeRegExp).join('|')})`, 'ig');
+  const parts: { text: string; match: boolean }[] = [];
+  let last = 0;
+  let match: RegExpExecArray | null;
+  while ((match = re.exec(title))) {
+    if (match.index > last) parts.push({ text: title.slice(last, match.index), match: false });
+    parts.push({ text: match[0], match: true });
+    last = match.index + match[0].length;
+    if (match[0] === '') re.lastIndex += 1;
+  }
+  if (last < title.length) parts.push({ text: title.slice(last), match: false });
+  return parts.length ? parts : [{ text: title, match: false }];
+}
