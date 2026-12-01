@@ -31,6 +31,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/black-friday-gaming-pc", title: isSaleSeason() ? "Black Friday gaming PC parts" : "Gaming PC parts worth buying", topics: ["computing", "gaming", "deals"] },
   { href: "/msi-aegis-r2-article", title: "MSI Aegis R2 gaming desktop", topics: ["computing", "gaming"] },
   { href: "/flashforge-creator-5-article", title: "Flashforge Creator 5 3D printer", topics: ["computing"] },
+  { href: "/samsung-odyssey-g93sc-article", title: "Samsung 49-inch Odyssey G93SC", topics: ["gaming", "computing"] },
   { href: "/best-gaming-consoles-2026", title: "Best gaming consoles of 2026", topics: ["gaming"] },
   { href: "/best-ps5-accessories-2026", title: "Best PS5 accessories", topics: ["gaming", "audio"] },
   { href: "/best-mesh-wifi-systems-2026", title: "Best mesh Wi-Fi systems", topics: ["home", "computing"] },
