@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
+import SiteSearch from '@/components/common/SiteSearch';
 
 const STORAGE_KEY = 'gadgets_read_notif_ids';
 
@@ -155,7 +156,6 @@ const toggleTheme = () => {
     { label: 'Laptops', href: '/best-macbooks-2026', icon: 'ComputerDesktopIcon' },
     { label: 'Consoles', href: '/best-gaming-consoles-2026', icon: 'PuzzlePieceIcon' },
     { label: 'Phones', href: '/best-phones-2026', icon: 'DevicePhoneMobileIcon' },
-    { label: 'Search', href: '/unified-search', icon: 'MagnifyingGlassIcon' },
   ];
 
   // Items shown directly in header on desktop (Black Friday removed to avoid overflow)
@@ -346,6 +346,7 @@ const toggleTheme = () => {
 
           {/* Right side: Hamburger — always top-right */}
           <div className="flex items-center flex-shrink-0 ml-auto lg:ml-0">
+            <SiteSearch />
             <button
   onClick={toggleTheme}
   aria-label="Toggle dark mode"

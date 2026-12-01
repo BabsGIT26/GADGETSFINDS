@@ -22,6 +22,7 @@ const NAMES: Record<string, string> = {
   'how-we-research': 'How We Research',
   'affiliate-disclosure': 'Affiliate Disclosure',
   'cyber-monday-deals': 'Holiday Tech Deals',
+  'search': 'Search',
 };
 
 function nameFor(segment: string) {

@@ -176,7 +176,7 @@ export default async function Page() {
             ) : (
               <DealFilter categories={categories}>
                 {deals.map((deal) => (
-                  <DealCard key={deal.asin} category={deal.category}>
+                  <DealCard key={deal.asin} id={`deal-${deal.asin}`} category={deal.category}>
                     <DealBody deal={deal} eyebrow={deal.category} />
                   </DealCard>
                 ))}
@@ -193,7 +193,7 @@ export default async function Page() {
                 </p>
                 <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                   {more.map((deal) => (
-                    <div key={deal.asin} className="bg-card border border-border rounded-xl overflow-hidden flex flex-col">
+                    <div key={deal.asin} id={`deal-${deal.asin}`} className="site-scroll bg-card border border-border rounded-xl overflow-hidden flex flex-col">
                       <DealBody deal={deal} eyebrow="Featured" />
                     </div>
                   ))}

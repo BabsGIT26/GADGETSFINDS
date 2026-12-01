@@ -38,8 +38,8 @@ export function DealFilter({
   );
 }
 
-export function DealCard({ category, children }: { category: string; children: ReactNode }) {
+export function DealCard({ category, id, children }: { category: string; id?: string; children: ReactNode }) {
   const selected = useContext(FilterContext);
   if (selected !== "All" && selected !== category) return null;
-  return <div className="bg-card border border-border rounded-xl overflow-hidden flex flex-col">{children}</div>;
+  return <div id={id} className="site-scroll bg-card border border-border rounded-xl overflow-hidden flex flex-col">{children}</div>;
 }

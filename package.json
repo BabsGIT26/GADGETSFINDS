@@ -45,7 +45,7 @@
     "format": "prettier --write \"src/**/*.{ts,tsx,css,md,json}\"",
     "serve": "next start",
     "type-check": "tsc --noEmit",
-    "prebuild": "node scripts/amazon-prefetch.mjs"
+    "prebuild": "node scripts/amazon-prefetch.mjs && node scripts/build-search-index.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
