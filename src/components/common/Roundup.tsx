@@ -7,8 +7,8 @@ import ArticleJsonLd from "@/components/common/ArticleJsonLd";
 import TopPicks from "@/components/common/TopPicks";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { HeroImage } from "@/components/common/Media";
-import { LivePrice, ProductPhoto, amazonItemFor } from "@/components/common/AmazonMedia";
-import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
+import { LivePrice, PriceDisclaimer, ProductPhoto, amazonItemFor } from "@/components/common/AmazonMedia";
+import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, P, PAGE, UL } from "@/lib/layout";
 
 export type RoundupProduct = {
   /** Section anchor, used by the 301s from the old single-product pages. */
@@ -29,6 +29,12 @@ export type RoundupProduct = {
   image?: string;
   /** Short stock or listing note shown above the button. */
   note?: string;
+  /** Short, factual advantages shown under the write-up. */
+  pros?: string[];
+  /** Short, factual drawbacks shown under the write-up. */
+  cons?: string[];
+  /** One or two sentences on who this product is for. */
+  buy?: string;
 };
 
 export type BuyingPoint = { title: string; body: string };
@@ -58,9 +64,9 @@ export default async function Roundup({
   dealBox,
   topics,
   plainLabels = false,
-  hideDeck = false,
   titleClassName,
   compactPicks = false,
+  howWePicked,
 }: {
   path: string;
   eyebrow: string;
@@ -94,11 +100,16 @@ export default async function Roundup({
   titleClassName?: string;
   /** Slightly tighter Quick picks on small screens. */
   compactPicks?: boolean;
+  /** Pass false to hide the section, or custom copy to replace the default. */
+  howWePicked?: ReactNode | false;
 }) {
   // The generic hero illustration is dropped once real product photos are on the page.
-  const photoCount = (await Promise.all(products.map((product) => amazonItemFor({ url: product.url })))).filter(
-    (item) => item?.image,
-  ).length;
+  const items = await Promise.all(products.map((product) => amazonItemFor({ url: product.url })));
+  const photoCount = items.filter((item) => item?.image).length;
+  const anyTablePrice = products.some((product, index) => {
+    const item = items[index];
+    return Boolean(product.url && item && (item.price || item.availability === "OUT_OF_STOCK"));
+  });
   const picks = products
     .filter((product) => product.url)
     .slice(0, 3)
@@ -116,21 +127,25 @@ export default async function Roundup({
           </p>
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={titleClassName ?? H1}>{title}</h1>
-          {hideDeck ? null : (
-            <p className="text-sm text-muted-foreground mb-4">
-              Updated {updated} · Specs from maker pages and Amazon listings
-              {" · "}
-              <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-                How we research
-              </a>
-              {" · "}
-              <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-                About us
-              </a>
-            </p>
-          )}
-          {hideDeck ? null : <p className={LEAD}>{answer}</p>}
-          <TopPicks picks={picks} note={picksNote} plainLabels={plainLabels} compactMobile={compactPicks} />
+          <p className="text-sm text-muted-foreground mb-4">
+            Last updated {updated} · Specs from maker pages and Amazon listings
+            {" · "}
+            <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+              How we research
+            </a>
+            {" · "}
+            <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+              About us
+            </a>
+          </p>
+          <TopPicks
+            title="Quick answer"
+            answer={answer}
+            picks={picks}
+            note={picksNote}
+            plainLabels={plainLabels}
+            compactMobile={compactPicks}
+          />
           {intro.map((paragraph) => (
             <p key={paragraph.slice(0, 40)} className={P}>
               {paragraph}
@@ -150,6 +165,7 @@ export default async function Roundup({
                       {column}
                     </th>
                   ))}
+                  <th className="p-3 font-semibold">Price</th>
                 </tr>
               </thead>
               <tbody>
@@ -168,15 +184,19 @@ export default async function Roundup({
                           {specs[column] ?? "—"}
                         </td>
                       ))}
+                      <td className="p-3 text-muted-foreground">
+                        {product.url ? <LivePrice url={product.url} compact /> : "—"}
+                      </td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
+          {anyTablePrice ? <PriceDisclaimer className="mt-3 mb-2" /> : null}
           <p className="text-xs text-muted-foreground mb-8">
             We did not lab-test these products and do not publish star ratings or scores. Check the live price, seller and
-            stock on Amazon before you buy.
+            stock on the listing before you buy.
           </p>
 
           {products.map((product, index) => (
@@ -210,6 +230,36 @@ export default async function Roundup({
                     {paragraph}
                   </p>
                 ))}
+                {product.buy ? (
+                  <>
+                    <h3 className={H3}>Who should buy it</h3>
+                    <p className={P}>{product.buy}</p>
+                  </>
+                ) : null}
+                {(product.pros?.length || product.cons?.length) ? (
+                  <div className="mb-4 grid gap-4 sm:grid-cols-2">
+                    {product.pros?.length ? (
+                      <div>
+                        <h3 className={H3}>Pros</h3>
+                        <ul className={`${UL} text-sm text-muted-foreground`}>
+                          {product.pros.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ) : null}
+                    {product.cons?.length ? (
+                      <div>
+                        <h3 className={H3}>Cons</h3>
+                        <ul className={`${UL} text-sm text-muted-foreground`}>
+                          {product.cons.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    ) : null}
+                  </div>
+                ) : null}
                 {product.skip ? (
                   <>
                     <h3 className={H3}>Who should skip it</h3>
@@ -222,10 +272,10 @@ export default async function Roundup({
                   <a
                     href={goHref(product.url)}
                     rel="nofollow sponsored noopener noreferrer"
-                    aria-label={`Check price of ${product.name} on Amazon`}
+                    aria-label={`Check today's price for ${product.name}`}
                     className={`${CTA} mt-2`}
                   >
-                    Check price on Amazon
+                    Check today&apos;s price
                   </a>
                 ) : (
                   <p className="text-sm text-muted-foreground italic">
@@ -239,13 +289,36 @@ export default async function Roundup({
           {extra?.map((block) => (
             <section key={block.id} id={block.id} className="site-scroll">
               <h2 className={H2}>{block.heading}</h2>
-              {block.body.map((paragraph, index) => (
-                <p key={index} className={P}>
-                  {paragraph}
-                </p>
-              ))}
+              {block.body.map((paragraph, index) =>
+                typeof paragraph === "string" ? (
+                  <p key={index} className={P}>
+                    {paragraph}
+                  </p>
+                ) : (
+                  <div key={index}>{paragraph}</div>
+                ),
+              )}
             </section>
           ))}
+
+          {howWePicked !== false ? (
+            <section id="how-we-picked" className="site-scroll">
+              <h2 className={H2}>How we picked</h2>
+              {howWePicked ? (
+                howWePicked
+              ) : (
+                <p className={P}>
+                  We did not hands-on test these products. We researched manufacturer specifications and independent
+                  reviews, then compared current listings. Prices and availability change, so the figures on this page
+                  come from the retailer&apos;s API and include an as-of time. For the full method, read{" "}
+                  <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+                    how we research
+                  </a>
+                  .
+                </p>
+              )}
+            </section>
+          ) : null}
 
           {buyingGuide ? (
             <section id="buying-guide" className="site-scroll">

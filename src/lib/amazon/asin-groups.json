@@ -21,6 +21,14 @@
     ]
   },
   {
+    "id": "app/best-budget-gaming-mouse-and-keyboard/page.tsx#0",
+    "asins": [
+      "B07CMS5Q6P",
+      "B0FG8DKV2N",
+      "B07YN73XN6"
+    ]
+  },
+  {
     "id": "app/best-budget-robot-vacuums-under-300/page.tsx#0",
     "asins": [
       "B0F3337BV7",
@@ -69,6 +77,14 @@
       "B0FWD623D1",
       "B0GR19X8DC",
       "B0GR1F53WV"
+    ]
+  },
+  {
+    "id": "app/best-laptops-under-500/page.tsx#0",
+    "asins": [
+      "B0GV5CHGD6",
+      "B0H8BQYWCM",
+      "B0HD8B5P2Y"
     ]
   },
   {
@@ -157,6 +173,14 @@
     ]
   },
   {
+    "id": "app/best-wireless-headphones-under-100/page.tsx#0",
+    "asins": [
+      "B0GHY4PR3N",
+      "B0H3QW8DF2",
+      "B0CRTR3PMF"
+    ]
+  },
+  {
     "id": "app/black-friday-50-off/deals.ts#0",
     "asins": [
       "B0C8PT7DF5",
@@ -167,14 +191,13 @@
       "B0F334DN9J",
       "B015TKUPIC",
       "B09B8V1LZ3",
-      "B0H3QW8DF2",
-      "B0DJGDC3BD"
+      "B0DJGDC3BD",
+      "B0DXM9Y8J1"
     ]
   },
   {
     "id": "app/black-friday-50-off/deals.ts#1",
     "asins": [
-      "B0DXM9Y8J1",
       "B0CNY1F31S",
       "B0FWDSZ6Q2",
       "B0DX6KZR9T",
@@ -182,15 +205,14 @@
       "B0DC8ZMR1P",
       "B0D9B96TBX",
       "B08R9LK9K3",
-      "B0GHY4PR3N",
-      "B0BCR7M9KX"
+      "B0BCR7M9KX",
+      "B0DZHR44J9",
+      "B0H6KDLQFL"
     ]
   },
   {
     "id": "app/black-friday-50-off/deals.ts#2",
     "asins": [
-      "B0DZHR44J9",
-      "B0H6KDLQFL",
       "B0D2XRXNGY",
       "B0H42R2J7M"
     ]
@@ -268,19 +290,18 @@
       "B091BGMKYS",
       "B0C54ZH8WW",
       "B0FQFB8FMG",
-      "B0CRTR3PMF",
       "B0C1QWWZR4",
       "B0C2W1KLSS",
       "B0CXZTT4MT",
       "B0DY1Z934F",
       "B0D1JNW26R",
-      "B0BFC7WQ6R"
+      "B0BFC7WQ6R",
+      "B0CB9PF1N6"
     ]
   },
   {
     "id": "app/cyber-monday-deals/deals.ts#1",
     "asins": [
-      "B0CB9PF1N6",
       "B09B2SRGXH",
       "B0FD44PTYN",
       "B0CS3V8M9H",
@@ -289,13 +310,13 @@
       "B09715G57M",
       "B0BRDJ28B7",
       "B08R6KMBQT",
-      "B01ALYD1WI"
+      "B01ALYD1WI",
+      "B00IJ0ALYS"
     ]
   },
   {
     "id": "app/cyber-monday-deals/deals.ts#2",
     "asins": [
-      "B00IJ0ALYS",
       "B0D5TTKNZD",
       "B0CB3W9FRD",
       "B07DLZXZV1",
@@ -304,13 +325,13 @@
       "B0DRC7PPFZ",
       "B09YM3V7NX",
       "B08HNBHSQV",
-      "B0CW9249DK"
+      "B0CW9249DK",
+      "B08Z6X4NK3"
     ]
   },
   {
     "id": "app/cyber-monday-deals/deals.ts#3",
     "asins": [
-      "B08Z6X4NK3",
       "B0BXGFFSL1",
       "B0BHJJ9Y77",
       "B0FLB3D1M9",

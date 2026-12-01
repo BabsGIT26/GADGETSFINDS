@@ -20,12 +20,15 @@ function goHref(url: string) {
 export default async function TopPicks({
   picks,
   title = "Quick picks",
+  answer,
   note,
   plainLabels = false,
   compactMobile = false,
 }: {
   picks: TopPick[];
   title?: string;
+  /** Plain-language answer shown at the top of the box. */
+  answer?: string;
   note?: string;
   plainLabels?: boolean;
   compactMobile?: boolean;
@@ -42,6 +45,7 @@ export default async function TopPicks({
       }
     >
       <h2 className="text-xs font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300 mb-3">{title}</h2>
+      {answer ? <p className="text-base md:text-lg text-foreground leading-relaxed mb-4">{answer}</p> : null}
       <ol className={compactMobile ? "space-y-2 md:space-y-3" : "space-y-3"}>
         {picks.map((pick) => (
           <li
@@ -72,14 +76,14 @@ export default async function TopPicks({
             <a
               href={goHref(pick.url)}
               rel="nofollow sponsored noopener noreferrer"
-              aria-label={`Check price of ${pick.name} on Amazon`}
+              aria-label={`Check today's price for ${pick.name}`}
               className={
                 compactMobile
                   ? "inline-flex shrink-0 items-center justify-center rounded-full bg-amber-400 px-4 py-2 text-[13px] font-extrabold text-zinc-950 hover:bg-amber-300 transition-colors md:px-5 md:py-2.5 md:text-sm"
                   : "inline-flex shrink-0 items-center justify-center rounded-full bg-amber-400 px-5 py-2.5 text-sm font-extrabold text-zinc-950 hover:bg-amber-300 transition-colors"
               }
             >
-              Check price on Amazon
+              Check today&apos;s price
             </a>
           </li>
         ))}

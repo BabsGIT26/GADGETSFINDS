@@ -15,7 +15,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/best-laptops-developers-2026': '2026-11-29',
   '/smart-home-security-systems-article': '2026-11-22',
   '/genz-semi-automatic-slingshot-article': '2026-11-22',
-  '/best-cheap-tablets-under-150': '2026-11-29',
+  '/best-cheap-tablets-under-150': '2026-12-01',
   '/best-portable-chargers-for-travel': '2026-11-22',
   '/best-smartwatches-under-350': '2026-11-22',
   '/best-mini-gadgets-under-30': '2026-11-22',
@@ -75,4 +75,7 @@ export const PAGE_DATES: Record<string, string> = {
   '/best-mesh-wifi-systems-2026': '2026-11-30',
   '/best-mid-range-robot-vacuums-2026': '2026-11-30',
   '/best-podcast-microphones-2026': '2026-11-30',
+  '/best-wireless-headphones-under-100': '2026-12-01',
+  '/best-laptops-under-500': '2026-12-01',
+  '/best-budget-gaming-mouse-and-keyboard': '2026-12-01',
 };

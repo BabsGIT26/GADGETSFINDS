@@ -1,0 +1,28 @@
+# Gadgets Finds
+
+Gadgets Finds (https://www.gadgets-finds.com) publishes independent buying guides for consumer tech: tablets, laptops, phones, headphones, robot vacuums, smartwatches, mesh Wi-Fi, and gaming accessories.
+
+We research manufacturer specifications and independent reviews. We do not hands-on test every product. Prices come from a live retailer API and include an as-of time; we do not invent ratings or hard-code sale prices. Some links are affiliate links and may earn a commission.
+
+How we research: https://www.gadgets-finds.com/how-we-research
+Affiliate disclosure: https://www.gadgets-finds.com/affiliate-disclosure
+About: https://www.gadgets-finds.com/about-us
+Contact: https://www.gadgets-finds.com/contact-us
+
+## Key buying guides
+
+- Best cheap tablets under $150: https://www.gadgets-finds.com/best-cheap-tablets-under-150
+- Best laptops under $500: https://www.gadgets-finds.com/best-laptops-under-500
+- Best laptops for programming: https://www.gadgets-finds.com/best-laptops-developers-2026
+- Best MacBooks of 2026: https://www.gadgets-finds.com/best-macbooks-2026
+- Best phones of 2026: https://www.gadgets-finds.com/best-phones-2026
+- Best wireless headphones under $100: https://www.gadgets-finds.com/best-wireless-headphones-under-100
+- Best noise-cancelling headphones: https://www.gadgets-finds.com/best-noise-cancelling-headphones-2026
+- Best podcast microphones: https://www.gadgets-finds.com/best-podcast-microphones-2026
+- Best budget gaming mouse and keyboard: https://www.gadgets-finds.com/best-budget-gaming-mouse-and-keyboard
+- Best robot vacuums under $300: https://www.gadgets-finds.com/best-budget-robot-vacuums-under-300
+- Best mid-range robot vacuums: https://www.gadgets-finds.com/best-mid-range-robot-vacuums-2026
+- Best mesh Wi-Fi systems: https://www.gadgets-finds.com/best-mesh-wifi-systems-2026
+- Best smartwatches under $350: https://www.gadgets-finds.com/best-smartwatches-under-350
+- Best portable chargers for travel: https://www.gadgets-finds.com/best-portable-chargers-for-travel
+- Holiday Tech Deals 2026: https://www.gadgets-finds.com/cyber-monday-deals

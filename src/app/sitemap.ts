@@ -27,6 +27,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const buyingGuides = [
     '/best-cheap-tablets-under-150',
+    '/best-wireless-headphones-under-100',
+    '/best-laptops-under-500',
+    '/best-budget-gaming-mouse-and-keyboard',
     '/best-portable-chargers-for-travel',
     '/best-smartwatches-under-350',
     '/best-mini-gadgets-under-30',

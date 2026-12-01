@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:33:15.591Z",
+  "generatedAt": "2026-12-01T16:47:51.646Z",
   "entries": [
     {
       "type": "product",
@@ -24,6 +24,24 @@
       "title": "Amazon Fire TV Cube",
       "href": "/best-amazon-deals-this-week#fire-tv-cube",
       "keywords": "Amazon Fire TV Cube fire tv cube Compare against the regular price"
+    },
+    {
+      "type": "product",
+      "title": "Logitech G305 LIGHTSPEED",
+      "href": "/best-budget-gaming-mouse-and-keyboard#logitech-g305",
+      "keywords": "Logitech G305 LIGHTSPEED logitech g305 Best Budget Gaming Mouse and Keyboard in 2026"
+    },
+    {
+      "type": "product",
+      "title": "Corsair K55 Core TKL",
+      "href": "/best-budget-gaming-mouse-and-keyboard#corsair-k55-core-tkl",
+      "keywords": "Corsair K55 Core TKL corsair k55 core tkl Best Budget Gaming Mouse and Keyboard in 2026"
+    },
+    {
+      "type": "product",
+      "title": "Logitech G203",
+      "href": "/best-budget-gaming-mouse-and-keyboard#logitech-g203",
+      "keywords": "Logitech G203 logitech g203 Best Budget Gaming Mouse and Keyboard in 2026"
     },
     {
       "type": "product",
@@ -186,6 +204,24 @@
       "title": "MacBook Pro 16 (M5 Max, 36GB, 2TB)",
       "href": "/best-laptops-developers-2026#macbook-pro-16-m5-max",
       "keywords": "MacBook Pro 16 (M5 Max, 36GB, 2TB) macbook pro 16 m5 max Best Laptops for Programming in 2026"
+    },
+    {
+      "type": "product",
+      "title": "Lenovo IdeaPad Slim 3i 15.6\"",
+      "href": "/best-laptops-under-500#ideapad-slim-3i",
+      "keywords": "Lenovo IdeaPad Slim 3i 15.6\" ideapad slim 3i Best Laptops Under $500 in 2026"
+    },
+    {
+      "type": "product",
+      "title": "Lenovo IdeaPad Slim 3 (Ryzen 5)",
+      "href": "/best-laptops-under-500#ideapad-slim-3-ryzen",
+      "keywords": "Lenovo IdeaPad Slim 3 (Ryzen 5) ideapad slim 3 ryzen Best Laptops Under $500 in 2026"
+    },
+    {
+      "type": "product",
+      "title": "HP Chromebook 14",
+      "href": "/best-laptops-under-500#hp-chromebook-14",
+      "keywords": "HP Chromebook 14 hp chromebook 14 Best Laptops Under $500 in 2026"
     },
     {
       "type": "product",
@@ -420,6 +456,24 @@
       "title": "Google Pixel Watch 3 (41mm, Wi-Fi)",
       "href": "/best-smartwatches-under-350#pixel-watch-3",
       "keywords": "Google Pixel Watch 3 (41mm, Wi-Fi) pixel watch 3 Best Smartwatches Under $350 in 2026"
+    },
+    {
+      "type": "product",
+      "title": "JBL Tune 530BT (2026)",
+      "href": "/best-wireless-headphones-under-100#jbl-tune-530bt",
+      "keywords": "JBL Tune 530BT (2026) jbl tune 530bt Best Wireless Headphones Under $100 in 2026"
+    },
+    {
+      "type": "product",
+      "title": "JLab JBuds Lux ANC",
+      "href": "/best-wireless-headphones-under-100#jlab-jbuds-lux-anc",
+      "keywords": "JLab JBuds Lux ANC jlab jbuds lux anc Best Wireless Headphones Under $100 in 2026"
+    },
+    {
+      "type": "product",
+      "title": "soundcore P30i by Anker",
+      "href": "/best-wireless-headphones-under-100#soundcore-p30i",
+      "keywords": "soundcore P30i by Anker soundcore p30i Best Wireless Headphones Under $100 in 2026"
     },
     {
       "type": "product",
@@ -1023,6 +1077,12 @@
     },
     {
       "type": "article",
+      "title": "Best Budget Gaming Mouse and Keyboard in 2026",
+      "href": "/best-budget-gaming-mouse-and-keyboard",
+      "keywords": "Best Budget Gaming Mouse and Keyboard in 2026 The best budget gaming mouse and keyboard in 2026: Logitech G305 for a wireless mouse, the Corsair K55 Core TKL for a compact keyboard, and the Logitech G203 if you want a simple wired mouse. Check today's price.  best budget gaming mouse and keyboard"
+    },
+    {
+      "type": "article",
       "title": "Best Robot Vacuums Under $300 in 2026: Budget Picks",
       "href": "/best-budget-robot-vacuums-under-300",
       "keywords": "Best Cheap Robot Vacuums Under $300 (2026) Best Robot Vacuums Under $300 in 2026: Budget Picks The best cheap robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.  best budget robot vacuums under 300"
@@ -1056,6 +1116,12 @@
       "title": "Best Laptops for Programming in 2026: Developer Picks",
       "href": "/best-laptops-developers-2026",
       "keywords": "Best Laptops for Programming in 2026 Best Laptops for Programming in 2026: Developer Picks The best laptops for programming in 2026: MacBook Pro 14 M5 for most developers, MacBook Air M5 for value, and the M5 Max for big builds. Compare prices.  best laptops developers 2026"
+    },
+    {
+      "type": "article",
+      "title": "Best Laptops Under $500 in 2026",
+      "href": "/best-laptops-under-500",
+      "keywords": "Best Laptops Under $500 in 2026 The best laptops under $500 in 2026: Lenovo IdeaPad Slim 3i for everyday Windows work, the IdeaPad Slim 3 with Ryzen 5 and 256GB storage, and the HP Chromebook 14 if ChromeOS is enough. Check today's price.  best laptops under 500"
     },
     {
       "type": "article",
@@ -1116,6 +1182,12 @@
       "title": "Best Smartwatches Under $350 in 2026",
       "href": "/best-smartwatches-under-350",
       "keywords": "Best Smartwatches Under $350 in 2026 The best smartwatches under $350 in 2026: Apple Watch SE 3, Galaxy Watch 7, Garmin Forerunner 165 and Pixel Watch 3, matched to your phone. Check today's price.  best smartwatches under 350"
+    },
+    {
+      "type": "article",
+      "title": "Best Wireless Headphones Under $100 in 2026",
+      "href": "/best-wireless-headphones-under-100",
+      "keywords": "Best Wireless Headphones Under $100 in 2026 The best wireless headphones under $100 in 2026: JBL Tune 530BT for everyday on-ear listening, JLab JBuds Lux ANC for over-ear noise cancelling, and Soundcore P30i for compact ANC earbuds. Check today's price.  best wireless headphones under 100"
     },
     {
       "type": "article",
