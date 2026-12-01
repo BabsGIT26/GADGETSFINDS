@@ -4,6 +4,7 @@ import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides from "@/components/common/RelatedGuides";
 import GuideFaq, { ProductListJsonLd, type FaqItem } from "@/components/common/GuideFaq";
 import ArticleJsonLd from "@/components/common/ArticleJsonLd";
+import Byline from "@/components/common/Byline";
 import TopPicks, { type TopPick } from "@/components/common/TopPicks";
 import { LivePrice, PriceDisclaimer, ProductPhoto } from "@/components/common/AmazonMedia";
 import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, LEAD, P, PAGE, UL } from "@/lib/layout";
@@ -69,8 +70,8 @@ export function DealHub({
           <Disclosure />
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={H1}>{title}</h1>
-          <p className="text-sm text-muted-foreground mb-4">Updated November 2026 · Specs from maker pages and Amazon listings</p>
-          <p className="text-sm text-muted-foreground mb-4">Brands do not pay to be included in our guides. These gadgets are often discounted on Black Friday — check today&apos;s price on Amazon.</p>
+          <Byline updated="November 2026" />
+          <p className="text-sm text-muted-foreground mb-4">Brands do not pay to be included in our guides. These gadgets are often discounted on Black Friday — check today's price on Amazon.</p>
           <p className={LEAD}>{answer}</p>
           <TopPicks picks={picks} />
           <ProductListJsonLd name={listName} url={path} products={items.map((item) => item.name)} />
@@ -170,8 +171,8 @@ export function DealDetail({
             </a>
           </p>
           <h1 className={H1}>{dealTitle(item.name)}</h1>
-          <p className="text-sm text-muted-foreground mb-4">Updated November 2026 · Specs from the maker and the Amazon listing</p>
-          <p className="text-sm text-muted-foreground mb-4">Brands do not pay to be included in our guides. This gadget is often discounted on Black Friday — check today&apos;s price on Amazon.</p>
+          <Byline updated="November 2026" sourceNote="Specs from the maker and the retailer listing" />
+          <p className="text-sm text-muted-foreground mb-4">Brands do not pay to be included in our guides. This gadget is often discounted on Black Friday — check today's price on Amazon.</p>
           <p className={LEAD}>{item.card}</p>
           <LivePrice url={item.href} className="mb-4" />
           <div className="mb-8">{cta}</div>

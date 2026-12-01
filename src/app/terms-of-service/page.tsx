@@ -68,10 +68,10 @@ const TermsOfServicePage = () => {
 
   },
   {
-    title: 'User Accounts',
+    title: 'Accounts',
     content: [
-    'When you create an account with us, you must provide information that is accurate, complete, and current at all times. Failure to do so constitutes a breach of the Terms, which may result in immediate termination of your account.',
-    'You are responsible for safeguarding the password that you use to access the service and for any activities or actions under your password. You agree not to disclose your password to any third party and to take sole responsibility for any activities or actions under your account.']
+    'You do not need an account to read our guides. If we later add optional accounts or other interactive features, we may publish additional terms that apply to those features.',
+    'You are responsible for any activity that occurs through an account you create, including keeping any password confidential.']
 
   },
   {
@@ -135,7 +135,7 @@ const TermsOfServicePage = () => {
       <div className="container mx-auto px-4 pb-12 max-w-4xl site-pad-top flex-1">
         <div className="mb-8">
           <Link
-            href="/homepage"
+            href="/"
             className="text-brand-primary hover:text-brand-primary-hover transition-colors inline-flex items-center mb-6">
             
             <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">

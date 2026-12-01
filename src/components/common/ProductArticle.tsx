@@ -4,6 +4,7 @@ import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides, { type Topic } from "@/components/common/RelatedGuides";
 import GuideFaq, { type FaqItem } from "@/components/common/GuideFaq";
 import ArticleJsonLd from "@/components/common/ArticleJsonLd";
+import Byline from "@/components/common/Byline";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
@@ -106,18 +107,7 @@ export default function ProductArticle({
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={H1}>{title}</h1>
-          <p className="text-sm text-muted-foreground mb-4">
-            Updated {updated}
-            {showSourceNote ? " · Specs from maker pages and Amazon listings" : ""}
-            {" · "}
-            <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-              How we research
-            </a>
-            {" · "}
-            <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-              About us
-            </a>
-          </p>
+          <Byline updated={updated} sourceNote={showSourceNote ? "Specs from maker pages and retailer listings" : false} />
           <p className={LEAD}>{answer}</p>
           {ctaButton}
           {image.photos?.length ? (

@@ -51,6 +51,16 @@ const nextConfig = {
       permanent: true,
     },
     {
+      source: '/contact',
+      destination: '/contact-us',
+      permanent: true,
+    },
+    {
+      source: '/terms',
+      destination: '/terms-of-service',
+      permanent: true,
+    },
+    {
       source: '/careers',
       destination: '/about-us',
       permanent: true,

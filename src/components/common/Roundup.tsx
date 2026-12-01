@@ -4,6 +4,7 @@ import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides, { type Topic } from "@/components/common/RelatedGuides";
 import GuideFaq, { type FaqItem } from "@/components/common/GuideFaq";
 import ArticleJsonLd from "@/components/common/ArticleJsonLd";
+import Byline from "@/components/common/Byline";
 import TopPicks from "@/components/common/TopPicks";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { HeroImage } from "@/components/common/Media";
@@ -127,17 +128,7 @@ export default async function Roundup({
           </p>
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={titleClassName ?? H1}>{title}</h1>
-          <p className="text-sm text-muted-foreground mb-4">
-            Last updated {updated} · Specs from maker pages and Amazon listings
-            {" · "}
-            <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-              How we research
-            </a>
-            {" · "}
-            <a href="/about-us" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-              About us
-            </a>
-          </p>
+          <Byline updated={updated} />
           <TopPicks
             title="Quick answer"
             answer={answer}
@@ -275,7 +266,7 @@ export default async function Roundup({
                     aria-label={`Check today's price for ${product.name}`}
                     className={`${CTA} mt-2`}
                   >
-                    Check today&apos;s price
+                    Check today's price
                   </a>
                 ) : (
                   <p className="text-sm text-muted-foreground italic">
@@ -310,7 +301,7 @@ export default async function Roundup({
                 <p className={P}>
                   We did not hands-on test these products. We researched manufacturer specifications and independent
                   reviews, then compared current listings. Prices and availability change, so the figures on this page
-                  come from the retailer&apos;s API and include an as-of time. For the full method, read{" "}
+                  come from the retailer's API and include an as-of time. For the full method, read{" "}
                   <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
                     how we research
                   </a>
