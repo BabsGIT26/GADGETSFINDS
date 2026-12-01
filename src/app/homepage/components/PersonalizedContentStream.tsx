@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 38,
+      title: "Samsung 49-inch Odyssey G93SC",
+      excerpt: "QD-OLED, 5120 by 1440, 240Hz, and 0.03 ms on an 1800R curve.",
+      category: "Review",
+      image: "/assets/illustrations/tv.svg",
+      alt: "Samsung 49-inch Odyssey G93SC QD-OLED monitor",
+      author: "Gadgets Finds",
+      publishedDate: "December 1, 2026",
+      readTime: "6 min read",
+      tags: ["Samsung", "Monitor", "OLED"],
+      fit: "contain",
+    },
+    {
       id: 37,
       title: "Flashforge Creator 5 3D Printer",
       excerpt: "Four toolheads, a 256 mm build volume, and travel up to 600 mm/s. Open-frame CoreXY.",
@@ -452,6 +465,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    38: "/samsung-odyssey-g93sc-article",
     37: "/flashforge-creator-5-article",
     36: "/msi-aegis-r2-article",
     35: "/samsung-galaxy-s26-ultra-article",
