@@ -7,7 +7,7 @@ import ArticleJsonLd from "@/components/common/ArticleJsonLd";
 import Byline from "@/components/common/Byline";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
-import { CARD, CONTAINER, CTA, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
+import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
 
 const go = (url: string) => url;
 
@@ -82,7 +82,7 @@ export default function ProductArticle({
   after?: ReactNode;
 }) {
   const ctaButton = cta ? (
-    <div className="mt-2 mb-3">
+    <div className="my-6">
       {cta.hidePrice ? null : (
         <LivePrice url={cta.href} asin={cta.asin} percentOnly={cta.percentOnly} amountOff={cta.amountOff} className="mb-3" />
       )}
@@ -100,16 +100,16 @@ export default function ProductArticle({
       <article>
         <div className={CONTAINER}>
           {disclosure ? (
-            <p className="text-[11px] leading-snug text-muted-foreground mb-1.5 sm:text-xs sm:mb-2">
+            <p className={DISCLOSURE}>
               <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We
               may earn from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
           ) : null}
-          <p className="text-[11px] font-bold uppercase tracking-widest text-primary mb-0.5 sm:text-xs sm:mb-1">{eyebrow}</p>
-          <h1 className="font-bold tracking-tight text-foreground leading-none mb-1 whitespace-nowrap text-[clamp(0.95rem,3.9vw,2.75rem)]">{title}</h1>
+          <p className={EYEBROW}>{eyebrow}</p>
+          <h1 className="text-lg sm:text-3xl md:text-5xl font-bold text-foreground leading-tight mb-4 whitespace-nowrap">{title}</h1>
           <Byline updated={updated} sourceNote={showSourceNote ? "Specs from maker pages and retailer listings" : false} />
-          {ctaButton}
           <p className={LEAD}>{answer}</p>
+          {ctaButton}
           {image.photos?.length ? (
             <div className={`grid gap-4 ${image.photos.length > 1 ? "sm:grid-cols-2" : ""} my-6`}>
               {image.photos.map((photo) => (
