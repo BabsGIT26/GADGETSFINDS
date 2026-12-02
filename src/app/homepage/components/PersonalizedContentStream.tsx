@@ -29,11 +29,11 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   const contentItems: ContentItem[] = [
     {
       id: 35,
-      title: "Samsung Galaxy S26 Ultra 512GB",
-      excerpt: "Unlocked, with a Privacy Display, a 200MP camera, and 60W Super Fast Charging 3.0.",
+      title: "Samsung Galaxy S26 Ultra 256GB",
+      excerpt: "20% off in the holiday deals. Unlocked, with a Privacy Display, a 200MP camera, and 60W charging.",
       category: "Review",
       image: "/assets/illustrations/phone.svg",
-      alt: "Samsung Galaxy S26 Ultra 512GB",
+      alt: "Samsung Galaxy S26 Ultra 256GB",
       author: "Gadgets Finds",
       publishedDate: "November 30, 2026",
       readTime: "6 min read",
