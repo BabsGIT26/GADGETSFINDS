@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 36,
+      title: "MacBook Pro 16 M5 Max",
+      excerpt: "16.3-inch touch PROLED XDR, 36GB, 2TB. $1,000 off, 21%, right now.",
+      category: "Review",
+      image: "/assets/illustrations/laptop.svg",
+      alt: "Silver 16.3-inch MacBook Pro with M5 Max",
+      author: "Gadgets Finds",
+      publishedDate: "December 2, 2026",
+      readTime: "6 min read",
+      tags: ["Apple", "MacBook"],
+      fit: "contain",
+    },
+    {
       id: 35,
       title: "Samsung Galaxy S26 Ultra 256GB",
       excerpt: "20% off in the holiday deals. Unlocked, with a Privacy Display, a 200MP camera, and 60W charging.",
@@ -426,6 +439,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    36: "/macbook-pro-16-proled-m5-max",
     35: "/samsung-galaxy-s26-ultra-article",
     34: "/hisense-75-u6-pro-article",
     33: "/macbook-neo-13-article",
