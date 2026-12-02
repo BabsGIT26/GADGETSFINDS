@@ -106,7 +106,7 @@ export default function ProductArticle({
             </p>
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
-          <h1 className="text-lg sm:text-3xl md:text-5xl font-bold text-foreground leading-tight mb-4 whitespace-nowrap">{title}</h1>
+          <h1 className="text-[1.8rem] sm:text-[3rem] md:text-[4.8rem] font-bold tracking-tight text-foreground leading-tight mb-4 whitespace-nowrap">{title}</h1>
           <Byline updated={updated} sourceNote={showSourceNote ? "Specs from maker pages and retailer listings" : false} />
           <p className={LEAD}>{answer}</p>
           {ctaButton}
