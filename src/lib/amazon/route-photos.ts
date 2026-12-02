@@ -40,6 +40,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/msi-aegis-r2-article": "B0GLLCT2H9",
   "/flashforge-creator-5-article": "B0GST9NRL4",
   "/samsung-odyssey-g93sc-article": "B0CDQMQQS2",
+  "/samsung-galaxy-s26-ultra-article": "B0G4SX9GDX",
   "/black-friday-robot-vacuums": "B0GXF7ZQPY",
   "/black-friday-smartwatches": "B0HJB1CGR3",
   "/genz-semi-automatic-slingshot-article": "B0HB4HCB8L",
