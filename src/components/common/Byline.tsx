@@ -1,5 +1,6 @@
 /**
- * Short author line so the Amazon button stays on screen.
+ * Visible author line for buying guides and product articles.
+ * Uses the editorial team as an organization, not a named person.
  */
 export default function Byline({
   updated,
@@ -9,12 +10,14 @@ export default function Byline({
   sourceNote?: string | false;
 }) {
   return (
-    <p className="mb-1 text-[11px] leading-none text-muted-foreground sm:text-sm">
-      <span className="sm:hidden">Gadgets Finds · {updated}</span>
-      <span className="hidden sm:inline">
-        Gadgets Finds · Updated {updated}
-        {sourceNote ? ` · ${sourceNote}` : null}
-      </span>
-    </p>
+    <div className="text-sm text-muted-foreground mb-4">
+      <p>
+        <span className="sm:hidden">Gadgets Finds · {updated}</span>
+        <span className="hidden sm:inline">
+          By Gadgets Finds · Updated {updated}
+          {sourceNote ? ` · ${sourceNote}` : null}
+        </span>
+      </p>
+    </div>
   );
 }
