@@ -64,6 +64,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/starlink-mini-kit": "B0DH3PLZ6N",
   "/selore-usb-c-dual-hdmi-dock": "B0BTD871Y3",
   "/macbook-pro-16-proled-xdr-m5-pro": "B0HPM9B9Q4",
+  "/macbook-pro-16-proled-m5-max": "B0HPMGM3QW",
   "/ipad-pro-13-m5": "B0FWD1MS82",
   "/whoop-5-mg-screenless": "B0DY2SWV16",
   "/roborock-qrevo-edge-3-pro": "B0H1WCKGPX",
