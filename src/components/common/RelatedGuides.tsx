@@ -26,6 +26,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/macbook-neo-13-article", title: "MacBook Neo 13-inch guide", topics: ["computing"] },
   { href: "/macbook-neo-vs-air-m5", title: "MacBook Neo vs Air M5", topics: ["computing"] },
   { href: "/macbook-pro-16-proled-m5-max", title: "MacBook Pro 16 M5 Max", topics: ["computing"] },
+  { href: "/surface-laptop-13-article", title: "Surface Laptop 13.8", topics: ["computing"] },
   { href: "/best-macbooks-2026", title: "Best MacBooks of 2026", topics: ["computing"] },
   { href: "/best-laptops-developers-2026", title: "Best laptops for programming", topics: ["computing"] },
   { href: "/best-graphics-cards-2026", title: "Best graphics cards of 2026", topics: ["computing", "gaming"] },
