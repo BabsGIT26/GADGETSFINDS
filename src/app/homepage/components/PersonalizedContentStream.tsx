@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 37,
+      title: "Surface Laptop 13.8",
+      excerpt: "Snapdragon X2 Elite, 16GB, 1TB touchscreen. 42% off right now.",
+      category: "Review",
+      image: "/assets/illustrations/laptop.svg",
+      alt: "Microsoft Surface Laptop 13.8-inch",
+      author: "Gadgets Finds",
+      publishedDate: "December 3, 2026",
+      readTime: "6 min read",
+      tags: ["Microsoft", "Laptop"],
+      fit: "contain",
+    },
+    {
       id: 36,
       title: "MacBook Pro 16 M5 Max",
       excerpt: "16.3-inch touch PROLED XDR, 36GB, 2TB. $1,000 off, 21%, right now.",
@@ -439,6 +452,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    37: "/surface-laptop-13-article",
     36: "/macbook-pro-16-proled-m5-max",
     35: "/samsung-galaxy-s26-ultra-article",
     34: "/hisense-75-u6-pro-article",
