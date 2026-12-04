@@ -28,6 +28,19 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
   const contentItems: ContentItem[] = [
     {
+      id: 38,
+      title: "Sensibo Sky",
+      excerpt: "A Wi-Fi remote for an air conditioner. Alexa, Google, and Siri Shortcuts.",
+      category: "Review",
+      image: "/assets/illustrations/gadget.svg",
+      alt: "Sensibo Sky smart air conditioner controller",
+      author: "Gadgets Finds",
+      publishedDate: "December 4, 2026",
+      readTime: "5 min read",
+      tags: ["Sensibo", "Smart home"],
+      fit: "contain",
+    },
+    {
       id: 37,
       title: "Surface Laptop 13.8",
       excerpt: "Snapdragon X2 Elite, 16GB, 1TB touchscreen. 42% off right now.",
@@ -452,6 +465,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
+    38: "/sensibo-sky-article",
     37: "/surface-laptop-13-article",
     36: "/macbook-pro-16-proled-m5-max",
     35: "/samsung-galaxy-s26-ultra-article",
