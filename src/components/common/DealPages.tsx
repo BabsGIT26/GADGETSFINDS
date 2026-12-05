@@ -31,8 +31,7 @@ const go = (url: string) => url;
 function Disclosure() {
   return (
     <p className={DISCLOSURE}>
-      <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn
-      from qualifying purchases if you buy through links on this page, at no extra cost to you.
+      <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
     </p>
   );
 }
