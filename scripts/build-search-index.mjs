@@ -420,16 +420,40 @@ function isContentArticle(href) {
   return true;
 }
 
+
+function extractExcerpt(src) {
+  const desc =
+    extractConstString(src, 'DESCRIPTION') || first(new RegExp(`description:\\s*(${STR})`), src);
+  if (!desc) return '';
+  return desc.replace(/\s+/g, ' ').trim();
+}
+
+function inferFeedCategory(href, src, type) {
+  if (/cyber-monday|amazon-outlet|black-friday|deals-this-week/.test(href)) return 'Deals';
+  if (/-vs-/.test(href)) return 'Comparison';
+  if (/\/tech-trends-2026/.test(href)) return 'News';
+  if (/\/(best-|how-we-)/.test(href) || /\bRoundup\b/.test(src)) return 'Buying Guide';
+  if (type === 'product' || /\bProductArticle\b|\bProductGuide\b/.test(src)) return 'Review';
+  return 'Guide';
+}
+
 const { site: siteUpdated, dates: pageDates } = parsePageDates();
 const latestArticles = pages
   .filter((p) => isContentArticle(p.href))
   .map((p) => {
     const src = fs.readFileSync(p.file, 'utf8');
+    const publishedAt = publishedIso(p.file, p.href, pageDates, siteUpdated);
     const article = {
       title: p.title,
       href: p.href,
-      publishedAt: publishedIso(p.file, p.href, pageDates, siteUpdated),
+      publishedAt,
     };
+    const updated = pageDates[p.href];
+    if (updated) article.updatedAt = `${updated}T00:00:00.000Z`;
+    const excerpt = extractExcerpt(src);
+    if (excerpt) article.excerpt = excerpt;
+    const category = inferFeedCategory(p.href, src, p.type);
+    if (category) article.category = category;
     const image = extractThumb(src);
     if (image) article.image = image;
     return article;
