@@ -1,124 +1,167 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
-import Header from "@/components/common/Header";
-import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
-import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import Link from "next/link";
+import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
 
 const PATH = "/ytt-touchscreen-cleaner";
 const AMAZON = "https://www.amazon.com/Touchscreen-Cleaner-Versatile-Cleaners-Microfiber/dp/B07MB8P28S?tag=gadgetsfindswebsmediavid-20";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const metadata = await amazonPageMetadata({
+  return amazonPageMetadata({
     path: PATH,
-    title: "YTT Touchscreen Screen Cleaner Spray Review",
-    description: "Portable two-in-one screen cleaner spray and microfiber cloth for phones, iPads, laptops, car touchscreens, and other devices.",
+    title: "YTT Touchscreen Cleaner Spray: How to Use It",
+    description: "YTT touchscreen cleaner: a pocket spray with a built-in microfiber cloth for phone, tablet, laptop and car screens. Who it suits, safe cleaning tips, limits.",
     kind: "cleaner",
+    cardTitle: "YTT Touchscreen Cleaner Spray and Cloth",
   });
-  return { ...metadata, robots: { index: false, follow: true } };
 }
 
+const DATA: ProductGuideData = {
+  "amazon": AMAZON,
+  "fallback": "/assets/illustrations/cleaner.svg",
+  "category": "Screen Care",
+  "name": "YTT Touchscreen Cleaner Spray and Cloth",
+  "intro": "The YTT touchscreen cleaner is a small two-in-one bottle: a cleaning spray on one end and a microfiber cloth built into the cap. It is made for wiping fingerprints and smudges off phones, tablets, laptop screens and car touchscreens, and is small enough for a bag, desk drawer or car door pocket.",
+  "short": "If you want a simple way to keep phone and car screens clean on the go, a pocket spray with a built-in cloth is convenient and cheap. The key is using it the right way: spray onto the cloth, not the screen, and wipe gently. For heavy grime, a wider separate microfiber cloth works better than the small built-in pad.",
+  "whoFor": "It suits commuters who want a clean phone screen, drivers who share a car touchscreen, parents dealing with sticky tablets and anyone who works at a laptop all day. The all-in-one design means you always have both the liquid and the cloth together.",
+  "goodFit": [
+    "want a cleaner you can carry in a bag or car",
+    "clean phone, tablet and car screens often",
+    "want the cloth and spray in one piece",
+    "prefer a gentle cleaner to wipes"
+  ],
+  "skipIf": [
+    "need to clean large TVs or monitors often",
+    "want disinfecting wipes for hard surfaces",
+    "prefer to use only a dry microfiber cloth",
+    "want a refillable glass bottle"
+  ],
+  "specs": [
+    [
+      "Format",
+      "Pocket spray bottle with microfiber cloth in the cap"
+    ],
+    [
+      "Use on",
+      "Phones, tablets, laptops, car touchscreens and other electronics"
+    ],
+    [
+      "Colour",
+      "Grey (as listed)"
+    ],
+    [
+      "Size",
+      "Compact, pocket and bag size"
+    ],
+    [
+      "Cloth",
+      "Built-in microfiber pad"
+    ]
+  ],
+  "specsNote": "Details from the linked YTT listing. We could not find an official YTT product page, so ingredient and volume details should be checked on the packaging.",
+  "details": [
+    "Screen makers recommend a gentle approach. Apple's cleaning guidance, for example, says to use a soft, lint-free cloth, avoid abrasive materials and avoid spraying cleaners directly onto a device. The safe way to use any screen spray is to mist it onto the cloth, then wipe the screen, so no liquid runs into ports, speaker grilles or the edges of a laptop display.",
+    "Most smudges on a phone are skin oil. A slightly damp microfiber cloth lifts oil better than a dry one, which mostly spreads it around. Wipe in straight lines or small circles with light pressure, then buff with a dry part of the cloth. Avoid kitchen roll and tissues, which can leave lint and fine scratches on coatings.",
+    "Car touchscreens often have anti-glare coatings that can be damaged by household glass cleaners containing ammonia or alcohol in high concentration. A screen-specific spray used on a cloth is gentler. Check your car manual for any specific advice and clean the screen when the car is off and the screen is cool."
+  ],
+  "strengths": [
+    [
+      "Two in one",
+      "Spray and cloth in one piece, so you always have both."
+    ],
+    [
+      "Pocket-sized",
+      "Fits a bag, glovebox or desk drawer."
+    ],
+    [
+      "Works on many screens",
+      "Phones, tablets, laptops and car displays."
+    ],
+    [
+      "Cheaper than wipes",
+      "One bottle lasts many cleanings."
+    ],
+    [
+      "Gentler than household cleaners",
+      "Made for screens rather than glass or kitchens."
+    ]
+  ],
+  "drawbacks": [
+    [
+      "Small cloth",
+      "The built-in pad is small for big laptop screens or TVs."
+    ],
+    [
+      "Cloth gets dirty",
+      "It needs washing or replacing over time."
+    ],
+    [
+      "Limited listing details",
+      "Volume and ingredients are not clearly published online."
+    ],
+    [
+      "Not a disinfectant",
+      "It cleans smudges; it is not a disinfecting wipe."
+    ]
+  ],
+  "alternatives": [
+    {
+      "href": "/mini-electric-air-duster",
+      "name": "Fanttik B10 Pro Max air duster",
+      "text": "blow dust out of keyboards and ports before wiping screens."
+    },
+    {
+      "href": "/best-mini-gadgets-under-30",
+      "name": "Best mini gadgets under $30",
+      "text": "more small desk and car gadgets."
+    },
+    {
+      "href": "/usb-c-cable-organizer",
+      "name": "UGREEN magnetic cable clips",
+      "text": "tidy the desk while you are cleaning it."
+    },
+    {
+      "href": "/best-cheap-tablets-under-150",
+      "name": "Best cheap tablets under $150",
+      "text": "tablets that will thank you for a clean screen."
+    }
+  ],
+  "tips": [
+    "Turn off the device or car screen before cleaning; smudges are easier to see on a black screen.",
+    "Spray onto the cloth, not directly onto the screen.",
+    "Wipe gently; pressing hard does not clean better and can damage coatings.",
+    "Wash the microfiber cloth in warm water without fabric softener, and let it air dry.",
+    "Keep the bottle out of hot cars in summer for long periods."
+  ],
+  "faq": [
+    {
+      "q": "Is it safe for iPhone and iPad screens?",
+      "a": "Use it the way device makers recommend for any cleaner: spray onto the soft cloth, not the screen, wipe gently and keep liquid away from openings. Check the packaging for ingredients."
+    },
+    {
+      "q": "Can I use it on a car touchscreen?",
+      "a": "Yes, it is listed for car touchscreens. Spray onto the cloth and wipe gently, with the screen off and cool. Check your car manual for any specific advice."
+    },
+    {
+      "q": "Can I use it on a laptop or TV screen?",
+      "a": "It works on laptop screens and small displays. For big TVs, a larger separate microfiber cloth is easier."
+    },
+    {
+      "q": "Does it disinfect?",
+      "a": "It is a screen cleaner for smudges and fingerprints, not a disinfectant."
+    },
+    {
+      "q": "How do I clean the cloth?",
+      "a": "Rinse or wash the microfiber in warm water without fabric softener and let it dry fully before putting it back."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple Support: How to clean your Apple products",
+      "url": "https://support.apple.com/en-us/103258"
+    }
+  ]
+};
 
 export default function Page() {
-  return (
-    <>
-      <Header />
-      <article className="min-h-screen bg-background site-pad-top">
-        <div className="container mx-auto px-4 pb-10 max-w-3xl">
-          <p className="text-xs text-muted-foreground mb-2 leading-relaxed">
-            <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an
-            Amazon Associate. We may earn from qualifying purchases if you buy through links on this
-            page, at no extra cost to you. Prices and availability change on Amazon.
-          </p>
-
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">
-            Screen Care
-          </p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">
-            YTT Touchscreen Screen Cleaner Spray
-          </h1>
-          <p className="text-muted-foreground mb-6">
-            Portable two-in-one spray and microfiber cloth for phones, iPads, laptops, car touchscreens, and other electronic devices.
-          </p>
-
-          <LivePrice url={AMAZON} className="mb-3" />
-
-          <div className="mb-6">
-            <a
-              href={AMAZON}
-             
-              rel="nofollow sponsored noopener noreferrer"
-              className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md"
-            >
-              VIEW ON AMAZON
-            </a>
-          </div>
-
-          <div className="mb-10 flex justify-center">
-            <ProductPhoto url={AMAZON} fallback="/assets/illustrations/cleaner.svg" alt="YTT Touchscreen Screen Cleaner Spray" />
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
-          <p className="text-muted-foreground mb-4">
-            The YTT is a small all-in-one screen cleaner. It combines a fine mist spray bottle with a microfiber cloth sleeve that stays attached. The idea is to clean fingerprints and oily marks without carrying a separate bottle and cloth. It’s roughly the size of a large lipstick and fits in a bag, car console, or laptop sleeve.
-          </p>
-          <p className="text-muted-foreground mb-4">
-            Most versions contain about 15 ml of cleaning solution. The liquid is generally alcohol-free and designed for glass and coated screens. Users typically report that a couple of sprays are enough for a phone or tablet.
-          </p>
-
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
-          <p className="text-muted-foreground mb-4">
-            The common method is to spray a light mist onto the screen (or onto the cloth), then wipe with the microfiber side. Because the cloth is attached, you don’t have to hunt for a separate wipe. Many reviewers say it works better than dry cloths alone on oily fingerprints.
-          </p>
-          <p className="text-muted-foreground mb-4">
-            It’s frequently used on phones, iPads, MacBooks, and car touchscreens. Some people also try it on monitors and smart TVs. Results are generally better on smaller screens; large TVs can require more liquid and more wiping.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
-          <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Convenient for daily fingerprint removal</li>
-            <li>Portable and less likely to lose the cloth</li>
-            <li>Works on most modern phone and tablet screens</li>
-          </ul>
-          <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Too much liquid can leave streaks on some coatings</li>
-            <li>Not ideal for camera lenses or specialized anti-reflective glass</li>
-            <li>The cloth eventually needs cleaning or replacement</li>
-            <li>Effectiveness varies by screen type and how dirty it is</li>
-          </ul>
-
-          <div className="my-8 aspect-video">
-            <iframe
-              className="w-full h-full rounded-lg"
-              src="https://www.youtube.com/embed/iftP7v5lzD4"
-              title="YTT Touchscreen Cleaner"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
-            />
-          </div>
-
-          <p className="text-sm text-muted-foreground mb-8">
-            As an Amazon Associate, Gadgets Finds earns from qualifying purchases. Prices and availability change on Amazon.
-          </p>
-
-          <AmazonDealBox
-            productName="YTT Touchscreen Screen Cleaner Spray"
-            href={AMAZON}
-          />
-
-          <div className="flex justify-end mt-8 mb-2">
-            <Link
-              href="/mini-gadgets"
-              className="inline-flex items-center gap-1 px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white font-medium text-xs rounded transition-colors"
-            >
-              ← Back to Mini Gadgets
-            </Link>
-          </div>
-        </div>
-      </article>
-      <Footer />
-    </>
-  );
+  return <ProductGuide data={DATA} />;
 }
