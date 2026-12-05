@@ -1,95 +1,184 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
-import Header from "@/components/common/Header";
-import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
-import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import Link from "next/link";
+import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
 
-import { illustrationAlt } from "@/lib/illustrations";
 const PATH = "/phone-cooler-ice-card";
 const AMAZON = "https://www.amazon.com/dp/B0F4D7M75J?tag=gadgetsfindswebsmediavid-20";
-const IMAGE = "/assets/illustrations/gadget.svg";
-const SHARE_IMAGE = "https://www.gadgets-finds.com/og/gadget";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const metadata = await amazonPageMetadata({
+  return amazonPageMetadata({
     path: PATH,
-    title: "Phone Cooler Ice Card Review",
-    description: "Magnetic phone cooler that attaches to the back of your phone to reduce heat during gaming or charging.",
+    title: "Black Shark FunCooler 5 Phone Cooler Guide",
+    description: "Black Shark FunCooler 5: a magnetic 20W Peltier phone cooler with a 6,500 RPM fan, clips for non-magnetic phones and RGB lights. Who it suits, specs, drawbacks.",
     kind: "gadget",
+    ogImage: "https://www.gadgets-finds.com/og/card/phone-cooler-ice-card",
+    cardTitle: "Black Shark FunCooler 5 Magnetic Phone Cooler",
   });
-  return { ...metadata, robots: { index: false, follow: true } };
 }
 
+const DATA: ProductGuideData = {
+  "amazon": AMAZON,
+  "fallback": "/assets/illustrations/gadget.svg",
+  "category": "Cooling",
+  "name": "Black Shark FunCooler 5 Magnetic Phone Cooler",
+  "intro": "The Black Shark FunCooler 5 (BR50) is a clip-on phone cooler for mobile gaming and streaming. It uses a 20W Peltier (thermoelectric) plate to pull heat out of the back of the phone and a 6,500 RPM fan to blow it away, attaching by magnet to MagSafe iPhones or with spring clips to other phones.",
+  "short": "If your phone gets hot and slows down during long gaming sessions, livestreams or navigation in a hot car, an active Peltier cooler like the FunCooler 5 can keep it noticeably cooler and help it hold performance. It needs its own USB-C power from a 20W or stronger adapter or power bank, and it adds a lot of bulk, so it is a gaming accessory rather than something you leave attached.",
+  "whoFor": "The FunCooler 5 is built for mobile gamers playing demanding titles, streamers and creators who record long clips, and anyone who uses a phone as a sat-nav in summer. Phones reduce their processor speed when they get hot to protect themselves, which shows up as stuttering frame rates and dimmer screens. Cooling the back of the phone delays that throttling.",
+  "goodFit": [
+    "play demanding mobile games for long sessions",
+    "stream or record video on your phone",
+    "use a MagSafe iPhone or a phone 66–85 mm wide",
+    "have a 20W-plus USB-C charger or power bank to run it"
+  ],
+  "skipIf": [
+    "want a cooler that runs without a cable",
+    "play casual games for short periods",
+    "want something pocketable to leave on the phone",
+    "game in humid rooms where condensation could form"
+  ],
+  "specs": [
+    [
+      "Cooling",
+      "20W Peltier (TEC) semiconductor plate"
+    ],
+    [
+      "Fan",
+      "4010 size, 7 blades, up to 6,500 RPM"
+    ],
+    [
+      "Mounting",
+      "12N magnet for iPhone 12 and later, plus clips for phones 66–85 mm wide"
+    ],
+    [
+      "Modes",
+      "Silent mode (about 30 dB) and Overclock mode"
+    ],
+    [
+      "Lighting",
+      "RGB lighting with selectable effects"
+    ],
+    [
+      "Airflow",
+      "Exhaust vents up and down, away from your hands"
+    ],
+    [
+      "Size and weight",
+      "60 × 60 × 27 mm, 82.5 g"
+    ],
+    [
+      "Power",
+      "USB-C, 5V; needs a 20W or stronger adapter (not included)"
+    ],
+    [
+      "Claimed cooling",
+      "Up to 35°C drop at the cooling plate (Black Shark figure)"
+    ]
+  ],
+  "specsNote": "Specs from Black Shark's FunCooler 5 product page and listing. Real temperature drops depend on the phone, case, room temperature and game.",
+  "details": [
+    "A Peltier plate works by moving heat from one side of a semiconductor to the other when current flows through it. The cold side touches your phone; the hot side is cooled by the fan. That is far more effective than a plain fan clip, which can only blow room-temperature air. The 35°C figure Black Shark quotes refers to the cold plate itself, not to how much cooler the phone's processor gets, which will be less.",
+    "Because the plate can get colder than the surrounding air, condensation is possible in humid conditions. Most coolers, including this one, include modes that limit how cold the plate runs. Use Silent mode in humid rooms and remove any thick case so the plate touches the phone directly, which improves cooling and reduces moisture risk.",
+    "The cooler needs its own power. Black Shark recommends a USB-C adapter of at least 20W. You can run it from a power bank, but the Peltier plate draws a lot, so expect that bank to drain much faster than when charging a phone."
+  ],
+  "strengths": [
+    [
+      "Active Peltier cooling",
+      "Cools well below room temperature, more effective than fan-only clips."
+    ],
+    [
+      "Two ways to mount",
+      "Magnet for MagSafe iPhones and clips for other phones."
+    ],
+    [
+      "Quiet option",
+      "Silent mode runs at about 30 dB for streaming or late-night play."
+    ],
+    [
+      "Airflow away from hands",
+      "Exhaust vents point up and down rather than into your palms."
+    ],
+    [
+      "Light for its power",
+      "82.5 g is manageable on a phone held in landscape."
+    ]
+  ],
+  "drawbacks": [
+    [
+      "Needs a cable and charger",
+      "No battery inside, and a 20W adapter is not included."
+    ],
+    [
+      "Bulky",
+      "27 mm thick and best removed when you put the phone away."
+    ],
+    [
+      "Condensation risk",
+      "Cold plates can collect moisture in humid rooms."
+    ],
+    [
+      "Covers wireless charging",
+      "You cannot charge wirelessly with it attached."
+    ]
+  ],
+  "alternatives": [
+    {
+      "href": "/best-ps5-accessories-2026",
+      "name": "Best PS5 accessories",
+      "text": "for gamers who also play on a console."
+    },
+    {
+      "href": "/anker-maggo-power-bank",
+      "name": "Anker MagGo Power Bank 10K",
+      "text": "a magnetic battery for long sessions when the cooler is off."
+    },
+    {
+      "href": "/mini-gan-charger-65w",
+      "name": "UGREEN Nexode 65W charger",
+      "text": "can power the cooler and charge the phone from one plug."
+    },
+    {
+      "href": "/best-phones-2026",
+      "name": "Best phones of 2026",
+      "text": "if your current phone throttles badly, see which models handle heat better."
+    }
+  ],
+  "tips": [
+    "Remove thick cases so the cold plate touches the phone directly.",
+    "Power the cooler with a 20W or stronger USB-C adapter for full cooling.",
+    "Use Silent mode in humid rooms to reduce condensation.",
+    "Wipe the cooling plate with a dry cloth after use.",
+    "Detach the cooler before putting the phone in a pocket or bag."
+  ],
+  "faq": [
+    {
+      "q": "Does the FunCooler 5 work with Android phones?",
+      "a": "Yes. Besides the magnet for MagSafe iPhones, it has clips that fit phones between 66 and 85 mm wide."
+    },
+    {
+      "q": "Does it need to be plugged in?",
+      "a": "Yes. It runs over USB-C and Black Shark recommends a 20W or stronger adapter, which is not included."
+    },
+    {
+      "q": "Can a phone cooler cause condensation?",
+      "a": "Peltier coolers can get colder than the air, so condensation is possible in humid conditions. Use the lower mode and avoid very humid rooms."
+    },
+    {
+      "q": "Will it make my games run faster?",
+      "a": "It will not make a phone faster than its maximum, but keeping it cool helps it hold top performance for longer instead of slowing down as it heats up."
+    },
+    {
+      "q": "How loud is it?",
+      "a": "Black Shark quotes about 30 dB in Silent mode. Overclock mode is louder."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Black Shark: FunCooler 5 product page",
+      "url": "https://global.blackshark.com/products/black-shark-funcooler-5"
+    }
+  ]
+};
 
 export default function Page() {
-  return (
-    <>
-      <Header />
-      <article className="min-h-screen bg-background site-pad-top">
-        <div className="container mx-auto px-4 pb-10 max-w-3xl">
-          <p className="text-xs text-muted-foreground mb-2 leading-relaxed">
-            <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
-          </p>
-
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Cooling</p>
-          <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Phone Cooler Ice Card</h1>
-          <p className="text-muted-foreground mb-6">
-            A small magnetic cooler that attaches to the back of your phone to help dissipate heat during heavy use.
-          </p>
-
-          <LivePrice url={AMAZON} className="mb-3" />
-
-          <div className="mb-6">
-            <a href={AMAZON} rel="nofollow sponsored noopener noreferrer" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
-              VIEW ON AMAZON
-            </a>
-          </div>
-
-          <div className="mb-10 flex justify-center">
-            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="Black Shark FunCooler 5 magnetic phone cooler" />
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
-          <p className="text-muted-foreground mb-4">
-            Magnetic phone coolers (sometimes called Ice Card style) use a small fan or thermoelectric element and strong magnets to stick to the back of a phone. They pull heat away from the device during gaming, video recording, or fast charging.
-          </p>
-
-          <p className="text-muted-foreground mb-4">
-            The listing linked on this page is the Black Shark FunCooler 5, a magnetic cooler with a thermoelectric cooling plate and an RGB fan ring, chosen because it is in stock on Amazon.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>
-          <p className="text-muted-foreground mb-4">
-            Snap it on before a long gaming session or when recording video outdoors. It can help reduce thermal throttling so the phone maintains performance longer.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Strengths and limitations</h2>
-          <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-4">
-            <li>Helps reduce overheating</li>
-            <li>Magnetic and easy to attach</li>
-            <li>Portable</li>
-          </ul>
-          <ul className="list-disc pl-5 text-muted-foreground space-y-2 mb-10">
-            <li>Adds some bulk</li>
-            <li>Needs power (battery or USB)</li>
-            <li>Results vary by phone and workload</li>
-          </ul>
-
-          <AmazonDealBox productName="Phone Cooler Ice Card" href={AMAZON} />
-
-          <div className="flex justify-end mt-8 mb-2">
-            <Link
-              href="/mini-gadgets"
-              className="inline-flex items-center gap-1 px-3 py-1.5 bg-red-600 hover:bg-red-700 text-white font-medium text-xs rounded transition-colors"
-            >
-              ← Back to Mini Gadgets
-            </Link>
-          </div>
-        </div>
-      </article>
-      <Footer />
-    </>
-  );
+  return <ProductGuide data={DATA} />;
 }
