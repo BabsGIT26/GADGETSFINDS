@@ -73,6 +73,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "iphone-17",
+    photoAsin: "B0FQFM95MD",
     name: "Apple iPhone 17",
     label: "Best iPhone for most people",
     why: "The base iPhone now has a 120Hz screen.",

@@ -19,6 +19,8 @@ export type RoundupProduct = {
   label: string;
   /** Full Amazon URL with the page's tag. Leave out when no verified listing exists. */
   url?: string;
+  /** ASIN of the exact product, used only for its Amazon photo when there is no buy link. */
+  photoAsin?: string;
   /** One line for the Quick picks box. */
   why: string;
   specs: [string, string][];
@@ -106,7 +108,8 @@ export default async function Roundup({
 }) {
   // The generic hero illustration is dropped once real product photos are on the page.
   const items = await Promise.all(products.map((product) => amazonItemFor({ url: product.url })));
-  const photoCount = items.filter((item) => item?.image).length;
+  const photoItems = await Promise.all(products.map((product) => amazonItemFor({ asin: product.photoAsin, url: product.url })));
+  const photoCount = photoItems.filter((item) => item?.image).length;
   const anyTablePrice = products.some((product, index) => {
     const item = items[index];
     return Boolean(product.url && item && (item.price || item.availability === "OUT_OF_STOCK"));
@@ -114,7 +117,7 @@ export default async function Roundup({
   const picks = products
     .filter((product) => product.url)
     .slice(0, 3)
-    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, image: product.image }));
+    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, photoAsin: product.photoAsin, image: product.image }));
   return (
     <>
       <Header />
@@ -196,7 +199,7 @@ export default async function Roundup({
                 {index + 1}. {product.name}
               </h2>
               <div className={CARD}>
-                <ProductPhoto url={product.url} fallback={product.image} alt={product.name} />
+                <ProductPhoto url={product.url} asin={product.photoAsin} fallback={product.image} alt={product.name} />
                 <p className="mb-4">
                   <span
                     className={

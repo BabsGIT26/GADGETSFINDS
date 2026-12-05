@@ -41,6 +41,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "roomba-combo-10-max",
+    photoAsin: "B0FQKPJMSL",
     name: "iRobot Roomba Combo 10 Max",
     label: "Best Roomba",
     url: amz("B0D9ZRH61T"),

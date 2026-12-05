@@ -121,6 +121,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "intel-arc-b580",
+    photoAsin: "B0DW9GXBGD",
     name: "Intel Arc B580 12GB",
     label: "Budget alternative",
     why: "Intel's 1080p and 1440p card.",

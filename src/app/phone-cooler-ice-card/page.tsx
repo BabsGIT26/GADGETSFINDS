@@ -8,7 +8,7 @@ import Link from "next/link";
 
 import { illustrationAlt } from "@/lib/illustrations";
 const PATH = "/phone-cooler-ice-card";
-const AMAZON = "https://www.amazon.com/Phone-Cooler-Magnetic-Semiconductor-Streaming/dp/B0DYTYJ7WJ?tag=gadgetsfindswebsmediavid-20";
+const AMAZON = "https://www.amazon.com/dp/B0F4D7M75J?tag=gadgetsfindswebsmediavid-20";
 const IMAGE = "/assets/illustrations/gadget.svg";
 const SHARE_IMAGE = "https://www.gadgets-finds.com/og/gadget";
 
@@ -48,12 +48,16 @@ export default function Page() {
           </div>
 
           <div className="mb-10 flex justify-center">
-            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="Phone Cooler Ice Card" />
+            <ProductPhoto url={AMAZON} fallback={IMAGE} alt="Black Shark FunCooler 5 magnetic phone cooler" />
           </div>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">What it is</h2>
           <p className="text-muted-foreground mb-4">
             Magnetic phone coolers (sometimes called Ice Card style) use a small fan or thermoelectric element and strong magnets to stick to the back of a phone. They pull heat away from the device during gaming, video recording, or fast charging.
+          </p>
+
+          <p className="text-muted-foreground mb-4">
+            The listing linked on this page is the Black Shark FunCooler 5, a magnetic cooler with a thermoelectric cooling plate and an RGB fan ring, chosen because it is in stock on Amazon.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">How people use it</h2>

@@ -149,7 +149,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
       title: isSaleSeason() ? "Black Friday Gaming PC Parts" : "Gaming PC Parts",
       excerpt: "CPU, graphics card, motherboard, memory, SSD, power supply, cooler, and case. Today's Amazon price and percent off.",
       category: "Buying Guide",
-      image: "https://cdn.idealo.com/folder/Product/206565/0/206565058/s4_produktbild_max/nzxt-h9-flow-rgb-white.jpg",
+      image: "/assets/illustrations/gpu.svg",
       alt: "NZXT H9 Flow RGB white PC case",
       author: "Gadgets Finds",
       publishedDate: "November 27, 2026",
@@ -407,7 +407,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
       title: "Smart Home Security Systems: 2026 Comparison and Recommendations",
       excerpt: "Comprehensive analysis of the top smart home security systems, from DIY options to professional monitoring.",
       category: "Comparison",
-      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e3b7e4f7-1765090734789.png",
+      image: "/assets/illustrations/smart-home.svg",
       alt: "Modern smart home security camera mounted on white wall",
       author: "",
       publishedDate: "Jul 11, 2026",
@@ -563,7 +563,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
             href={articleRoutes[item.id] || "/"}
             className="bg-card rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow"
           >
-            <CardImage src={item.id === 29 ? item.image : (photos[articleRoutes[item.id]] ?? item.image)} alt={item.alt} priority={index < 3} />
+            <CardImage src={item.id === 29 ? (photos["/black-friday-gaming-pc#case"] ?? item.image) : (photos[articleRoutes[item.id]] ?? item.image)} alt={item.alt} priority={index < 3} />
             <div className="p-5">
               <span className="inline-block px-2 py-1 bg-primary/10 text-primary text-xs font-semibold rounded mb-2">
                 {item.category}

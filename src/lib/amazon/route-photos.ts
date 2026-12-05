@@ -55,7 +55,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/apple-airtag": "B0GJTFXNRX",
   "/usb-c-power-meter": "B07MGQZHGM",
   "/mini-gan-charger-65w": "B091BGMKYS",
-  "/phone-cooler-ice-card": "B0DYTYJ7WJ",
+  "/phone-cooler-ice-card": "B0F4D7M75J",
   "/ultra-mini-webcam": "B0D9W7J9SK",
   "/anker-maggo-power-bank": "B0CFDQ9QH5",
   "/keysmart-smartcard-tracker": "B0G7NB2MH9",
@@ -77,6 +77,18 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/best-mesh-wifi-systems-2026": "B08ZK2BHP2",
   "/best-mid-range-robot-vacuums-2026": "B0GGRSMXKN",
   "/best-podcast-microphones-2026": "B0C2G4PGYS",
+  "/led-keychain-light": "B0B74V4861",
+  "/magnetic-phone-stand-wallet": "B0DJNFRXVH",
+  "/mini-electric-air-duster": "B0FH6PT5GC",
+  "/mini-ssd-enclosure": "B0DRX4X7VD",
+  "/portable-phone-tripod": "B01MRUMUVZ",
+  "/usb-c-cable-organizer": "B0GGQM4V1G",
+  "/best-gaming-consoles-2026#ps5-ghost-of-yotei-bundle": "B0FP6H8BRZ",
+  "/best-gaming-consoles-2026#playstation-5": "B0FRGMYJMG",
+  "/best-foldable-phones-2026#older-models": "B0DK2GD38Y",
+  "/best-graphics-cards-2026#intel-arc-b580": "B0DW9GXBGD",
+  "/black-friday-gaming-pc#case": "B0DQPSPPSZ",
+  "/smart-home-security-systems-article": "B08HSTJPM5",
 };
 
 

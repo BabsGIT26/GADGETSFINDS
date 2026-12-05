@@ -31,7 +31,7 @@ export default function Page() {
       topics={["home"]}
       disclosure={false}
       answer="The best smart home security system for most people is a DIY kit you install yourself: Ring Alarm Pro if your home runs on Alexa, SimpliSafe if you want the simplest setup and flexible monitoring, or Abode if you use Apple HomeKit. Choose ADT or Vivint only if you want professional installation and monitoring and accept a contract."
-      image={{ src: illustrationPath("smart-home"), alt: "Smart home security system" }}
+      image={{ src: illustrationPath("smart-home"), asin: "B08HSTJPM5", alt: "Ring Alarm Pro security kit with keypad and sensors", caption: "Ring Alarm Pro, the top pick in this comparison." }}
       bestFor="Choosing between DIY and professionally installed alarms"
       why={[
         "We compare the five systems most people shortlist, using each company's published features. Prices and plans change often, so we do not quote them here: check the brand's site for current kit and monitoring prices before you decide.",

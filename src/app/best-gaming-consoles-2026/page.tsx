@@ -72,6 +72,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "ps5-ghost-of-yotei-bundle",
+    photoAsin: "B0FP6H8BRZ",
     name: "PlayStation 5 – Ghost of Yōtei Gold Limited Edition bundle",
     label: "Best collector bundle",
     why: "A PS5 bundle with a limited gold design.",
@@ -90,6 +91,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "playstation-5",
+    photoAsin: "B0FRGMYJMG",
     name: "PlayStation 5 (standard and Digital Edition)",
     label: "Standard PS5",
     why: "The PS5 most people need.",

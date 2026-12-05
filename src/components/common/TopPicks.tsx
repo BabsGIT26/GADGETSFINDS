@@ -9,6 +9,7 @@ export type TopPick = {
   why: string;
   /** Full Amazon product URL, already carrying the page's own tag. */
   url: string;
+  photoAsin?: string;
   /** Illustration used when no Amazon photo is available. */
   image?: string;
 };
@@ -57,7 +58,7 @@ export default async function TopPicks({
             }
           >
             <div className="flex min-w-0 items-center gap-3">
-              <ProductPhoto url={pick.url} fallback={pick.image} alt={pick.name} variant="thumb" />
+              <ProductPhoto url={pick.url} asin={pick.photoAsin} fallback={pick.image} alt={pick.name} variant="thumb" />
               <div className="min-w-0">
                 <span
                   className={

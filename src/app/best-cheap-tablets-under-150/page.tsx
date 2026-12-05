@@ -111,6 +111,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "fire-hd-10",
+    photoAsin: "B0CCZWKB91",
     name: "Amazon Fire HD 10 (2023)",
     label: "Best big screen (when in stock)",
     why: "A 10.1-inch 1080p-class screen for Prime households.",
@@ -130,6 +131,7 @@ const products: RoundupProduct[] = [
   },
   {
     id: "galaxy-tab-a9-plus",
+    photoAsin: "B0D51NC57R",
     name: "Samsung Galaxy Tab A9+",
     label: "Best Android screen (when under $150)",
     why: "An 11-inch 90Hz screen and four speakers.",
