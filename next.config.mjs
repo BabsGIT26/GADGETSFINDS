@@ -65,11 +65,7 @@ const nextConfig = {
       destination: '/about-us',
       permanent: true,
     },
-    {
-      source: '/homepage',
-      destination: '/',
-      permanent: true,
-    },
+    { source: '/homepage', destination: '/', statusCode: 301 },
     {
       source: '/early-black-friday-deals',
       destination: '/',
@@ -81,6 +77,15 @@ const nextConfig = {
       destination: '/best-amazon-deals-this-week',
       statusCode: 301,
     },
+    // Slug cleanup for the product articles: drop "-article". Next.js keeps the query string
+    // (utm_*, twclid, etc.) when a redirect destination has none, so paid-ad URLs keep tracking.
+    { source: '/sensibo-sky-article', destination: '/sensibo-sky', statusCode: 301 },
+    { source: '/flashforge-creator-5-article', destination: '/flashforge-creator-5', statusCode: 301 },
+    { source: '/hisense-75-u6-pro-article', destination: '/hisense-75-u6-pro', statusCode: 301 },
+    { source: '/surface-laptop-13-article', destination: '/surface-laptop-13', statusCode: 301 },
+    { source: '/msi-aegis-r2-article', destination: '/msi-aegis-r2', statusCode: 301 },
+    { source: '/samsung-odyssey-g93sc-article', destination: '/samsung-odyssey-g93sc', statusCode: 301 },
+    { source: '/samsung-galaxy-s26-ultra-article', destination: '/samsung-galaxy-s26-ultra', statusCode: 301 },
     // Stage 3: thin single-product pages merged into roundups (anchor = section).
     { source: '/macbook-pro-m4-article', destination: '/best-macbooks-2026#macbook-pro-14-m5', statusCode: 301 },
     { source: '/macbook-air-m5-13-article', destination: '/best-macbooks-2026#macbook-air-13-m5', statusCode: 301 },

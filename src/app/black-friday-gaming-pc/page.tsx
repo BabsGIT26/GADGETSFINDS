@@ -4,7 +4,7 @@ import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides from "@/components/common/RelatedGuides";
 import { LivePrice, PriceDisclaimer, ProductPhoto } from "@/components/common/AmazonMedia";
 import { amazonPageMetadata } from "@/lib/seo";
-import { CONTAINER, DISCLOSURE, EYEBROW, H1, H2, PAGE } from "@/lib/layout";
+import { CONTAINER, DISCLOSURE, EYEBROW, H1, H2, P, PAGE } from "@/lib/layout";
 
 export const revalidate = 3600;
 
@@ -150,6 +150,24 @@ export default function Page() {
                 </div>
               </section>
             ))}
+            <section className="mb-10">
+              <h2 className={H2}>Prebuilt and monitor guides</h2>
+              <p className={P}>
+                Not building from parts? Read our{" "}
+                <a href="/msi-aegis-r2" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+                  MSI Aegis R2 gaming desktop
+                </a>{" "}
+                guide, or see the{" "}
+                <a href="/samsung-odyssey-g93sc" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+                  Samsung Odyssey G93SC 49-inch monitor
+                </a>{" "}
+                for a screen to match. Pick a card with our{" "}
+                <a href="/best-graphics-cards-2026" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+                  graphics card guide
+                </a>
+                .
+              </p>
+            </section>
             <PriceDisclaimer />
             <RelatedGuides current={PATH} topics={["computing", "gaming", "deals"]} />
           </div>

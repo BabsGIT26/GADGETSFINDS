@@ -14,8 +14,8 @@ const AMAZON = "https://www.amazon.com/dp/B0HPM9B9Q4?tag=gadgetsfindswebsite-20"
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
-    title: "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver",
-    description: "The silver 16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Pro (18-core CPU, 20-core GPU), 24GB memory, and 1TB storage.",
+    title: "MacBook Pro 16 M5 Pro 24GB PROLED XDR",
+    description: "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Pro (18-core CPU, 20-core GPU), 24GB, and 1TB. See how it compares with the 16-inch M5 Max model.",
     kind: "laptop",
   });
 }
@@ -34,7 +34,7 @@ export default function Page() {
 
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Laptops</p>
           <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-2">
-            16.3-inch MacBook Pro with PROLED XDR, silver
+            MacBook Pro 16 M5 Pro with PROLED XDR, silver
           </h1>
           <p className="text-sm text-muted-foreground mb-8">By Gadgets Finds</p>
 
@@ -81,6 +81,23 @@ export default function Page() {
             those are different listings. The M5 Max starts at 36GB, drives more external
             displays, and is heavier by a tenth of a pound. Do not treat those numbers as
             this laptop.
+          </p>
+
+          <h2 className="text-2xl font-bold mt-10 mb-3">Which 16-inch PROLED config: M5 Pro or M5 Max?</h2>
+          <p className="text-muted-foreground mb-6">
+            Both 16.3-inch models share the same touch PROLED XDR screen. This listing is the M5 Pro
+            with an 18-core CPU, a 20-core GPU, 24GB of memory, and a 1TB SSD. The{" "}
+            <Link href="/macbook-pro-16-proled-m5-max" className="text-primary underline">
+              M5 Max model
+            </Link>{" "}
+            has an 18-core CPU, a 32-core GPU, 36GB, and 2TB. Memory and storage are fixed at
+            purchase on both. Choose the M5 Pro if you code, edit photos, or cut lighter video. Choose
+            the M5 Max if your daily work is GPU-heavy, such as video effects, 3D rendering, or local
+            AI models. The{" "}
+            <Link href="/best-macbooks-2026#16-inch-proled-m5-max-vs-m5-pro" className="text-primary underline">
+              MacBook guide
+            </Link>{" "}
+            compares them with the Air and the 14-inch Pro.
           </p>
 
           <h2 className="text-2xl font-bold mt-10 mb-3">Ports, battery, and size</h2>

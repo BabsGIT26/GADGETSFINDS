@@ -9,6 +9,7 @@ const SEO_TITLE = "Best Tech Gadgets Under $30 in 2026";
 const TITLE = "Best Tech Gadgets Under $30 in 2026: Small Gadgets Worth Buying";
 const DESCRIPTION =
   "The best tech gadgets under $30 in 2026: an Anker 45W charger, a 5-in-1 USB-C hub, 100W cables and the Galaxy SmartTag2, all useful every week. Check prices.";
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -105,6 +106,21 @@ export default function Page() {
       tableTitle="Tech gadgets under $30 compared"
       tableColumns={["What it does", "Key spec", "Watch out"]}
       products={products}
+      extra={[
+        {
+          id: "bigger-gadgets",
+          heading: "Bigger gadgets worth a look",
+          body: [
+            <>
+              Past the $30 mark, two gadget guides are worth reading. The{" "}
+              <a href="/flashforge-creator-5" className={link}>Flashforge Creator 5</a>{" "}
+              is a four-toolhead 3D printer for multi-color prints, and the{" "}
+              <a href="/sensibo-sky" className={link}>Sensibo Sky</a>{" "}
+              adds Wi-Fi and voice control to an air conditioner that already has a remote.
+            </>,
+          ],
+        },
+      ]}
       buyingGuide={{
         heading: "How to choose a gadget under $30",
         points: [

@@ -465,11 +465,11 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
   ];
 
   const articleRoutes: { [key: number]: string } = {
-    38: "/sensibo-sky-article",
-    37: "/surface-laptop-13-article",
+    38: "/sensibo-sky",
+    37: "/surface-laptop-13",
     36: "/macbook-pro-16-proled-m5-max",
-    35: "/samsung-galaxy-s26-ultra-article",
-    34: "/hisense-75-u6-pro-article",
+    35: "/samsung-galaxy-s26-ultra",
+    34: "/hisense-75-u6-pro",
     33: "/macbook-neo-13-article",
     32: "/cyber-monday-deals",
     31: "/samsung-9100-pro-2tb-article",

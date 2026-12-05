@@ -95,7 +95,7 @@ export default function ProductArticle({
   return (
     <>
       <Header />
-      <ArticleJsonLd path={path} headline={title} description={description} products={products} />
+      <ArticleJsonLd path={path} headline={title} description={description} products={products} asin={cta?.asin} />
       <main className={PAGE}>
       <article>
         <div className={CONTAINER}>

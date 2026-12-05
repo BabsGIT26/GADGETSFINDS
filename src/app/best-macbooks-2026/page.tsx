@@ -3,6 +3,8 @@ import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+
 const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-macbooks-2026";
 const SEO_TITLE = "Best MacBook to Buy in 2026: Air vs Pro";
@@ -115,6 +117,21 @@ export default function Page() {
       tableTitle="MacBook Air vs MacBook Pro: specs compared"
       tableColumns={["Chip", "Memory / storage", "Display"]}
       products={products.map((product) => ({ ...product, image: IMG }))}
+      extra={[
+        {
+          id: "16-inch-proled-m5-max-vs-m5-pro",
+          heading: "Which 16-inch PROLED config: M5 Max or M5 Pro?",
+          body: [
+            <>
+              The 16.3-inch PROLED XDR MacBook Pro comes as two listings we cover in full. The{" "}
+              <a href="/macbook-pro-16-proled-m5-max" className={link}>M5 Max model</a>{" "}
+              has an 18-core CPU, a 32-core GPU, 36GB, and 2TB. The{" "}
+              <a href="/macbook-pro-16-proled-xdr-m5-pro" className={link}>M5 Pro model</a>{" "}
+              has an 18-core CPU, a 20-core GPU, 24GB, and 1TB. The screen is the same. Pick the M5 Max for GPU-heavy daily work such as video effects, 3D, or local AI, and the M5 Pro for coding, photos, and lighter video. Memory and storage cannot be upgraded later.
+            </>,
+          ],
+        },
+      ]}
       buyingGuide={{
         heading: "How to choose the right MacBook",
         points: [

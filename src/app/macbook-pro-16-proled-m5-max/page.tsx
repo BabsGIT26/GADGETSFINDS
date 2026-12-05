@@ -6,10 +6,10 @@ import { illustrationPath } from "@/lib/illustrations";
 const PATH = "/macbook-pro-16-proled-m5-max";
 const URL = "https://link.amazon/B0dGrr3Aj";
 const ASIN = "B0HPMGM3QW";
-const SEO_TITLE = "MacBook Pro 16 M5 Max 36GB";
-const TITLE = "MacBook Pro 16 M5 Max";
+const SEO_TITLE = "MacBook Pro 16 M5 Max 36GB PROLED XDR";
+const TITLE = "MacBook Pro 16 M5 Max with PROLED XDR";
 const DESCRIPTION =
-  "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Max, 36GB, and 2TB. Check today's price on Amazon.";
+  "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Max (18-core CPU, 32-core GPU), 36GB, and 2TB. See how it compares with the 16-inch M5 Pro model.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -61,6 +61,17 @@ export default function Page() {
           body: [
             "The 16-inch M5 Max is for people whose work makes a normal laptop wait: video editors cutting high-resolution footage, 3D artists, audio producers with large sessions, developers who build big projects, and anyone running large AI models on the device. The M5 Max has 18 CPU cores, a 32-core GPU, and 460GB/s of memory bandwidth, and that bandwidth is what lets it feed the GPU and Neural Engine without stalling.",
             "It is also the first Mac with a touchscreen. That is a headline feature, but reviewers place it as an extra rather than the reason to buy.",
+          ],
+        },
+        {
+          heading: "Which 16-inch PROLED config: M5 Max or M5 Pro?",
+          body: [
+            <>
+              Both 16.3-inch models share the same touch PROLED XDR screen. This listing is the M5 Max with an 18-core CPU, a 32-core GPU, 36GB of memory, and a 2TB SSD. The{" "}
+              <a href="/macbook-pro-16-proled-xdr-m5-pro" className={link}>M5 Pro model</a>{" "}
+              has an 18-core CPU, a 20-core GPU, 24GB, and 1TB. Memory and storage are fixed at purchase on both. Choose the M5 Max if your daily work is GPU-heavy, such as video effects, 3D rendering, or local AI models. Choose the M5 Pro if you code, edit photos, or cut lighter video and do not need the bigger GPU. For the wider Air vs Pro question, see the{" "}
+              <a href="/best-macbooks-2026#16-inch-proled-m5-max-vs-m5-pro" className={link}>16-inch PROLED comparison in our MacBook guide</a>.
+            </>,
           ],
         },
         {

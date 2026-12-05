@@ -139,6 +139,8 @@ const products: RoundupProduct[] = [
   },
 ];
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+
 export default function Page() {
   return (
     <Roundup
@@ -156,6 +158,19 @@ export default function Page() {
       tableColumns={["Memory", "Board power (maker rating)", "Launch price (maker)"]}
       products={products.map((product) => ({ ...product, image: IMG }))}
       extra={[
+        {
+          id: "monitor-and-prebuilt-picks",
+          heading: "A monitor and a prebuilt to match",
+          body: [
+            <>
+              The{" "}
+              <a href="/samsung-odyssey-g93sc" className={link}>Samsung Odyssey G93SC</a>{" "}
+              is a 49-inch 5120 by 1440 monitor at 240Hz. That is close to 4K in pixel count (about 7.4 million against 8.3 million), so size the card with the 4K advice in this guide. If you would rather skip building, the{" "}
+              <a href="/msi-aegis-r2" className={link}>MSI Aegis R2</a>{" "}
+              is a prebuilt gaming desktop that ships with an RTX 5070.
+            </>,
+          ],
+        },
         {
           id: "rtx-5090-ti",
           heading: "Is there an RTX 5090 Ti?",

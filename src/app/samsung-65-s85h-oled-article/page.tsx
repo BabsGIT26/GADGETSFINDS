@@ -55,7 +55,8 @@ export default function Page() {
             <>
               The Premium Gaming Pack covers what current consoles and PCs need: 4K at up to 120Hz, FreeSync Premium and G-Sync compatibility, and auto low-latency mode. If you are building a setup, see our{" "}
               <a href="/best-gaming-consoles-2026" className={link}>best gaming consoles</a> and{" "}
-              <a href="/best-ps5-accessories-2026" className={link}>best PS5 accessories</a> guides.
+              <a href="/best-ps5-accessories-2026" className={link}>best PS5 accessories</a> guides. If you would rather have a bright Mini-LED TV with a native 144Hz panel, read our{" "}
+              <a href="/hisense-75-u6-pro" className={link}>Hisense 75-inch U6 Pro</a> guide.
             </>,
           ],
         },

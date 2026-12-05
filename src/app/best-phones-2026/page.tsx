@@ -109,6 +109,19 @@ export default function Page() {
       products={products.map((product) => ({ ...product, image: IMG }))}
       extra={[
         {
+          id: "galaxy-s26-ultra-review",
+          heading: "Galaxy S26 Ultra: full review",
+          body: [
+            <>
+              Want more than the summary above? Read our{" "}
+              <Link href="/samsung-galaxy-s26-ultra" className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">
+                full Samsung Galaxy S26 Ultra review
+              </Link>{" "}
+              for the 256GB vs 512GB unlocked models, the Privacy Display, and who should skip it.
+            </>,
+          ],
+        },
+        {
           id: "iphone-17-vs-galaxy-s26-ultra",
           heading: "iPhone 17 vs Galaxy S26 Ultra",
           body: [
