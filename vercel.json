@@ -1,3 +1,85 @@
 {
-  "ignoreCommand": "git log -1 --pretty=%B | grep -q '\\[skip deploy\\]'"
+  "ignoreCommand": "git log -1 --pretty=%B | grep -q '\\[skip deploy\\]'",
+  "redirects": [
+    {
+      "source": "/assets/images/hp-67-ink-amazon.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/hp-67-ink-og.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/ipad-pro-13-m5-amazon.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/ipad-pro-13-m5-og.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/macbook-air-13-m5-og.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/macbook-pro-16-proled-amazon.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/macbook-pro-16-proled-og-3.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/qrevo-edge-3-pro-og-2.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/qrevo-edge-3-pro-og.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/starlink-mini-kit-amazon.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/whoop-5-amazon.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/assets/images/whoop-5-og.jpg",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/og-cyber-monday-v2.jpg",
+      "destination": "/og-home.png",
+      "permanent": true
+    },
+    {
+      "source": "/og-cyber-monday-v3.jpg",
+      "destination": "/og-home.png",
+      "permanent": true
+    },
+    {
+      "source": "/og-cyber-monday-v4.jpg",
+      "destination": "/og-home.png",
+      "permanent": true
+    },
+    {
+      "source": "/og-cyber-monday-v5.jpg",
+      "destination": "/og-home.png",
+      "permanent": true
+    }
+  ]
 }

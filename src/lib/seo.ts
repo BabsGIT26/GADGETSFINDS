@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { illustrationOg, type IllustrationKind } from "@/lib/illustrations";
-import { getAmazonItem } from "@/lib/amazon/catalog";
-import { ROUTE_ASIN } from "@/lib/amazon/route-photos";
 
 const BASE = "https://www.gadgets-finds.com";
 
@@ -29,7 +27,10 @@ export function pageMetadata({
   cardTitle?: string;
 }): Metadata {
   const url = `${BASE}${path}`;
-  const raw = ogImage ?? (kind ? illustrationOg(kind) : undefined);
+  // Amazon product photos may only be shown on the site itself, unaltered. They are never
+  // used for share cards (X, Facebook, iMessage), so an Amazon image URL falls back to the illustration.
+  const isAmazonImage = (u?: string) => !!u && /(^|\.)(media-amazon|ssl-images-amazon|amazon)\.[a-z.]+\//i.test(u.replace(/^https?:\/\//, ""));
+  const raw = ogImage && !isAmazonImage(ogImage) ? ogImage : kind ? illustrationOg(kind) : undefined;
   // Product photos are not 1200x630. Social sites crop them and cut the product off.
   // Local /og images are already composed. Everything else is framed first.
   // Some CDNs block our server. Those files are already composed, so social sites can load them directly.
@@ -71,20 +72,14 @@ export function metaDescription(parts: string[], cta = "Check today's price on A
 
 
 /**
- * Same as pageMetadata, but uses a live Amazon product photo for the share
- * image when we have a fresh Creators API result. The photo is hotlinked,
- * never re-hosted. Falls back to the illustration for that `kind`.
+ * Metadata for pages that show Amazon products. Amazon says its product photos may be
+ * displayed only on the site itself, unaltered, so the share image (X, Facebook, iMessage)
+ * is never an Amazon photo: it is the illustration for that `kind`, or a non-Amazon `ogImage`.
+ * `asin` is accepted for older callers and ignored.
  */
 export async function amazonPageMetadata(
   opts: Parameters<typeof pageMetadata>[0] & { asin?: string },
 ): Promise<Metadata> {
-  const { asin, ...rest } = opts;
-  if (!rest.ogImage) {
-    const photoAsin = asin ?? ROUTE_ASIN[rest.path];
-    if (photoAsin) {
-      const item = await getAmazonItem(photoAsin);
-      if (item?.image?.url) rest.ogImage = item.image.url;
-    }
-  }
+  const { asin: _asin, ...rest } = opts;
   return pageMetadata(rest);
 }
