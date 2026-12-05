@@ -78,4 +78,12 @@ export const PAGE_DATES: Record<string, string> = {
   '/best-wireless-headphones-under-100': '2026-12-01',
   '/best-laptops-under-500': '2026-12-01',
   '/best-budget-gaming-mouse-and-keyboard': '2026-12-01',
+  '/sensibo-sky-article': '2026-12-05',
+  '/surface-laptop-13-article': '2026-12-05',
+  '/macbook-pro-16-proled-m5-max': '2026-12-05',
+  '/samsung-odyssey-g93sc-article': '2026-12-05',
+  '/flashforge-creator-5-article': '2026-12-05',
+  '/msi-aegis-r2-article': '2026-12-05',
+  '/samsung-galaxy-s26-ultra-article': '2026-12-05',
+  '/hisense-75-u6-pro-article': '2026-12-05',
 };

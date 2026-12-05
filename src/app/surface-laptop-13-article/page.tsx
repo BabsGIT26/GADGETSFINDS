@@ -9,7 +9,7 @@ const ASIN = "B0GWFK9PTD";
 const SEO_TITLE = "Surface Laptop 13.8 1TB";
 const TITLE = "Surface Laptop 13.8";
 const DESCRIPTION =
-  "2026 Surface Laptop with a 13.8-inch touchscreen, Snapdragon X2 Elite, 16GB, and 1TB. 42% off right now. Check it on Amazon.";
+  "2026 Surface Laptop with a 13.8-inch touchscreen, Snapdragon X2 Elite, 16GB, and 1TB. Check today's price on Amazon.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -33,12 +33,11 @@ export default function Page() {
       updated="December 2026"
       showSourceNote={false}
       topics={["computing"]}
-      answer="This is the 2026 13.8-inch Surface Laptop: a touchscreen, Snapdragon X2 Elite, 16GB of RAM, and a 1TB SSD. It is a Windows 11 Copilot+ PC, and the listing is 42% off right now."
+      answer="This is the 2026 13.8-inch Surface Laptop: a touchscreen, Snapdragon X2 Elite, 16GB of RAM, and a 1TB SSD. It is a Windows 11 Copilot+ PC. Check today's price on the listing."
       image={{ src: illustrationPath("laptop"), alt: "Microsoft Surface Laptop 13.8-inch", tight: true }}
-      cta={{ href: URL, asin: ASIN, hidePrice: true }}
-      bestFor="A light Windows laptop with a touchscreen and a day of battery, while this listing is 42% off"
+      cta={{ href: URL, asin: ASIN }}
+      bestFor="A light Windows laptop with a touchscreen and a day of battery"
       glance={[
-        ["Deal", "42% off on this listing right now"],
         ["Chip", "Snapdragon X2 Elite, 12 cores, Adreno graphics"],
         ["NPU", "Qualcomm Hexagon, up to 80 TOPS"],
         ["Memory", "16GB LPDDR5x"],
@@ -48,7 +47,7 @@ export default function Page() {
         ["Weight", "3.00 lb (1.36 kg)"],
       ]}
       why={[
-        "The listing is 42% off right now. Open the page and confirm the cut, the color, and that it still says 16GB and 1TB before you buy.",
+        "Open the listing and confirm the color, and that it still says 16GB and 1TB, before you buy.",
         "This configuration is the 12-core Snapdragon X2 Elite, not the 10-core X2 Plus. Microsoft lists 16GB, 32GB, or 64GB of LPDDR5x. The SSD is a removable Gen 4 drive, and this listing is the 1TB one. The NPU is a Qualcomm Hexagon rated at up to 80 TOPS, which is what makes it a Copilot+ PC.",
       ]}
       skip={[
@@ -141,7 +140,7 @@ export default function Page() {
         {
           heading: "Check these before you buy",
           bullets: [
-            "Confirm 13.8-inch, Snapdragon X2 Elite, 16GB, 1TB, sold new, and that the discount on the page is still there.",
+            "Confirm 13.8-inch, Snapdragon X2 Elite, 16GB, 1TB, and sold new.",
             "Confirm the color. Microsoft sells more than one finish.",
             "The SSD is removable. The RAM is not a slot you add later.",
             "This is the 13.8-inch. The 15-inch is a different, heavier laptop and it has a card slot.",
@@ -177,7 +176,7 @@ export default function Page() {
       ]}
       faqTitle="Surface Laptop questions"
       faq={[
-        { q: "How much is off right now?", a: "This listing is 42% off. Check the Amazon page, because the cut can change." },
+        { q: "How do I check today's price?", a: "The current price is shown on this page with an as-of time, taken from the listing. It can change, so confirm it before you buy." },
         { q: "Is the 1TB drive replaceable?", a: "Microsoft lists the storage as a removable Gen 4 SSD, in 256GB, 512GB, 1TB, or 2TB. This listing is the 1TB drive. The memory is fixed at 16GB on this configuration." },
         { q: "Does the screen touch, and is it 120Hz?", a: "Yes. It is a 13.8-inch touchscreen, 2304 by 1536, with a dynamic refresh rate up to 120Hz." },
         { q: "Which chip is this?", a: "Snapdragon X2 Elite, 12 cores, with Adreno graphics and a Hexagon NPU rated at up to 80 TOPS. The X2 Plus is the 10-core chip." },

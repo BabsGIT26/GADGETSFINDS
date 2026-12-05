@@ -9,7 +9,7 @@ const ASIN = "B0HPMGM3QW";
 const SEO_TITLE = "MacBook Pro 16 M5 Max 36GB";
 const TITLE = "MacBook Pro 16 M5 Max";
 const DESCRIPTION =
-  "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Max, 36GB, and 2TB. $1,000 off, 21%, right now. Check it on Amazon.";
+  "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Max, 36GB, and 2TB. Check today's price on Amazon.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -33,12 +33,11 @@ export default function Page() {
       updated="December 2026"
       showSourceNote={false}
       topics={["computing"]}
-      answer="This is the 2026 16.3-inch MacBook Pro in Silver: a touch PROLED XDR display, M5 Max with an 18-core CPU and 32-core GPU, 36GB of memory, and a 2TB SSD. The listing is $1,000 off, 21%, right now."
+      answer="This is the 2026 16.3-inch MacBook Pro in Silver: a touch PROLED XDR display, M5 Max with an 18-core CPU and 32-core GPU, 36GB of memory, and a 2TB SSD. Check today's price on the listing."
       image={{ src: illustrationPath("laptop"), alt: "Silver 16.3-inch MacBook Pro with M5 Max", tight: true }}
-      cta={{ href: URL, asin: ASIN, hidePrice: true }}
-      bestFor="Video, 3D, and on-device AI on the touchscreen 16.3-inch MacBook Pro, while this listing is $1,000 off"
+      cta={{ href: URL, asin: ASIN }}
+      bestFor="Video, 3D, and on-device AI on the touchscreen 16.3-inch MacBook Pro"
       glance={[
-        ["Deal", "$1,000 off, 21%, on this listing right now"],
         ["Chip", "M5 Max, 18-core CPU, 32-core GPU, 460GB/s"],
         ["Memory", "36GB unified. This GPU is sold at 36GB only"],
         ["Storage", "2TB SSD. Not upgradeable later"],
@@ -48,7 +47,7 @@ export default function Page() {
         ["Finish", "Silver. Model with the 32-core GPU"],
       ]}
       why={[
-        "The price drop is $1,000 off, which is 21% on this Silver listing. Open the page and confirm the cut is still there before you buy. Memory and storage cannot be changed after purchase.",
+        "Open the listing and confirm it is the Silver 16.3-inch with 36GB and 2TB before you buy. Memory and storage cannot be changed after purchase.",
         "This is the 32-core M5 Max, not the 40-core Max and not the M5 Pro. Apple pairs the 32-core GPU with 36GB of unified memory and starts storage at 2TB. The CPU is 18 cores: 6 super cores and 12 performance cores. Memory bandwidth is 460GB/s.",
       ]}
       skip={[
@@ -133,7 +132,6 @@ export default function Page() {
           heading: "Check these before you buy",
           bullets: [
             "Confirm the listing says Silver, 16.3-inch PROLED XDR, M5 Max, 18-core CPU, 32-core GPU, 36GB, 2TB, sold new.",
-            "Confirm the discount on the page is still there. The cut can end.",
             "36GB is the only memory on the 32-core GPU. More memory means the 40-core Max.",
             "This is not the 16.2-inch Liquid Retina model, and it is not the M5 Pro.",
           ],
@@ -167,7 +165,7 @@ export default function Page() {
       ]}
       faqTitle="16.3-inch M5 Max questions"
       faq={[
-        { q: "How much is off right now?", a: "This Silver listing is $1,000 off, which is 21%. Check the Amazon page, because the cut can change." },
+        { q: "How do I check today's price?", a: "The current price is shown on this page with an as-of time, taken from the listing. It can change, so confirm it before you buy." },
         { q: "Is this the touchscreen MacBook Pro?", a: "Yes. The 16.3-inch PROLED XDR is a tandem OLED touchscreen. The older 16.2-inch Liquid Retina XDR is not." },
         { q: "Can you add more than 36GB later?", a: "No. Memory and the SSD are fixed. The 32-core M5 Max comes with 36GB. The 40-core M5 Max is the chip sold with 48GB and more." },
         { q: "What charger is in the box?", a: "A 140W USB-C power adapter and a 2 m USB-C to MagSafe 3 cable." },

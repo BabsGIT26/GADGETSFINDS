@@ -7,10 +7,10 @@ const PATH = "/samsung-galaxy-s26-ultra-article";
 const URL = "https://link.amazon/B0fmcHcOS";
 const URL_512 = "https://link.amazon/B04x4GPvX";
 const ASIN = "B0G4SX9GDX";
-const SEO_TITLE = "Galaxy S26 Ultra 256GB Holiday Deal";
+const SEO_TITLE = "Galaxy S26 Ultra 256GB";
 const TITLE = "Samsung Galaxy S26 Ultra";
 const DESCRIPTION =
-  "Unlocked Galaxy S26 Ultra 256GB, 20% off in the holiday deals. Privacy Display, 200MP camera, and 60W charging. Check it on Amazon.";
+  "Unlocked Galaxy S26 Ultra 256GB with Privacy Display, a 200MP camera, and 60W charging. Check today's price on Amazon.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -34,12 +34,12 @@ export default function Page() {
       updated="December 2026"
       showSourceNote={false}
       topics={["mobile"]}
-      answer="The unlocked Galaxy S26 Ultra 256GB is the same 2026 flagship as the 512GB model, and it is the one at 20% off in the holiday deals."
+      answer="The unlocked Galaxy S26 Ultra 256GB is the same 2026 flagship as the 512GB model, with the same 12GB of RAM. Check today's price on the listing."
       image={{ src: illustrationPath("phone"), alt: "Samsung Galaxy S26 Ultra", tight: true }}
-      cta={{ href: URL, asin: ASIN, hidePrice: true }}
-      bestFor="The 256GB unlocked Ultra while that listing is 20% off for the holiday deals"
+      cta={{ href: URL, asin: ASIN }}
+      bestFor="The 256GB unlocked Ultra, with the same 12GB of RAM as the 512GB model"
       glance={[
-        ["This listing", "256GB, unlocked, 20% off in the holiday deals"],
+        ["This listing", "256GB, unlocked"],
         ["Memory", "12GB of RAM on the 256GB and the 512GB. No card slot"],
         ["Display", "6.9-inch Dynamic AMOLED 2X, 1440 by 3120, 120Hz, HDR10+"],
         ["Privacy", "Built-in Privacy Display. Whole screen, an app, or alerts"],
@@ -49,7 +49,7 @@ export default function Page() {
         ["Body", "S Pen. IP68. US 1-year warranty on the unlocked phone"],
       ]}
       why={[
-        "The holiday listing is the 256GB unlocked Galaxy S26 Ultra, at 20% off. Samsung gives that storage 12GB of RAM, the same memory as the 512GB model. The 1TB model is the one with 16GB. There is no memory card slot on any of them.",
+        "This listing is the 256GB unlocked Galaxy S26 Ultra. Samsung gives that storage 12GB of RAM, the same memory as the 512GB model. The 1TB model is the one with 16GB. There is no memory card slot on any of them.",
         "Privacy Display is built into the panel, and Samsung offers it only on the S26 Ultra. Turn it on from the Quick Panel. Straight on, the screen stays readable. From the side it dims. It can cover the whole screen, one app, or incoming notifications and passwords. The phone is unlocked, and the S Pen is part of the Ultra.",
       ]}
       skip={[
@@ -75,7 +75,7 @@ export default function Page() {
         {
           heading: "256GB or 512GB",
           body: [
-            "The phone is the same either way: the display, the cameras, the chip, the battery, and the 12GB of RAM. The difference is the storage. The button on this page is the 256GB listing. Open that listing and confirm it still says 256GB, unlocked, and the discount you expect before you buy.",
+            "The phone is the same either way: the display, the cameras, the chip, the battery, and the 12GB of RAM. The difference is the storage. The button on this page is the 256GB listing. Open that listing and confirm it still says 256GB and unlocked before you buy.",
             <>
               The 512GB model is the larger storage of the two with 12GB of RAM. It is a separate listing:{" "}
               <a href={URL_512} className={link} rel="nofollow sponsored noopener">
@@ -155,7 +155,7 @@ export default function Page() {
         {
           heading: "Check these before you buy",
           bullets: [
-            "The button below is the 256GB holiday listing. Confirm it says Galaxy S26 Ultra, 256GB, unlocked, sold new, and that the discount is still on the page.",
+            "The button below is the 256GB listing. Confirm it says Galaxy S26 Ultra, 256GB, unlocked, and sold new.",
             "256GB and 512GB both have 12GB of RAM. The 1TB model is the one with 16GB.",
             "There is no memory card slot.",
             "A 60W charger is not in the box.",
@@ -184,7 +184,7 @@ export default function Page() {
       ]}
       faqTitle="Galaxy S26 Ultra questions"
       faq={[
-        { q: "Which storage is 20% off?", a: "The 256GB unlocked listing is the holiday deal at 20% off. The 512GB model is a separate listing." },
+        { q: "Which storage is this listing?", a: "This page is the 256GB unlocked listing. The 512GB model is a separate listing. The current price is shown on this page with an as-of time." },
         { q: "Does the 256GB model have less RAM?", a: "No. Samsung pairs both the 256GB and the 512GB models with 12GB of RAM. The 1TB model has 16GB." },
         { q: "What is Privacy Display?", a: "A built-in mode on the S26 Ultra. From the side the screen dims, while it stays readable straight on. It can hide the whole screen, one app, or notifications and passwords." },
         { q: "Does the box include a charger?", a: "No. Super Fast Charging 3.0 is 60W, and Samsung sells the adapter separately. A lower-watt charger still works, just slower." },
