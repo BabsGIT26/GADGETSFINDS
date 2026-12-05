@@ -30,7 +30,7 @@ export default function Page() {
       <article className="min-h-screen bg-background pt-28 md:pt-32">
         <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
           <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: Gadgets Finds is an Amazon Associate. We may earn from qualifying
+            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
             purchases if you buy through links on this page, at no extra cost to you.
           </p>
 
@@ -133,9 +133,9 @@ export default function Page() {
                   <td className="p-3">On-demand ECG, AFib detection (Heart Screener) & Blood Pressure Insights</td>
                 </tr>
                 <tr>
-                  <td className="p-3">Typical Annual Price</td>
-                  <td className="p-3">$239/year (often discounted around $199 during seasonal sales)</td>
-                  <td className="p-3">$359/year (often discounted around $299 during seasonal sales)</td>
+                  <td className="p-3">Membership price</td>
+                  <td className="p-3">Annual membership; check the current price on Amazon</td>
+                  <td className="p-3">Annual membership; check the current price on Amazon</td>
                 </tr>
               </tbody>
             </table>
