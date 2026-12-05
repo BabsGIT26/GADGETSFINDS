@@ -143,6 +143,9 @@ const Footer = () => {
               <p className="text-brand-text-secondary text-xs mt-2 max-w-xl">
                 As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
               </p>
+              <p className="text-brand-text-secondary text-xs mt-2 max-w-xl">
+                Certain content that appears on this site comes from Amazon. This content is provided &lsquo;as is&rsquo; and is subject to change or removal at any time.
+              </p>
           </div>
         </div>
       </div>

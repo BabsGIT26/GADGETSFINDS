@@ -30,7 +30,7 @@ const products: RoundupProduct[] = [
       ["Case", "40mm, 26.3 g, 50m water resistant"],
     ],
     body: [
-      "The third-generation SE (September 2025) gets Apple's S10 chip and, for the first time on an SE, an always-on display. Notifications, Apple Pay, Siri and workouts work the way iPhone owners expect, and it charges faster than the SE 2. Apple's list price is $249.",
+      "The third-generation SE (September 2025) gets Apple's S10 chip and, for the first time on an SE, an always-on display. Notifications, Apple Pay, Siri and workouts work the way iPhone owners expect, and it charges faster than the SE 2.",
       "The linked listing is the GPS 40mm in Midnight with the small/medium band, not a cellular model or an AppleCare bundle. Switch size on the listing if you want the 44mm case.",
     ],
     skip: "you want the ECG app or a blood-oxygen sensor, which stay on the Series models, or your phone is Android. The Apple Watch only pairs with an iPhone.",

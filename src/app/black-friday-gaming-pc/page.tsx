@@ -13,9 +13,9 @@ const PATH = "/black-friday-gaming-pc";
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
   path: PATH,
-  title: "Black Friday Gaming PC Parts",
+  title: "Gaming PC Parts Worth Buying",
   description:
-    "Black Friday gaming PC parts: CPU, graphics card, board, memory, SSD, power supply, cooler and case, with today's Amazon price and percent off.",
+    "Gaming PC parts worth buying: CPU, graphics card, board, memory, SSD, power supply, cooler and case, with today's Amazon price and percent off.",
   kind: "deals",
 });
 }
@@ -135,11 +135,10 @@ export default function Page() {
         <article>
           <div className={CONTAINER}>
             <p className={DISCLOSURE}>
-              <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn
-              from qualifying purchases if you buy through links on this page, at no extra cost to you.
+              <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
             <p className={EYEBROW}>Gaming PC parts</p>
-            <h1 className={H1}>Black Friday gaming PC parts</h1>
+            <h1 className={H1}>Gaming PC parts worth buying</h1>
             {SECTIONS.map((section) => (
               <section key={section.heading} className="mb-10">
                 <h2 className={H2}>{section.heading}</h2>

@@ -160,8 +160,7 @@ export default async function Page() {
         <article>
           <div className={CONTAINER}>
             <p className={DISCLOSURE}>
-              <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn
-              from qualifying purchases if you buy through links on this page, at no extra cost to you.
+              <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
             </p>
             <p className={EYEBROW}>Holiday Tech Deals</p>
             <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
@@ -202,6 +201,28 @@ export default async function Page() {
             ) : null}
             <MoreDeals />
             <PriceDisclaimer className="mt-3" />
+            <h2 className={H2}>How to judge a holiday tech deal</h2>
+            <p className={P}>
+              A percent off only means something against the right starting price. Many listings show a
+              list price that the product rarely sells at, so a large percentage can still leave a normal
+              price. Open the listing, compare the current price with what similar models cost, and decide
+              whether you would buy it at this price if there were no sale at all.
+            </p>
+            <p className={P}>
+              Match the product to the person. Over-ear noise-cancelling headphones suit commuters and
+              open offices, while earbuds suit people who walk or exercise. A streaming stick is a cheap
+              gift for a TV that already works, and a smart display only makes sense for someone who will
+              use voice control. Robot vacuums with a self-emptying dock suit homes with pets or little
+              time, while a basic dockless model is enough for a small flat with hard floors.
+            </p>
+            <p className={P}>
+              Check the details that change by version: storage size, colour, whether the listing is new or
+              renewed, and who sells it. Two listings with the same name can be different models, and
+              returns, warranty and shipping depend on the seller. If you are buying a gift, confirm the
+              return window before you pay. Our{" "}
+              <a href="/best-amazon-deals-this-week" className="underline">weekly deals page</a> and our
+              individual buying guides explain who each product suits and who should skip it.
+            </p>
             <h2 className={H2}>How prices on this page work</h2>
             <p className={P}>
               The grid is a curated gift list, not a promise that every item is on sale. Each card shows the live
