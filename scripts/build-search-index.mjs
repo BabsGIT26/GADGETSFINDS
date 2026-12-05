@@ -1,9 +1,11 @@
 /**
  * Build a static client-side search index from the same source data as the
  * site. New articles and product lists are picked up automatically on prebuild.
+ * Also writes latest-articles.json for the header bell.
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const APP = path.join(ROOT, 'src/app');
@@ -337,3 +339,102 @@ fs.writeFileSync(OUT, `${JSON.stringify({ generatedAt: new Date().toISOString(),
 const nProd = entries.filter((e) => e.type === 'product').length;
 const nArt = entries.filter((e) => e.type === 'article').length;
 console.log(`[search] indexed ${entries.length} entries (${nProd} products, ${nArt} articles) -> ${path.relative(ROOT, OUT)}`);
+
+const LATEST_OUT = path.join(ROOT, 'src/lib/search/latest-articles.json');
+const PAGE_DATES_FILE = path.join(ROOT, 'src/lib/page-dates.ts');
+
+function gitLines(args) {
+  try {
+    return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' })
+      .trim()
+      .split('\n')
+      .filter(Boolean);
+  } catch {
+    return [];
+  }
+}
+
+function isRedirectStub(src) {
+  return !src || (/permanentRedirect\(/.test(src) && src.length < 800);
+}
+
+function parsePageDates() {
+  const src = fs.readFileSync(PAGE_DATES_FILE, 'utf8');
+  const site = (src.match(/SITE_UPDATED = '(\d{4}-\d{2}-\d{2})'/) || [])[1] || '';
+  const dates = {};
+  for (const m of src.matchAll(/'(\/[^']*)': '(\d{4}-\d{2}-\d{2})'/g)) {
+    dates[m[1]] = m[2];
+  }
+  const home = src.match(/^\s*'': '(\d{4}-\d{2}-\d{2})'/m);
+  if (home) dates['/'] = home[1];
+  return { site, dates };
+}
+
+function publishedIso(file, href, pageDates, siteUpdated) {
+  const rel = path.relative(ROOT, file);
+  const commits = gitLines(['log', '--reverse', '--format=%aI %H', '--', rel]);
+  // First time the page became a real article (not a redirect stub). If it was
+  // later turned into a stub and restored, use the most recent republication.
+  let published = '';
+  let wasStub = true;
+  for (const line of commits) {
+    const sp = line.indexOf(' ');
+    if (sp === -1) continue;
+    const date = line.slice(0, sp);
+    const hash = line.slice(sp + 1);
+    let src = '';
+    try {
+      src = execFileSync('git', ['show', `${hash}:${rel}`], {
+        cwd: ROOT,
+        encoding: 'utf8',
+        maxBuffer: 10_000_000,
+        stdio: ['ignore', 'pipe', 'ignore'],
+      });
+    } catch {
+      continue;
+    }
+    const stub = isRedirectStub(src);
+    if (wasStub && !stub) published = date;
+    wasStub = stub;
+  }
+  if (published) return new Date(published).toISOString();
+  const pd = pageDates[href];
+  if (pd) return `${pd}T00:00:00.000Z`;
+  if (siteUpdated) return `${siteUpdated}T00:00:00.000Z`;
+  return new Date().toISOString();
+}
+
+function extractThumb(src) {
+  const kind = src.match(/illustrationPath\(\s*['"]([^'"]+)['"]/);
+  if (kind) return `/assets/illustrations/${kind[1]}.svg`;
+  const local = src.match(/['"](\/assets\/(?:illustrations|images)\/[^'"]+)['"]/)
+    || src.match(/(?:ogImage|fallback):\s*['"](\/[^'"]+)['"]/);
+  return local ? local[1] : null;
+}
+
+function isContentArticle(href) {
+  if (!href || href === '/') return false;
+  if (LEGAL.has(href)) return false;
+  const segs = href.split('/').filter(Boolean);
+  if (href.startsWith('/black-friday-') && segs.length >= 2) return false;
+  return true;
+}
+
+const { site: siteUpdated, dates: pageDates } = parsePageDates();
+const latestArticles = pages
+  .filter((p) => isContentArticle(p.href))
+  .map((p) => {
+    const src = fs.readFileSync(p.file, 'utf8');
+    const article = {
+      title: p.title,
+      href: p.href,
+      publishedAt: publishedIso(p.file, p.href, pageDates, siteUpdated),
+    };
+    const image = extractThumb(src);
+    if (image) article.image = image;
+    return article;
+  })
+  .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : a.publishedAt > b.publishedAt ? -1 : a.href.localeCompare(b.href)));
+
+fs.writeFileSync(LATEST_OUT, `${JSON.stringify({ generatedAt: new Date().toISOString(), articles: latestArticles }, null, 2)}\n`);
+console.log(`[latest] ${latestArticles.length} articles -> ${path.relative(ROOT, LATEST_OUT)} (newest ${latestArticles[0]?.href ?? 'none'})`);

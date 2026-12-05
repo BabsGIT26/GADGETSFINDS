@@ -1,0 +1,451 @@
+{
+  "generatedAt": "2026-12-05T09:30:53.283Z",
+  "articles": [
+    {
+      "title": "Sensibo Sky",
+      "href": "/sensibo-sky-article",
+      "publishedAt": "2026-12-04T14:49:51.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "Surface Laptop 13.8",
+      "href": "/surface-laptop-13-article",
+      "publishedAt": "2026-12-03T00:14:30.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "MacBook Pro 16 M5 Max",
+      "href": "/macbook-pro-16-proled-m5-max",
+      "publishedAt": "2026-12-02T15:25:51.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Best Budget Gaming Mouse and Keyboard in 2026",
+      "href": "/best-budget-gaming-mouse-and-keyboard",
+      "publishedAt": "2026-12-01T16:49:02.000Z",
+      "image": "/assets/illustrations/console.svg"
+    },
+    {
+      "title": "Best Laptops Under $500 in 2026",
+      "href": "/best-laptops-under-500",
+      "publishedAt": "2026-12-01T16:49:02.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Best Wireless Headphones Under $100 in 2026",
+      "href": "/best-wireless-headphones-under-100",
+      "publishedAt": "2026-12-01T16:49:02.000Z",
+      "image": "/assets/illustrations/headphones.svg"
+    },
+    {
+      "title": "Samsung 49-inch Odyssey G93SC",
+      "href": "/samsung-odyssey-g93sc-article",
+      "publishedAt": "2026-12-01T07:13:29.000Z",
+      "image": "/assets/illustrations/tv.svg"
+    },
+    {
+      "title": "Flashforge Creator 5 3D Printer",
+      "href": "/flashforge-creator-5-article",
+      "publishedAt": "2026-11-30T20:22:21.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "MSI Aegis R2 Gaming Desktop",
+      "href": "/msi-aegis-r2-article",
+      "publishedAt": "2026-11-30T19:17:08.000Z",
+      "image": "/assets/illustrations/gpu.svg"
+    },
+    {
+      "title": "Best Mesh Wi-Fi Systems in 2026: eero and Deco Compared",
+      "href": "/best-mesh-wifi-systems-2026",
+      "publishedAt": "2026-11-30T08:43:55.000Z",
+      "image": "/assets/illustrations/smart-home.svg"
+    },
+    {
+      "title": "Best Mid-Range Robot Vacuums in 2026 ($300 to $600)",
+      "href": "/best-mid-range-robot-vacuums-2026",
+      "publishedAt": "2026-11-30T08:43:55.000Z",
+      "image": "/assets/illustrations/vacuum.svg"
+    },
+    {
+      "title": "Best Podcast Microphones in 2026: USB Mics to Buy",
+      "href": "/best-podcast-microphones-2026",
+      "publishedAt": "2026-11-30T08:43:55.000Z",
+      "image": "/assets/illustrations/headphones.svg"
+    },
+    {
+      "title": "Samsung Galaxy S26 Ultra",
+      "href": "/samsung-galaxy-s26-ultra-article",
+      "publishedAt": "2026-11-30T08:20:31.000Z",
+      "image": "/assets/illustrations/phone.svg"
+    },
+    {
+      "title": "MacBook Neo 13 vs MacBook Air 13 (M5): Which Should You Buy?",
+      "href": "/macbook-neo-vs-air-m5",
+      "publishedAt": "2026-11-29T18:08:38.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Samsung 990 PRO vs 9100 PRO: Which SSD Should You Buy?",
+      "href": "/samsung-990-pro-vs-9100-pro",
+      "publishedAt": "2026-11-29T18:08:38.000Z",
+      "image": "/assets/illustrations/ssd.svg"
+    },
+    {
+      "title": "Hisense 75-inch U6 Pro Mini-LED Fire TV",
+      "href": "/hisense-75-u6-pro-article",
+      "publishedAt": "2026-11-29T15:49:28.000Z",
+      "image": "/assets/illustrations/tv.svg"
+    },
+    {
+      "title": "Holiday Tech Deals 2026: Gifts and Deals This Season",
+      "href": "/cyber-monday-deals",
+      "publishedAt": "2026-11-29T09:30:00.000Z"
+    },
+    {
+      "title": "MacBook Neo 13-inch: A18 Pro, 8GB Memory and Who Should Buy It",
+      "href": "/macbook-neo-13-article",
+      "publishedAt": "2026-11-28T17:32:41.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Samsung 9100 PRO 2TB SSD: Specs, PCIe 5.0 and Who Should Buy It",
+      "href": "/samsung-9100-pro-2tb-article",
+      "publishedAt": "2026-11-27T18:33:33.000Z",
+      "image": "/assets/illustrations/ssd.svg"
+    },
+    {
+      "title": "iPhone 18 Pro Max (Black, 512GB, Unlocked)",
+      "href": "/iphone-18-pro-max",
+      "publishedAt": "2026-11-27T09:53:12.000Z",
+      "image": "/assets/illustrations/phone.svg"
+    },
+    {
+      "title": "Black Friday Gaming PC Parts",
+      "href": "/black-friday-gaming-pc",
+      "publishedAt": "2026-11-27T08:08:26.000Z"
+    },
+    {
+      "title": "Roborock Qrevo Edge 3 Pro Review",
+      "href": "/roborock-qrevo-edge-3-pro",
+      "publishedAt": "2026-11-26T18:30:37.000Z",
+      "image": "/assets/illustrations/vacuum.svg"
+    },
+    {
+      "title": "iPad Pro 13-inch (M5, 256GB) Review",
+      "href": "/ipad-pro-13-m5",
+      "publishedAt": "2026-11-26T13:39:08.000Z",
+      "image": "/assets/illustrations/tablet.svg"
+    },
+    {
+      "title": "WHOOP 5.0/MG Review: Screenless Sleep and Recovery",
+      "href": "/whoop-5-mg-screenless",
+      "publishedAt": "2026-11-26T08:41:50.000Z",
+      "image": "/assets/illustrations/watch.svg"
+    },
+    {
+      "title": "HP 67 Black/Tri-Color Ink Cartridges (2-Pack) Review",
+      "href": "/hp-67-black-tri-color-ink",
+      "publishedAt": "2026-11-25T22:19:59.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "STARLINK Mini Kit: Backpack-Sized Satellite Internet",
+      "href": "/starlink-mini-kit",
+      "publishedAt": "2026-11-25T12:32:43.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver",
+      "href": "/macbook-pro-16-proled-xdr-m5-pro",
+      "publishedAt": "2026-11-25T08:33:36.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Selore USB-C Dual HDMI Dock: Windows vs Mac",
+      "href": "/selore-usb-c-dual-hdmi-dock",
+      "publishedAt": "2026-11-24T10:40:15.000Z",
+      "image": "/assets/illustrations/hub.svg"
+    },
+    {
+      "title": "Best Noise-Cancelling Headphones in 2026",
+      "href": "/best-noise-cancelling-headphones-2026",
+      "publishedAt": "2026-11-22T14:23:06.000Z",
+      "image": "/assets/illustrations/headphones.svg"
+    },
+    {
+      "title": "Best Gaming Console to Buy in 2026: PS5 vs Xbox",
+      "href": "/best-gaming-consoles-2026",
+      "publishedAt": "2026-11-22T14:22:51.000Z",
+      "image": "/assets/illustrations/console.svg"
+    },
+    {
+      "title": "Best Graphics Cards for Gaming in 2026: RTX 50 and Arc",
+      "href": "/best-graphics-cards-2026",
+      "publishedAt": "2026-11-22T14:22:51.000Z",
+      "image": "/assets/illustrations/gpu.svg"
+    },
+    {
+      "title": "Best MacBook to Buy in 2026: Air vs Pro",
+      "href": "/best-macbooks-2026",
+      "publishedAt": "2026-11-22T14:22:51.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Best Phones to Buy in 2026: iPhone 17 vs Galaxy S26 Ultra",
+      "href": "/best-phones-2026",
+      "publishedAt": "2026-11-22T14:22:51.000Z",
+      "image": "/assets/illustrations/phone.svg"
+    },
+    {
+      "title": "black friday smartwatches",
+      "href": "/black-friday-smartwatches",
+      "publishedAt": "2026-11-20T00:42:23.000Z"
+    },
+    {
+      "title": "black friday robot vacuums",
+      "href": "/black-friday-robot-vacuums",
+      "publishedAt": "2026-11-19T23:29:20.000Z"
+    },
+    {
+      "title": "Samsung 990 PRO 4TB SSD: Specs, PS5 Fit and Who Should Buy It",
+      "href": "/samsung-990-pro-4tb-article",
+      "publishedAt": "2026-11-18T13:44:58.000Z",
+      "image": "/assets/illustrations/ssd.svg"
+    },
+    {
+      "title": "Compare against the regular price",
+      "href": "/best-amazon-deals-this-week",
+      "publishedAt": "2026-11-17T08:27:41.000Z",
+      "image": "/assets/illustrations/streaming.svg"
+    },
+    {
+      "title": "Best Cheap Tablets Under $150 in 2026",
+      "href": "/best-cheap-tablets-under-150",
+      "publishedAt": "2026-11-17T08:27:41.000Z",
+      "image": "/assets/illustrations/tablet.svg"
+    },
+    {
+      "title": "Best Tech Gadgets Under $30 in 2026: Small Gadgets Worth Buying",
+      "href": "/best-mini-gadgets-under-30",
+      "publishedAt": "2026-11-17T08:27:41.000Z",
+      "image": "/assets/illustrations/charger.svg"
+    },
+    {
+      "title": "Best Portable Chargers for Travel in 2026",
+      "href": "/best-portable-chargers-for-travel",
+      "publishedAt": "2026-11-17T08:27:41.000Z",
+      "image": "/assets/illustrations/powerbank.svg"
+    },
+    {
+      "title": "Best Smartwatches Under $350 in 2026",
+      "href": "/best-smartwatches-under-350",
+      "publishedAt": "2026-11-17T08:27:41.000Z",
+      "image": "/assets/illustrations/watch.svg"
+    },
+    {
+      "title": "Best Robot Vacuums Under $300 in 2026: Budget Picks",
+      "href": "/best-budget-robot-vacuums-under-300",
+      "publishedAt": "2026-11-17T08:26:59.000Z",
+      "image": "/assets/illustrations/vacuum.svg"
+    },
+    {
+      "title": "Best PS5 Accessories Worth Buying in 2026",
+      "href": "/best-ps5-accessories-2026",
+      "publishedAt": "2026-11-17T08:26:59.000Z",
+      "image": "/assets/illustrations/ssd.svg"
+    },
+    {
+      "title": "Roborock vs Roomba in 2026: Which Robot Vacuum Is Better?",
+      "href": "/roborock-vs-roomba-2026",
+      "publishedAt": "2026-11-17T08:26:59.000Z",
+      "image": "/assets/illustrations/vacuum.svg"
+    },
+    {
+      "title": "Semi-Automatic Slingshot With a 12-Round Magazine: Is It Worth It?",
+      "href": "/genz-semi-automatic-slingshot-article",
+      "publishedAt": "2026-11-14T20:59:59.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "Samsung S85H 65-Inch OLED TV (2026): Is It Worth Buying?",
+      "href": "/samsung-65-s85h-oled-article",
+      "publishedAt": "2026-11-07T15:38:53.000Z",
+      "image": "/assets/illustrations/tv.svg"
+    },
+    {
+      "title": "RovyVon Aurora A8 Keychain Light",
+      "href": "/led-keychain-light",
+      "publishedAt": "2026-10-25T09:48:41.000Z",
+      "image": "/assets/illustrations/flashlight.svg"
+    },
+    {
+      "title": "ACASIS Magnetic NVMe SSD Enclosure",
+      "href": "/mini-ssd-enclosure",
+      "publishedAt": "2026-10-25T09:48:41.000Z",
+      "image": "/assets/illustrations/ssd.svg"
+    },
+    {
+      "title": "JOBY GripTight ONE Micro Stand",
+      "href": "/portable-phone-tripod",
+      "publishedAt": "2026-10-25T09:48:41.000Z",
+      "image": "/assets/illustrations/tripod.svg"
+    },
+    {
+      "title": "UGREEN Magnetic Cable Clips",
+      "href": "/usb-c-cable-organizer",
+      "publishedAt": "2026-10-25T09:48:41.000Z",
+      "image": "/assets/illustrations/cable.svg"
+    },
+    {
+      "title": "ESR MagSafe Wallet Stand",
+      "href": "/magnetic-phone-stand-wallet",
+      "publishedAt": "2026-10-25T09:47:51.000Z",
+      "image": "/assets/illustrations/phone-stand.svg"
+    },
+    {
+      "title": "Fanttik B10 Pro Max Electric Air Duster",
+      "href": "/mini-electric-air-duster",
+      "publishedAt": "2026-10-25T09:47:51.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "UGREEN Nexode Mini 30W Review",
+      "href": "/ugreen-nexode-mini-30w",
+      "publishedAt": "2026-10-25T09:47:51.000Z",
+      "image": "/assets/illustrations/charger.svg"
+    },
+    {
+      "title": "Anker MagGo Power Bank Review",
+      "href": "/anker-maggo-power-bank",
+      "publishedAt": "2026-10-25T09:47:13.000Z",
+      "image": "/assets/illustrations/powerbank.svg"
+    },
+    {
+      "title": "KeySmart SmartCard Tracker Review",
+      "href": "/keysmart-smartcard-tracker",
+      "publishedAt": "2026-10-25T09:47:13.000Z",
+      "image": "/assets/illustrations/tracker.svg"
+    },
+    {
+      "title": "OLIGHT iMini 2 Flashlight Review",
+      "href": "/olight-imini-2-flashlight",
+      "publishedAt": "2026-10-25T09:47:13.000Z",
+      "image": "/assets/illustrations/flashlight.svg"
+    },
+    {
+      "title": "Apple AirTag Review",
+      "href": "/apple-airtag",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/tracker.svg"
+    },
+    {
+      "title": "Mini GaN Charger 65W Review",
+      "href": "/mini-gan-charger-65w",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/charger.svg"
+    },
+    {
+      "title": "Phone Cooler Ice Card Review",
+      "href": "/phone-cooler-ice-card",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "Ultra-Mini Webcam Review",
+      "href": "/ultra-mini-webcam",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/webcam.svg"
+    },
+    {
+      "title": "Ultra-Slim Magnetic Power Bank Review",
+      "href": "/ultra-slim-magnetic-power-bank",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/powerbank.svg"
+    },
+    {
+      "title": "USB-C Power Meter Review",
+      "href": "/usb-c-power-meter",
+      "publishedAt": "2026-10-25T08:58:13.000Z",
+      "image": "/assets/illustrations/meter.svg"
+    },
+    {
+      "title": "Best iPhone Duo Cases in 2026: Clear, Rugged and MagSafe",
+      "href": "/iphone-duo-cases",
+      "publishedAt": "2026-10-24T15:16:29.000Z",
+      "image": "/assets/illustrations/foldable.svg"
+    },
+    {
+      "title": "Outlet Extender Stick for Behind a Couch: Reach Hidden Outlets",
+      "href": "/outlet-extender-stick",
+      "publishedAt": "2026-10-23T12:32:34.000Z",
+      "image": "/assets/illustrations/outlet.svg"
+    },
+    {
+      "title": "Mini Gadgets — Gadgets Finds",
+      "href": "/mini-gadgets",
+      "publishedAt": "2026-10-23T09:08:53.000Z",
+      "image": "/assets/illustrations/cleaner.svg"
+    },
+    {
+      "title": "YTT Touchscreen Screen Cleaner Spray Review",
+      "href": "/ytt-touchscreen-cleaner",
+      "publishedAt": "2026-10-22T18:06:49.000Z",
+      "image": "/assets/illustrations/cleaner.svg"
+    },
+    {
+      "title": "Best Foldable Phones of 2026: Pixel, Galaxy Z Fold 8 and iPhone Duo",
+      "href": "/best-foldable-phones-2026",
+      "publishedAt": "2026-10-22T10:43:14.000Z",
+      "image": "/assets/illustrations/foldable.svg"
+    },
+    {
+      "title": "Amazon Outlet: What It Is and How to Find Real Deals",
+      "href": "/amazon-outlet-guide",
+      "publishedAt": "2026-09-28T12:23:39.000Z",
+      "image": "/assets/illustrations/deals.svg"
+    },
+    {
+      "title": "Roborock Saros Z70: Is the Robot Vacuum With an Arm Worth Buying?",
+      "href": "/roborock-saros-z70-article",
+      "publishedAt": "2026-09-26T09:52:08.000Z",
+      "image": "/assets/illustrations/vacuum.svg"
+    },
+    {
+      "title": "Apple Vision Pro 2: Has Apple Announced It?",
+      "href": "/apple-vision-pro-2-article",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/vr.svg"
+    },
+    {
+      "title": "Best Laptops for Programming in 2026: Developer Picks",
+      "href": "/best-laptops-developers-2026",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Best Smart Home Security Systems in 2026: DIY vs Professional",
+      "href": "/smart-home-security-systems-article",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/smart-home.svg"
+    },
+    {
+      "title": "Tech Trends 2026: What Is Actually Happening",
+      "href": "/tech-trends-2026",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "When Will the First Commercial 6G Network Arrive?",
+      "href": "/tech-trends-2026/6g-networks-begin-global-rollout",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "Tesla Optimus Gen 3: What Is Confirmed as of November 2026",
+      "href": "/tesla-optimus-gen-3-article",
+      "publishedAt": "2026-09-22T16:33:50.000Z",
+      "image": "/assets/illustrations/gadget.svg"
+    }
+  ]
+}

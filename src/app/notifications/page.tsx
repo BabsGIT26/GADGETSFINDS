@@ -1,171 +1,79 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
 import Header from '@/components/common/Header';
 import Icon from '@/components/ui/AppIcon';
+import latestFeed from '@/lib/search/latest-articles.json';
 
-interface Notification {
-  id: number;
-  type: 'breaking' | 'trending' | 'review' | 'update';
+type LatestArticle = {
   title: string;
-  description: string;
-  time: string;
-  read: boolean;
   href: string;
-}
-
-const mockNotifications: Notification[] = [
-  {
-    id: 3,
-    type: 'review',
-    title: 'New Review: Sony WH-2000XM6',
-    description: 'We published a full review of the Sony WH-2000XM6 headphones. See how they compare.',
-    time: '3 hours ago',
-    read: false,
-    href: '/best-noise-cancelling-headphones-2026#sony-wh-1000xm6',
-  },
-  {
-    id: 5,
-    type: 'trending',
-    title: 'Samsung Galaxy S26 Ultra vs iPhone 16 Pro',
-    description: 'Our comparison article is going viral — find out which flagship wins in 2026.',
-    time: '8 hours ago',
-    read: true,
-    href: '/best-phones-2026#iphone-17-vs-galaxy-s26-ultra',
-  },
-];
-
-const typeConfig: Record<Notification['type'], { icon: string; color: string; label: string }> = {
-  breaking: { icon: 'BoltIcon', color: 'text-red-500 bg-red-50', label: 'Breaking' },
-  trending: { icon: 'FireIcon', color: 'text-orange-500 bg-orange-50', label: 'Trending' },
-  review: { icon: 'StarIcon', color: 'text-yellow-500 bg-yellow-50', label: 'Review' },
-  update: { icon: 'ArrowPathIcon', color: 'text-blue-500 bg-blue-50', label: 'Update' },
+  publishedAt: string;
+  image?: string;
 };
 
+const ARTICLES = (latestFeed.articles ?? []) as LatestArticle[];
+
+function timeAgo(dateStr: string): string {
+  const then = new Date(dateStr).getTime();
+  if (!Number.isFinite(then)) return '';
+  const diff = Math.max(0, Math.floor((Date.now() - then) / 1000));
+  if (diff < 60) return 'just now';
+  if (diff < 3600) return `${Math.floor(diff / 60)}m ago`;
+  if (diff < 86400) return `${Math.floor(diff / 3600)}h ago`;
+  if (diff < 86400 * 2) return 'yesterday';
+  return `${Math.floor(diff / 86400)}d ago`;
+}
+
 export default function NotificationsPage() {
-  const [notifications, setNotifications] = useState<Notification[]>(mockNotifications);
-  const [filter, setFilter] = useState<'all' | 'unread'>('all');
-
-  const unreadCount = notifications.filter((n) => !n.read).length;
-
-  const markAllRead = () => {
-    setNotifications((prev) => prev.map((n) => ({ ...n, read: true })));
-  };
-
-  const markRead = (id: number) => {
-    setNotifications((prev) =>
-      prev.map((n) => (n.id === id ? { ...n, read: true } : n))
-    );
-  };
-
-  const filtered = filter === 'unread' ? notifications.filter((n) => !n.read) : notifications;
-
   return (
     <div className="min-h-screen bg-background">
       <Header />
       <main className="pt-20 pb-12">
         <div className="container mx-auto px-4 max-w-2xl">
-          {/* Page Header */}
-          <div className="flex items-center justify-between mb-6">
-            <div className="flex items-center space-x-3">
-              <div className="relative">
-                <Icon name="BellIcon" size={28} variant="outline" className="text-foreground" />
-                {unreadCount > 0 && (
-                  <span className="absolute -top-1 -right-1 w-5 h-5 bg-red-500 text-white text-xs font-bold rounded-full flex items-center justify-center">
-                    {unreadCount}
-                  </span>
-                )}
-              </div>
-              <div>
-                <h1 className="text-2xl font-bold text-foreground">Notifications</h1>
-                <p className="text-sm text-muted-foreground">
-                  {unreadCount > 0 ? `${unreadCount} unread` : 'All caught up!'}
-                </p>
-              </div>
+          <div className="flex items-center space-x-3 mb-6">
+            <Icon name="BellIcon" size={28} variant="outline" className="text-foreground" />
+            <div>
+              <h1 className="text-2xl font-bold text-foreground">Latest articles</h1>
+              <p className="text-sm text-muted-foreground">New guides and product articles, newest first</p>
             </div>
-            {unreadCount > 0 && (
-              <button
-                onClick={markAllRead}
-                className="text-sm text-blue-600 hover:text-blue-700 font-medium transition-colors"
-              >
-                Mark all as read
-              </button>
-            )}
           </div>
 
-          {/* Filter Tabs */}
-          <div className="flex space-x-1 mb-6 bg-muted rounded-lg p-1">
-            <button
-              onClick={() => setFilter('all')}
-              className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
-                filter === 'all' ?'bg-card text-foreground shadow-sm' :'text-muted-foreground hover:text-foreground'
-              }`}
-            >
-              All ({notifications.length})
-            </button>
-            <button
-              onClick={() => setFilter('unread')}
-              className={`flex-1 py-2 text-sm font-medium rounded-md transition-colors ${
-                filter === 'unread' ?'bg-card text-foreground shadow-sm' :'text-muted-foreground hover:text-foreground'
-              }`}
-            >
-              Unread ({unreadCount})
-            </button>
-          </div>
-
-          {/* Notifications List */}
           <div className="space-y-3">
-            {filtered.length === 0 ? (
+            {ARTICLES.length === 0 ? (
               <div className="text-center py-16">
                 <Icon name="BellSlashIcon" size={48} variant="outline" className="text-muted-foreground mx-auto mb-4" />
-                <p className="text-muted-foreground font-medium">No unread notifications</p>
-                <p className="text-sm text-muted-foreground mt-1">You&apos;re all caught up!</p>
+                <p className="text-muted-foreground font-medium">No articles yet</p>
               </div>
             ) : (
-              filtered.map((notification) => {
-                const config = typeConfig[notification.type];
-                return (
-                  <Link
-                    key={notification.id}
-                    href={notification.href}
-                    onClick={() => markRead(notification.id)}
-                    className={`block rounded-xl border transition-all hover:shadow-md ${
-                      notification.read
-                        ? 'bg-card border-border' :'bg-blue-50/40 border-blue-200'
-                    }`}
-                  >
-                    <div className="flex items-start space-x-4 p-4">
-                      {/* Icon */}
-                      <div className={`flex-shrink-0 w-10 h-10 rounded-full flex items-center justify-center ${config.color}`}>
-                        <Icon name={config.icon} size={20} variant="solid" />
-                      </div>
-
-                      {/* Content */}
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-center space-x-2 mb-1">
-                          <span className={`text-xs font-semibold uppercase tracking-wide ${config.color.split(' ')[0]}`}>
-                            {config.label}
-                          </span>
-                          {!notification.read && (
-                            <span className="w-2 h-2 bg-blue-500 rounded-full flex-shrink-0"></span>
-                          )}
-                        </div>
-                        <p className={`text-sm font-semibold leading-snug mb-1 ${notification.read ? 'text-foreground' : 'text-foreground'}`}>
-                          {notification.title}
-                        </p>
-                        <p className="text-xs text-muted-foreground leading-relaxed line-clamp-2">
-                          {notification.description}
-                        </p>
-                        <p className="text-xs text-muted-foreground mt-2">{notification.time}</p>
-                      </div>
-
-                      {/* Arrow */}
-                      <Icon name="ChevronRightIcon" size={16} variant="outline" className="text-muted-foreground flex-shrink-0 mt-1" />
+              ARTICLES.map((article) => (
+                <Link
+                  key={article.href}
+                  href={article.href}
+                  className="block rounded-xl border border-border bg-card transition-all hover:shadow-md"
+                >
+                  <div className="flex items-start space-x-4 p-4">
+                    {article.image ? (
+                      <img
+                        src={article.image}
+                        alt=""
+                        width={56}
+                        height={56}
+                        className="w-14 h-14 rounded-md object-cover bg-muted flex-shrink-0"
+                      />
+                    ) : (
+                      <span className="w-14 h-14 rounded-md bg-muted flex items-center justify-center flex-shrink-0">
+                        <Icon name="DocumentTextIcon" size={20} variant="outline" className="text-muted-foreground" />
+                      </span>
+                    )}
+                    <div className="flex-1 min-w-0">
+                      <p className="text-sm font-semibold leading-snug text-foreground">{article.title}</p>
+                      <p className="text-xs text-muted-foreground mt-2">{timeAgo(article.publishedAt)}</p>
                     </div>
-                  </Link>
-                );
-              })
+                    <Icon name="ChevronRightIcon" size={16} variant="outline" className="text-muted-foreground flex-shrink-0 mt-1" />
+                  </div>
+                </Link>
+              ))
             )}
           </div>
         </div>

@@ -6,145 +6,128 @@ import { usePathname } from 'next/navigation';
 import Icon from '@/components/ui/AppIcon';
 import AppImage from '@/components/ui/AppImage';
 import SiteSearch from '@/components/common/SiteSearch';
+import latestFeed from '@/lib/search/latest-articles.json';
 
-const STORAGE_KEY = 'gadgets_read_notif_ids';
+const STORAGE_KEY = 'gf_notif_last_opened';
+const DROPDOWN_COUNT = 8;
+const WEEK_MS = 7 * 24 * 60 * 60 * 1000;
 
-function getReadIds(): Set<string> {
-  if (typeof window === 'undefined') return new Set();
+type LatestArticle = {
+  title: string;
+  href: string;
+  publishedAt: string;
+  image?: string;
+};
+
+const ALL_ARTICLES = (latestFeed.articles ?? []) as LatestArticle[];
+const LATEST_ARTICLES = ALL_ARTICLES.slice(0, DROPDOWN_COUNT);
+
+function getLastOpened(): number | null {
+  if (typeof window === 'undefined') return null;
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? new Set(JSON.parse(raw)) : new Set();
+    if (!raw) return null;
+    const t = Date.parse(raw);
+    return Number.isFinite(t) ? t : null;
   } catch {
-    return new Set();
+    return null;
   }
 }
 
-function saveReadIds(ids: Set<string>) {
+function saveLastOpened(ts: number) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(ids)));
+    localStorage.setItem(STORAGE_KEY, new Date(ts).toISOString());
   } catch {
     // ignore
   }
 }
 
-interface Notification {
-  id: string;
-  type: 'breaking' | 'trending' | 'review' | 'update';
-  title: string;
-  description: string;
-  time: string;
-  read: boolean;
-  href: string;
+function countNewArticles(since: number): number {
+  return ALL_ARTICLES.filter((article) => {
+    const published = Date.parse(article.publishedAt);
+    return Number.isFinite(published) && published > since;
+  }).length;
 }
 
-const typeConfig: Record<Notification['type'], { icon: string; color: string; label: string }> = {
-  breaking: { icon: 'BoltIcon', color: 'text-red-500 bg-red-50', label: 'Breaking' },
-  trending: { icon: 'FireIcon', color: 'text-orange-500 bg-orange-50', label: 'Trending' },
-  review: { icon: 'StarIcon', color: 'text-yellow-500 bg-yellow-50', label: 'Review' },
-  update: { icon: 'ArrowPathIcon', color: 'text-blue-500 bg-blue-50', label: 'Update' },
-};
-
 function timeAgo(dateStr: string): string {
-  const now = Date.now();
   const then = new Date(dateStr).getTime();
-  const diff = Math.floor((now - then) / 1000);
-  if (diff < 60) return `${diff}s ago`;
+  if (!Number.isFinite(then)) return '';
+  const diff = Math.max(0, Math.floor((Date.now() - then) / 1000));
+  if (diff < 60) return 'just now';
   if (diff < 3600) return `${Math.floor(diff / 60)}m ago`;
   if (diff < 86400) return `${Math.floor(diff / 3600)}h ago`;
+  if (diff < 86400 * 2) return 'yesterday';
   return `${Math.floor(diff / 86400)}d ago`;
+}
+
+function badgeLabel(count: number): string {
+  return count > 9 ? '9+' : String(count);
 }
 
 const Header = () => {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isNotifOpen, setIsNotifOpen] = useState(false);
-  const [notifications, setNotifications] = useState<Notification[]>([]);
-  const [notifFilter, setNotifFilter] = useState<'all' | 'unread'>('all');
+  const [badgeCount, setBadgeCount] = useState(0);
+  const [highlightSince, setHighlightSince] = useState<number | null>(null);
   const notifRef = useRef<HTMLDivElement>(null);
+  const notifButtonRef = useRef<HTMLButtonElement>(null);
 
   const [isDark, setIsDark] = useState(false);
 
-useEffect(() => {
-  setIsDark(document.documentElement.classList.contains('dark'));
-}, []);
-
-const toggleTheme = () => {
-  const next = !isDark;
-  setIsDark(next);
-  document.documentElement.classList.toggle('dark', next);
-  localStorage.setItem('theme', next ? 'dark' : 'light');
-};
-
-  // Fetch real news and convert to notifications
   useEffect(() => {
-    const fetchNotifications = async () => {
-      try {
-        const res = await fetch('/api/news?category=technology&pageSize=5');
-        const data = await res.json();
-        if (data.useMockData || !data.articles?.length) return;
-
-        const readIds = getReadIds();
-
-        const notifs: Notification[] = data.articles
-          .filter((a: { title?: string; description?: string; publishedAt?: string }) => a.title && a.title !== '[Removed]')
-          .slice(0, 5)
-          .map((a: { title: string; description?: string; publishedAt: string; url: string }, i: number) => ({
-            id: `news-${i}`,
-            type: i === 0 ? 'breaking' : i % 2 === 0 ? 'trending' : 'update',
-            title: a.title,
-            description: a.description || '',
-            time: timeAgo(a.publishedAt),
-            read: readIds.has(`news-${i}`),
-            href: '/',
-          }));
-
-        setNotifications(notifs);
-      } catch {
-        // silently fail — no notifications shown if fetch fails
-      }
-    };
-
-    fetchNotifications();
+    setIsDark(document.documentElement.classList.contains('dark'));
   }, []);
 
-  const unreadCount = notifications.filter((n) => !n.read).length;
+  const toggleTheme = () => {
+    const next = !isDark;
+    setIsDark(next);
+    document.documentElement.classList.toggle('dark', next);
+    localStorage.setItem('theme', next ? 'dark' : 'light');
+  };
 
-  const markAllRead = () => {
-    setNotifications((prev) => {
-      const updated = prev.map((n) => ({ ...n, read: true }));
-      const readIds = getReadIds();
-      updated.forEach((n) => readIds.add(n.id));
-      saveReadIds(readIds);
-      return updated;
+  useEffect(() => {
+    const lastOpened = getLastOpened();
+    const since = lastOpened ?? Date.now() - WEEK_MS;
+    setBadgeCount(countNewArticles(since));
+  }, []);
+
+  const toggleNotif = () => {
+    setIsNotifOpen((prev) => {
+      const next = !prev;
+      if (next) {
+        const lastOpened = getLastOpened();
+        setHighlightSince(lastOpened ?? Date.now() - WEEK_MS);
+        saveLastOpened(Date.now());
+        setBadgeCount(0);
+      }
+      return next;
     });
   };
 
-  const markRead = (id: string) => {
-    setNotifications((prev) => {
-      const updated = prev.map((n) => (n.id === id ? { ...n, read: true } : n));
-      const readIds = getReadIds();
-      readIds.add(id);
-      saveReadIds(readIds);
-      return updated;
-    });
-  };
-
-  const filteredNotifs = notifFilter === 'unread'
-    ? notifications.filter((n) => !n.read)
-    : notifications;
-
-  // Close dropdown when clicking outside
   useEffect(() => {
     const handleClickOutside = (e: MouseEvent) => {
-      if (notifRef.current && !notifRef.current.contains(e.target as Node)) {
-        setIsNotifOpen(false);
-      }
+      const target = e.target as Node;
+      if (notifRef.current?.contains(target) || notifButtonRef.current?.contains(target)) return;
+      setIsNotifOpen(false);
+    };
+    const handleKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsNotifOpen(false);
     };
     if (isNotifOpen) {
       document.addEventListener('mousedown', handleClickOutside);
+      document.addEventListener('keydown', handleKey);
     }
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKey);
+    };
   }, [isNotifOpen]);
+
+  useEffect(() => {
+    setIsNotifOpen(false);
+    setIsMobileMenuOpen(false);
+  }, [pathname]);
 
   const navItems = [
     { label: 'Home', href: '/', icon: 'HomeIcon' },
@@ -182,6 +165,9 @@ const toggleTheme = () => {
   ];
 
   const isActive = (href: string) => pathname === href;
+
+  const notifAriaLabel =
+    badgeCount > 0 ? `Latest articles, ${badgeLabel(badgeCount)} new` : 'Latest articles';
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-card shadow-md">
@@ -237,132 +223,49 @@ const toggleTheme = () => {
                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
               </svg>
             </a>
-            {/* Notifications as nav item with dropdown */}
-            <div className="relative" ref={notifRef}>
-              <button
-                onClick={() => setIsNotifOpen((prev) => !prev)}
-                className={`flex items-center space-x-1.5 px-2.5 py-2 rounded-lg text-sm font-medium transition-colors relative ${
-                  isNotifOpen ? 'text-primary bg-primary/10' : 'text-muted-foreground hover:text-foreground hover:bg-muted'
-                }`}
-              >
-                <span className="relative">
-                  <Icon name="BellIcon" size={16} variant="outline" />
-                  {unreadCount > 0 && (
-                    <span className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-red-500 text-white text-[9px] font-bold rounded-full flex items-center justify-center leading-none">
-                      {unreadCount}
-                    </span>
-                  )}
-                </span>
-              </button>
-
-              {/* Notification Dropdown Panel */}
-              {isNotifOpen && (
-                <div className="absolute right-0 top-12 w-96 bg-card border border-border rounded-xl shadow-2xl z-50 overflow-hidden">
-                  {/* Header */}
-                  <div className="flex items-center justify-between px-4 py-3 border-b border-border">
-                    <h3 className="font-bold text-base text-foreground">Notifications</h3>
-                    {unreadCount > 0 && (
-                      <button
-                        onClick={markAllRead}
-                        className="text-xs text-blue-600 hover:text-blue-700 font-medium transition-colors"
-                      >
-                        Mark all as read
-                      </button>
-                    )}
-                  </div>
-
-                  {/* Filter Tabs */}
-                  <div className="flex border-b border-border">
-                    <button
-                      onClick={() => setNotifFilter('all')}
-                      className={`flex-1 py-2.5 text-sm font-medium transition-colors ${
-                        notifFilter === 'all' ? 'text-blue-600 border-b-2 border-blue-600' : 'text-muted-foreground hover:text-foreground'
-                      }`}
-                    >
-                      All
-                    </button>
-                    <button
-                      onClick={() => setNotifFilter('unread')}
-                      className={`flex-1 py-2.5 text-sm font-medium transition-colors ${
-                        notifFilter === 'unread' ? 'text-blue-600 border-b-2 border-blue-600' : 'text-muted-foreground hover:text-foreground'
-                      }`}
-                    >
-                      Unread {unreadCount > 0 && `(${unreadCount})`}
-                    </button>
-                  </div>
-
-                  {/* Notifications List */}
-                  <div className="max-h-[420px] overflow-y-auto">
-                    {filteredNotifs.length === 0 ? (
-                      <div className="flex flex-col items-center justify-center py-12 text-center px-4">
-                        <Icon name="BellSlashIcon" size={36} variant="outline" className="text-muted-foreground mb-3" />
-                        <p className="text-sm font-medium text-muted-foreground">No notifications</p>
-                        <p className="text-xs text-muted-foreground mt-1">You're all caught up!</p>
-                      </div>
-                    ) : (
-                      filteredNotifs.map((notification) => {
-                        const config = typeConfig[notification.type];
-                        return (
-                          <Link
-                            key={notification.id}
-                            href={notification.href}
-                            onClick={() => {
-                              markRead(notification.id);
-                              setIsNotifOpen(false);
-                            }}
-                            className={`flex items-start space-x-3 px-4 py-3 hover:bg-muted transition-colors border-b border-border/50 last:border-0 ${
-                              !notification.read ? 'bg-blue-50/30' : ''
-                            }`}
-                          >
-                            <div className={`flex-shrink-0 w-9 h-9 rounded-full flex items-center justify-center mt-0.5 ${config.color}`}>
-                              <Icon name={config.icon} size={16} variant="solid" />
-                            </div>
-                            <div className="flex-1 min-w-0">
-                              <div className="flex items-center space-x-1.5 mb-0.5">
-                                <span className={`text-[10px] font-bold uppercase tracking-wide ${config.color.split(' ')[0]}`}>
-                                  {config.label}
-                                </span>
-                                {!notification.read && (
-                                  <span className="w-1.5 h-1.5 bg-blue-500 rounded-full flex-shrink-0"></span>
-                                )}
-                              </div>
-                              <p className="text-sm font-semibold text-foreground leading-snug line-clamp-1">
-                                {notification.title}
-                              </p>
-                              <p className="text-xs text-muted-foreground mt-0.5 line-clamp-2 leading-relaxed">
-                                {notification.description}
-                              </p>
-                              <p className="text-[11px] text-muted-foreground mt-1">{notification.time}</p>
-                            </div>
-                          </Link>
-                        );
-                      })
-                    )}
-                  </div>
-                </div>
-              )}
-            </div>
           </nav>
 
-          {/* Right side: Hamburger — always top-right */}
+          {/* Right side: search, theme, latest articles, menu */}
           <div className="flex items-center flex-shrink-0 ml-auto lg:ml-0">
             <SiteSearch />
             <button
-  onClick={toggleTheme}
-  aria-label="Toggle dark mode"
-  className="p-2 text-foreground hover:bg-muted rounded-md transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
->
-  {isDark ? (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-    </svg>
-  ) : (
-    <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-    </svg>
-  )}
-</button>
-            
+              onClick={toggleTheme}
+              aria-label="Toggle dark mode"
+              className="p-2 text-foreground hover:bg-muted rounded-md transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
+            >
+              {isDark ? (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              ) : (
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                </svg>
+              )}
+            </button>
+
+            <button
+              ref={notifButtonRef}
+              type="button"
+              onClick={toggleNotif}
+              aria-label={notifAriaLabel}
+              aria-expanded={isNotifOpen}
+              aria-haspopup="dialog"
+              aria-controls="latest-articles-panel"
+              className={`p-2 rounded-md transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center relative ${
+                isNotifOpen ? 'text-primary bg-primary/10' : 'text-foreground hover:bg-muted'
+              }`}
+            >
+              <span className="relative">
+                <Icon name="BellIcon" size={20} variant="outline" />
+                {badgeCount > 0 && (
+                  <span className="absolute -top-1.5 -right-2 min-w-[1.1rem] h-4 px-0.5 bg-red-500 text-white text-[9px] font-bold rounded-full flex items-center justify-center leading-none">
+                    {badgeLabel(badgeCount)}
+                  </span>
+                )}
+              </span>
+            </button>
+
             <button
               className="p-2 text-foreground hover:bg-muted rounded-md transition-colors min-w-[44px] min-h-[44px] flex items-center justify-center"
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -394,30 +297,76 @@ const toggleTheme = () => {
               <span>{item.label}</span>
             </Link>
           ))}
-          {/* Notifications in mobile nav strip — icon only, no "Alerts" text */}
-          <button
-            type="button"
-            aria-label="Notifications"
-            onClick={() => setIsNotifOpen((prev) => !prev)}
-            className={`flex items-center px-2.5 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-colors flex-shrink-0 relative ${
-              isNotifOpen ? 'text-primary bg-primary/10' : 'text-muted-foreground hover:text-foreground hover:bg-muted'
-            }`}
-          >
-            <span className="relative">
-              <Icon name="BellIcon" size={14} variant="outline" />
-              {unreadCount > 0 && (
-                <span className="absolute -top-1.5 -right-1.5 w-3.5 h-3.5 bg-red-500 text-white text-[9px] font-bold rounded-full flex items-center justify-center leading-none">
-                  {unreadCount}
-                </span>
-              )}
-            </span>
-          </button>
         </nav>
       </div>
 
+      {isNotifOpen && (
+        <div
+          id="latest-articles-panel"
+          ref={notifRef}
+          role="dialog"
+          aria-label="Latest articles"
+          className="absolute top-full mt-1 z-50 w-[min(24rem,calc(100vw-1.5rem))] bg-card border border-border rounded-xl shadow-2xl overflow-hidden left-1/2 -translate-x-1/2 lg:left-auto lg:right-4 lg:translate-x-0"
+        >
+          <div className="flex items-center justify-between px-4 py-3 border-b border-border">
+            <h3 className="font-bold text-base text-foreground">Latest articles</h3>
+            <Link
+              href="/notifications"
+              onClick={() => setIsNotifOpen(false)}
+              className="text-xs text-blue-600 hover:text-blue-700 font-medium transition-colors"
+            >
+              View all
+            </Link>
+          </div>
+          <div className="max-h-[min(420px,70vh)] overflow-y-auto">
+            {LATEST_ARTICLES.length === 0 ? (
+              <div className="flex flex-col items-center justify-center py-12 text-center px-4">
+                <Icon name="BellSlashIcon" size={36} variant="outline" className="text-muted-foreground mb-3" />
+                <p className="text-sm font-medium text-muted-foreground">No articles yet</p>
+              </div>
+            ) : (
+              LATEST_ARTICLES.map((article) => {
+                const published = Date.parse(article.publishedAt);
+                const isNew = highlightSince !== null && Number.isFinite(published) && published > highlightSince;
+                return (
+                  <Link
+                    key={article.href}
+                    href={article.href}
+                    onClick={() => setIsNotifOpen(false)}
+                    className={`flex items-start space-x-3 px-4 py-3 hover:bg-muted transition-colors border-b border-border/50 last:border-0 ${
+                      isNew ? 'bg-blue-50/30 dark:bg-blue-500/10' : ''
+                    }`}
+                  >
+                    {article.image ? (
+                      <img
+                        src={article.image}
+                        alt=""
+                        width={40}
+                        height={40}
+                        className="w-10 h-10 rounded-md object-cover bg-muted flex-shrink-0"
+                      />
+                    ) : (
+                      <span className="w-10 h-10 rounded-md bg-muted flex items-center justify-center flex-shrink-0">
+                        <Icon name="DocumentTextIcon" size={16} variant="outline" className="text-muted-foreground" />
+                      </span>
+                    )}
+                    <div className="flex-1 min-w-0">
+                      <p className="text-sm font-semibold text-foreground leading-snug line-clamp-2">
+                        {article.title}
+                      </p>
+                      <p className="text-[11px] text-muted-foreground mt-1">{timeAgo(article.publishedAt)}</p>
+                    </div>
+                  </Link>
+                );
+              })
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Navigation dropdown menu — shown on all screen sizes */}
       {isMobileMenuOpen && (
-        <div className="absolute right-4 top-16 w-64 bg-card border border-border rounded-lg shadow-xl animate-slide-down max-h-[calc(100vh-5rem)] overflow-y-auto">
+        <div className="absolute top-full left-0 right-0 bg-card border-t border-border shadow-lg">
           <nav className="px-3 py-4 space-y-1">
             {/* On mobile: show all nav items */}
             <div className="lg:hidden">
