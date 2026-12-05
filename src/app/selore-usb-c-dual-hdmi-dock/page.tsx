@@ -55,7 +55,7 @@ export default function Page() {
       <article className="min-h-screen bg-background site-pad-top">
         <div className="container mx-auto px-4 pb-10 max-w-3xl">
           <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: Gadgets Finds is an Amazon Associate. We may earn from qualifying
+            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
             purchases if you buy through links on this page, at no extra cost to you.
           </p>
 

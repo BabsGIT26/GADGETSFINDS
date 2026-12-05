@@ -61,7 +61,7 @@ export default function Page() {
         {
           heading: "Is the Saros Z70 worth it at its price?",
           body: [
-            "At its $1,999.99 list price, no: you are paying a large premium for the arm. At around half of list, it becomes a fair price for a top-tier vac-mop with the arm as an extra.",
+            "At full list price, no: you are paying a large premium for the arm. At a deep discount, it becomes a fair price for a top-tier vac-mop with the arm as an extra.",
             <>
               If you want the dock and mopping without the arm, compare the Roborock Qrevo S Pro in our{" "}
               <a href="/roborock-vs-roomba-2026" className={link}>Roborock vs Roomba comparison</a>, or the deals in our{" "}
