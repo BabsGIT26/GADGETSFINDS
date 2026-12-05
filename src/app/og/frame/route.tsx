@@ -7,7 +7,6 @@ export const runtime = "nodejs";
 
 const ALLOWED = new Set([
   "cdn.idealo.com",
-  "m.media-amazon.com",
   "images.unsplash.com",
   "images.pexels.com",
   "images.pixabay.com",
