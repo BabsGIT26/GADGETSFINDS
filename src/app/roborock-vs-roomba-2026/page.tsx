@@ -41,10 +41,9 @@ const products: RoundupProduct[] = [
   },
   {
     id: "roomba-combo-10-max",
-    photoAsin: "B0FQKPJMSL",
     name: "iRobot Roomba Combo 10 Max",
     label: "Best Roomba",
-    url: amz("B0D9ZRH61T"),
+    url: amz("B0FQKPJMSL"),
     why: "Camera obstacle recognition, a retracting mop and the familiar iRobot app.",
     specs: [
       ["Suction", "Not published by iRobot"],
@@ -54,7 +53,7 @@ const products: RoundupProduct[] = [
     ],
     body: [
       "iRobot's current answer to Roborock's dock combos, model X085020. The camera can recognize shoes, cords and pet waste, which is what Roomba buyers usually pay for. The single mop pad scrubs back and forth with pressure, then lifts so the robot can cross carpet dry.",
-      "It costs more than the Qrevo S Pro at list price and has usually cost more on sale too. When we checked, the listing was sold by a third-party seller, so read the seller line before you buy.",
+      "It costs more than the Qrevo S Pro at list price and has usually cost more on sale too. Read the seller line on the listing before you buy.",
     ],
     skip: "price matters or your home is often dark. The camera maps less reliably in low light, and the Roborock costs less.",
     image: IMG,

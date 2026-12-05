@@ -75,7 +75,7 @@ const products: RoundupProduct[] = [
     id: "iphone-duo",
     name: "Apple iPhone Duo",
     label: "Best for iPhone users",
-    url: `https://www.amazon.com/s?k=iPhone+Duo&tag=${TAG}`,
+    url: amz("B0HJJ2N76L"),
     why: "Apple's first foldable, for people staying on iOS.",
     specs: [
       ["Inner / cover screen", "7.6 in / 5.4 in"],
@@ -84,10 +84,9 @@ const products: RoundupProduct[] = [
       ["Launch price (maker)", "$1,999"],
     ],
     body: [
-      "Apple's first foldable is a book-style phone with a 5.4-inch cover screen, a 7.6-inch nano-texture inner display, the A20 Pro chip, a titanium frame and IP68 protection. It is the only foldable that keeps iMessage, FaceTime and your Apple Watch working the way they do on any iPhone.",
+      "Apple's first foldable is a book-style phone with a 5.4-inch cover screen, a 7.6-inch nano-texture inner display, the A20 Pro chip, a titanium frame and IP68 protection. It is the only foldable that keeps iMessage, FaceTime and your Apple Watch working the way they do on any iPhone. The Amazon listing we link is the 512GB Star White unlocked model; Apple and carriers also sell other storage sizes and colors.",
     ],
     skip: "weight or zoom matters. It is the heaviest phone here and has no dedicated telephoto camera.",
-    note: "Amazon did not list the iPhone Duo itself when we checked on November 22, 2026, so this button opens an Amazon search. Apple and carriers sell it directly.",
     image: IMG,
   },
 ];
