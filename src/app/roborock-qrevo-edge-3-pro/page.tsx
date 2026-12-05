@@ -31,7 +31,7 @@ export default function Page() {
       <article className="min-h-screen bg-background pt-28 md:pt-32">
         <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
           <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: Gadgets Finds is an Amazon Associate. We may earn from qualifying
+            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
             purchases if you buy through links on this page, at no extra cost to you.
           </p>
 
@@ -140,7 +140,7 @@ export default function Page() {
           </p>
           <p className="text-muted-foreground mb-6">
             <span className="font-semibold text-foreground">Flagship Pricing & Consumables:</span> As a
-            premium flagship model (MSRP $1,499.99, though frequently discounted during major sales
+            premium flagship model (priced as a flagship, though frequently discounted during major sales
             events), ongoing replacement parts like filters, side brushes, and mop pads cost a bit
             more than entry-level bots.
           </p>

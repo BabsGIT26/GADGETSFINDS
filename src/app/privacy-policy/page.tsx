@@ -87,6 +87,13 @@ const PrivacyPolicyPage = () => {
 
   },
   {
+    title: 'Advertising and Third-Party Advertisers',
+    content: [
+    'Our pages load Google AdSense code. Third-party vendors, including Google, and other advertisers, including Amazon, may serve content and advertisements on or through our site, collect information directly from your browser, and place or recognize cookies on your device. Their use of that information is governed by their own privacy policies, not ours.',
+    'You can choose how personalised ads are handled in Google Ads Settings (adssettings.google.com), opt out of many third-party advertisers at www.aboutads.info/choices or optout.networkadvertising.org, and manage Amazon ads in your Amazon account settings.']
+
+  },
+  {
     title: 'Cookies and Local Storage',
     content: [
     'We use a small number of cookies and browser storage items: Google Analytics cookies (_ga and related), the X pixel cookie (_twclid and related, set only by X’s script), and local storage on your own device to remember your dark/light theme choice, which notifications you have read, and which comments you voted on. Local storage never leaves your device.',
