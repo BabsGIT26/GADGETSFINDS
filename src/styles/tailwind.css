@@ -135,11 +135,12 @@
     @apply bg-background text-foreground;
   }
 
-  /* Article titles must wrap at every viewport; never force horizontal scroll. */
+  /* Article titles wrap only after filling the content column; never overflow. */
   h1 {
     overflow-wrap: anywhere;
     word-wrap: break-word;
     max-width: 100%;
+    text-wrap: wrap;
   }
 }
 
