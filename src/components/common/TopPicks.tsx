@@ -23,6 +23,7 @@ export default async function TopPicks({
   title = "Quick picks",
   answer,
   note,
+  disclosure,
   plainLabels = false,
   compactMobile = false,
 }: {
@@ -31,6 +32,8 @@ export default async function TopPicks({
   /** Plain-language answer shown at the top of the box. */
   answer?: string;
   note?: string;
+  /** Affiliate disclosure shown close to the product buttons. */
+  disclosure?: string;
   plainLabels?: boolean;
   compactMobile?: boolean;
 }) {
@@ -47,6 +50,11 @@ export default async function TopPicks({
     >
       <h2 className="text-xs font-bold uppercase tracking-widest text-amber-800 dark:text-amber-300 mb-3">{title}</h2>
       {answer ? <p className="text-base md:text-lg text-foreground leading-relaxed mb-4">{answer}</p> : null}
+      {disclosure ? (
+        <p className="text-xs text-muted-foreground leading-relaxed mb-4">
+          <span className="text-red-600 font-semibold">Disclosure:</span> {disclosure}
+        </p>
+      ) : null}
       <ol className={compactMobile ? "space-y-2 md:space-y-3" : "space-y-3"}>
         {picks.map((pick) => (
           <li

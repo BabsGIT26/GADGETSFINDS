@@ -1,156 +1,362 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import type { ReactNode } from 'react';
 import Header from '@/components/common/Header';
 import Footer from '@/app/homepage/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Cookie Policy — Gadgets Finds Cookie Management',
-  description: 'Learn how Gadgets Finds uses cookies and tracking technologies, how to manage your cookie preferences, and what our data collection practices mean for you.',
+  title: 'Cookie Policy | Gadgets Finds',
+  description:
+    'How Gadgets Finds uses cookies and browser storage, including Amazon Associates cookies on amazon.com, Google Analytics 4, Vercel Analytics, and preferences stored on your device. How to control them in your browser.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
-    canonical: 'https://www.gadgets-finds.com/cookies'
+    canonical: 'https://www.gadgets-finds.com/cookies',
   },
   openGraph: {
     title: 'Cookie Policy',
-    description: 'Understand how we use cookies and manage your preferences.',
+    description:
+      'How Gadgets Finds uses cookies and browser storage, and how you can control them.',
     url: 'https://www.gadgets-finds.com/cookies',
     type: 'website',
     images: [
-    {
-      url: "https://img.rocket.new/generatedImages/rocket_gen_img_1313faca2-1768801814270.png",
-      width: 1200,
-      height: 630,
-      alt: 'Cookie Policy'
-    }]
-
+      {
+        url: 'https://www.gadgets-finds.com/og-home.png',
+        width: 1200,
+        height: 630,
+        alt: 'Cookie Policy',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     site: '@Gadgets_finds',
     creator: '@Gadgets_finds',
     title: 'Cookie Policy',
-    description: 'Understand how we use cookies and manage your preferences.',
-    images: ['https://www.gadgets-finds.com/assets/images/c25f7797a5e24e21877a902e49174fd6-1768753589028.png']
-  }
+    description:
+      'How Gadgets Finds uses cookies and browser storage, and how you can control them.',
+    images: ['https://www.gadgets-finds.com/og-home.png'],
+  },
 };
 
-interface SectionProps {
-  title: string;
-  content: string[];
+const P = 'text-brand-text-secondary mb-4 leading-relaxed';
+const A = 'text-brand-primary hover:text-brand-primary-hover underline';
+const UL = 'list-disc pl-5 space-y-2 text-brand-text-secondary leading-relaxed mb-4';
+
+function Section({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <section className="mb-8">
+      <h2 className="text-2xl font-bold text-brand-text-primary mb-4">{title}</h2>
+      {children}
+    </section>
+  );
 }
 
-const Section = ({ title, content }: SectionProps) =>
-<section className="mb-8">
-    <h2 className="text-2xl font-bold text-brand-text-primary mb-4">{title}</h2>
-    {content.map((paragraph, index) =>
-  <p key={index} className="text-brand-text-secondary mb-4 leading-relaxed">
-        {paragraph}
-      </p>
-  )}
-  </section>;
-
-
 const CookiePolicyPage = () => {
-  const sections = [
-  {
-    title: 'What Are Cookies',
-    content: [
-    'Cookies are small text files that are placed on your computer or mobile device when you visit a website. They are widely used to make websites work more efficiently and provide information to the owners of the site.',
-    'Cookies set by the website owner (in this case, Gadgets Finds) are called "first-party cookies." Cookies set by parties other than the website owner are called "third-party cookies." Third-party cookies enable third-party features or functionality to be provided on or through the website.']
-
-  },
-  {
-    title: 'How We Use Cookies',
-    content: [
-    'We use cookies for several reasons. Some cookies are required for technical reasons in order for our website to operate, and we refer to these as "essential" or "strictly necessary" cookies. Other cookies enable us to track and target the interests of our users to enhance the experience on our website.',
-    'Third parties serve cookies through our website for advertising, analytics, and other purposes. This is described in more detail below.']
-
-  },
-  {
-    title: 'Types of Cookies We Use',
-    content: [
-    'Essential Cookies: These cookies are strictly necessary to provide you with services available through our website and to use some of its features, such as access to secure areas. Because these cookies are strictly necessary to deliver the website, you cannot refuse them without impacting how our website functions.',
-    'Performance and Analytics Cookies: These cookies collect information about how you use our website, such as which pages you visit most often and if you receive error messages. These cookies help us improve how our website works and understand user behavior patterns.',
-    'Functionality Cookies: These cookies allow our website to remember choices you make (such as your username, language, or region) and provide enhanced, more personalized features. They may also be used to provide services you have requested, such as watching a video or commenting on a blog.',
-    'Targeting and Advertising Cookies: These cookies are used to deliver advertisements more relevant to you and your interests. They are also used to limit the number of times you see an advertisement and help measure the effectiveness of advertising campaigns.']
-
-  },
-  {
-    title: 'Third-Party Cookies',
-    content: [
-    'In addition to our own cookies, we may also use various third-party cookies to report usage statistics of the website, deliver advertisements on and through the website, and so on. These third-party services include Google Analytics, social media platforms, and advertising networks.',
-    'These third parties may use cookies, web beacons, and other tracking technologies to collect or receive information from our website and elsewhere on the internet and use that information to provide measurement services and target ads.']
-
-  },
-  {
-    title: 'Managing Cookies',
-    content: [
-    'You have the right to decide whether to accept or reject cookies. You can exercise your cookie preferences by clicking on the appropriate opt-out links provided in our cookie consent banner or by setting or amending your web browser controls.',
-    'Most web browsers automatically accept cookies, but you can usually modify your browser settings to decline cookies if you prefer. If you choose to decline cookies, you may not be able to fully experience the interactive features of our website.']
-
-  },
-  {
-    title: 'Browser Controls',
-    content: [
-    'You can set your browser to refuse all or some browser cookies, or to alert you when websites set or access cookies. If you disable or refuse cookies, please note that some parts of our website may become inaccessible or not function properly.',
-    'For more information about how to manage cookies in popular browsers: Chrome - Settings > Privacy and Security > Cookies; Firefox - Options > Privacy & Security > Cookies; Safari - Preferences > Privacy > Cookies; Edge - Settings > Privacy > Cookies.']
-
-  },
-  {
-    title: 'Do Not Track Signals',
-    content: [
-    'Some browsers have a "Do Not Track" feature that lets you tell websites that you do not want to have your online activities tracked. At this time, we do not respond to browser "Do Not Track" signals.']
-
-  },
-  {
-    title: 'Changes to This Cookie Policy',
-    content: [
-    'We may update this Cookie Policy from time to time to reflect changes in the cookies we use or for other operational, legal, or regulatory reasons. Please revisit this Cookie Policy regularly to stay informed about our use of cookies.']
-
-  },
-  {
-    title: 'Contact Us',
-    content: [
-    'If you have any questions about our use of cookies or this Cookie Policy, please contact us at info@gadgets-finds.com or write to us at Best Gadgets Finds LLC, 2105 Vista Oeste NW Suite E #3494 Albuquerque, NM 87120.']
-
-  }];
-
-
   return (
     <div className="min-h-screen bg-brand-dark">
       <Header />
       <div className="container mx-auto px-4 pb-12 max-w-4xl site-pad-top">
         <div className="mb-8">
           <Link
-            href="/homepage"
-            className="text-brand-primary hover:text-brand-primary-hover transition-colors inline-flex items-center mb-6">
-            
+            href="/"
+            className="text-brand-primary hover:text-brand-primary-hover transition-colors inline-flex items-center mb-6"
+          >
             <svg className="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M15 19l-7-7 7-7"
+              />
             </svg>
             Back to Home
           </Link>
           <h1 className="text-4xl md:text-5xl font-bold text-brand-text-primary mb-4">
             Cookie Policy
           </h1>
-          <p className="text-brand-text-secondary">
-            Last Updated: March 24, 2026
-          </p>
+          <p className="text-brand-text-secondary">Last updated: December 5, 2026</p>
         </div>
 
         <div className="prose prose-invert max-w-none">
           <p className="text-brand-text-secondary mb-8 text-lg">
-            This Cookie Policy explains how Gadgets Finds uses cookies and similar technologies to recognize you when you visit our website. It explains what these technologies are and why we use them, as well as your rights to control our use of them.
+            This Cookie Policy explains how Gadgets Finds uses cookies and similar technologies when
+            you visit{' '}
+            <a href="https://www.gadgets-finds.com" className={A}>
+              www.gadgets-finds.com
+            </a>
+            . It lists only what this site actually uses, and how you can control it. This site does
+            not show a cookie consent banner or a cookie settings panel.
           </p>
 
-          {sections.map((section, index) =>
-          <Section key={index} title={section.title} content={section.content} />
-          )}
+          <Section title="What cookies and local storage are">
+            <p className={P}>
+              Cookies are small text files that a site or a third party stores in your browser.
+              Cookies set on gadgets-finds.com are first-party cookies. Cookies set by another
+              company on its own domain, such as Amazon cookies on amazon.com, are third-party
+              cookies from our point of view.
+            </p>
+            <p className={P}>
+              Local storage is different from cookies. It stays in your browser and is not sent to
+              our servers with each page request. We use it only to remember a few preferences on
+              your device.
+            </p>
+          </Section>
+
+          <Section title="Amazon Associates cookies">
+            <p className={P}>
+              Gadgets Finds is a participant in the Amazon Services LLC Associates Program. This
+              site does not set Amazon cookies on gadgets-finds.com. When you click an affiliate
+              link, you leave our site and go to amazon.com. Amazon may then set its own cookies on
+              amazon.com so that a qualifying purchase can be credited to us. Those cookies are
+              controlled by Amazon and are covered by Amazon&apos;s own policies, not by a banner on
+              this site.
+            </p>
+            <p className={P}>
+              Read Amazon&apos;s{' '}
+              <a
+                href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Privacy Notice
+              </a>{' '}
+              and its{' '}
+              <a
+                href="https://www.amazon.com/gp/help/customer/display.html?nodeId=202135380"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Cookies and Internet Advertising
+              </a>{' '}
+              page for details.
+            </p>
+          </Section>
+
+          <Section title="Google Analytics 4">
+            <p className={P}>
+              We use Google Analytics 4 (measurement ID G-XVZBC35EG6) to see which pages are read.
+              Google Analytics sets first-party cookies on gadgets-finds.com, including:
+            </p>
+            <ul className={UL}>
+              <li>
+                <strong className="text-brand-text-primary">_ga</strong> — distinguishes one visitor
+                from another
+              </li>
+              <li>
+                <strong className="text-brand-text-primary">_ga_XVZBC35EG6</strong> — keeps session
+                and campaign information for this Analytics property
+              </li>
+            </ul>
+            <p className={P}>
+              Google may also set related cookies such as{' '}
+              <strong className="text-brand-text-primary">_gid</strong> or other{' '}
+              <strong className="text-brand-text-primary">_ga_*</strong> cookies as part of the same
+              service. We do not send names, emails, or other personal data you type on this site to
+              Google Analytics. When you click an Amazon link, the page may record an
+              &quot;amazon_click&quot; event with the page and product link, so we know which
+              recommendations are used. We do not see what you buy on Amazon.
+            </p>
+            <p className={P}>
+              Google&apos;s use of this data is described in the{' '}
+              <a
+                href="https://policies.google.com/privacy"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Google Privacy Policy
+              </a>{' '}
+              and{' '}
+              <a
+                href="https://policies.google.com/technologies/cookies"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Google&apos;s cookie policy
+              </a>
+              .
+            </p>
+            <p className={P}>
+              To opt out of Google Analytics on this site and others, you can install Google&apos;s{' '}
+              <a
+                href="https://tools.google.com/dlpage/gaoptout"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Analytics opt-out browser add-on
+              </a>
+              . You can also block or delete Analytics cookies in your browser settings, as
+              explained below.
+            </p>
+          </Section>
+
+          <Section title="Vercel Analytics">
+            <p className={P}>
+              This site is hosted on Vercel and uses Vercel Web Analytics to count page views.
+              Vercel states that Web Analytics is designed to work without cookies and does not use
+              them to track visitors. Vercel may still receive ordinary technical data from the
+              request itself, such as the page visited and your browser type, in order to run the
+              site. See{' '}
+              <a
+                href="https://vercel.com/docs/analytics/privacy-policy"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Vercel&apos;s Web Analytics privacy policy
+              </a>
+              .
+            </p>
+          </Section>
+
+          <Section title="Other third-party scripts">
+            <p className={P}>
+              We use the X (Twitter) website pixel (ID pwfa9) to measure whether posts and ads on X
+              bring visitors. That script may set cookies, including a first-party cookie named{' '}
+              <strong className="text-brand-text-primary">_twclid</strong> if you arrived from an ad
+              on X. X&apos;s use of this data is covered by the{' '}
+              <a
+                href="https://x.com/privacy"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                X Privacy Policy
+              </a>
+              .
+            </p>
+            <p className={P}>
+              The site also includes the Google AdSense script (publisher ID
+              ca-pub-9296171356976476). If ads are served, Google may set advertising cookies such
+              as <strong className="text-brand-text-primary">__gads</strong>,{' '}
+              <strong className="text-brand-text-primary">__gpi</strong>, or cookies on
+              Google&apos;s own domains. Those cookies are covered by{' '}
+              <a
+                href="https://policies.google.com/technologies/ads"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Google&apos;s advertising policies
+              </a>
+              . You can review or limit ad personalization in{' '}
+              <a
+                href="https://myadcenter.google.com"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Google&apos;s My Ad Center
+              </a>
+              .
+            </p>
+          </Section>
+
+          <Section title="Local storage on your device">
+            <p className={P}>
+              We store a few items in your browser&apos;s local storage. They stay on your device
+              and are not sent to us with each page load:
+            </p>
+            <ul className={UL}>
+              <li>
+                <strong className="text-brand-text-primary">theme</strong> — remembers whether you
+                chose light or dark mode
+              </li>
+              <li>
+                <strong className="text-brand-text-primary">gf_notif_last_opened</strong> —
+                remembers when you last opened the notification bell, so the badge can hide articles
+                you have already seen
+              </li>
+              <li>
+                <strong className="text-brand-text-primary">votes-{'{article slug}'}</strong> —
+                remembers which comments you voted on, on a given article, so the same vote is not
+                counted twice in your browser
+              </li>
+            </ul>
+            <p className={P}>
+              Site search does not save queries in cookies or local storage. Clearing your
+              browser&apos;s site data for gadgets-finds.com removes these items. The site will
+              still work, but your theme, notification, and vote preferences will reset.
+            </p>
+          </Section>
+
+          <Section title="How to control cookies">
+            <p className={P}>
+              This site does not have a cookie consent banner or a cookie settings page. You control
+              cookies and local storage through your browser:
+            </p>
+            <ul className={UL}>
+              <li>
+                Chrome: Settings &gt; Privacy and security &gt; Third-party cookies (or Delete
+                browsing data)
+              </li>
+              <li>Firefox: Settings &gt; Privacy &amp; Security &gt; Cookies and Site Data</li>
+              <li>Safari: Settings &gt; Safari (or Safari &gt; Settings) &gt; Privacy</li>
+              <li>
+                Edge: Settings &gt; Cookies and site permissions &gt; Manage and delete cookies and
+                site data
+              </li>
+            </ul>
+            <p className={P}>
+              You can block or delete cookies for this site, or for third parties, and you can clear
+              local storage the same way. Blocking cookies does not stop the site from loading, but
+              preferences such as dark mode will not be remembered, and analytics or ad measurement
+              may be limited. For Google Analytics specifically, use the{' '}
+              <a
+                href="https://tools.google.com/dlpage/gaoptout"
+                className={A}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                opt-out browser add-on
+              </a>{' '}
+              described above.
+            </p>
+          </Section>
+
+          <Section title="Do Not Track signals">
+            <p className={P}>
+              Some browsers have a &quot;Do Not Track&quot; feature. At this time, we do not respond
+              to browser Do Not Track signals. You can still block cookies, use the Google Analytics
+              opt-out add-on, or clear site data as described above.
+            </p>
+          </Section>
+
+          <Section title="Changes to this Cookie Policy">
+            <p className={P}>
+              We may update this Cookie Policy when the cookies or storage we use change, or for
+              legal or operational reasons. The date at the top of this page shows the latest
+              change.
+            </p>
+          </Section>
+
+          <Section title="Contact us">
+            <p className={P}>
+              If you have questions about this Cookie Policy, email{' '}
+              <a href="mailto:info@gadgets-finds.com" className={A}>
+                info@gadgets-finds.com
+              </a>{' '}
+              or write to Best Gadgets Finds LLC, 2105 Vista Oeste NW Suite E #3494, Albuquerque, NM
+              87120. Our{' '}
+              <Link href="/privacy-policy" className={A}>
+                Privacy Policy
+              </Link>{' '}
+              and{' '}
+              <Link href="/affiliate-disclosure" className={A}>
+                Affiliate Disclosure
+              </Link>{' '}
+              have more detail on data use and Amazon links.
+            </p>
+          </Section>
         </div>
       </div>
       <Footer />
-    </div>);
-
+    </div>
+  );
 };
 
 export default CookiePolicyPage;

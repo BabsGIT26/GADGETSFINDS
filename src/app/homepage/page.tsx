@@ -115,6 +115,7 @@ export default async function Homepage() {
               <TopPicks
                 title="Top picks from our guides"
                 note="Brands do not pay to be included in our guides. Check today’s live price; a markdown appears only when the listing itself shows one."
+                disclosure="As an Amazon Associate we earn from qualifying purchases. Prices and availability can change."
                 picks={[
                   { label: 'Best travel power bank', name: 'Anker 20,000mAh 87W (built-in cable)', why: 'From our travel chargers guide.', url: 'https://www.amazon.com/dp/B0CXDQXC3Q?tag=gadgetsfindswebsite-20', image: illustrationPath('powerbank') },
                   { label: 'Best value streaming', name: 'Fire TV Stick 4K Select', why: 'From our Amazon deals guide.', url: 'https://www.amazon.com/dp/B0C6W3D4RM?tag=gadgetsfindswebsite-20', image: illustrationPath('streaming') },
