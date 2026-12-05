@@ -7,7 +7,7 @@ import ArticleJsonLd from "@/components/common/ArticleJsonLd";
 import Byline from "@/components/common/Byline";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
-import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
+import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
 
 const go = (url: string) => url;
 
@@ -106,7 +106,7 @@ export default function ProductArticle({
             </p>
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
-          <h1 className="text-[1.8rem] sm:text-[3rem] md:text-[4.8rem] font-bold tracking-tight text-foreground leading-tight mb-4 whitespace-nowrap">{title}</h1>
+          <h1 className={H1}>{title}</h1>
           <Byline updated={updated} sourceNote={showSourceNote ? "Specs from maker pages and retailer listings" : false} />
           <p className={LEAD}>{answer}</p>
           {ctaButton}

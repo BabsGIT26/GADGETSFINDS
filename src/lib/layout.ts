@@ -5,7 +5,7 @@
 export const PAGE = "min-h-screen bg-background site-pad-top";
 export const CONTAINER = "mx-auto w-full max-w-4xl px-4 sm:px-6 pb-8 md:pb-12";
 export const EYEBROW = "text-xs font-bold uppercase tracking-widest text-primary mb-2";
-export const H1 = "text-3xl md:text-5xl font-bold text-foreground leading-tight mb-4";
+export const H1 = "text-[clamp(1.75rem,1.2rem+2.2vw,3.15rem)] font-bold tracking-tight text-foreground leading-tight mb-4 whitespace-normal break-words [overflow-wrap:anywhere] text-balance max-w-full";
 export const H2 = "text-2xl md:text-3xl font-bold text-foreground leading-snug mt-12 mb-4 site-scroll";
 export const H3 = "text-lg md:text-xl font-semibold text-foreground mt-6 mb-2";
 export const P = "text-base text-muted-foreground leading-relaxed mb-4";

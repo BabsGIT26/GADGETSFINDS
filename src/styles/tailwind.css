@@ -134,6 +134,13 @@
   body {
     @apply bg-background text-foreground;
   }
+
+  /* Article titles must wrap at every viewport; never force horizontal scroll. */
+  h1 {
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+    max-width: 100%;
+  }
 }
 
 @layer utilities {
