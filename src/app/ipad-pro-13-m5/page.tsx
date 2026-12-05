@@ -31,8 +31,8 @@ export default function Page() {
       <article className="min-h-screen bg-background pt-28 md:pt-32">
         <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
           <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure:  We may earn from qualifying
-            purchases if you buy through links on this page, at no extra cost to you.
+            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
+            purchases made through links on this page, at no extra cost to you.
           </p>
 
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Tablets</p>

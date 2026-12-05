@@ -43,7 +43,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     {
       id: 37,
       title: "Surface Laptop 13.8",
-      excerpt: "Snapdragon X2 Elite, 16GB, 1TB touchscreen. 42% off right now.",
+      excerpt: "Snapdragon X2 Elite, 16GB, 1TB touchscreen. Check today's live price.",
       category: "Review",
       image: "/assets/illustrations/laptop.svg",
       alt: "Microsoft Surface Laptop 13.8-inch",
@@ -56,7 +56,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     {
       id: 36,
       title: "MacBook Pro 16 M5 Max",
-      excerpt: "16.3-inch touch PROLED XDR, 36GB, 2TB. $1,000 off, 21%, right now.",
+      excerpt: "16.3-inch touch PROLED XDR, 36GB, 2TB. Check today's live price.",
       category: "Review",
       image: "/assets/illustrations/laptop.svg",
       alt: "Silver 16.3-inch MacBook Pro with M5 Max",
@@ -69,7 +69,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     {
       id: 35,
       title: "Samsung Galaxy S26 Ultra 256GB",
-      excerpt: "20% off in the holiday deals. Unlocked, with a Privacy Display, a 200MP camera, and 60W charging.",
+      excerpt: "Unlocked, with a Privacy Display, a 200MP camera, and 60W charging. Check today's live price.",
       category: "Review",
       image: "/assets/illustrations/phone.svg",
       alt: "Samsung Galaxy S26 Ultra 256GB",
@@ -369,8 +369,8 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
     },
     {
       id: 11,
-      title: "Lowest Prices for NVIDIA RTX 50-Series GPUs on Amazon Right Now",
-      excerpt: "Current lowest prices for RTX 5090, 5080, 5070 Ti, 5070, and 5060 Ti as prices skyrocket. Check stock and deals.",
+      title: "NVIDIA RTX 50-Series GPUs: Which Cards to Check Today",
+      excerpt: "RTX 5090, 5080, 5070 Ti, 5070, and 5060 Ti compared. Check stock and today's live price.",
       category: "Deals",
       image: "/assets/illustrations/gpu.svg",
       alt: "ASUS ROG Astral GeForce RTX 5090",

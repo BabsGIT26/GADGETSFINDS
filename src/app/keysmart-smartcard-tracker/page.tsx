@@ -30,7 +30,7 @@ export default function Page() {
       <article className="min-h-screen bg-background site-pad-top">
         <div className="container mx-auto px-4 pb-10 max-w-3xl">
           <p className="text-xs text-muted-foreground mb-2 leading-relaxed">
-            <span className="text-red-600 font-semibold">Disclosure:</span> Gadgets Finds is an Amazon Associate. We may earn from qualifying purchases.
+            <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
           </p>
 
           <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Tracking</p>
