@@ -32,7 +32,7 @@ const products: RoundupProduct[] = [
       ["Extras", "Built-in S Pen"],
     ],
     body: [
-      "Samsung's 2026 Ultra, on sale since March 2026, with a launch price from $1,299 for 256GB. The reasons to pay for it are the large screen, the S Pen in the body, and the telephoto cameras.",
+      "Samsung's 2026 Ultra, on sale since March 2026, with 256GB as the base storage. The reasons to pay for it are the large screen, the S Pen in the body, and the telephoto cameras.",
       "Confirm the listing is the US unlocked model sold by Amazon before you buy.",
     ],
     skip: "you want a phone you can use with one hand, or you will never touch the S Pen or the zoom. The S26 FE costs far less.",
@@ -67,7 +67,7 @@ const products: RoundupProduct[] = [
       ["Extras", "8GB RAM, 256GB storage"],
     ],
     body: [
-      "Samsung's Fan Edition keeps the Galaxy software and features at a lower price. The Amazon listing shows a list price of $799.99 and lower sale prices; read the live price.",
+      "Samsung's Fan Edition keeps the Galaxy software and features at a lower price. Read the live price on the listing for today's price and any sale.",
     ],
     skip: "you need the best low-light zoom. The Ultra is the camera phone.",
   },
@@ -81,7 +81,7 @@ const products: RoundupProduct[] = [
       ["Screen", "6.3-inch OLED, ProMotion 120Hz"],
       ["Chip", "Apple A19"],
       ["Cameras", "Dual 48MP rear"],
-      ["Extras", "256GB base storage, launch price from $799"],
+      ["Extras", "256GB base storage"],
     ],
     body: [
       "Apple's September 2025 iPhone 17 brought the 120Hz ProMotion screen to the base model and started at 256GB. It is the iPhone most people should buy.",

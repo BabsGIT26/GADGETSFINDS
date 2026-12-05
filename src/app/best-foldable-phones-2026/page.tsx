@@ -27,7 +27,6 @@ const products: RoundupProduct[] = [
       ["Inner / cover screen", "8.0 in / 6.5 in"],
       ["Weight", "239 g"],
       ["Water resistance", "IP68"],
-      ["Launch price (maker)", "$1,899"],
     ],
     body: [
       "The most complete foldable for most people: a large 8-inch inner screen, a full-size 6.5-inch cover screen, a real 5x telephoto camera and full IP68 dust and water resistance, which most foldables still lack. Google's Tensor G6 runs clean Android with Gemini built in.",
@@ -45,7 +44,6 @@ const products: RoundupProduct[] = [
       ["Inner / cover screen", "7.6 in / 5.5 in"],
       ["Weight", "201 g"],
       ["Water resistance", "IP48"],
-      ["Launch price (maker)", "$1,899"],
     ],
     body: [
       "At 201 g, about the weight of a large regular phone, this is the foldable that is easiest to carry every day. The wider 5.5-inch cover screen makes one-handed typing feel normal, and it runs the Snapdragon 8 Elite Gen 5 with a 4,800mAh battery and Samsung's long update support.",
@@ -63,7 +61,6 @@ const products: RoundupProduct[] = [
       ["Inner / cover screen", "8.0 in / 6.5 in"],
       ["Weight", "215 g"],
       ["Water resistance", "Check the listing"],
-      ["Launch price (maker)", "About $2,099"],
     ],
     body: [
       "The bigger Fold for people who want the most screen and the best camera hardware Samsung puts in a foldable, including a 200MP main sensor, in a thinner body than past Ultras.",
@@ -81,7 +78,6 @@ const products: RoundupProduct[] = [
       ["Inner / cover screen", "7.6 in / 5.4 in"],
       ["Weight", "About 254 g"],
       ["Water resistance", "IP68"],
-      ["Launch price (maker)", "$1,999"],
     ],
     body: [
       "Apple's first foldable is a book-style phone with a 5.4-inch cover screen, a 7.6-inch nano-texture inner display, the A20 Pro chip, a titanium frame and IP68 protection. It is the only foldable that keeps iMessage, FaceTime and your Apple Watch working the way they do on any iPhone. The Amazon listing we link is the 512GB Star White unlocked model; Apple and carriers also sell other storage sizes and colors.",

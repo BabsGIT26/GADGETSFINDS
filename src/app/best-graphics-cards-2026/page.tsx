@@ -27,7 +27,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "16GB GDDR7"],
       ["Board power (maker rating)", "300W"],
-      ["Launch price (maker)", "From $749"],
       ["Best for", "1440p high refresh, 4K with DLSS"],
     ],
     body: [
@@ -45,7 +44,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "16GB GDDR7"],
       ["Board power (maker rating)", "180W"],
-      ["Launch price (maker)", "From $429"],
       ["Best for", "1080p and 1440p"],
     ],
     body: [
@@ -63,7 +61,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "32GB GDDR7"],
       ["Board power (maker rating)", "575W"],
-      ["Launch price (maker)", "From $1,999 (Founders Edition)"],
       ["Best for", "4K ray tracing, local AI, heavy video"],
     ],
     body: [
@@ -81,7 +78,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "16GB GDDR7"],
       ["Board power (maker rating)", "360W"],
-      ["Launch price (maker)", "From $999"],
       ["Best for", "4K with DLSS, high refresh 1440p"],
     ],
     body: [
@@ -99,7 +95,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "12GB GDDR7"],
       ["Board power (maker rating)", "250W"],
-      ["Launch price (maker)", "From $549"],
       ["Best for", "1440p"],
     ],
     body: ["A sensible 1440p card. The trade-off is 12GB of memory, so the 16GB 5070 Ti ages better if you keep cards for years."],
@@ -114,7 +109,6 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "8GB GDDR7"],
       ["Board power (maker rating)", "180W"],
-      ["Launch price (maker)", "From $379"],
       ["Best for", "1080p esports"],
     ],
     body: ["Same chip as the 16GB 5060 Ti with half the memory. Fine for esports titles at 1080p; a compromise in new big-budget games."],
@@ -129,11 +123,10 @@ const products: RoundupProduct[] = [
     specs: [
       ["Memory", "12GB GDDR6"],
       ["Board power (maker rating)", "190W"],
-      ["Launch price (maker)", "$249"],
       ["Best for", "1080p and light 1440p"],
     ],
     body: [
-      "Intel's Battlemage card launched in December 2024 with 12GB of memory at $249, more memory than NVIDIA offers at that price. Drivers have improved, but older games can still be less consistent than on NVIDIA.",
+      "Intel's Battlemage card launched in December 2024 with 12GB of memory, more than NVIDIA offered on cards at a similar price. Drivers have improved, but older games can still be less consistent than on NVIDIA.",
       "When we checked on Nov 22, 2026, the Intel Limited Edition and the Sparkle B580 listings on Amazon showed as currently unavailable, so there is no button here.",
     ],
   },

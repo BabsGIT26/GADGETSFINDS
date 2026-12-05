@@ -59,9 +59,22 @@ export default function AffiliateDisclosurePage() {
         <section className="mb-8">
           <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">Click tracking</h2>
           <p className="text-muted-foreground leading-relaxed">
-            Amazon buttons pass through our own redirect so we can count which recommendations are
-            used. We do not see what you buy. Details are in our{' '}
+            Amazon buttons go straight to Amazon. When you click one, our page records the click (the
+            page and the product) so we can count which recommendations are used. We do not see what
+            you buy. Details are in our{' '}
             <Link href="/privacy-policy" className="text-primary underline">Privacy Policy</Link>.
+          </p>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">Product data and images</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            Prices, availability, product photos and some product text come from Amazon and are shown
+            with the date and time we last read them. Product prices and availability are accurate as
+            of the date/time indicated and are subject to change. Any price and availability information
+            displayed on Amazon.com at the time of purchase will apply to the purchase of this product.
+            Certain content that appears on this site comes from Amazon. This content is provided
+            &lsquo;as is&rsquo; and is subject to change or removal at any time.
           </p>
         </section>
 
