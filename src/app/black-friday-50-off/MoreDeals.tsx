@@ -45,7 +45,7 @@ export function MoreDeals() {
   return (
     <a
       href="https://link.amazon/B080y0dqv"
-      rel="nofollow sponsored noopener noreferrer"
+      rel="sponsored nofollow noopener"
       className="mt-8 block overflow-hidden rounded-2xl bg-red-700 text-white shadow-[0_10px_28px_rgba(185,28,28,0.35)]"
     >
       <style>{`@keyframes deal-tick{0%{transform:scale(1.12)}100%{transform:scale(1)}}`}</style>

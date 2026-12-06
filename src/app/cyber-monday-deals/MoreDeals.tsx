@@ -4,7 +4,7 @@ export function MoreDeals() {
   return (
     <a
       href="https://link.amazon/B080y0dqv"
-      rel="nofollow sponsored noopener noreferrer"
+      rel="sponsored nofollow noopener"
       className="mt-8 block overflow-hidden rounded-2xl bg-zinc-800 text-white"
     >
       <div className="flex flex-col gap-4 px-5 py-6 sm:flex-row sm:items-center sm:justify-between sm:px-7">

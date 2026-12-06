@@ -175,7 +175,7 @@ const ComparisonTable = ({ products, onRemove, onClear }: ComparisonTableProps) 
                       </p>
                       <a
                         href={product.affiliateLink}
-                        rel="nofollow sponsored noopener noreferrer"
+                        rel="sponsored nofollow noopener"
                         className={`block w-full px-4 py-2 rounded-md text-sm font-semibold text-center transition-colors bg-primary text-primary-foreground hover:bg-primary/90`}
                       >
                         Check price on Amazon · Affiliate link

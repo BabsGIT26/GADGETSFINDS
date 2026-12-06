@@ -36,7 +36,7 @@ export default function AmazonDealBox({ productName, href, compact }: Props) {
       <div className="my-8">
         <a
           href={affiliateHref}
-          rel="nofollow sponsored noopener noreferrer"
+          rel="sponsored nofollow noopener"
           onClick={fireAmazonClick}
           aria-label={`View ${productName} on Amazon. #AD.`}
           className="inline-flex items-center justify-center min-w-[240px] px-8 py-4 rounded-full bg-amber-400 text-zinc-950 text-base font-extrabold hover:bg-amber-300 transition-colors"
@@ -64,7 +64,7 @@ export default function AmazonDealBox({ productName, href, compact }: Props) {
       </p>
       <a
         href={affiliateHref}
-        rel="nofollow sponsored noopener noreferrer"
+        rel="sponsored nofollow noopener"
         onClick={fireAmazonClick}
         className="inline-flex items-center justify-center w-full md:w-auto min-w-[240px] px-8 py-4 rounded-full bg-amber-400 text-zinc-950 text-base font-extrabold hover:bg-amber-300 transition-colors"
       >

@@ -86,7 +86,7 @@ export default function ProductArticle({
       {cta.hidePrice ? null : (
         <LivePrice url={cta.href} asin={cta.asin} percentOnly={cta.percentOnly} amountOff={cta.amountOff} className="mb-3" />
       )}
-      <a href={go(cta.href)} rel="nofollow sponsored noopener noreferrer" className={CTA}>
+      <a href={go(cta.href)} rel="sponsored nofollow noopener" className={CTA}>
         {cta.label ?? "Check price on Amazon"}
       </a>
       {cta.note ? <p className="text-xs text-muted-foreground mt-2">{cta.note}</p> : null}

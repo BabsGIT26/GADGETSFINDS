@@ -116,7 +116,7 @@ const CookiePolicyPage = () => {
               <a
                 href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
                 className={A}
-                rel="noopener noreferrer"
+                rel="noopener"
                 target="_blank"
               >
                 Privacy Notice
@@ -125,7 +125,7 @@ const CookiePolicyPage = () => {
               <a
                 href="https://www.amazon.com/gp/help/customer/display.html?nodeId=202135380"
                 className={A}
-                rel="noopener noreferrer"
+                rel="noopener"
                 target="_blank"
               >
                 Cookies and Internet Advertising

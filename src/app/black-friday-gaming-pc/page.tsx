@@ -101,12 +101,12 @@ const SECTIONS: { heading: string; parts: Part[] }[] = [
 function PartCard({ part }: { part: Part }) {
   return (
     <div className="bg-card border border-border rounded-xl overflow-hidden flex flex-col">
-      <a href={part.href} rel="nofollow sponsored noopener noreferrer" aria-label={part.name}>
+      <a href={part.href} rel="sponsored nofollow noopener" aria-label={part.name}>
         <ProductPhoto asin={part.asin} alt={part.name} variant="deal" />
       </a>
       <div className="p-2.5 sm:p-4 flex flex-col flex-1">
         <h3 className="text-sm sm:text-base font-bold text-foreground leading-snug">
-          <a href={part.href} rel="nofollow sponsored noopener noreferrer" className="hover:text-amber-700">
+          <a href={part.href} rel="sponsored nofollow noopener" className="hover:text-amber-700">
             {part.name}
           </a>
         </h3>
@@ -115,7 +115,7 @@ function PartCard({ part }: { part: Part }) {
         <div className="mt-2 sm:mt-4">
           <a
             href={part.href}
-            rel="nofollow sponsored noopener noreferrer"
+            rel="sponsored nofollow noopener"
             aria-label={`Check price of ${part.name} on Amazon`}
             className="inline-flex w-full items-center justify-center px-2 py-1.5 sm:px-4 sm:py-2 rounded-full bg-amber-400 text-zinc-950 text-[11px] sm:text-sm font-extrabold leading-tight hover:bg-amber-300 transition-colors"
           >

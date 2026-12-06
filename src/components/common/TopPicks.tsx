@@ -84,7 +84,7 @@ export default async function TopPicks({
             </div>
             <a
               href={goHref(pick.url)}
-              rel="nofollow sponsored noopener noreferrer"
+              rel="sponsored nofollow noopener"
               aria-label={`Check today's price for ${pick.name}`}
               className={
                 compactMobile

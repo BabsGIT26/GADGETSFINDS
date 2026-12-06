@@ -125,7 +125,7 @@ async function DealBody({ deal, eyebrow }: { deal: Deal; eyebrow: string }) {
         <LivePrice asin={deal.asin} compact className="mt-3" />
         <a
           href={amazonUrl(deal.asin)}
-          rel="nofollow sponsored noopener noreferrer"
+          rel="sponsored nofollow noopener"
           aria-label={`Check today's price of ${deal.name}`}
           className="mt-3 inline-flex items-center justify-center px-3 py-2 rounded-full bg-amber-400 text-zinc-950 text-xs sm:text-sm font-extrabold hover:bg-amber-300"
         >

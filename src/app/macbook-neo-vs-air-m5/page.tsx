@@ -31,7 +31,7 @@ function PriceAndLink({ href, asin, label }: { href: string; asin: string; label
   return (
     <div className="my-4">
       <LivePrice url={href} asin={asin} className="mb-3" />
-      <a href={href} rel="nofollow sponsored noopener noreferrer" className={CTA}>
+      <a href={href} rel="sponsored nofollow noopener" className={CTA}>
         {label}
       </a>
     </div>

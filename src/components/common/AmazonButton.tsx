@@ -38,7 +38,7 @@ export default function AmazonButton({
   return (
     <a
       href={href}
-      rel="nofollow sponsored noopener noreferrer"
+      rel="sponsored nofollow noopener"
       onClick={fireAmazonClick}
       className={className}
     >

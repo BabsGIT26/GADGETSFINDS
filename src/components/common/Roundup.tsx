@@ -264,7 +264,7 @@ export default async function Roundup({
                 {product.url ? (
                   <a
                     href={goHref(product.url)}
-                    rel="nofollow sponsored noopener noreferrer"
+                    rel="sponsored nofollow noopener"
                     aria-label={`Check today's price for ${product.name}`}
                     className={`${CTA} mt-2`}
                   >
