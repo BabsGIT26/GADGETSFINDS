@@ -65,6 +65,7 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/selore-usb-c-dual-hdmi-dock": "B0BTD871Y3",
   "/macbook-pro-16-proled-xdr-m5-pro": "B0HPM9B9Q4",
   "/macbook-pro-16-m5-pro": "B0GR1DS3YP",
+  "/macbook-air-13-m5-midnight": "B0GR1JTFP8",
   "/macbook-pro-16-proled-m5-max": "B0HPMGM3QW",
   "/surface-laptop-13": "B0GWFK9PTD",
   "/sensibo-sky": "B07MTGD3D9",
