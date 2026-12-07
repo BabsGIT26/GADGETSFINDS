@@ -18,6 +18,9 @@ export async function generateMetadata(): Promise<Metadata> {
     description: DESCRIPTION,
     kind: "laptop",
     asin: ASIN,
+    ogImage: "https://www.gadgets-finds.com/assets/images/share-macbook-air-white.jpg",
+    ogWidth: 1200,
+    ogHeight: 630,
   });
 }
 
