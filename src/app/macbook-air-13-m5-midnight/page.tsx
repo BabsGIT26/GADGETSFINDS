@@ -4,7 +4,7 @@ import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/macbook-air-13-m5-midnight";
-const URL = "https://www.amazon.com/dp/B0GR1JTFP8?tag=gadgetsfindswebsite-20";
+const URL = "https://link.amazon/B02PmnvBP";
 const ASIN = "B0GR1JTFP8";
 const SEO_TITLE = "MacBook Air 13 M5 Midnight";
 const TITLE = "MacBook Air 13 Midnight";
