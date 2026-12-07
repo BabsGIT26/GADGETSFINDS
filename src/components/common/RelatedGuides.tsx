@@ -26,6 +26,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/macbook-neo-13-article", title: "MacBook Neo 13-inch guide", topics: ["computing"] },
   { href: "/macbook-neo-vs-air-m5", title: "MacBook Neo vs Air M5", topics: ["computing"] },
   { href: "/macbook-pro-16-proled-m5-max", title: "MacBook Pro 16 M5 Max (PROLED XDR)", topics: ["computing"] },
+  { href: "/macbook-pro-16-m5-pro", title: "MacBook Pro 16 M5 Pro", topics: ["computing"] },
   { href: "/macbook-pro-16-proled-xdr-m5-pro", title: "MacBook Pro 16 M5 Pro (PROLED XDR)", topics: ["computing"] },
   { href: "/surface-laptop-13", title: "Surface Laptop 13.8", topics: ["computing"] },
   { href: "/sensibo-sky", title: "Sensibo Sky AC controller", topics: ["home"] },
