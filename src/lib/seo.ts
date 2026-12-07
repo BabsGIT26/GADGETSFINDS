@@ -34,7 +34,7 @@ export function pageMetadata({
   // Product photos are not 1200x630. Social sites crop them and cut the product off.
   // Local /og images are already composed. Everything else is framed first.
   // Some CDNs block our server. Those files are already composed, so social sites can load them directly.
-  const direct = raw ? (() => { try { const host = new URL(raw).hostname; return host === "lvdneng.rosselcdn.net" || host === "i.ibb.co"; } catch { return false; } })() : false;
+  const direct = raw ? (() => { try { const host = new URL(raw).hostname; return host === "lvdneng.rosselcdn.net" || host === "i.ibb.co" || host === "www.gadgets-finds.com"; } catch { return false; } })() : false;
   const image = raw && /^https?:\/\//.test(raw) && !raw.startsWith(`${BASE}/og`) && !direct ? `${BASE}/og/frame?src=${encodeURIComponent(raw)}` : raw;
   const full = `${title} | Gadgets Finds`;
   return {
