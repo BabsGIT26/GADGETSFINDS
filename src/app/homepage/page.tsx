@@ -15,20 +15,15 @@ import { illustrationPath } from '@/lib/illustrations';
 // Re-render hourly so seasonal homepage titles and the holiday banner can switch.
 export const revalidate = 3600;
 
-const HOLIDAY_META = {
-  title: 'Holiday Tech Deals 2026',
-  description:
-    "Holiday tech deals and gifts for 2026: robot vacuums, headphones, SSDs, and laptops, with live prices as of the time we checked. See today's listings.",
-};
-
+// Dec 2026: the homepage always uses the evergreen title, with no seasonal switch.
 const EVERGREEN_META = {
-  title: 'Gadgets Finds — Gadget Buying Guides for 2026',
+  title: 'Gadgets Finds – Honest Tech Buying Guides',
   description:
     'Tech gadget buying guides for 2026: robot vacuums, PS5 accessories, cheap tablets, travel chargers, smartwatches and laptops. See what to buy and what to skip.',
 };
 
 export function generateMetadata(): Metadata {
-  const copy = isHolidaySeason() || isSaleSeason() ? HOLIDAY_META : EVERGREEN_META;
+  const copy = EVERGREEN_META;
   const branded = copy.title.includes('Gadgets Finds') ? copy.title : `${copy.title} | Gadgets Finds`;
   return {
     title: { absolute: branded },
@@ -125,7 +120,7 @@ export default async function Homepage() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-8 md:mb-12">
               <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-brand-text-primary mb-3 md:mb-4 px-2">
-                {holiday || sale ? 'Holiday tech deals and gifts for 2026' : 'Gadget buying guides for 2026'}
+                Gadgets Finds – Honest Tech Buying Guides
               </h1>
               <p className="text-base md:text-xl text-brand-text-secondary max-w-3xl mx-auto px-4">
                 {holiday || sale

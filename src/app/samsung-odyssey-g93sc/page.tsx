@@ -118,7 +118,7 @@ export default function Page() {
             <>
               5120 by 1440 at 240Hz needs the HDMI 2.1 port or the DisplayPort 1.4 port. The Micro HDMI port is the second video input, and it is also HDMI 2.1. For a graphics card that can feed this panel, see{" "}
               <a href="/best-graphics-cards-2026" className={link}>the best graphics cards of 2026</a>. A finished PC is on the{" "}
-              <a href="/black-friday-gaming-pc" className={link}>gaming PC guide</a>, and one prebuilt option is our{" "}
+              <a href="/best-graphics-cards-2026" className={link}>gaming PC guide</a>, and one prebuilt option is our{" "}
               <a href="/msi-aegis-r2" className={link}>MSI Aegis R2 gaming desktop</a>.
             </>,
           ],

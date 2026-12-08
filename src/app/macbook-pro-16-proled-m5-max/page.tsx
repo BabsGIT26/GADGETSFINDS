@@ -68,7 +68,7 @@ export default function Page() {
           body: [
             <>
               Both 16.3-inch models share the same touch PROLED XDR screen. This listing is the M5 Max with an 18-core CPU, a 32-core GPU, 36GB of memory, and a 2TB SSD. The{" "}
-              <a href="/macbook-pro-16-proled-xdr-m5-pro" className={link}>M5 Pro model</a>{" "}
+              <a href="/best-macbooks-2026#macbook-pro-proled-xdr" className={link}>M5 Pro model</a>{" "}
               has an 18-core CPU, a 20-core GPU, 24GB, and 1TB. Memory and storage are fixed at purchase on both. Choose the M5 Max if your daily work is GPU-heavy, such as video effects, 3D rendering, or local AI models. Choose the M5 Pro if you code, edit photos, or cut lighter video and do not need the bigger GPU. For the wider Air vs Pro question, see the{" "}
               <a href="/best-macbooks-2026#16-inch-proled-m5-max-vs-m5-pro" className={link}>16-inch PROLED comparison in our MacBook guide</a>.
             </>,
@@ -111,7 +111,7 @@ export default function Page() {
               body: [
                 <>
                   This is the sensible step down for most people. It keeps the large screen and a lot of speed for less money and less heat. See{" "}
-                  <a href="/macbook-pro-16-proled-xdr-m5-pro" className={link}>the 16.3-inch M5 Pro</a>.
+                  <a href="/best-macbooks-2026#macbook-pro-proled-xdr" className={link}>the 16.3-inch M5 Pro</a>.
                 </>,
               ],
             },

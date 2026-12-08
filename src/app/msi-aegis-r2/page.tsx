@@ -100,7 +100,7 @@ export default function Page() {
               body: [
                 <>
                   A parts build can pair an AMD X3D chip with an RTX 5070 for faster gaming, if you are happy to build. See our{" "}
-                  <a href="/black-friday-gaming-pc" className={link}>gaming PC guide</a>{" "}
+                  <a href="/best-graphics-cards-2026" className={link}>gaming PC guide</a>{" "}
                   and the{" "}
                   <a href="/best-graphics-cards-2026" className={link}>best graphics cards of 2026</a>.
                 </>,
