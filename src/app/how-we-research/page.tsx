@@ -53,7 +53,8 @@ export default function HowWeResearchPage() {
       <main className="container mx-auto px-4 pb-12 max-w-3xl site-pad-top">
         <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">How we research and choose products</h1>
         <p className="text-muted-foreground mb-10 text-lg leading-relaxed">
-          Gadgets Finds writes buying guides for gadgets sold on Amazon. This page explains how a
+          Gadgets Finds writes buying guides for gadgets sold on Amazon. The guides are written and edited by{' '}
+          <Link href="/about-us#author" className="text-primary underline">Babacar Diop</Link>. This page explains how a
           product gets into a guide, and what we do and do not claim.
         </p>
 
@@ -67,7 +68,7 @@ export default function HowWeResearchPage() {
         <section className="mb-8">
           <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">What we do not claim</h2>
           <ul className="list-disc pl-5 text-muted-foreground space-y-2 leading-relaxed">
-            <li>We do not hands-on test every product. Unless a page says we used it, a guide is research, not a lab test.</li>
+            <li>Our guides are research, not hands-on or lab tests, and we do not say a product was tested when it was not.</li>
             <li>We do not invent star ratings, test scores, or reviewer names.</li>
             <li>Many pages use simple illustrations instead of product photos. Those images are marked as illustrations.</li>
             <li>When we show an Amazon price, it comes from Amazon's Creators API, with the time we fetched it (in UTC) and Amazon's price disclaimer. If that data is more than 24 hours old, we hide the price and leave the link to the listing.</li>
@@ -80,6 +81,17 @@ export default function HowWeResearchPage() {
             We earn a commission when you buy through our Amazon links, at no extra cost to you.
             Brands do not pay to be included, and commissions do not decide which product we
             recommend. Read the full <Link href="/affiliate-disclosure" className="text-primary underline">Affiliate Disclosure</Link>.
+          </p>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">Changes in December 2026</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            In December 2026 we reviewed every page on the site. Short seasonal pages, such as the individual Black Friday
+            product pages, were removed and redirected to the fuller guides that cover the same products. Pages that
+            overlapped were merged. Pages written in a listing-style format were rewritten to explain who each product
+            suits, who should skip it, and how it compares with alternatives. A long deals grid was cut to a short list of
+            picks with a reason for each.
           </p>
         </section>
 

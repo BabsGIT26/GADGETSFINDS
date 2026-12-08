@@ -112,11 +112,7 @@ export default function Page() {
               <Link href="/roborock-vs-roomba-2026" className={link}>
                 Roborock vs Roomba in 2026
               </Link>
-              , which uses the Qrevo S Pro as the Roborock example. For a closer look at the Qrevo 2 Pro listings, open the{" "}
-              <Link href="/black-friday-robot-vacuums/roborock-qrevo-2-pro-black" className={link}>
-                Qrevo 2 Pro (black)
-              </Link>{" "}
-              page. Flagship models such as the{" "}
+              , which uses the Qrevo S Pro as the Roborock example. Flagship models such as the{" "}
               <Link href="/roborock-qrevo-edge-3-pro" className={link}>
                 Roborock Qrevo Edge 3 Pro
               </Link>{" "}
@@ -124,11 +120,7 @@ export default function Page() {
               <Link href="/roborock-saros-z70-article" className={link}>
                 Saros Z70
               </Link>{" "}
-              sit above this guide. Current sale prices across several docks are on our{" "}
-              <Link href="/black-friday-robot-vacuums" className={link}>
-                robot vacuum deals
-              </Link>{" "}
-              page.
+              sit above this guide.
             </>,
           ],
         },

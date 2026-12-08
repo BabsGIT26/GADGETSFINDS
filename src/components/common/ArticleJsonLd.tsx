@@ -40,7 +40,7 @@ export default async function ArticleJsonLd({
       image: [image],
       datePublished: PAGE_DATES[path] ?? SITE_UPDATED,
       dateModified: PAGE_DATES[path] ?? SITE_UPDATED,
-      author: { '@type': 'Organization', name: 'Gadgets Finds Editorial Team', url: BASE },
+      author: { '@type': 'Person', name: 'Babacar Diop', url: `${BASE}/about-us#author` },
       publisher: {
         '@type': 'Organization',
         name: 'Gadgets Finds',

@@ -105,12 +105,8 @@ export default function Page() {
               The 9100 PRO will not run at 14,700 MB/s in a PS5. For a console-only purchase, a 990 PRO or another Gen4 drive sold with a PS5-fit heatsink is the simpler path. See our{" "}
               <a href="/best-ps5-accessories-2026" className={link}>
                 PS5 accessories guide
-              </a>{" "}
-              and the{" "}
-              <a href="/samsung-990-pro-4tb-article" className={link}>
-                990 PRO 4TB guide
-              </a>{" "}
-              if you need one large drive.
+              </a>
+              . If you need one large drive, the 990 PRO is also sold in a 4TB size; check that the listing names the exact capacity and whether a heatsink is included.
             </>,
           ],
         },
@@ -119,11 +115,7 @@ export default function Page() {
           body: [
             "Both lines are sold in more than one capacity. DRAM and TBW (the warranty write rating) scale with capacity, so read those on the exact SKU, not from a different size. After formatting, a '2TB' drive has about 1.86TB of usable space, because Samsung counts 1,000 gigabytes per terabyte and Windows counts 1,024.",
             <>
-              The 2TB 9100 PRO we track is model MZ-VAP2T0B/AM (also labelled MZ-VAP2T0BW), sold without a heatsink. A closer look at that SKU is in our{" "}
-              <a href="/samsung-9100-pro-2tb-article" className={link}>
-                Samsung 9100 PRO 2TB guide
-              </a>
-              . The 2TB 990 PRO listing below is the same capacity, so the live prices are easier to compare.
+              The 2TB 9100 PRO we track is model MZ-VAP2T0B/AM (also labelled MZ-VAP2T0BW), sold without a heatsink. Check that the model number on the listing matches before you buy. The 2TB 990 PRO listing below is the same capacity, so the live prices are easier to compare.
             </>,
           ],
         },

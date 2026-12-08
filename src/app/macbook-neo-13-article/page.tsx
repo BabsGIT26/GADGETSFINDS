@@ -23,6 +23,31 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export default function Page() {
   return (
     <ProductArticle
@@ -30,6 +55,7 @@ export default function Page() {
       eyebrow="Laptops"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 8, 2026"
       showSourceNote={false}
       topics={["computing"]}
       answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming."
@@ -80,6 +106,45 @@ export default function Page() {
             "The 256GB model does not have Touch ID. The 512GB Neo does.",
             "Memory and storage cannot be added later.",
             "The box includes a 20W USB-C power adapter.",
+          ],
+        },
+        {
+          heading: "256GB or 512GB Neo?",
+          body: [
+            "Both models use the same A18 Pro chip and the same 8GB of memory. The upgrade buys storage and Touch ID, nothing else.",
+            <Table
+              key="tiers"
+              head={["", "256GB Neo", "512GB Neo"]}
+              rows={[
+                ["Chip and memory", "A18 Pro, 8GB", "A18 Pro, 8GB"],
+                ["Storage", "256GB", "512GB"],
+                ["Touch ID", "No", "Yes"],
+                ["Pick it if", "Files live in the cloud or a school account", "You keep photos, music or offline video on the laptop"],
+              ]}
+            />,
+          ],
+        },
+        {
+          heading: "Is 8GB of memory enough?",
+          body: [
+            "For a browser, documents, slides, video calls and streaming, 8GB on a Mac is workable, and it is what this laptop is designed for. It becomes the limit when you keep dozens of tabs open next to a video call, edit high-resolution video, or run large creative apps. Memory cannot be added later, so if any of those describe your next few years, the Neo is the wrong Mac.",
+          ],
+        },
+        {
+          heading: "Plan your ports",
+          bullets: [
+            "Use the USB 3 port for an external display or a fast drive; it is the only one that supports a monitor.",
+            "Keep the USB 2 port for a mouse, a keyboard dongle or charging.",
+            "If you need more than two devices at once, add a small USB-C hub.",
+          ],
+        },
+        {
+          heading: "Who should look at a different Mac",
+          bullets: [
+            "Students in video, design or music production: the 8GB limit will show up quickly in large projects. Look at a MacBook Air or Pro in our MacBook guide.",
+            "Anyone who wants to keep the laptop for many years and expects to do more than documents and browsing: more memory is the safer long-term choice.",
+            "People who need two external monitors: the Neo drives one.",
+            "If none of those apply, the Neo covers school, writing, browsing, streaming and video calls, and its battery life is the main thing you gain over older, cheaper laptops.",
           ],
         },
       ]}

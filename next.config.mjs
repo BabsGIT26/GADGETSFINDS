@@ -74,7 +74,7 @@ const nextConfig = {
     {
       // Old October Prime Day page; send visitors to the evergreen deals page.
       source: '/october-deals',
-      destination: '/best-amazon-deals-this-week',
+      destination: '/cyber-monday-deals',
       statusCode: 301,
     },
     // Slug cleanup for the product articles: drop "-article". Next.js keeps the query string
@@ -128,6 +128,33 @@ const nextConfig = {
     { source: '/tech-trends-2026/neural-interface-technology-enters-consumer-market', destination: '/tech-trends-2026', statusCode: 301 },
     { source: '/tech-trends-2026/ai-powered-personal-health-assistants-go-mainstream', destination: '/tech-trends-2026', statusCode: 301 },
     { source: '/tech-trends-2026/quantum-computing-reaches-commercial-viability', destination: '/tech-trends-2026', statusCode: 301 },
+    // Dec 2026 cleanup: thin, seasonal and overlapping pages removed or merged into fuller guides.
+    { source: '/black-friday-robot-vacuums/eufy-c10', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/eufy-l60', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/ilife-a30s', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/lefant-m210-pro', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/shark-ai-ultra', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/roborock-q7-m5-plus', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/ecovacs-t90-pro-omni', destination: '/best-mid-range-robot-vacuums-2026', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/roborock-qrevo-2-pro-black', destination: '/best-mid-range-robot-vacuums-2026', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/roborock-qrevo-2-pro-white', destination: '/best-mid-range-robot-vacuums-2026', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums/roborock-qrevo-curv-2-flow', destination: '/best-mid-range-robot-vacuums-2026', statusCode: 301 },
+    { source: '/black-friday-smartwatches/apple-watch-se-3-40mm', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/apple-watch-series-12-42mm', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/apple-watch-series-12-cellular-46mm', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/carbinox-edge', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/garmin-instinct-3-amoled', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/garmin-venu-4', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-smartwatches/whoop-5-peak', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-robot-vacuums', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
+    { source: '/black-friday-smartwatches', destination: '/best-smartwatches-under-350', statusCode: 301 },
+    { source: '/black-friday-gaming-pc', destination: '/best-graphics-cards-2026', statusCode: 301 },
+    { source: '/amazon-outlet-guide', destination: '/cyber-monday-deals', statusCode: 301 },
+    { source: '/hp-67-black-tri-color-ink', destination: '/', statusCode: 301 },
+    { source: '/samsung-990-pro-4tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
+    { source: '/samsung-9100-pro-2tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
+    { source: '/macbook-pro-16-proled-xdr-m5-pro', destination: '/best-macbooks-2026#macbook-pro-proled-xdr', statusCode: 301 },
+    { source: '/best-amazon-deals-this-week', destination: '/cyber-monday-deals', statusCode: 301 },
   ];
 },
 };

@@ -25,12 +25,14 @@ export default function AffiliateDisclosurePage() {
       <Header />
       <main className="container mx-auto px-4 pb-12 max-w-3xl site-pad-top">
         <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">Affiliate disclosure</h1>
-        <p className="text-sm text-muted-foreground mb-10">Last updated: November 22, 2026</p>
+        <p className="text-sm text-muted-foreground mb-10">Last updated: December 8, 2026</p>
 
         <section className="mb-8">
           <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">Amazon Associates</h2>
           <p className="text-muted-foreground leading-relaxed">
-            Gadgets Finds (Best Gadgets Finds LLC) is a participant in the Amazon Services LLC
+            Gadgets Finds is written by{' '}
+            <Link href="/about-us#author" className="text-primary underline">Babacar Diop</Link> and published under the
+            name Best Gadgets Finds LLC. Gadgets Finds is a participant in the Amazon Services LLC
             Associates Program, an affiliate advertising program designed to provide a means for
             sites to earn advertising fees by advertising and linking to Amazon.com.{' '}
             <strong>As an Amazon Associate we earn from qualifying purchases.</strong>

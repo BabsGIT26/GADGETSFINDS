@@ -10,12 +10,15 @@ const TITLE = "Tech Trends 2026: What Is Actually Happening";
 const DESCRIPTION =
   "Clear explainers for 2026 tech people search for: when 6G might arrive, the status of Tesla Optimus Gen 3, and whether Apple has announced a Vision Pro 2.";
 
-export const metadata: Metadata = pageMetadata({
-  path: PATH,
-  title: SEO_TITLE,
-  description: DESCRIPTION,
-  kind: "gadget",
-});
+export const metadata: Metadata = {
+  ...pageMetadata({
+    path: PATH,
+    title: SEO_TITLE,
+    description: DESCRIPTION,
+    kind: "gadget",
+  }),
+  robots: { index: false, follow: true },
+};
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

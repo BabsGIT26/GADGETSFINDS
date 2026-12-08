@@ -141,9 +141,9 @@ export default function Page() {
               <Link href="/best-ps5-accessories-2026" className={link}>
                 the best PS5 accessories
               </Link>
-              . Graphics cards and other PC parts are in our{" "}
-              <Link href="/black-friday-gaming-pc" className={link}>
-                gaming PC parts
+              . Graphics cards are in our{" "}
+              <Link href="/best-graphics-cards-2026" className={link}>
+                graphics cards
               </Link>{" "}
               guide.
             </p>,

@@ -1,190 +1,150 @@
 import type { Metadata } from "next";
+import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import Header from "@/components/common/Header";
-import { ProductPhoto } from "@/components/common/AmazonMedia";
-import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import CommentSection from "@/components/comments/CommentSection";
 
 const PATH = "/whoop-5-mg-screenless";
-const AMAZON = "https://www.amazon.com/dp/B0DY2SWV16?tag=gadgetsfindswebsite-20";
+const URL = "https://www.amazon.com/dp/B0DY2SWV16?tag=gadgetsfindswebsite-20";
+const SEO_TITLE = "WHOOP 5.0/MG: Who Should Buy a Screenless Tracker";
+const DESCRIPTION =
+  "WHOOP 5.0/MG with a 12-month membership: who a screenless tracker suits, the difference between the 5.0 and MG bundles, and when a GPS watch is the better buy.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
-    path: PATH,
-    title: "WHOOP 5.0/MG Review: Screenless Sleep and Recovery",
-    description: "A screenless WHOOP 5.0/MG band with a 12-month membership for sleep, recovery, and strain, with 14+ days of battery life.",
-    kind: "watch",
-  });
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "watch" });
 }
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-const buttonClass =
-  "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export default function Page() {
   return (
-    <>
-      <Header />
-      <article className="min-h-screen bg-background pt-28 md:pt-32">
-        <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
-          <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
-            purchases if you buy through links on this page, at no extra cost to you.
-          </p>
-
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Wearables</p>
-          <h1 className="text-2xl md:text-4xl font-bold text-foreground mb-6">
-            WHOOP 5.0/MG Review: Screenless Sleep and Recovery
-          </h1>
-
-          <p className="text-muted-foreground mb-6">
-            If you want deep, continuous tracking of your sleep, recovery, and daily strain without
-            another buzzing smartwatch screen on your wrist, the WHOOP 5.0/MG Screenless Wearable
-            combines lightweight hardware with a full 12-month membership out of the box. Featuring
-            14+ days of battery life, IP68 water resistance, and an AI Coach powered by your
-            personal baselines, it is built for athletes and health-focused users who care more
-            about actionable insights than wrist notifications.
-          </p>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              View on Amazon
-            </a>
-          </p>
-
-          <div className="mb-10 flex justify-center">
-            <ProductPhoto
-              url={AMAZON}
-              fallback={illustrationPath("watch")}
-              alt="Black WHOOP screenless fitness band"
-            />
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">What Makes the WHOOP 5.0/MG Stand Out?</h2>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>
-              <span className="font-semibold text-foreground">100% Screenless, Zero-Distraction Design:</span>{" "}
-              Weighing roughly 26.5–27 g, the band stays out of your way during workouts, sleep, and
-              daily work—sending all biometric metrics cleanly to the iOS and Android WHOOP app with
-              no glowing screen or message alerts.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">14+ Day Battery Life & On-Wrist Charging:</span>{" "}
-              Runs for over two weeks on a single charge. Models bundled with the Wireless PowerPack
-              (Peak and Life tiers) slide right over the band so you can charge while wearing it
-              without losing a single minute of sleep or recovery data.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">24/7 Sleep, Recovery & Strain Coaching:</span>{" "}
-              Tracks all four sleep stages, resting heart rate, heart rate variability (HRV), blood
-              oxygen, and skin temperature to calculate daily Recovery, Sleep, and Strain scores
-              alongside personalized AI Coach recommendations.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Women’s Health & Hormonal Insights:</span>{" "}
-              Monitors menstrual cycle trends and physiological shifts across phases—with Natural
-              Cycles integration—to help tailor training intensity and rest recommendations.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">IP68 Water-Resistant Build:</span> Rated
-              IP68 (up to 10 meters), making it safe for swimming, showers, and sweat-heavy training
-              sessions.
-            </li>
-          </ul>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">WHOOP 5.0 vs. WHOOP MG: Understanding the Bundle Tiers</h2>
-          <p className="text-muted-foreground mb-4">
-            Amazon listings titled WHOOP 5.0/MG typically offer two distinct hardware-and-membership
-            configurations, both including a 12-month subscription:
-          </p>
-          <div className="overflow-x-auto mb-8">
-            <table className="w-full text-sm text-left border border-border">
-              <thead>
-                <tr className="border-b border-border">
-                  <th className="p-3 font-semibold text-foreground">Feature / Spec</th>
-                  <th className="p-3 font-semibold text-foreground">WHOOP 5.0 (Peak Membership Bundle)</th>
-                  <th className="p-3 font-semibold text-foreground">WHOOP MG (Life Membership Bundle)</th>
-                </tr>
-              </thead>
-              <tbody className="text-muted-foreground">
-                <tr className="border-b border-border">
-                  <td className="p-3">Hardware Included</td>
-                  <td className="p-3">WHOOP 5.0 device + SuperKnit band + Wireless PowerPack</td>
-                  <td className="p-3">WHOOP MG device + SuperKnit Luxe band + Wireless PowerPack</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Battery & Durability</td>
-                  <td className="p-3">14+ days battery life; IP68 water-resistant</td>
-                  <td className="p-3">14+ days battery life; IP68 water-resistant</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Core Tracking</td>
-                  <td className="p-3">
-                    Sleep stages, Recovery, Strain, Steps, VO2 Max, Stress Monitor, Healthspan,
-                    Women’s Health
-                  </td>
-                  <td className="p-3">Everything in Peak</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Medical-Grade Heart Features</td>
-                  <td className="p-3">Standard optical heart rate & vitals</td>
-                  <td className="p-3">On-demand ECG, AFib detection (Heart Screener) & Blood Pressure Insights</td>
-                </tr>
-                <tr>
-                  <td className="p-3">Membership price</td>
-                  <td className="p-3">Annual membership; check the current price on Amazon</td>
-                  <td className="p-3">Annual membership; check the current price on Amazon</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Real-World Performance & Practical Trade-Offs</h2>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">Subscription-Based Ecosystem:</span> The
-            hardware is bundled with your first 12 months of membership, and an active WHOOP
-            subscription is required to continue viewing data in the app after year one.
-          </p>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">No Built-In Screen or Standalone GPS:</span>{" "}
-            If you want real-time pace, distance maps, or turn-by-turn stats on your wrist during
-            outdoor runs without carrying your phone, a traditional GPS sports watch will serve you
-            better.
-          </p>
-          <p className="text-muted-foreground mb-6">
-            <span className="font-semibold text-foreground">Unmatched Sleep & Recovery Consistency:</span>{" "}
-            Because you never have to take it off to charge overnight and there is no screen lighting
-            up in bed, WHOOP excels at capturing uninterrupted multi-week trends in recovery, stress,
-            and sleep debt.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Who Should Buy It—and Who Shouldn't</h2>
-          <p className="font-semibold text-foreground mb-2">Buy the WHOOP 5.0/MG (12-Month Membership) if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>You want 24/7 sleep, recovery, stress, and strain coaching without wearing a smartwatch or giving up a mechanical watch.</li>
-            <li>You value 14+ day battery life and hassle-free on-wrist charging.</li>
-            <li>You want advanced heart health tools like on-demand ECG and blood pressure insights (choose the WHOOP MG / Life bundle).</li>
-          </ul>
-          <p className="font-semibold text-foreground mb-2">Skip it if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-8 space-y-2">
-            <li>You refuse to pay an ongoing annual membership after the first 12 months.</li>
-            <li>You want an on-wrist display for notifications, or phone-free GPS pace tracking.</li>
-          </ul>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              Check Current Price & Membership Options on Amazon
-            </a>
-          </p>
-
-          <AmazonDealBox productName="WHOOP 5.0/MG 12-month membership" href={AMAZON} />
-
-          <CommentSection articleSlug="whoop-5-mg-screenless" />
-        </div>
-      </article>
-      <Footer />
-    </>
+    <ProductArticle
+      path={PATH}
+      eyebrow="Wearables"
+      title="WHOOP 5.0/MG: Who Should Buy a Screenless Tracker With a Membership"
+      description={DESCRIPTION}
+      updated="December 8, 2026"
+      topics={["mobile"]}
+      answer="WHOOP suits people who care about sleep and recovery trends and do not want another screen on their wrist. You are buying a membership as much as a band: this listing includes 12 months, and you need to keep paying to keep using the app after that. If you want maps, pace on your wrist or notifications, buy a GPS watch instead."
+      image={{ src: illustrationPath("watch"), alt: "Illustration of a fitness band" }}
+      cta={{ href: URL, note: "Includes a 12-month WHOOP membership. Check which bundle the listing ships." }}
+      bestFor="Sleep and recovery tracking without a screen"
+      glance={[
+        ["Screen", "None; data is in the WHOOP app"],
+        ["Battery", "14+ days (WHOOP)"],
+        ["Water resistance", "IP68, up to 10 m"],
+        ["Membership", "12 months included; renewal required after"],
+        ["Charging", "Battery pack slides on, so you can charge while wearing it"],
+      ]}
+      why={[
+        "A tracker you never take off gives cleaner sleep and recovery trends than a watch you charge overnight. WHOOP's design is built around that: two weeks of battery, a charger that clips onto the band, and no screen to light up in bed. The app turns heart rate, heart rate variability and skin temperature into daily Sleep, Recovery and Strain scores.",
+      ]}
+      skip={[
+        "Skip it if you do not want an ongoing subscription; the band is not useful without one. Skip it if you run or ride outdoors and want pace, distance or maps on your wrist without carrying a phone; WHOOP has no screen and no standalone GPS.",
+      ]}
+      sections={[
+        {
+          heading: "WHOOP 5.0 or WHOOP MG?",
+          body: [
+            "Listings titled WHOOP 5.0/MG can ship either device, tied to a membership tier. The difference, according to WHOOP, is the heart-health features.",
+            <Table
+              key="tiers"
+              head={["", "WHOOP 5.0 (Peak)", "WHOOP MG (Life)"]}
+              rows={[
+                ["Core tracking", "Sleep, Recovery, Strain, steps, stress, women's health", "Everything in Peak"],
+                ["Heart features", "Optical heart rate and vitals", "Adds on-demand ECG, AFib screening and blood pressure insights"],
+                ["Battery and water", "14+ days, IP68", "14+ days, IP68"],
+                ["Pick it if", "You want sleep and training data", "Heart-health features matter to you"],
+              ]}
+            />,
+            "Check which device and tier the listing ships before you pay. Health features such as ECG can depend on your country.",
+          ],
+        },
+        {
+          heading: "WHOOP or a GPS watch?",
+          body: [
+            <Table
+              key="vs"
+              head={["", "WHOOP", "Typical GPS sports watch"]}
+              rows={[
+                ["Screen", "None", "Yes, with live stats and notifications"],
+                ["GPS", "Uses your phone", "Built in"],
+                ["Battery", "14+ days", "Varies widely by model and use"],
+                ["Cost model", "Ongoing membership", "Usually a one-time purchase"],
+                ["Best at", "Sleep and recovery trends", "Workouts, navigation, daily notifications"],
+              ]}
+            />,
+            <>
+              Compare watches in our{" "}
+              <a href="/best-smartwatches-under-350" className={link}>smartwatches under $350 guide</a>.
+            </>,
+          ],
+        },
+        {
+          heading: "What the spec sheet does not tell you",
+          body: [
+            "The scores are only as useful as your habits. WHOOP works best for people who will open the app every morning and adjust sleep or training based on it. If you are unlikely to do that, a cheaper tracker or a watch you already own may give you most of the value.",
+            "A wrist band can also be less accurate during exercises that flex the wrist or move the band, such as weightlifting. Many users wear it higher on the forearm or on the upper arm with a separate band for training.",
+          ],
+        },
+        {
+          heading: "Check these before you buy",
+          bullets: [
+            "Confirm the listing includes the 12-month membership and which tier.",
+            "Check the band size and style in the listing.",
+            "Read the renewal terms on WHOOP's site before the first year ends.",
+            "The app runs on iOS and Android.",
+          ],
+        },
+        {
+          heading: "How to get useful data from it",
+          bullets: [
+            "Wear it all day and all night for the first few weeks. The scores compare you with your own baseline, so they mean little until the app has enough data.",
+            "Log what you want to learn about, such as late meals, alcohol or evening screens, and look at how your sleep and recovery scores move over a month, not a single night.",
+            "Use the strain score to plan training, not to chase a number. A low recovery score is a prompt to take an easier day, not a verdict.",
+            "Recharge with the battery pack while you wear it so you do not lose a night of sleep data.",
+          ],
+        },
+        {
+          heading: "Who gets the most from it",
+          body: [
+            "People who train several times a week and want to balance hard days and rest days, shift workers trying to understand their sleep, and anyone who already wears a mechanical watch and does not want a second screen. If none of those sound like you, a smartwatch you already own probably covers your needs.",
+          ],
+        },
+      ]}
+      faqTitle="WHOOP 5.0/MG questions"
+      faq={[
+        { q: "Do I need a WHOOP subscription?", a: "Yes. This listing includes 12 months. After that, you need to renew to keep using the app." },
+        { q: "Does WHOOP have a screen?", a: "No. All data shows in the WHOOP app on your phone." },
+        { q: "How long does the battery last?", a: "WHOOP rates it at 14+ days, and the battery pack can charge it while you wear it." },
+        { q: "What is the difference between WHOOP 5.0 and MG?", a: "MG adds heart-health features such as on-demand ECG and blood pressure insights, tied to the Life membership." },
+      ]}
+      products={["WHOOP 5.0/MG with 12-month membership"]}
+      dealBox={{ productName: "WHOOP 5.0/MG", href: URL }}
+    />
   );
 }

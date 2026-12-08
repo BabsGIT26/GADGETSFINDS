@@ -82,15 +82,6 @@ function HolidayTechDealsBanner() {
         <a href="/cyber-monday-deals" className={linkClass}>
           Holiday Tech Deals
         </a>
-        <a href="/black-friday-gaming-pc" className={linkClass}>
-          Gaming PC parts
-        </a>
-        <a href="/black-friday-robot-vacuums" className={linkClass}>
-          Robot vacuum deals
-        </a>
-        <a href="/black-friday-smartwatches" className={linkClass}>
-          Smartwatch deals
-        </a>
       </div>
     </section>
   );

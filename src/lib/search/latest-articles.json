@@ -1,450 +1,612 @@
 {
-  "generatedAt": "2026-12-05T09:30:53.283Z",
+  "generatedAt": "2026-12-08T11:18:00.166Z",
   "articles": [
     {
-      "title": "Sensibo Sky",
-      "href": "/sensibo-sky-article",
-      "publishedAt": "2026-12-04T14:49:51.000Z",
+      "title": "MacBook Air 13 Midnight",
+      "href": "/macbook-air-13-m5-midnight",
+      "publishedAt": "2026-12-07T09:56:12.000Z",
+      "excerpt": "Midnight 13.6-inch MacBook Air with M5, 16GB, and 512GB. Liquid Retina, Touch ID, and Wi-Fi 7. Check it on Amazon.",
+      "category": "Review",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "MacBook Pro 16 M5 Pro",
+      "href": "/macbook-pro-16-m5-pro",
+      "publishedAt": "2026-12-07T09:32:34.000Z",
+      "excerpt": "16.2-inch MacBook Pro with the M5 Pro, 24GB of memory, and a 1TB SSD in Silver. Liquid Retina XDR, not the touch PROLED. Check it on Amazon.",
+      "category": "Review",
+      "image": "/assets/illustrations/laptop.svg"
+    },
+    {
+      "title": "Flashforge Creator 5 3D Printer",
+      "href": "/flashforge-creator-5",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Flashforge Creator 5 packs four independent toolheads, a 256 mm build volume, and 600 mm/s travel into an open-frame CoreXY. See its specs and who it suits.",
+      "category": "Review",
+      "image": "/assets/illustrations/gadget.svg"
+    },
+    {
+      "title": "Hisense 75-inch U6 Pro Mini-LED Fire TV",
+      "href": "/hisense-75-u6-pro",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Hisense 75-inch U6 Pro Mini-LED Fire TV with a native 144Hz panel, Dolby Vision IQ, HDR10+, and a glare-free screen. See who it suits and who should skip it.",
+      "category": "Review",
+      "image": "/assets/illustrations/tv.svg"
+    },
+    {
+      "title": "MSI Aegis R2 Gaming Desktop",
+      "href": "/msi-aegis-r2",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "MSI Aegis R2 prebuilt gaming desktop with a Core Ultra 9 285, GeForce RTX 5070, 32GB of DDR5, and a 2TB SSD. See who it suits and what to compare it with.",
+      "category": "Review",
+      "image": "/assets/illustrations/gpu.svg"
+    },
+    {
+      "title": "Samsung Galaxy S26 Ultra Review",
+      "href": "/samsung-galaxy-s26-ultra",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Samsung Galaxy S26 Ultra review: Privacy Display, 200MP camera, 60W charging, and 12GB of RAM. See the 256GB vs 512GB unlocked models and who should buy.",
+      "category": "Review",
+      "image": "/assets/illustrations/phone.svg"
+    },
+    {
+      "title": "Samsung 49-inch Odyssey G93SC",
+      "href": "/samsung-odyssey-g93sc",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Samsung 49-inch Odyssey G93SC QD-OLED monitor: 5120 by 1440, 240Hz, 0.03 ms, 1800R curve. See what GPU it needs, how much desk it takes, and who should skip it.",
+      "category": "Review",
+      "image": "/assets/illustrations/tv.svg"
+    },
+    {
+      "title": "Sensibo Sky smart AC controller",
+      "href": "/sensibo-sky",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Sensibo Sky turns an air conditioner that has a remote into a Wi-Fi thermostat, with Alexa, Google Home, and Siri Shortcuts. See which ACs it works with.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
       "title": "Surface Laptop 13.8",
-      "href": "/surface-laptop-13-article",
-      "publishedAt": "2026-12-03T00:14:30.000Z",
+      "href": "/surface-laptop-13",
+      "publishedAt": "2026-12-05T12:09:40.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "2026 Surface Laptop with a 13.8-inch touchscreen, Snapdragon X2 Elite, 16GB of RAM, and a 1TB SSD. A Copilot+ PC. See who it suits and who should skip it.",
+      "category": "Review",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
-      "title": "MacBook Pro 16 M5 Max",
+      "title": "MacBook Pro 16 M5 Max with PROLED XDR",
       "href": "/macbook-pro-16-proled-m5-max",
       "publishedAt": "2026-12-02T15:25:51.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "16.3-inch MacBook Pro with a touch PROLED XDR display, M5 Max (18-core CPU, 32-core GPU), 36GB, and 2TB. See how it compares with the 16-inch M5 Pro model.",
+      "category": "Review",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Best Budget Gaming Mouse and Keyboard in 2026",
       "href": "/best-budget-gaming-mouse-and-keyboard",
       "publishedAt": "2026-12-01T16:49:02.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "The best budget gaming mouse and keyboard in 2026: Logitech G305 for a wireless mouse, the Corsair K55 Core TKL for a compact keyboard, and the Logitech G203 if you want a simple wired mouse. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/console.svg"
     },
     {
       "title": "Best Laptops Under $500 in 2026",
       "href": "/best-laptops-under-500",
       "publishedAt": "2026-12-01T16:49:02.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "The best laptops under $500 in 2026: Lenovo IdeaPad Slim 3i for everyday Windows work, the IdeaPad Slim 3 with Ryzen 5 and 256GB storage, and the HP Chromebook 14 if ChromeOS is enough. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Best Wireless Headphones Under $100 in 2026",
       "href": "/best-wireless-headphones-under-100",
       "publishedAt": "2026-12-01T16:49:02.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "The best wireless headphones under $100 in 2026: JBL Tune 530BT for everyday on-ear listening, JLab JBuds Lux ANC for over-ear noise cancelling, and Soundcore P30i for compact ANC earbuds. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/headphones.svg"
-    },
-    {
-      "title": "Samsung 49-inch Odyssey G93SC",
-      "href": "/samsung-odyssey-g93sc-article",
-      "publishedAt": "2026-12-01T07:13:29.000Z",
-      "image": "/assets/illustrations/tv.svg"
-    },
-    {
-      "title": "Flashforge Creator 5 3D Printer",
-      "href": "/flashforge-creator-5-article",
-      "publishedAt": "2026-11-30T20:22:21.000Z",
-      "image": "/assets/illustrations/gadget.svg"
-    },
-    {
-      "title": "MSI Aegis R2 Gaming Desktop",
-      "href": "/msi-aegis-r2-article",
-      "publishedAt": "2026-11-30T19:17:08.000Z",
-      "image": "/assets/illustrations/gpu.svg"
     },
     {
       "title": "Best Mesh Wi-Fi Systems in 2026: eero and Deco Compared",
       "href": "/best-mesh-wifi-systems-2026",
       "publishedAt": "2026-11-30T08:43:55.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "The best mesh Wi-Fi systems in 2026: Amazon eero 6+ for most homes, TP-Link Deco BE23 for affordable Wi-Fi 7, and eero Pro 7 for multi-gig plans. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/smart-home.svg"
     },
     {
       "title": "Best Mid-Range Robot Vacuums in 2026 ($300 to $600)",
       "href": "/best-mid-range-robot-vacuums-2026",
       "publishedAt": "2026-11-30T08:43:55.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "The best mid-range robot vacuums in 2026: Roborock Qrevo S Pro, Qrevo 2 Pro, and eufy C28. These are the docked mopping robots above our under-$300 guide. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/vacuum.svg"
     },
     {
       "title": "Best Podcast Microphones in 2026: USB Mics to Buy",
       "href": "/best-podcast-microphones-2026",
       "publishedAt": "2026-11-30T08:43:55.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "The best podcast microphones in 2026: Audio-Technica AT2040USB for most home rooms, the official Rode NT-USB+ and DS2 arm for quieter spaces, and the Shure MV7+ if you may add an interface later. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/headphones.svg"
-    },
-    {
-      "title": "Samsung Galaxy S26 Ultra",
-      "href": "/samsung-galaxy-s26-ultra-article",
-      "publishedAt": "2026-11-30T08:20:31.000Z",
-      "image": "/assets/illustrations/phone.svg"
     },
     {
       "title": "MacBook Neo 13 vs MacBook Air 13 (M5): Which Should You Buy?",
       "href": "/macbook-neo-vs-air-m5",
       "publishedAt": "2026-11-29T18:08:38.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "MacBook Neo 13 (A18 Pro, 8GB) versus MacBook Air 13 with M5: compare memory, ports, and display, then see who should buy which. Check today's price on Amazon.",
+      "category": "Comparison",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Samsung 990 PRO vs 9100 PRO: Which SSD Should You Buy?",
       "href": "/samsung-990-pro-vs-9100-pro",
       "publishedAt": "2026-11-29T18:08:38.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Samsung 990 PRO versus 9100 PRO: PCIe 4.0 vs 5.0 speeds, motherboard slots, PS5 use, and who should buy which drive. Check today's live price on Amazon.",
+      "category": "Comparison",
       "image": "/assets/illustrations/ssd.svg"
     },
     {
-      "title": "Hisense 75-inch U6 Pro Mini-LED Fire TV",
-      "href": "/hisense-75-u6-pro-article",
-      "publishedAt": "2026-11-29T15:49:28.000Z",
-      "image": "/assets/illustrations/tv.svg"
-    },
-    {
-      "title": "Holiday Tech Deals 2026: Gifts and Deals This Season",
+      "title": "Tech Gift Guide 2026: 12 Picks and Who Each One Suits",
       "href": "/cyber-monday-deals",
-      "publishedAt": "2026-11-29T09:30:00.000Z"
+      "publishedAt": "2026-11-29T09:30:00.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Twelve tech gifts for 2026, each with who it suits, who should skip it, and the guide that compares it with alternatives. Live prices come from the listing.",
+      "category": "Deals"
     },
     {
       "title": "MacBook Neo 13-inch: A18 Pro, 8GB Memory and Who Should Buy It",
       "href": "/macbook-neo-13-article",
       "publishedAt": "2026-11-28T17:32:41.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "MacBook Neo 13-inch with the A18 Pro, 8GB memory, and a 256GB SSD: display, ports, battery, and when a MacBook Air is the better buy. Check today's price.",
+      "category": "Review",
       "image": "/assets/illustrations/laptop.svg"
-    },
-    {
-      "title": "Samsung 9100 PRO 2TB SSD: Specs, PCIe 5.0 and Who Should Buy It",
-      "href": "/samsung-9100-pro-2tb-article",
-      "publishedAt": "2026-11-27T18:33:33.000Z",
-      "image": "/assets/illustrations/ssd.svg"
     },
     {
       "title": "iPhone 18 Pro Max (Black, 512GB, Unlocked)",
       "href": "/iphone-18-pro-max",
       "publishedAt": "2026-11-27T09:53:12.000Z",
+      "updatedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "Apple iPhone 18 Pro Max in Black, 512GB, unlocked: variable-aperture camera, A20 Pro and a 6.9-inch display. Who should buy it. Check today's price.",
+      "category": "Review",
       "image": "/assets/illustrations/phone.svg"
     },
     {
-      "title": "Black Friday Gaming PC Parts",
-      "href": "/black-friday-gaming-pc",
-      "publishedAt": "2026-11-27T08:08:26.000Z"
-    },
-    {
-      "title": "Roborock Qrevo Edge 3 Pro Review",
+      "title": "Roborock Qrevo Edge 3 Pro: Who Needs It",
       "href": "/roborock-qrevo-edge-3-pro",
       "publishedAt": "2026-11-26T18:30:37.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Roborock Qrevo Edge 3 Pro: which homes actually need its threshold climbing and slim retractable LiDAR, how it compares with the Saros Z70, and what to check first.",
+      "category": "Review",
       "image": "/assets/illustrations/vacuum.svg"
     },
     {
-      "title": "iPad Pro 13-inch (M5, 256GB) Review",
+      "title": "iPad Pro 13-inch (M5, 256GB): Who Should Buy It",
       "href": "/ipad-pro-13-m5",
       "publishedAt": "2026-11-26T13:39:08.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Who the 256GB 13-inch iPad Pro with M5 suits, what the base storage tier leaves out, and the accessories most buyers add. Check today's price on Amazon.",
+      "category": "Review",
       "image": "/assets/illustrations/tablet.svg"
     },
     {
-      "title": "WHOOP 5.0/MG Review: Screenless Sleep and Recovery",
+      "title": "WHOOP 5.0/MG: Who Should Buy a Screenless Tracker",
       "href": "/whoop-5-mg-screenless",
       "publishedAt": "2026-11-26T08:41:50.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "WHOOP 5.0/MG with a 12-month membership: who a screenless tracker suits, the difference between the 5.0 and MG bundles, and when a GPS watch is the better buy.",
+      "category": "Review",
       "image": "/assets/illustrations/watch.svg"
     },
     {
-      "title": "HP 67 Black/Tri-Color Ink Cartridges (2-Pack) Review",
-      "href": "/hp-67-black-tri-color-ink",
-      "publishedAt": "2026-11-25T22:19:59.000Z",
-      "image": "/assets/illustrations/gadget.svg"
-    },
-    {
-      "title": "STARLINK Mini Kit: Backpack-Sized Satellite Internet",
+      "title": "STARLINK Mini Kit: Who It Suits and How to Power It",
       "href": "/starlink-mini-kit",
       "publishedAt": "2026-11-25T12:32:43.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "STARLINK Mini Kit: who it suits, how long it runs on a power station, what the service plan means, and when a Standard Starlink or home mesh Wi-Fi is the better buy.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
-    },
-    {
-      "title": "16.3-inch MacBook Pro PROLED XDR, M5 Pro, Silver",
-      "href": "/macbook-pro-16-proled-xdr-m5-pro",
-      "publishedAt": "2026-11-25T08:33:36.000Z",
-      "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Selore USB-C Dual HDMI Dock: Windows vs Mac",
       "href": "/selore-usb-c-dual-hdmi-dock",
       "publishedAt": "2026-11-24T10:40:15.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "Selore 8-in-1 USB-C hub with dual 4K 60 Hz HDMI, 100W charging, USB, and SD. Windows can extend two monitors; Macs only mirror. Check today's price on Amazon.",
+      "category": "Review",
       "image": "/assets/illustrations/hub.svg"
     },
     {
       "title": "Best Noise-Cancelling Headphones in 2026",
       "href": "/best-noise-cancelling-headphones-2026",
       "publishedAt": "2026-11-22T14:23:06.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "The best noise-cancelling headphones in 2026: Sony WH-1000XM6 vs Bose QuietComfort Ultra (2nd Gen), plus a budget Sony pair, by battery and comfort. Shop now.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/headphones.svg"
     },
     {
       "title": "Best Gaming Console to Buy in 2026: PS5 vs Xbox",
       "href": "/best-gaming-consoles-2026",
       "publishedAt": "2026-11-22T14:22:51.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Which gaming console should you buy in 2026? PS5 Pro, PS5, Xbox Series X Digital and Series S compared by storage, discs and 4K. Check today's Amazon price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/console.svg"
     },
     {
       "title": "Best Graphics Cards for Gaming in 2026: RTX 50 and Arc",
       "href": "/best-graphics-cards-2026",
       "publishedAt": "2026-11-22T14:22:51.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "The best graphics cards for gaming in 2026: RTX 5090, 5080, 5070 Ti, 5070, 5060 Ti and Intel Arc B580, matched to 1080p, 1440p and 4K. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/gpu.svg"
     },
     {
       "title": "Best MacBook to Buy in 2026: Air vs Pro",
       "href": "/best-macbooks-2026",
       "publishedAt": "2026-11-22T14:22:51.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Which MacBook should you buy in 2026? We compare the MacBook Air M5 and the 14- and 16-inch MacBook Pro by screen, ports and power. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Best Phones to Buy in 2026: iPhone 17 vs Galaxy S26 Ultra",
       "href": "/best-phones-2026",
       "publishedAt": "2026-11-22T14:22:51.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Best phones to buy in 2026, including iPhone 17 vs Galaxy S26 Ultra: size, cameras, S Pen, and who should pick Apple or Samsung. Check today's prices.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/phone.svg"
-    },
-    {
-      "title": "black friday smartwatches",
-      "href": "/black-friday-smartwatches",
-      "publishedAt": "2026-11-20T00:42:23.000Z"
-    },
-    {
-      "title": "black friday robot vacuums",
-      "href": "/black-friday-robot-vacuums",
-      "publishedAt": "2026-11-19T23:29:20.000Z"
-    },
-    {
-      "title": "Samsung 990 PRO 4TB SSD: Specs, PS5 Fit and Who Should Buy It",
-      "href": "/samsung-990-pro-4tb-article",
-      "publishedAt": "2026-11-18T13:44:58.000Z",
-      "image": "/assets/illustrations/ssd.svg"
-    },
-    {
-      "title": "Compare against the regular price",
-      "href": "/best-amazon-deals-this-week",
-      "publishedAt": "2026-11-17T08:27:41.000Z",
-      "image": "/assets/illustrations/streaming.svg"
     },
     {
       "title": "Best Cheap Tablets Under $150 in 2026",
       "href": "/best-cheap-tablets-under-150",
       "publishedAt": "2026-11-17T08:27:41.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "The best cheap tablets under $150 in 2026: Fire HD 8, Lenovo Tab One and Amazon Kids Tablet 8 compared by screen, apps and storage. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/tablet.svg"
     },
     {
       "title": "Best Tech Gadgets Under $30 in 2026: Small Gadgets Worth Buying",
       "href": "/best-mini-gadgets-under-30",
       "publishedAt": "2026-11-17T08:27:41.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "The best tech gadgets under $30 in 2026: an Anker 45W charger, a 5-in-1 USB-C hub, 100W cables and the Galaxy SmartTag2, all useful every week. Check prices.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/charger.svg"
     },
     {
       "title": "Best Portable Chargers for Travel in 2026",
       "href": "/best-portable-chargers-for-travel",
       "publishedAt": "2026-11-17T08:27:41.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "The best portable chargers for travel in 2026: four Anker power banks compared by capacity, laptop output and airline carry-on limits. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/powerbank.svg"
     },
     {
       "title": "Best Smartwatches Under $350 in 2026",
       "href": "/best-smartwatches-under-350",
       "publishedAt": "2026-11-17T08:27:41.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "The best smartwatches under $350 in 2026: Apple Watch SE 3, Galaxy Watch 7, Garmin Forerunner 165 and Pixel Watch 3, matched to your phone. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/watch.svg"
     },
     {
       "title": "Best Robot Vacuums Under $300 in 2026: Budget Picks",
       "href": "/best-budget-robot-vacuums-under-300",
       "publishedAt": "2026-11-17T08:26:59.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "The best cheap robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/vacuum.svg"
     },
     {
       "title": "Best PS5 Accessories Worth Buying in 2026",
       "href": "/best-ps5-accessories-2026",
       "publishedAt": "2026-11-17T08:26:59.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "The best PS5 accessories in 2026: cooling stand with a fan dock, WD_BLACK SN850P SSD, DualSense Edge and a charger, ranked by what to buy first. Shop now.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/ssd.svg"
     },
     {
       "title": "Roborock vs Roomba in 2026: Which Robot Vacuum Is Better?",
       "href": "/roborock-vs-roomba-2026",
       "publishedAt": "2026-11-17T08:26:59.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "Roborock vs Roomba in 2026: Qrevo S Pro vs Combo 10 Max compared on suction, LiDAR vs camera navigation, mopping, docks and price. See which one to buy.",
+      "category": "Comparison",
       "image": "/assets/illustrations/vacuum.svg"
     },
     {
       "title": "Semi-Automatic Slingshot With a 12-Round Magazine: Is It Worth It?",
       "href": "/genz-semi-automatic-slingshot-article",
       "publishedAt": "2026-11-14T20:59:59.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "A semi-automatic slingshot with a 12-round magazine, CNC aluminum frame and fiber optic sight for adult target practice. Who it suits, what to check. See price.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
       "title": "Samsung S85H 65-Inch OLED TV (2026): Is It Worth Buying?",
       "href": "/samsung-65-s85h-oled-article",
       "publishedAt": "2026-11-07T15:38:53.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Samsung S85H 65-inch OLED TV (2026): Samsung's entry OLED with 4K 120Hz gaming, NQ4 AI Gen2 processor and HDR10+. Who it suits, who should skip it. See price.",
+      "category": "Review",
       "image": "/assets/illustrations/tv.svg"
     },
     {
-      "title": "RovyVon Aurora A8 Keychain Light",
+      "title": "RovyVon Aurora A8 Keychain Light Guide",
       "href": "/led-keychain-light",
       "publishedAt": "2026-10-25T09:48:41.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "RovyVon Aurora A8 4th gen: a 650-lumen USB-C keychain flashlight with coloured sidelights and a pocket clip. Who it suits, key specs, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/flashlight.svg"
     },
     {
-      "title": "ACASIS Magnetic NVMe SSD Enclosure",
+      "title": "ACASIS Magnetic SSD Dock for iPhone: Guide",
       "href": "/mini-ssd-enclosure",
       "publishedAt": "2026-10-25T09:48:41.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "ACASIS magnetic 10Gbps M.2 NVMe dock for iPhone with HDMI, SD/TF readers and 100W PD. Record ProRes to an SSD. Who it suits, specs, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/ssd.svg"
     },
     {
-      "title": "JOBY GripTight ONE Micro Stand",
+      "title": "JOBY GripTight ONE Micro Stand: Guide",
       "href": "/portable-phone-tripod",
       "publishedAt": "2026-10-25T09:48:41.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "JOBY GripTight ONE Micro Stand: a pocket phone clamp with fold-out mini tripod legs and a standard 1/4-20 thread. Who it suits, key specs, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/tripod.svg"
     },
     {
-      "title": "UGREEN Magnetic Cable Clips",
+      "title": "UGREEN Magnetic Cable Clips: Desk Guide",
       "href": "/usb-c-cable-organizer",
       "publishedAt": "2026-10-25T09:48:41.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "UGREEN magnetic cable clips: adhesive holders with a 360\\u00b0 rotating base and a magnetic lock that keep charging cables at the desk edge. Fit, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/cable.svg"
     },
     {
-      "title": "ESR MagSafe Wallet Stand",
+      "title": "ESR Magnetic Wallet Stand: Fit and Tips",
       "href": "/magnetic-phone-stand-wallet",
       "publishedAt": "2026-10-25T09:47:51.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "ESR's magnetic wallet stand holds five cards on a MagSafe iPhone, folds into a kickstand and blocks RFID scans. Who it suits, key specs, drawbacks and options.",
+      "category": "Review",
       "image": "/assets/illustrations/phone-stand.svg"
     },
     {
       "title": "Fanttik B10 Pro Max Electric Air Duster",
       "href": "/mini-electric-air-duster",
       "publishedAt": "2026-10-25T09:47:51.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Fanttik B10 Pro Max: a cordless air duster with a 130,000 RPM motor, six speeds, a light and a power-bank port. Who it suits, specs, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
-      "title": "UGREEN Nexode Mini 30W Review",
+      "title": "UGREEN Nexode 30W USB-C Charger Guide",
       "href": "/ugreen-nexode-mini-30w",
       "publishedAt": "2026-10-25T09:47:51.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "UGREEN Nexode 30W: a small single-port GaN USB-C charger with a foldable plug and PD 3.0 plus PPS fast charging for iPhone, Galaxy, Pixel and MacBook Air.",
+      "category": "Review",
       "image": "/assets/illustrations/charger.svg"
     },
     {
-      "title": "Anker MagGo Power Bank Review",
+      "title": "Anker MagGo Power Bank 10K: Specs and Tips",
       "href": "/anker-maggo-power-bank",
       "publishedAt": "2026-10-25T09:47:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Anker MagGo Power Bank 10K (A1654): Qi2 15W magnetic charging, a 27W USB-C port, a smart display and a fold-out stand. Who it suits, drawbacks and options.",
+      "category": "Review",
       "image": "/assets/illustrations/powerbank.svg"
     },
     {
-      "title": "KeySmart SmartCard Tracker Review",
+      "title": "KeySmart SmartCard Gen 3 Wallet Tracker",
       "href": "/keysmart-smartcard-tracker",
       "publishedAt": "2026-10-25T09:47:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "KeySmart SmartCard Gen 3: a 1.8 mm rechargeable wallet tracker for Apple Find My or Google Find Hub, with Qi charging and IPX8. Fit, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/tracker.svg"
     },
     {
-      "title": "OLIGHT iMini 2 Flashlight Review",
+      "title": "OLIGHT imini 2 Keychain Light: Specs, Tips",
       "href": "/olight-imini-2-flashlight",
       "publishedAt": "2026-10-25T09:47:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "OLIGHT imini 2: a tiny 50-lumen rechargeable keychain light that switches on when pulled from its magnetic cap and charges by USB-A plug. Fit and drawbacks.",
+      "category": "Review",
       "image": "/assets/illustrations/flashlight.svg"
     },
     {
-      "title": "Apple AirTag Review",
+      "title": "Apple AirTag 2nd Gen: Specs and Who It Suits",
       "href": "/apple-airtag",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Apple AirTag 2nd generation: longer Precision Finding range, a louder speaker, IP67 and a swappable CR2032. What changed, who it suits, drawbacks and options.",
+      "category": "Review",
       "image": "/assets/illustrations/tracker.svg"
     },
     {
-      "title": "Mini GaN Charger 65W Review",
+      "title": "UGREEN Nexode 65W 3-Port GaN Charger Guide",
       "href": "/mini-gan-charger-65w",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "UGREEN Nexode 65W GaN charger: two USB-C ports and one USB-A, a foldable plug, and enough power for a laptop. How the power splits, who it suits, drawbacks.",
+      "category": "Review",
       "image": "/assets/illustrations/charger.svg"
     },
     {
-      "title": "Phone Cooler Ice Card Review",
+      "title": "Black Shark FunCooler 5 Phone Cooler Guide",
       "href": "/phone-cooler-ice-card",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Black Shark FunCooler 5: a magnetic 20W Peltier phone cooler with a 6,500 RPM fan, clips for non-magnetic phones and RGB lights. Who it suits, specs, drawbacks.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
-      "title": "Ultra-Mini Webcam Review",
+      "title": "OBSBOT Meet 2 4K Webcam: Specs and Tips",
       "href": "/ultra-mini-webcam",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "OBSBOT Meet 2: a 40 g 4K webcam with a 1/2-inch sensor, AI auto framing, PDAF autofocus and dual mics. 4K30 or 1080p60. Who it suits, drawbacks and tips.",
+      "category": "Review",
       "image": "/assets/illustrations/webcam.svg"
     },
     {
-      "title": "Ultra-Slim Magnetic Power Bank Review",
+      "title": "UGREEN MagFlow Air 5000mAh Slim Power Bank",
       "href": "/ultra-slim-magnetic-power-bank",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "UGREEN MagFlow Air: an 8.6 mm, 127 g Qi2 15W magnetic power bank with 20W USB-C in and out and a trickle mode. Who it suits, key specs, drawbacks and options.",
+      "category": "Review",
       "image": "/assets/illustrations/powerbank.svg"
     },
     {
-      "title": "USB-C Power Meter Review",
+      "title": "USB-C Power Meter: What It Shows and Tips",
       "href": "/usb-c-power-meter",
       "publishedAt": "2026-10-25T08:58:13.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "Eversame USB-C power meter: an inline tester with a color screen showing volts, amps and watts from 4.5\\u201324V and 0\\u20133A. Who needs one, limits and how to use it.",
+      "category": "Review",
       "image": "/assets/illustrations/meter.svg"
     },
     {
       "title": "Best iPhone Duo Cases in 2026: Clear, Rugged and MagSafe",
       "href": "/iphone-duo-cases",
       "publishedAt": "2026-10-24T15:16:29.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "The best iPhone Duo cases in 2026: FNTCASE, TORRAS Q3 Spin, Spigen clear, OtterBox Defender, Pitaka aramid and Apple's case, compared on hinge cover. Shop now.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/foldable.svg"
     },
     {
       "title": "Outlet Extender Stick for Behind a Couch: Reach Hidden Outlets",
       "href": "/outlet-extender-stick",
       "publishedAt": "2026-10-23T12:32:34.000Z",
+      "updatedAt": "2026-11-22T00:00:00.000Z",
+      "excerpt": "An outlet extender stick brings outlets behind a couch, bed or desk within reach: 23 to 35 inches, 6 AC outlets plus USB and a rotating head. Check the price.",
+      "category": "Review",
       "image": "/assets/illustrations/outlet.svg"
     },
     {
       "title": "Mini Gadgets — Gadgets Finds",
       "href": "/mini-gadgets",
       "publishedAt": "2026-10-23T09:08:53.000Z",
+      "excerpt": "Small useful gadgets for everyday carry. Screen cleaners, tools, and compact accessories.",
+      "category": "Guide",
       "image": "/assets/illustrations/cleaner.svg"
     },
     {
-      "title": "YTT Touchscreen Screen Cleaner Spray Review",
+      "title": "YTT Touchscreen Cleaner Spray: How to Use It",
       "href": "/ytt-touchscreen-cleaner",
       "publishedAt": "2026-10-22T18:06:49.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z",
+      "excerpt": "YTT touchscreen cleaner: a pocket spray with a built-in microfiber cloth for phone, tablet, laptop and car screens. Who it suits, safe cleaning tips, limits.",
+      "category": "Review",
       "image": "/assets/illustrations/cleaner.svg"
     },
     {
       "title": "Best Foldable Phones of 2026: Pixel, Galaxy Z Fold 8 and iPhone Duo",
       "href": "/best-foldable-phones-2026",
       "publishedAt": "2026-10-22T10:43:14.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "The best foldable phones of 2026: Pixel 11 Pro Fold, Galaxy Z Fold 8, Z Fold 8 Ultra and iPhone Duo compared by weight, screens, zoom and durability. Shop now.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/foldable.svg"
-    },
-    {
-      "title": "Amazon Outlet: What It Is and How to Find Real Deals",
-      "href": "/amazon-outlet-guide",
-      "publishedAt": "2026-09-28T12:23:39.000Z",
-      "image": "/assets/illustrations/deals.svg"
     },
     {
       "title": "Roborock Saros Z70: Is the Robot Vacuum With an Arm Worth Buying?",
       "href": "/roborock-saros-z70-article",
       "publishedAt": "2026-09-26T09:52:08.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "Roborock Saros Z70: the robot vacuum and mop with an OmniGrip arm, 22,000Pa suction and a 3.14-inch body. Who it suits, who should skip it. Check today's price.",
+      "category": "Review",
       "image": "/assets/illustrations/vacuum.svg"
     },
     {
       "title": "Apple Vision Pro 2: Has Apple Announced It?",
       "href": "/apple-vision-pro-2-article",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Apple has not announced a Vision Pro 2. The current model is Vision Pro with the M5 chip. What is official, what is rumor, and what that means if you buy.",
+      "category": "Review",
       "image": "/assets/illustrations/vr.svg"
     },
     {
       "title": "Best Laptops for Programming in 2026: Developer Picks",
       "href": "/best-laptops-developers-2026",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "The best laptops for programming in 2026: MacBook Pro 14 M5 for most developers, MacBook Air M5 for value, and the M5 Max for big builds. Compare prices.",
+      "category": "Buying Guide",
       "image": "/assets/illustrations/laptop.svg"
     },
     {
       "title": "Best Smart Home Security Systems in 2026: DIY vs Professional",
       "href": "/smart-home-security-systems-article",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-12-08T00:00:00.000Z",
+      "excerpt": "The best smart home security systems in 2026: Ring Alarm Pro, SimpliSafe, Abode, ADT and Vivint compared on install, monitoring and contracts. Find your fit.",
+      "category": "Review",
       "image": "/assets/illustrations/smart-home.svg"
     },
     {
       "title": "Tech Trends 2026: What Is Actually Happening",
       "href": "/tech-trends-2026",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "excerpt": "Clear explainers for 2026 tech people search for: when 6G might arrive, the status of Tesla Optimus Gen 3, and whether Apple has announced a Vision Pro 2.",
+      "category": "News",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
       "title": "When Will the First Commercial 6G Network Arrive?",
       "href": "/tech-trends-2026/6g-networks-begin-global-rollout",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "6G is not a commercial service in 2026. This explainer covers the 3GPP Release 21 and ITU IMT-2030 timeline, trials, and when the first networks are expected.",
+      "category": "News",
       "image": "/assets/illustrations/gadget.svg"
     },
     {
       "title": "Tesla Optimus Gen 3: What Is Confirmed as of November 2026",
       "href": "/tesla-optimus-gen-3-article",
       "publishedAt": "2026-09-22T16:33:50.000Z",
+      "updatedAt": "2026-11-29T00:00:00.000Z",
+      "excerpt": "Tesla has not publicly unveiled Optimus Gen 3 as of late 2026. Here is what it has said about production, a demo, and sales — and what is still unconfirmed.",
+      "category": "Review",
       "image": "/assets/illustrations/gadget.svg"
     }
   ]

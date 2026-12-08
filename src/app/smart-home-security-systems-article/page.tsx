@@ -21,6 +21,33 @@ const SYSTEMS: [string, string, string, string, string][] = [
 
 const cell = "p-3 text-muted-foreground";
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export default function Page() {
   return (
     <ProductArticle
@@ -28,6 +55,7 @@ export default function Page() {
       eyebrow="Smart home"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 8, 2026"
       topics={["home"]}
       disclosure={false}
       answer="The best smart home security system for most people is a DIY kit you install yourself: Ring Alarm Pro if your home runs on Alexa, SimpliSafe if you want the simplest setup and flexible monitoring, or Abode if you use Apple HomeKit. Choose ADT or Vivint only if you want professional installation and monitoring and accept a contract."
@@ -111,6 +139,47 @@ export default function Page() {
             { heading: "Smart home platform", body: ["Pick the system that works with what you already use: Alexa, Google Home or Apple HomeKit."] },
             { heading: "Backup", body: ["Look for cellular and battery backup so the alarm still works during an internet or power outage."] },
             { heading: "Privacy", body: ["Check where video is stored, whether it can stay local, and who can access it."] },
+          ],
+        },
+        {
+          heading: "Pick by situation",
+          body: [
+            <Table
+              key="situations"
+              head={["Your situation", "Start with", "Why"]}
+              rows={[
+                ["You rent or move often", "SimpliSafe", "Wireless, no long contract, packs up when you move"],
+                ["Your home runs on Alexa and Ring cameras", "Ring Alarm Pro", "One app, and the base station is also a Wi-Fi router"],
+                ["You use Apple Home", "Abode", "The DIY option with HomeKit support"],
+                ["You want someone else to handle everything", "ADT Command", "Professional install and monitoring"],
+                ["You want locks, lights and thermostat in one system", "Vivint", "Professional install with whole-home automation"],
+              ]}
+            />,
+          ],
+        },
+        {
+          heading: "What to compare besides the kit price",
+          bullets: [
+            "Monitoring: self-monitoring is often free; professional monitoring is a monthly plan.",
+            "Video history: many camera systems need a paid plan to save and review recordings.",
+            "Installation: DIY is free; professional installation can carry a fee.",
+            "Contract length and cancellation terms: read these before signing with ADT or Vivint.",
+            "Backup: cellular and battery backup keep the alarm working during an outage, and may need a plan.",
+          ],
+        },
+        {
+          heading: "A sensible starter setup",
+          body: [
+            "For a typical apartment or small house, start with a base station, a keypad, a contact sensor on every exterior door, and one motion sensor covering the main path through the home. Add window sensors on ground-floor windows, then cameras only where you actually want to see video, such as the front door. It is cheaper to add sensors later than to pay for ones you do not need.",
+          ],
+        },
+        {
+          heading: "Privacy questions to ask before you buy",
+          bullets: [
+            "Where is video stored: in the company's cloud, on a local hub, or both? Local storage keeps footage in your home.",
+            "Does the system support end-to-end encryption for video, and is it on by default?",
+            "Who can request your footage, and what is the company's policy on sharing it?",
+            "Can you turn indoor cameras off automatically when you are home? Many systems link this to the alarm mode.",
           ],
         },
       ]}

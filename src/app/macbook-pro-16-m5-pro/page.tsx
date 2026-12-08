@@ -58,7 +58,7 @@ export default function Page() {
             "The screen is a 16.2-inch Liquid Retina XDR, 3456 by 2234 at 254 pixels per inch. It is mini-LED, not the tandem OLED. Apple lists 1,000 nits sustained full screen, 1,600 nits peak for HDR, and up to 1,000 nits for SDR outdoors. Contrast is 1,000,000:1. ProMotion runs up to 120Hz. The camera sits in a notch.",
             <>
               The touchscreen version is a different laptop: a 16.3-inch PROLED XDR. That Silver M5 Pro, also 24GB and 1TB, is{" "}
-              <a href="/macbook-pro-16-proled-xdr-m5-pro" className={link}>the 16.3-inch M5 Pro</a>.
+              <a href="/best-macbooks-2026#macbook-pro-proled-xdr" className={link}>the 16.3-inch M5 Pro</a>.
               The 16.2-inch M5 Max, with 36GB and 2TB, is in{" "}
               <a href="/best-macbooks-2026" className={link}>the best MacBooks of 2026</a>.
             </>,

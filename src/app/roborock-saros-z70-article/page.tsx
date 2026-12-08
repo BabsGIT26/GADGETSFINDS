@@ -16,6 +16,31 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export default function Page() {
   return (
     <ProductArticle
@@ -23,6 +48,7 @@ export default function Page() {
       eyebrow="Robot vacuums"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 8, 2026"
       topics={["home"]}
       answer="The Roborock Saros Z70 is worth buying only at a deep discount. It is an excellent flagship vacuum and mop with a self-washing dock, but the OmniGrip arm that picks up socks is a bonus, not a reason to pay list price. Compare today's Amazon price with the list price before you buy."
       image={{ src: illustrationPath("vacuum"), alt: "Roborock Saros Z70 robot vacuum and mop" }}
@@ -64,8 +90,8 @@ export default function Page() {
             "At full list price, no: you are paying a large premium for the arm. At a deep discount, it becomes a fair price for a top-tier vac-mop with the arm as an extra.",
             <>
               If you want the dock and mopping without the arm, compare the Roborock Qrevo S Pro in our{" "}
-              <a href="/roborock-vs-roomba-2026" className={link}>Roborock vs Roomba comparison</a>, or the deals in our{" "}
-              <a href="/black-friday-robot-vacuums" className={link}>Black Friday robot vacuum guide</a>. On a tight budget, see the{" "}
+              <a href="/roborock-vs-roomba-2026" className={link}>Roborock vs Roomba comparison</a>, or the docked models in our{" "}
+              <a href="/best-mid-range-robot-vacuums-2026" className={link}>mid-range robot vacuums guide</a>. On a tight budget, see the{" "}
               <a href="/best-budget-robot-vacuums-under-300" className={link}>best robot vacuums under $300</a>.
             </>,
           ],
@@ -77,6 +103,44 @@ export default function Page() {
             "Buy from Amazon or Roborock's own store, not an unknown third-party seller.",
             "Leave floor space and an outlet for the dock.",
             "The robot needs 2.4GHz Wi-Fi for the app.",
+          ],
+        },
+        {
+          heading: "Saros Z70 vs Qrevo Edge 3 Pro",
+          body: [
+            "Both are Roborock flagships, and they solve different problems. The figures are Roborock's published ratings.",
+            <Table
+              key="vs"
+              head={["", "Saros Z70", "Qrevo Edge 3 Pro"]}
+              rows={[
+                ["Suction rating", "22,000Pa", "36,000 Pa"],
+                ["Arm", "Yes, light items up to about 300g", "No"],
+                ["Thresholds", "Up to about 4cm", "Up to about 88 mm two-step"],
+                ["Height", "3.14 in", "About 80 mm with the LiDAR lowered"],
+                ["Pick it if", "Socks and small clutter stop your robot", "Thresholds and rugs stop your robot"],
+              ]}
+            />,
+            <>
+              The{" "}
+              <a href="/roborock-qrevo-edge-3-pro" className={link}>Qrevo Edge 3 Pro guide</a>{" "}
+              explains which homes need its climbing.
+            </>,
+          ],
+        },
+        {
+          heading: "Will the arm help in your home?",
+          bullets: [
+            "It helps if the floor is usually clear except for light, soft items: socks, tissues, a small towel.",
+            "It does not replace tidying. Shoes, cables, toys and anything heavier than about 300g still need to be picked up first.",
+            "It adds moving parts. A simpler flagship without the arm has less to go wrong over several years.",
+            "If you already tidy before the robot runs, the arm adds little and you can save money with a model without it.",
+          ],
+        },
+        {
+          heading: "What the spec sheet does not tell you",
+          body: [
+            "Running costs are part of the price. The dock uses bags, and the robot uses filters, brushes, mop pads and, if you choose, cleaning solution. Check the price and availability of those parts before you buy any flagship.",
+            "The dock is large and needs an outlet and clear floor space in front of it. Measure the spot first, and keep it away from stairs and thick rugs so the robot can dock straight.",
           ],
         },
       ]}

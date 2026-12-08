@@ -1,6 +1,6 @@
 /**
  * Visible author line for buying guides and product articles.
- * Uses the editorial team as an organization, not a named person.
+ * Names the site's author and links to the About page.
  */
 export default function Byline({
   updated,
@@ -12,9 +12,9 @@ export default function Byline({
   return (
     <div className="text-sm text-muted-foreground mb-4">
       <p>
-        <span className="sm:hidden">Gadgets Finds · {updated}</span>
+        <span className="sm:hidden">By <a href="/about-us#author" className="underline">Babacar Diop</a> · {updated}</span>
         <span className="hidden sm:inline">
-          By Gadgets Finds · Updated {updated}
+          By <a href="/about-us#author" className="underline">Babacar Diop</a> · Updated {updated}
           {sourceNote ? ` · ${sourceNote}` : null}
         </span>
       </p>

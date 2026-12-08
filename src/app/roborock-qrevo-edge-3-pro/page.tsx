@@ -1,173 +1,132 @@
 import type { Metadata } from "next";
+import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import Header from "@/components/common/Header";
-import { ProductPhoto } from "@/components/common/AmazonMedia";
-import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import CommentSection from "@/components/comments/CommentSection";
 
 const PATH = "/roborock-qrevo-edge-3-pro";
-const AMAZON = "https://link.amazon/B096rib58";
-const PHOTO = "https://www.amazon.com/dp/B0H1WCKGPX?tag=gadgetsfindswebsite-20";
+const URL = "https://www.amazon.com/dp/B0H1WCKGPX?tag=gadgetsfindswebsite-20";
+const SEO_TITLE = "Roborock Qrevo Edge 3 Pro: Who Needs It";
+const DESCRIPTION =
+  "Roborock Qrevo Edge 3 Pro: which homes actually need its threshold climbing and slim retractable LiDAR, how it compares with the Saros Z70, and what to check first.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
-    path: PATH,
-    title: "Roborock Qrevo Edge 3 Pro Review",
-    description: "Roborock Qrevo Edge 3 Pro with 36,000 Pa suction, threshold climbing, retractable LiDAR, and a 212°F self-cleaning dock.",
-    kind: "vacuum",
-  });
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "vacuum" });
 }
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-const buttonClass =
-  "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export default function Page() {
   return (
-    <>
-      <Header />
-      <article className="min-h-screen bg-background pt-28 md:pt-32">
-        <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
-          <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
-            purchases if you buy through links on this page, at no extra cost to you.
-          </p>
-
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Vacuums</p>
-          <h1 className="text-2xl md:text-4xl font-bold text-foreground mb-6">
-            Roborock Qrevo Edge 3 Pro Review
-          </h1>
-
-          <p className="text-muted-foreground mb-6">
-            If you have a home with tall room transitions, thick rugs, pets, and low-clearance
-            furniture that stops standard robot vacuums in their tracks, the Roborock Qrevo Edge 3
-            Pro is built to tackle all of it hands-free. Combining 36,000 Pa HyperForce suction, an
-            AdaptiLift 3.0 chassis that climbs 3.46-inch (88 mm) double-layer thresholds, retractable
-            LiDAR for slipping under low sofas, and a 212°F (100°C) hot-water mop-washing dock, it
-            is one of Roborock’s most capable flagship vacuum-and-mop combos.
-          </p>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              View on Amazon
-            </a>
-          </p>
-
-          <div className="mb-10 flex justify-center">
-            <ProductPhoto
-              url={PHOTO}
-              fallback={illustrationPath("vacuum")}
-              alt="Roborock Qrevo Edge 3 Pro on its dock"
-            />
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">What Makes the Roborock Qrevo Edge 3 Pro Stand Out?</h2>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>
-              <span className="font-semibold text-foreground">Massive 36,000 Pa Suction & Dual Zero-Tangling System:</span>{" "}
-              Delivers 36,000 Pa of suction power paired with Roborock’s DuoDivide main brush and
-              anti-tangle side brush—designed to pull embedded dirt out of carpets and prevent long
-              human or pet hair from wrapping around the rollers.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">3.46-Inch Double-Layer Threshold Climbing:</span>{" "}
-              Using the AdaptiLift Chassis 3.0, the robot lifts its body to clear single thresholds
-              up to 1.77 in (45 mm) and stepped double-layer thresholds up to 3.46 in (88 mm)—easily
-              conquering sliding door tracks, thick rug edges, and raised room dividers.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Ultra-Slim Profile with Retractable LiDAR:</span>{" "}
-              Its RetractSense LiDAR turret automatically lowers when approaching low furniture,
-              dropping the robot's height to roughly 3.15 in (79–80 mm) so it can clean underneath
-              beds and couches that taller robots skip.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Corner-to-Edge Mopping + Automatic Mop Detachment:</span>{" "}
-              Extending FlexiArm side brush and mop pads reach right up against baseboards and into
-              corners, spinning at 200 RPM with 14N of downward pressure. Before vacuuming carpets,
-              the dock automatically detaches and leaves the mop pads behind so rugs stay completely
-              dry.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">300+ Object Obstacle Avoidance:</span>{" "}
-              Combines structured light, VertiBeam lateral sensors, and an RGB camera to identify and
-              steer around 300+ household obstacles—including cables, socks, shoes, and pet toys.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">212°F (100°C) Hot-Water Self-Cleaning Dock:</span>{" "}
-              Washes the mop pads with near-boiling 212°F water, automatically dispenses cleaning
-              solution, empties the onboard dustbin, refills the robot’s water tank, detects dirty
-              water for automatic re-washing, and dries the pads with 131°F (55°C) warm air.
-            </li>
-          </ul>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Key Specifications</h2>
-          <div className="overflow-x-auto mb-8">
-            <table className="w-full text-sm text-left border border-border">
-              <thead>
-                <tr className="border-b border-border">
-                  <th className="p-3 font-semibold text-foreground">Feature / Spec</th>
-                  <th className="p-3 font-semibold text-foreground">Details</th>
-                </tr>
-              </thead>
-              <tbody className="text-muted-foreground">
-                <tr className="border-b border-border"><td className="p-3">Suction Power</td><td className="p-3">36,000 Pa</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Threshold Climbing</td><td className="p-3">Up to 3.46 in (88 mm) double-layer / 1.77 in (45 mm) single-layer (AdaptiLift Chassis 3.0)</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Navigation & Height</td><td className="p-3">RetractSense retractable LiDAR; ~3.15 in (79–80 mm) height when lowered</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Obstacle Avoidance</td><td className="p-3">300+ object recognition with RGB camera & VertiBeam lateral sensing</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Brush System</td><td className="p-3">Dual Zero-Tangling (DuoDivide main brush + anti-tangle extendable side brush)</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Mopping System</td><td className="p-3">Dual spinning mop pads (200 RPM, 14N pressure), extendable edge reach, auto mop detachment at dock</td></tr>
-                <tr className="border-b border-border"><td className="p-3">Dock Self-Cleaning</td><td className="p-3">212°F (100°C) hot-water mop wash, 131°F (55°C) warm-air drying, auto-empty, auto-detergent & warm water refill</td></tr>
-                <tr><td className="p-3">Smart Home Support</td><td className="p-3">Roborock App, Matter, Amazon Alexa, Google Assistant</td></tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Real-World Performance & Practical Trade-Offs</h2>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">Built for Complex Floor Plans:</span>{" "}
-            Independent testing highlights its standout threshold climbing, strong carpet agitation
-            (aided by a main brush stabilization lock in deep-carpet mode), and reliable obstacle
-            avoidance.
-          </p>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">Set No-Go Zones Under Ultra-Low Gaps:</span>{" "}
-            Because its retractable LiDAR makes the body so slim, it can occasionally squeeze into
-            tight spaces under angled furniture frames—setting a few no-go zones in the app during
-            your first run prevents wedging.
-          </p>
-          <p className="text-muted-foreground mb-6">
-            <span className="font-semibold text-foreground">Flagship Pricing & Consumables:</span> As a
-            premium flagship model (priced as a flagship, though frequently discounted during major sales
-            events), ongoing replacement parts like filters, side brushes, and mop pads cost a bit
-            more than entry-level bots.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Who Should Buy It—and Who Shouldn't</h2>
-          <p className="font-semibold text-foreground mb-2">Buy the Roborock Qrevo Edge 3 Pro if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>You have tall thresholds, sunken rooms, thick rugs, or a mix of hardwood/tile and carpet.</li>
-            <li>You live with shedding pets or long hair and want true zero-tangling brushes plus a self-washing 212°F dock.</li>
-            <li>You want a slim robot that slides under low sofas and automatically drops its mop pads before vacuuming carpets.</li>
-          </ul>
-          <p className="font-semibold text-foreground mb-2">Skip it if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-8 space-y-2">
-            <li>You live in a small, single-surface apartment with flat thresholds and no pets—a mid-range Qrevo model will clean just as well for much less.</li>
-          </ul>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              Check Current Price & Availability on Amazon
-            </a>
-          </p>
-
-          <AmazonDealBox productName="Roborock Qrevo Edge 3 Pro" href={AMAZON} />
-          <CommentSection articleSlug="roborock-qrevo-edge-3-pro" />
-        </div>
-      </article>
-      <Footer />
-    </>
+    <ProductArticle
+      path={PATH}
+      eyebrow="Robot vacuums"
+      title="Roborock Qrevo Edge 3 Pro: Which Homes Actually Need It"
+      description={DESCRIPTION}
+      updated="December 8, 2026"
+      topics={["home"]}
+      answer="The Qrevo Edge 3 Pro is for homes that stop ordinary robot vacuums: tall door thresholds, stepped room dividers, thick rug edges and low sofas. If your floors are flat and your furniture sits high, most of what you pay for here goes unused, and a mid-range docked Roborock will clean the same rooms."
+      image={{ src: illustrationPath("vacuum"), alt: "Illustration of a robot vacuum on its dock" }}
+      cta={{ href: URL, note: "Check that the listing is the Qrevo Edge 3 Pro and is sold new." }}
+      bestFor="Homes with high thresholds, rugs and low furniture"
+      glance={[
+        ["Suction (Roborock rating)", "36,000 Pa"],
+        ["Thresholds", "Up to 45 mm single, 88 mm two-step (Roborock)"],
+        ["Height", "About 80 mm with the LiDAR lowered"],
+        ["Mopping", "Two spinning pads that extend to edges and detach at the dock"],
+        ["Dock", "Empties the bin, washes pads in hot water, dries them, refills water"],
+      ]}
+      why={[
+        "Most robot vacuums give up at a sliding-door track or a thick rug edge. Roborock's AdaptiLift chassis lifts the body to climb a single step of about 45 mm or a two-step threshold of about 88 mm, and the LiDAR turret drops into the body so the robot can get under furniture that blocks taller robots. Those two features solve problems that a bigger suction number does not.",
+      ]}
+      skip={[
+        "Skip it if you live in a flat apartment with no raised thresholds and furniture on tall legs. Skip it too if you do not want ongoing costs: dock bags, filters, brushes, mop pads and cleaning solution all need replacing on a flagship like this.",
+      ]}
+      sections={[
+        {
+          heading: "Does your home need it? A quick check",
+          bullets: [
+            "Measure your highest door threshold. Under about 2 cm, most docked robots cope; between 2 and 4.5 cm, a climbing robot helps; stepped dividers up to about 8.8 cm are what this model is built for.",
+            "Measure the gap under your sofa and bed. If it is under about 10 cm, a slim robot with a retractable turret reaches dust that taller robots miss.",
+            "Count your rugs. Automatic mop detachment matters most when you have rugs in several rooms, because the robot can vacuum them without wetting them.",
+            "If you answered no to all three, start with our mid-range guide instead.",
+          ],
+        },
+        {
+          heading: "Qrevo Edge 3 Pro vs Roborock Saros Z70",
+          body: [
+            "Both are Roborock flagships. The Saros Z70 adds a folding arm that moves light items such as socks; the Edge 3 Pro puts its money into climbing and mopping. The figures below are Roborock's published ratings.",
+            <Table
+              key="vs"
+              head={["", "Qrevo Edge 3 Pro", "Saros Z70"]}
+              rows={[
+                ["Suction rating", "36,000 Pa", "22,000 Pa"],
+                ["Thresholds", "Up to about 88 mm two-step", "Up to about 40 mm"],
+                ["Low furniture", "Retractable LiDAR, about 80 mm", "About 80 mm (3.14 in) body"],
+                ["Arm", "No", "Yes, lifts items up to about 300 g"],
+                ["Pick it if", "You have thresholds and rugs", "You want the arm and have flat floors"],
+              ]}
+            />,
+            <>
+              Read our{" "}
+              <a href="/roborock-saros-z70-article" className={link}>Saros Z70 guide</a>{" "}
+              for the arm, or the{" "}
+              <a href="/best-mid-range-robot-vacuums-2026" className={link}>mid-range robot vacuums guide</a>{" "}
+              for docked robots that cost less.
+            </>,
+          ],
+        },
+        {
+          heading: "What the spec sheet does not tell you",
+          body: [
+            "Suction in pascals is a peak figure measured by the maker. How much dirt a robot picks up from carpet depends just as much on the brush, the floor and the cleaning mode, so treat 36,000 Pa as a sign of headroom, not a promise that it cleans twice as well as an 18,000 Pa robot.",
+            "A very slim robot can also wedge itself under furniture with angled or low cross-bars. Plan to watch the first few runs and add no-go zones in the app where it gets stuck.",
+            "The hot-water mop wash and warm-air drying reduce smell from damp pads, but they use more electricity and the dock needs a nearby outlet and floor space. Measure the spot before you order.",
+          ],
+        },
+        {
+          heading: "Check these before you buy",
+          bullets: [
+            "The listing should name the Qrevo Edge 3 Pro, not an older Qrevo Edge.",
+            "Buy from Amazon or Roborock's own store, not an unknown seller.",
+            "The app works with Matter, Alexa and Google Assistant; you still need the Roborock app for setup.",
+            "Check the price of replacement bags, filters and mop pads before you commit.",
+          ],
+        },
+      ]}
+      faqTitle="Roborock Qrevo Edge 3 Pro questions"
+      faq={[
+        { q: "How high a threshold can the Qrevo Edge 3 Pro climb?", a: "Roborock rates it for single thresholds up to about 45 mm and two-step thresholds up to about 88 mm." },
+        { q: "Will it wet my rugs?", a: "The robot can leave its mop pads at the dock before vacuuming carpets, so rugs stay dry." },
+        { q: "Is it worth it over a mid-range Roborock?", a: "Only if your home has the problems it solves: high thresholds, low furniture or many rugs. On flat floors a mid-range docked model is the better buy." },
+        { q: "Does it work with Alexa or Google?", a: "Yes. It also supports Matter, according to Roborock." },
+      ]}
+      products={["Roborock Qrevo Edge 3 Pro"]}
+      dealBox={{ productName: "Roborock Qrevo Edge 3 Pro", href: URL }}
+    />
   );
 }

@@ -112,11 +112,7 @@ export default function Page() {
               <Link href="/best-mid-range-robot-vacuums-2026" className={link}>
                 mid-range robot vacuums guide
               </Link>
-              , led by the Roborock Qrevo S Pro. For bigger sale discounts on those docks, see our{" "}
-              <Link href="/black-friday-robot-vacuums" className={link}>
-                robot vacuum deals
-              </Link>
-              .
+              , led by the Roborock Qrevo S Pro.
             </>,
           ],
         },

@@ -63,7 +63,7 @@ export default function Page() {
           <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-2">
             Multi-port USB-C dock (HDMI, audio, USB, etc.)
           </h1>
-          <p className="text-sm text-muted-foreground mb-8">By Gadgets Finds</p>
+          <p className="text-sm text-muted-foreground mb-8">By <a href="/about-us#author" className="underline">Babacar Diop</a></p>
 
           <p className="text-muted-foreground mb-4">
             If your laptop has one video-capable USB-C port and the desk already has HDMI

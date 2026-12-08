@@ -13,27 +13,6 @@ interface QuickAccessItem {
 const QuickAccessGrid = () => {
   const quickAccessItems: QuickAccessItem[] = [
     {
-      title: isSaleSeason() ? 'Black Friday PC parts' : 'Gaming PC parts',
-      description: 'CPU, graphics card, board, and the rest, with the live price',
-      icon: 'CpuChipIcon',
-      href: '/black-friday-gaming-pc',
-      color: 'from-violet-500 to-fuchsia-500',
-    },
-    {
-      title: isSaleSeason() ? 'Black Friday vacuums' : 'Robot vacuum deals',
-      description: 'Dock, mop station, or a simple robot. Read the note first.',
-      icon: 'SparklesIcon',
-      href: '/black-friday-robot-vacuums',
-      color: 'from-red-500 to-amber-500',
-    },
-    {
-      title: isSaleSeason() ? 'Black Friday watches' : 'Smartwatch deals',
-      description: 'Apple, Garmin, WHOOP, or a budget GPS watch',
-      icon: 'DevicePhoneMobileIcon',
-      href: '/black-friday-smartwatches',
-      color: 'from-sky-500 to-indigo-500',
-    },
-    {
       title: 'Robot vacuums',
       description: 'What is worth buying under $300, and what to skip',
       icon: 'SparklesIcon',

@@ -5,6 +5,7 @@ import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
 import { EYEBROW, H1 } from "@/lib/layout";
 import GuideFaq, { ShortAnswer, type FaqItem } from "@/components/common/GuideFaq";
+import Byline from "@/components/common/Byline";
 
 export type ProductGuideData = {
   amazon: string;
@@ -26,6 +27,7 @@ export type ProductGuideData = {
   faq: FaqItem[];
   sources: { label: string; url: string }[];
   back?: { href: string; label: string };
+  updated?: string;
 };
 
 const h2 = "text-2xl md:text-3xl font-bold text-foreground mt-12 mb-4";
@@ -45,6 +47,7 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
 
           <p className={EYEBROW}>{data.category}</p>
           <h1 className={H1}>{data.name}</h1>
+          <Byline updated={data.updated ?? "December 2026"} />
           <p className="text-muted-foreground mb-6 leading-relaxed">{data.intro}</p>
 
           <LivePrice url={data.amazon} className="mb-3" />

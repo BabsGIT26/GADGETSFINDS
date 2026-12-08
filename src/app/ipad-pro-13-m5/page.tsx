@@ -1,190 +1,133 @@
 import type { Metadata } from "next";
+import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
-import Header from "@/components/common/Header";
-import { ProductPhoto } from "@/components/common/AmazonMedia";
-import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import CommentSection from "@/components/comments/CommentSection";
 
 const PATH = "/ipad-pro-13-m5";
-const AMAZON = "https://link.amazon/B0hCxFtQ4";
-const PHOTO = "https://www.amazon.com/dp/B0FWD1MS82?tag=gadgetsfindswebsite-20";
+const URL = "https://www.amazon.com/dp/B0FWD1MS82?tag=gadgetsfindswebsite-20";
+const SEO_TITLE = "iPad Pro 13-inch (M5, 256GB): Who Should Buy It";
+const DESCRIPTION =
+  "Who the 256GB 13-inch iPad Pro with M5 suits, what the base storage tier leaves out, and the accessories most buyers add. Check today's price on Amazon.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
-    path: PATH,
-    title: "iPad Pro 13-inch (M5, 256GB) Review",
-    description: "Apple's 13-inch iPad Pro with M5, a tandem OLED display, 12GB of memory, and Wi-Fi 7. The 256GB Space Black Wi-Fi model.",
-    kind: "tablet",
-  });
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tablet" });
 }
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-const buttonClass =
-  "inline-flex items-center px-5 py-2.5 rounded-full bg-amber-400 text-zinc-950 text-sm font-semibold hover:bg-transparent hover:text-foreground border border-amber-400 transition-colors";
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
 
 export default function Page() {
   return (
-    <>
-      <Header />
-      <article className="min-h-screen bg-background pt-28 md:pt-32">
-        <div className="container mx-auto px-4 pt-2 pb-10 max-w-3xl">
-          <p className="text-xs md:text-sm text-foreground mb-6">
-            Disclosure: As an Amazon Associate, Gadgets Finds earns from qualifying
-            purchases made through links on this page, at no extra cost to you.
-          </p>
-
-          <p className="text-xs font-bold uppercase tracking-widest text-primary mb-2">Tablets</p>
-          <h1 className="text-2xl md:text-4xl font-bold text-foreground mb-6">
-            iPad Pro 13-inch (M5, 256GB) Review
-          </h1>
-
-          <p className="text-muted-foreground mb-6">
-            If you want Apple’s largest, thinnest tablet built for creative work, multitasking, and
-            AI-accelerated workflows, the Apple iPad Pro 13-inch  packs
-            workstation-class silicon into a 5.1 mm aluminum frame. 
-          </p>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              View on Amazon
-            </a>
-          </p>
-
-          <div className="mb-10 flex justify-center">
-            <ProductPhoto
-              url={PHOTO}
-              fallback={illustrationPath("tablet")}
-              alt="Space Black 13-inch iPad Pro"
-            />
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">What Makes the 13-inch iPad Pro (M5) Stand Out?</h2>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>
-              <span className="font-semibold text-foreground">Ultra Retina XDR Tandem OLED Display:</span>{" "}
-              Delivers a sharp 2752 × 2064 resolution (264 ppi) with 10Hz–120Hz ProMotion, 1,000 nits
-              full-screen brightness, and 1,600 nits peak HDR brightness—making color grading, photo
-              editing, and HDR video playback exceptionally crisp and contrast-rich.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Apple M5 Performance & 12GB Unified Memory:</span>{" "}
-              The 256GB configuration runs on the M5 chip featuring a 9-core CPU (3 super cores + 6
-              efficiency cores), 10-core GPU with hardware-accelerated ray tracing, 16-core Neural
-              Engine with Neural Accelerators, and 12GB of unified memory (up from 8GB on base M4
-              models) for smoother Apple Intelligence tasks and heavy pro apps.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Impossibly Thin & Light Build:</span> At
-              just 5.1 mm (0.20 in) thick and 579 g (1.28 lb) for the Wi-Fi model, it is remarkably
-              easy to hold or slip into a bag—even with its expansive 13-inch canvas.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Next-Gen Wi-Fi 7 with Apple N1:</span>{" "}
-              Equipped with Apple’s custom N1 networking chip, bringing Wi-Fi 7 (802.11be), Bluetooth
-              6, and Thread support for faster wireless transfers and rock-solid accessory connections.
-            </li>
-            <li>
-              <span className="font-semibold text-foreground">Landscape Camera, LiDAR & Thunderbolt / USB 4:</span>{" "}
-              Features a landscape 12MP Center Stage TrueDepth camera (with Face ID) positioned on the
-              long edge for natural video calls, a 12MP rear Wide camera with a LiDAR Scanner for 3D
-              scanning and AR, plus a 40Gb/s Thunderbolt / USB 4 port supporting external displays up
-              to 6K at 60Hz.
-            </li>
-          </ul>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Key Specifications & What’s in the Box</h2>
-          <div className="overflow-x-auto mb-8">
-            <table className="w-full text-sm text-left border border-border">
-              <thead>
-                <tr className="border-b border-border">
-                  <th className="p-3 font-semibold text-foreground">Feature / Spec</th>
-                  <th className="p-3 font-semibold text-foreground">Details</th>
-                </tr>
-              </thead>
-              <tbody className="text-muted-foreground">
-                <tr className="border-b border-border">
-                  <td className="p-3">Display</td>
-                  <td className="p-3">13-inch Ultra Retina XDR (Tandem OLED), 2752 × 2064 (264 ppi), 10–120Hz ProMotion, 1,000 nits SDR / 1,600 nits peak HDR</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Chip & Memory</td>
-                  <td className="p-3">Apple M5 (9-core CPU, 10-core GPU, 16-core Neural Engine), 12GB unified memory, 153GB/s bandwidth</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Storage</td>
-                  <td className="p-3">256GB (Note: Nano-texture glass and 10-core CPU/16GB RAM require 1TB or 2TB models)</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Dimensions & Weight</td>
-                  <td className="p-3">281.6 × 215.5 × 5.1 mm; 579 g (Wi-Fi) / 582 g (Wi-Fi + Cellular)</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Cameras & Security</td>
-                  <td className="p-3">Landscape 12MP Center Stage front (Face ID); 12MP Wide rear + LiDAR Scanner + Adaptive True Tone flash</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Wireless & Ports</td>
-                  <td className="p-3">Apple N1 chip (Wi-Fi 7, Bluetooth 6, Thread); Thunderbolt / USB 4 (up to 40Gb/s)</td>
-                </tr>
-                <tr className="border-b border-border">
-                  <td className="p-3">Battery & Charging</td>
-                  <td className="p-3">38.99 Wh battery (up to 10 hrs Wi-Fi web/video); fast-charge capable (~50% in 30 min with 60W+ adapter)</td>
-                </tr>
-                <tr>
-                  <td className="p-3">Included in Box</td>
-                  <td className="p-3">iPad Pro 13-inch (Space Black), USB-C Charge Cable (1 m), 20W USB-C Power Adapter</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Real-World Performance & Practical Trade-Offs</h2>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">256GB Storage Caveats to Know:</span> While
-            256GB is plenty for cloud-based workflows, note that Apple reserves the 10-core CPU, 16GB
-            RAM, and optional Nano-texture display glass for the 1TB and 2TB tiers. Also, internal
-            ProRes video recording on the 256GB model caps at 1080p at 30fps (4K ProRes requires
-            external storage or higher-capacity models).
-          </p>
-          <p className="text-muted-foreground mb-4">
-            <span className="font-semibold text-foreground">Accessories Add Up Quickly:</span> To unlock
-            its full laptop-replacement or digital-canvas potential, essentials like the Apple Pencil
-            Pro, Magic Keyboard, or a 60W+ fast-charging adapter (a 20W adapter is included in the
-            box) are sold separately.
-          </p>
-          <p className="text-muted-foreground mb-6">
-            <span className="font-semibold text-foreground">Single Port Setup:</span> Like previous
-            generations, it relies on a single Thunderbolt / USB 4 port—so connecting external SSDs,
-            monitors, and power simultaneously requires a USB-C hub or Magic Keyboard pass-through
-            charging.
-          </p>
-
-          <h2 className="text-2xl font-bold mt-10 mb-3">Who Should Buy It—and Who Shouldn't</h2>
-          <p className="font-semibold text-foreground mb-2">Buy the Apple iPad Pro 13-inch (M5, 256GB) if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-6 space-y-2">
-            <li>You are a designer, video editor, photographer, or power user who wants the best portable OLED screen and M5 speed in an ultra-thin form factor.</li>
-            <li>You want future-proof Wi-Fi 7 connectivity, 12GB of RAM, and a large 13-inch workspace for split-screen multitasking.</li>
-          </ul>
-          <p className="font-semibold text-foreground mb-2">Skip it if:</p>
-          <ul className="list-disc pl-6 text-muted-foreground mb-8 space-y-2">
-            <li>You mainly browse, stream, and take notes (the 11-inch iPad Pro or iPad Air delivers a similar everyday experience for significantly less).</li>
-            <li>You edit large 4K ProRes video projects locally without external drives—step up to the 512GB or 1TB configuration instead.</li>
-          </ul>
-
-          <p className="mb-8">
-            <a href={AMAZON} rel="sponsored nofollow noopener" className={buttonClass}>
-              Check Current Price & Availability on Amazon
-            </a>
-          </p>
-
-          <AmazonDealBox productName="iPad Pro 13-inch (M5, 256GB)" href={AMAZON} />
-
-          <CommentSection articleSlug="ipad-pro-13-m5" />
-        </div>
-      </article>
-      <Footer />
-    </>
+    <ProductArticle
+      path={PATH}
+      eyebrow="Tablets"
+      title="iPad Pro 13-inch (M5, 256GB): Who Should Buy It, and What the Base Model Leaves Out"
+      description={DESCRIPTION}
+      updated="December 8, 2026"
+      topics={["mobile", "computing"]}
+      answer="Buy the 256GB 13-inch iPad Pro if the screen is the point: drawing, photo editing, or reading and annotating large documents. The base storage tier is a real compromise, though. It has fewer CPU cores and less memory than the 1TB and 2TB models, and most people will spend extra on a keyboard, a pencil and a faster charger. If you mainly browse and stream, a cheaper iPad does the same job."
+      image={{ src: illustrationPath("tablet"), alt: "Illustration of a 13-inch tablet" }}
+      cta={{ href: URL, note: "13-inch, M5, 256GB, Wi-Fi, Space Black. Check that the listing is new, not renewed." }}
+      bestFor="Artists, photo editors and note-takers who want the largest iPad screen"
+      glance={[
+        ["Screen", "13-inch tandem OLED, 2752 x 2064, 10-120Hz"],
+        ["Chip (256GB tier)", "M5 with a 9-core CPU, 10-core GPU, 12GB memory"],
+        ["Thickness and weight", "5.1 mm; 579 g (Wi-Fi model)"],
+        ["Port", "One Thunderbolt / USB 4 port"],
+        ["In the box", "Tablet, USB-C cable, 20W adapter"],
+      ]}
+      why={[
+        "The 13-inch tandem OLED is the reason this tablet exists. It is the biggest, highest-contrast screen Apple puts in an iPad, and at 5.1 mm it is still light enough to hold in one hand for reading. For drawing and photo work, screen size matters more than raw chip speed, and the M5 has far more headroom than those apps need today.",
+      ]}
+      skip={[
+        "Skip it if the tablet will mostly be used for video, web and email. You would be paying for a screen and a chip you rarely use. Skip the 256GB tier specifically if you record or edit long 4K video on the device; that work needs more storage than this model has.",
+      ]}
+      sections={[
+        {
+          heading: "What the 256GB tier gives up",
+          body: [
+            "Apple splits the iPad Pro line by storage, and the split is about more than space. According to Apple's specs, the 256GB and 512GB models get a 9-core CPU and 12GB of memory, while the 1TB and 2TB models get a 10-core CPU, 16GB of memory and the option of nano-texture glass. For drawing, notes and photo edits, the lower tier is not a bottleneck. For heavy multitrack video or large 3D files, it can be.",
+            "Storage is the tighter limit. Apps, offline video and a photo library fill 256GB faster than most people expect, and the storage cannot be upgraded later. If you plan to keep this iPad for five years, decide now whether your files live in the cloud or on the device.",
+          ],
+        },
+        {
+          heading: "The real cost: what most buyers add",
+          body: [
+            "The box has the tablet, a cable and a 20W adapter. The extras below are not required, but they are what turns this into the laptop replacement or drawing tablet it is marketed as. Compare the total, not just the tablet price.",
+            <Table
+              key="extras"
+              head={["Add-on", "Why people buy it", "Can you skip it?"]}
+              rows={[
+                ["Apple Pencil Pro", "Drawing, handwriting and marking up PDFs", "Yes, if you only type and watch"],
+                ["Magic Keyboard", "Typing, a trackpad, and a second USB-C port for charging", "Yes; any Bluetooth keyboard works for basic typing"],
+                ["60W or faster USB-C charger", "Apple quotes fast charging only with a higher-wattage adapter than the 20W one included", "Yes, if overnight charging is fine"],
+                ["A case", "The aluminum shell is thin and the screen is large", "Only if it never leaves the desk"],
+              ]}
+            />,
+          ],
+        },
+        {
+          heading: "13-inch or 11-inch?",
+          body: [
+            "The 13-inch model is better for split-screen work, drawing at a larger scale and reading full-page PDFs without zooming. The 11-inch is easier to hold in bed and to carry in a small bag. If the tablet will live on a desk or in a backpack, pick the 13-inch. If you will hold it for hours at a time, try both sizes in a store first.",
+            <>
+              Not sure you need a Pro at all? Our{" "}
+              <a href="/best-cheap-tablets-under-150" className={link}>cheap tablets guide</a>{" "}
+              covers tablets for streaming and reading, and our{" "}
+              <a href="/best-macbooks-2026" className={link}>MacBook guide</a>{" "}
+              is the better place to start if a keyboard is the main way you will use it.
+            </>,
+          ],
+        },
+        {
+          heading: "One port: plan for it",
+          body: [
+            "There is a single Thunderbolt / USB 4 port. It is fast, and it can drive an external display, but you cannot charge, connect an SSD and use a monitor at the same time without a hub or the Magic Keyboard's pass-through port. If you edit photos from a camera card, budget for a USB-C card reader or hub.",
+          ],
+        },
+        {
+          heading: "Check these before you buy",
+          bullets: [
+            "The listing should say 13-inch, M5, 256GB and Wi-Fi. Cellular models cost more and weigh slightly more.",
+            "Make sure it is sold new. Renewed iPads appear in the same search results.",
+            "The Apple Pencil Pro is the current pencil for this model; older pencils may not pair. Check compatibility on Apple's site.",
+            "Recheck the live price on Amazon. It changes often.",
+          ],
+        },
+      ]}
+      faqTitle="iPad Pro 13-inch (M5) questions"
+      faq={[
+        { q: "Is the 256GB iPad Pro enough?", a: "For drawing, notes, documents and streaming, yes. For storing large video projects on the device, no. Choose 512GB or more, or plan to work from an external drive." },
+        { q: "What is different on the 1TB and 2TB models?", a: "Apple lists a 10-core CPU and 16GB of memory for those tiers, plus the option of nano-texture glass. The 256GB model has a 9-core CPU and 12GB." },
+        { q: "Does it come with a fast charger?", a: "No. A 20W adapter is in the box. Apple quotes its fast-charge figure with a higher-wattage USB-C adapter, sold separately." },
+        { q: "Can it replace a laptop?", a: "For writing, email and photo editing, often yes, with a keyboard. For desktop apps that are not on iPadOS, no. A MacBook is simpler if a keyboard is the main way you work." },
+      ]}
+      products={["Apple iPad Pro 13-inch (M5, 256GB)"]}
+      dealBox={{ productName: "iPad Pro 13-inch (M5, 256GB)", href: URL }}
+    />
   );
 }

@@ -17,6 +17,31 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
+function Table({ head, rows }: { head: string[]; rows: string[][] }) {
+  return (
+    <div className="overflow-x-auto rounded-xl border border-border my-4">
+      <table className="w-full text-sm">
+        <thead>
+          <tr className="border-b border-border bg-card">
+            {head.map((h) => (
+              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr key={r[0]} className="border-b border-border last:border-0">
+              {r.map((c, i) => (
+                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 export default function Page() {
   return (
     <ProductArticle
@@ -24,6 +49,7 @@ export default function Page() {
       eyebrow="TVs"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 8, 2026"
       topics={["gaming", "home"]}
       answer="The Samsung S85H 65-inch OLED TV is worth buying if you want true OLED contrast and 4K 120Hz gaming without paying for Samsung's brighter QD-OLED models. It is Samsung's 2026 entry OLED. Skip it if your room is very bright or you want Dolby Vision."
       image={{ src: illustrationPath("tv"), alt: "Samsung S85H 65-inch OLED TV" }}
@@ -81,6 +107,51 @@ export default function Page() {
             "Confirm the listing is the 65-inch S85H (2026), not an older S85 model.",
             "Measure your wall or stand: a 65-inch TV is about 57 inches wide.",
             "Price and stock on this TV change often; recheck before you pay.",
+          ],
+        },
+        {
+          heading: "Is OLED right for your room?",
+          bullets: [
+            "Dim or average living room, mostly evening viewing: an OLED like the S85H is the strongest choice for contrast.",
+            "Bright room with large windows facing the screen: a brighter Mini-LED TV handles glare and daytime viewing better.",
+            "A news ticker, game HUD or PC desktop on screen for hours every day: OLED can retain static images, so vary the content and use the TV's screen-protection settings.",
+            "You rely on Dolby Vision in streaming apps: Samsung uses HDR10+, so choose another brand.",
+          ],
+        },
+        {
+          heading: "Samsung S85H vs Hisense 75-inch U6 Pro",
+          body: [
+            "These are the two TVs we cover in this size range. They take different approaches, and the figures below come from each maker's specs.",
+            <Table
+              key="vs"
+              head={["", "Samsung S85H 65-inch", "Hisense 75-inch U6 Pro"]}
+              rows={[
+                ["Panel", "OLED, self-lit pixels", "Mini-LED backlight"],
+                ["Strength", "Black levels and contrast", "Brightness and a bigger screen"],
+                ["HDR formats", "HDR10+ (no Dolby Vision)", "Check the Hisense listing"],
+                ["Best room", "Dim or average light", "Bright rooms"],
+              ]}
+            />,
+            <>
+              Read the{" "}
+              <a href="/hisense-75-u6-pro" className={link}>Hisense 75-inch U6 Pro guide</a>{" "}
+              if your room gets a lot of daylight.
+            </>,
+          ],
+        },
+        {
+          heading: "Will a 65-inch fit, and how far should you sit?",
+          body: [
+            "A 65-inch 16:9 screen is about 56.7 inches wide and 31.9 inches tall before the frame and stand. Measure your TV unit: the stand feet need to fit on it, not just the screen.",
+            "A common rule of thumb for 4K is to sit between 1 and 1.5 times the screen diagonal away. For 65 inches, that is roughly 5.4 to 8.1 feet (1.65 to 2.5 m). Sitting further back is fine; you just see less of the extra detail 4K offers.",
+          ],
+        },
+        {
+          heading: "Setting it up for a console",
+          bullets: [
+            "Connect the console to an HDMI port the manual lists for 4K at 120Hz; not every port on every TV supports it.",
+            "Turn on Game Mode or let auto low-latency mode switch it on, then enable 120Hz output in the console's video settings.",
+            "Leave the TV's pixel-refresh and screen-protection features on; they help prevent image retention.",
           ],
         },
       ]}
