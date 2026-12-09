@@ -5,6 +5,31 @@ import { cache } from "react";
 import { unstable_cache } from "next/cache";
 import { getItems, hasCredentials } from "./creators-core.mjs";
 import GROUPS from "./asin-groups.json";
+import STATIC_IMAGES from "./static-images.json";
+
+/**
+ * Saved Amazon product photo URLs (hotlinked from m.media-amazon.com, unaltered),
+ * captured from the live site while the Creators API still returned photos.
+ * Used only for the photo when live data is missing (for example the API failing);
+ * never carries a price, so no stale price is shown.
+ */
+const savedImages = STATIC_IMAGES as Record<string, { url: string; width: number; height: number }>;
+
+function savedPhotoOnly(asin: string): AmazonItem | null {
+  const image = savedImages[asin];
+  if (!image) return null;
+  return {
+    asin,
+    title: null,
+    image,
+    price: null,
+    listPrice: null,
+    savingsAmount: null,
+    savingsPercent: null,
+    availability: null,
+    fetchedAt: "",
+  };
+}
 
 /**
  * Live Amazon product data (photo, title, price, stock) from the Creators API.
@@ -101,11 +126,13 @@ export function isFresh(fetchedAt: string, now = Date.now()): boolean {
 export async function getAmazonItem(asin?: string | null): Promise<AmazonItem | null> {
   if (!asin) return null;
   const group = groupOf.get(asin);
-  if (!group) return null;
+  if (!group) return savedPhotoOnly(asin);
   const data = await loadGroup(group.id);
   const item = data?.items?.[asin];
-  if (!data || !item || !isFresh(data.fetchedAt)) return null;
-  return { ...item, fetchedAt: data.fetchedAt };
+  if (!data || !item || !isFresh(data.fetchedAt)) return savedPhotoOnly(asin);
+  const live = { ...item, fetchedAt: data.fetchedAt };
+  if (!live.image && savedImages[asin]) live.image = savedImages[asin];
+  return live;
 }
 
 /** "Nov 24, 2026, 9:05 PM UTC" */
