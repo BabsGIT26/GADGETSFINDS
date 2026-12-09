@@ -95,6 +95,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <meta name="impact-site-verification" value="da23a869-647e-491e-8859-3d7ef888b00e" />
         <script
   dangerouslySetInnerHTML={{
     __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'){document.documentElement.classList.add('dark')}}catch(e){}})();`,
