@@ -46,12 +46,90 @@ function formatDate(iso: string): string {
   return `${MONTHS[Number(match[2]) - 1]} ${Number(match[3])}, ${match[1]}`;
 }
 
-function byNewest(a: FeedArticle, b: FeedArticle): number {
-  const diff = dateValue(b) - dateValue(a);
-  return diff !== 0 ? diff : a.href.localeCompare(b.href);
+// Real product photos for homepage cards whose feed image is still one of our
+// hand-drawn SVG illustrations. Amazon photos are hotlinked unaltered from
+// m.media-amazon.com (same _SL500_ URLs the article pages use). The Vision Pro 2
+// has not been announced and has no Amazon listing, so its card uses Apple's
+// official newsroom photo of the current Apple Vision Pro (M5).
+const HOMEPAGE_CARD_PHOTOS: Record<string, string> = {
+  '/apple-vision-pro-2-article':
+    'https://www.apple.com/newsroom/images/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/article/Apple-Vision-Pro-Dual-Knit-Band-251015_big.jpg.large_2x.jpg',
+  // Lenovo IdeaPad Slim 3i 15.6 inch, the first pick in the guide
+  '/best-laptops-under-500': 'https://m.media-amazon.com/images/I/31ldYAUEB9L._SL500_.jpg',
+  // Google Pixel 11 Pro Fold, the first phone in the guide
+  '/best-foldable-phones-2026': 'https://m.media-amazon.com/images/I/31bJfwXlzpL._SL500_.jpg',
+  // Logitech G305 LIGHTSPEED, the first pick in the guide
+  '/best-budget-gaming-mouse-and-keyboard': 'https://m.media-amazon.com/images/I/31zy93Vq31L._SL500_.jpg',
+  // Fire TV Stick 4K Plus, the first pick in the gift guide
+  '/cyber-monday-deals': 'https://m.media-amazon.com/images/I/31yfUxKSAeL._SL500_.jpg',
+  // JBL Tune 530BT, the first pick in the guide
+  '/best-wireless-headphones-under-100': 'https://m.media-amazon.com/images/I/41Q12y1rNXL._SL500_.jpg',
+};
+
+// Dec 2026: lead with the best, longest buying guides (ordered by body word count,
+// guides ahead of comparisons, deals, single-product reviews and news).
+const FEATURED_ORDER = [
+  '/best-cheap-tablets-under-150',
+  '/best-ps5-accessories-2026',
+  '/best-graphics-cards-2026',
+  '/best-mesh-wifi-systems-2026',
+  '/best-laptops-under-500',
+  '/best-mid-range-robot-vacuums-2026',
+  '/best-macbooks-2026',
+  '/best-budget-gaming-mouse-and-keyboard',
+  '/best-portable-chargers-for-travel',
+  '/best-podcast-microphones-2026',
+  '/best-laptops-developers-2026',
+  '/best-mini-gadgets-under-30',
+  '/best-wireless-headphones-under-100',
+  '/best-smartwatches-under-350',
+  '/best-budget-robot-vacuums-under-300',
+  '/best-gaming-consoles-2026',
+  '/best-phones-2026',
+  '/best-foldable-phones-2026',
+  '/iphone-duo-cases',
+  '/best-noise-cancelling-headphones-2026',
+];
+
+// Held articles: never moved up. They keep their slot at the end of the homepage grid.
+const HELD_ARTICLES = new Set([
+  '/sensibo-sky',
+  '/flashforge-creator-5',
+  '/hisense-75-u6-pro',
+  '/surface-laptop-13',
+  '/msi-aegis-r2',
+  '/samsung-odyssey-g93sc',
+  '/samsung-galaxy-s26-ultra',
+  '/macbook-pro-16-proled-m5-max',
+]);
+
+function byHref(a: FeedArticle, b: FeedArticle): number {
+  return a.href.localeCompare(b.href);
 }
 
-const NEWEST_ARTICLES = [...ALL_ARTICLES].sort(byNewest);
+// The homepage grid shows PAGE_SIZE cards. The cards shown before this change were
+// the first PAGE_SIZE routes in alphabetical order (every card showed the same
+// date, so the newest-first sort fell back to the href). Keep that same set of
+// cards, so no article that was off the homepage (including held ones) is pulled
+// onto it, and only reorder inside it:
+//   1. featured buying guides, in FEATURED_ORDER
+//   2. the other non-held cards, alphabetical
+//   3. held cards, alphabetical, at the end of the grid
+const ALPHABETICAL = [...ALL_ARTICLES].sort(byHref);
+const ON_HOMEPAGE = ALPHABETICAL.slice(0, PAGE_SIZE);
+const OFF_HOMEPAGE = ALPHABETICAL.slice(PAGE_SIZE);
+const featuredRank = (a: FeedArticle) => {
+  const i = FEATURED_ORDER.indexOf(a.href);
+  return i === -1 ? FEATURED_ORDER.length : i;
+};
+const HOMEPAGE_ORDERED = [
+  ...ON_HOMEPAGE.filter((a) => !HELD_ARTICLES.has(a.href)).sort(
+    (a, b) => featuredRank(a) - featuredRank(b) || byHref(a, b),
+  ),
+  ...ON_HOMEPAGE.filter((a) => HELD_ARTICLES.has(a.href)),
+];
+
+const NEWEST_ARTICLES = [...HOMEPAGE_ORDERED, ...OFF_HOMEPAGE];
 
 const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, string> }) => {
   const [activeFilter, setActiveFilter] = useState('See All');
@@ -100,7 +178,8 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filteredItems.map((item, index) => {
-          const image = photos[item.href] || item.image || '/assets/illustrations/gadget.svg';
+          const image =
+            HOMEPAGE_CARD_PHOTOS[item.href] || photos[item.href] || item.image || '/assets/illustrations/gadget.svg';
           const shownDate = item.updatedAt && dateValue(item) === Date.parse(item.updatedAt)
             ? item.updatedAt
             : item.publishedAt;

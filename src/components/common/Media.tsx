@@ -14,6 +14,8 @@ type Props = { src: string; alt: string; priority?: boolean; className?: string 
 const isSvg = (src: string) => src.endsWith(".svg") || src.includes("/assets/illustrations/");
 /** Amazon Creators API photos: hotlinked as-is (never re-hosted or resized), contained on white. */
 export const isAmazonPhoto = (src: string) => /^https:\/\/m\.media-amazon\.com\//.test(src);
+/** Press/freely licensed photos hotlinked from elsewhere: shown as-is, contained like Amazon photos. */
+const isHotlinkedPhoto = (src: string) => isAmazonPhoto(src) || /^https:\/\/www\.apple\.com\//.test(src);
 
 function Frame({
   src,
@@ -23,7 +25,7 @@ function Frame({
   frame,
 }: Props & { sizes: string; frame: string }) {
   const svg = isSvg(src);
-  const amazon = isAmazonPhoto(src) || src.startsWith("https://cdn.idealo.com/");
+  const amazon = isHotlinkedPhoto(src) || src.startsWith("https://cdn.idealo.com/");
   return (
     <div className={`relative overflow-hidden ${amazon ? "bg-white border border-zinc-200" : "bg-muted"} ${frame}`}>
       <Image

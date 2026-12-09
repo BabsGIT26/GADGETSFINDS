@@ -39,6 +39,11 @@ const nextConfig = {
         protocol: 'https',
         hostname: 'cdn.idealo.com',
       },
+      {
+        // Apple Newsroom press photo (homepage Vision Pro card), rendered unoptimized.
+        protocol: 'https',
+        hostname: 'www.apple.com',
+      },
     ],
   },
 
