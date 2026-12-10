@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
@@ -11,6 +12,8 @@ const DESCRIPTION =
   "The best smartwatches under $350 in 2026: Apple Watch SE 3, Galaxy Watch 7, Garmin Forerunner 165 and Pixel Watch 3, matched to your phone. Check today's price.";
 const IMG = illustrationPath("watch");
 const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
+
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "watch" });
@@ -105,7 +108,14 @@ export default function Page() {
       description={DESCRIPTION}
       answer="The best smartwatch under $350 depends on your phone. For an iPhone, buy the Apple Watch SE 3. For Android, the Samsung Galaxy Watch 7 is the best all-rounder, and the Pixel Watch 3 suits Pixel owners. If you run, or hate charging every night, the Garmin Forerunner 165 lasts up to 11 days and works with both."
       intro={[
-        "All four are new listings with their own GPS, so you can run without your phone. None of them is renewed, and none includes a cellular plan. Before you pay, check the case size, band length and whether the listing says GPS or LTE. Looking for discounts on newer models such as the Series 12 or Garmin Venu 4? See our Black Friday smartwatch deals.",
+        "All four are new listings with their own GPS, so you can run without your phone. None of them is renewed, and none includes a cellular plan. Before you pay, check the case size, band length and whether the listing says GPS or LTE.",
+        <>
+          Newer models such as the Apple Watch Series 12 and Garmin Venu 4 usually sit above this budget. If you mainly want sleep and recovery tracking without a screen, see our{" "}
+          <Link href="/whoop-5-mg-screenless" className={link}>
+            WHOOP 5.0 MG guide
+          </Link>{" "}
+          instead.
+        </>,
       ]}
       hero={{ src: IMG, alt: "Smartwatches under $350" }}
       tableTitle="Smartwatches under $350 compared"

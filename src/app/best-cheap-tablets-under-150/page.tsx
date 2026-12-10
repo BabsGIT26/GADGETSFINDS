@@ -37,7 +37,7 @@ const products: RoundupProduct[] = [
     ],
     buy: "Prime Video, Kindle and Alexa households who mainly read and stream, and who do not need Google Play apps.",
     pros: [
-      "Usually the lowest price here from a known brand",
+      "A budget pick from a well-known brand",
       "microSD slot for extra storage (up to 1TB)",
       "Fire OS is built around Prime Video, Kindle, Audible and Alexa",
     ],

@@ -218,74 +218,6 @@
     ]
   },
   {
-    "id": "app/cyber-monday-deals/deals.ts#0",
-    "asins": [
-      "B0G4XRP464",
-      "B09BZZ3MM7",
-      "B0FXG2BDTJ",
-      "B0DWX69JVG",
-      "B09H8CWFNK",
-      "B091BGMKYS",
-      "B0DX2DPJZ5",
-      "B0C54ZH8WW",
-      "B0FQFB8FMG",
-      "B0C1QWWZR4"
-    ]
-  },
-  {
-    "id": "app/cyber-monday-deals/deals.ts#1",
-    "asins": [
-      "B0C2W1KLSS",
-      "B0CXZTT4MT",
-      "B0DY1Z934F",
-      "B0D1JNW26R",
-      "B0BFC7WQ6R",
-      "B0CB9PF1N6",
-      "B09B2SRGXH",
-      "B0FD44PTYN",
-      "B0CS3V8M9H",
-      "B0CNY1YVDD"
-    ]
-  },
-  {
-    "id": "app/cyber-monday-deals/deals.ts#2",
-    "asins": [
-      "B00MVWGQX0",
-      "B09715G57M",
-      "B0BRDJ28B7",
-      "B08R6KMBQT",
-      "B01ALYD1WI",
-      "B00IJ0ALYS",
-      "B0D5TTKNZD",
-      "B0CB3W9FRD",
-      "B07DLZXZV1",
-      "B0CS3B7MD8"
-    ]
-  },
-  {
-    "id": "app/cyber-monday-deals/deals.ts#3",
-    "asins": [
-      "B0DCNKDS5B",
-      "B0DRC7PPFZ",
-      "B09YM3V7NX",
-      "B08HNBHSQV",
-      "B0CW9249DK",
-      "B08Z6X4NK3",
-      "B0BXGFFSL1",
-      "B0BHJJ9Y77",
-      "B0FLB3D1M9",
-      "B0DN6YJH4S"
-    ]
-  },
-  {
-    "id": "app/cyber-monday-deals/deals.ts#4",
-    "asins": [
-      "B0F44PWZGD",
-      "B0HB9M388Y",
-      "B0GR6FHGXX"
-    ]
-  },
-  {
     "id": "app/flashforge-creator-5/page.tsx#0",
     "asins": [
       "B0GST9NRL4"
@@ -375,6 +307,12 @@
     ]
   },
   {
+    "id": "app/mini-gan-charger-65w/page.tsx#0",
+    "asins": [
+      "B091BGMKYS"
+    ]
+  },
+  {
     "id": "app/mini-ssd-enclosure/page.tsx#0",
     "asins": [
       "B0DRX4X7VD"
@@ -384,6 +322,12 @@
     "id": "app/msi-aegis-r2/page.tsx#0",
     "asins": [
       "B0GLLCT2H9"
+    ]
+  },
+  {
+    "id": "app/olight-imini-2-flashlight/page.tsx#0",
+    "asins": [
+      "B0C54ZH8WW"
     ]
   },
   {
@@ -429,6 +373,13 @@
     ]
   },
   {
+    "id": "app/samsung-990-pro-vs-9100-pro/page.tsx#0",
+    "asins": [
+      "B0BHJJ9Y77",
+      "B0DX2DPJZ5"
+    ]
+  },
+  {
     "id": "app/samsung-galaxy-s26-ultra/page.tsx#0",
     "asins": [
       "B0G4SX9GDX"
@@ -468,6 +419,65 @@
     "id": "app/surface-laptop-13/page.tsx#0",
     "asins": [
       "B0GWFK9PTD"
+    ]
+  },
+  {
+    "id": "app/tech-gift-guide/deals.ts#0",
+    "asins": [
+      "B0G4XRP464",
+      "B09BZZ3MM7",
+      "B0FXG2BDTJ",
+      "B0DWX69JVG",
+      "B09H8CWFNK",
+      "B0FQFB8FMG",
+      "B0C1QWWZR4",
+      "B0C2W1KLSS",
+      "B0CXZTT4MT",
+      "B0DY1Z934F"
+    ]
+  },
+  {
+    "id": "app/tech-gift-guide/deals.ts#1",
+    "asins": [
+      "B0D1JNW26R",
+      "B0BFC7WQ6R",
+      "B0CB9PF1N6",
+      "B09B2SRGXH",
+      "B0FD44PTYN",
+      "B0CS3V8M9H",
+      "B0CNY1YVDD",
+      "B00MVWGQX0",
+      "B09715G57M",
+      "B0BRDJ28B7"
+    ]
+  },
+  {
+    "id": "app/tech-gift-guide/deals.ts#2",
+    "asins": [
+      "B08R6KMBQT",
+      "B01ALYD1WI",
+      "B00IJ0ALYS",
+      "B0D5TTKNZD",
+      "B0CB3W9FRD",
+      "B07DLZXZV1",
+      "B0CS3B7MD8",
+      "B0DCNKDS5B",
+      "B0DRC7PPFZ",
+      "B09YM3V7NX"
+    ]
+  },
+  {
+    "id": "app/tech-gift-guide/deals.ts#3",
+    "asins": [
+      "B08HNBHSQV",
+      "B0CW9249DK",
+      "B08Z6X4NK3",
+      "B0BXGFFSL1",
+      "B0FLB3D1M9",
+      "B0DN6YJH4S",
+      "B0F44PWZGD",
+      "B0HB9M388Y",
+      "B0GR6FHGXX"
     ]
   },
   {

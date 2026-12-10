@@ -53,9 +53,16 @@ const products: RoundupProduct[] = [
     ],
     body: [
       "The Qrevo 2 Pro is the S Pro's more expensive sibling. Roborock quotes 20,000Pa, a dual anti-tangle brush, and FlexiArm — a side mop that the listing says reaches to about 1.85 mm of the wall. The dock still empties dust, refills water, washes the pads (Roborock lists 149°F on this model), and dries them. The pads lift, and the mop can come off for a carpet-only run.",
-      "The station is large: about 19.5 by 17.7 by 15.8 inches, so measure the corner first. This link is the black listing sold as the 2026 Qrevo 2 Pro; white is the same robot in a separate listing. For a closer look at the sale listings, see our Qrevo 2 Pro Black Friday page. The robot uses 2.4 GHz Wi-Fi only.",
+      "The station is large: about 19.5 by 17.7 by 15.8 inches, so measure the corner first. This link is the black listing sold as the 2026 Qrevo 2 Pro; white is the same robot in a separate listing. The robot uses 2.4 GHz Wi-Fi only.",
+      <>
+        If you are also weighing a Roomba, our{" "}
+        <Link href="/roborock-vs-roomba-2026" className={link}>
+          Roborock vs Roomba comparison
+        </Link>{" "}
+        covers how the two brands differ on mopping and docks.
+      </>,
     ],
-    skip: "the S Pro already does what you need, or you wanted a roller mop instead of spinning pads. The Curv 2 Flow, on our robot vacuum deals page, is the roller option.",
+    skip: "the S Pro already does what you need, or you wanted a roller mop instead of spinning pads. The eufy C28 below is the roller-mop pick in this guide.",
     image: IMG,
   },
   {

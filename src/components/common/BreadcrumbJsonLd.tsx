@@ -21,7 +21,7 @@ const NAMES: Record<string, string> = {
   cookies: 'Cookie Policy',
   'how-we-research': 'How We Research',
   'affiliate-disclosure': 'Affiliate Disclosure',
-  'cyber-monday-deals': 'Holiday Tech Deals',
+  'tech-gift-guide': 'Tech Gift Guide',
   'search': 'Search',
 };
 

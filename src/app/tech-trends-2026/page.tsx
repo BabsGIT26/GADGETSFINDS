@@ -79,7 +79,7 @@ export default function Page() {
                 graphics cards
               </Link>
               , or{" "}
-              <Link href="/cyber-monday-deals" className={link}>
+              <Link href="/tech-gift-guide" className={link}>
                 holiday tech deals and gifts
               </Link>
               .

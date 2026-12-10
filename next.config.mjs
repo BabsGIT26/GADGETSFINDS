@@ -79,7 +79,7 @@ const nextConfig = {
     {
       // Old October Prime Day page; send visitors to the evergreen deals page.
       source: '/october-deals',
-      destination: '/cyber-monday-deals',
+      destination: '/tech-gift-guide',
       statusCode: 301,
     },
     // Slug cleanup for the product articles: drop "-article". Next.js keeps the query string
@@ -113,7 +113,8 @@ const nextConfig = {
     { source: '/samsung-galaxy-z-fold-6-article', destination: '/best-foldable-phones-2026#older-models', statusCode: 301 },
     { source: '/sony-wh-2000xm6-review-article', destination: '/best-noise-cancelling-headphones-2026#sony-wh-1000xm6', statusCode: 301 },
     { source: '/article-detail-page', destination: '/', statusCode: 301 },
-    { source: '/black-friday-50-off', destination: '/cyber-monday-deals', statusCode: 301 },
+    { source: '/cyber-monday-deals', destination: '/tech-gift-guide', statusCode: 301 },
+    { source: '/black-friday-50-off', destination: '/tech-gift-guide', statusCode: 301 },
     // Restored or retired news URLs still earning Search Console impressions.
     { source: '/live-news-feed', destination: '/tech-trends-2026', statusCode: 301 },
     { source: '/ai-productivity-tools-2026-article', destination: '/tech-trends-2026', statusCode: 301 },
@@ -154,12 +155,12 @@ const nextConfig = {
     { source: '/black-friday-robot-vacuums', destination: '/best-budget-robot-vacuums-under-300', statusCode: 301 },
     { source: '/black-friday-smartwatches', destination: '/best-smartwatches-under-350', statusCode: 301 },
     { source: '/black-friday-gaming-pc', destination: '/best-graphics-cards-2026', statusCode: 301 },
-    { source: '/amazon-outlet-guide', destination: '/cyber-monday-deals', statusCode: 301 },
+    { source: '/amazon-outlet-guide', destination: '/tech-gift-guide', statusCode: 301 },
     { source: '/hp-67-black-tri-color-ink', destination: '/', statusCode: 301 },
     { source: '/samsung-990-pro-4tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
     { source: '/samsung-9100-pro-2tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
     { source: '/macbook-pro-16-proled-xdr-m5-pro', destination: '/best-macbooks-2026#macbook-pro-proled-xdr', statusCode: 301 },
-    { source: '/best-amazon-deals-this-week', destination: '/cyber-monday-deals', statusCode: 301 },
+    { source: '/best-amazon-deals-this-week', destination: '/tech-gift-guide', statusCode: 301 },
   ];
 },
 };

@@ -25,7 +25,7 @@ export type RoundupProduct = {
   why: string;
   specs: [string, string][];
   /** "Why it is on this list" paragraphs. */
-  body: string[];
+  body: ReactNode[];
   /** "Who should skip it". */
   skip?: string;
   /** Product image or illustration (4:3). */
@@ -78,7 +78,7 @@ export default async function Roundup({
   updated: string;
   /** Short answer shown right under the H1; uses the primary keyword. */
   answer: string;
-  intro?: string[];
+  intro?: ReactNode[];
   hero?: { src: string; alt: string };
   /** H2 above the comparison table, e.g. "Best cheap tablets compared". */
   tableTitle: string;
@@ -139,8 +139,8 @@ export default async function Roundup({
             plainLabels={plainLabels}
             compactMobile={compactPicks}
           />
-          {intro.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)} className={P}>
+          {intro.map((paragraph, index) => (
+            <p key={index} className={P}>
               {paragraph}
             </p>
           ))}
@@ -218,8 +218,8 @@ export default async function Roundup({
                   ))}
                 </ul>
                 <h3 className={H3}>Why it is on this list</h3>
-                {product.body.map((paragraph) => (
-                  <p key={paragraph.slice(0, 40)} className={P}>
+                {product.body.map((paragraph, index) => (
+                  <p key={index} className={P}>
                     {paragraph}
                   </p>
                 ))}

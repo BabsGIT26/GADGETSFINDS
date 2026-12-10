@@ -23,7 +23,7 @@ const Footer = () => {
       { label: 'Affiliate Disclosure', href: '/affiliate-disclosure' },
     ],
     Resources: [
-      { label: 'Tech gift guide', href: '/cyber-monday-deals' },
+      { label: 'Tech gift guide', href: '/tech-gift-guide' },
       { label: 'Robot vacuums', href: '/best-budget-robot-vacuums-under-300' },
       { label: 'Tablets under $150', href: '/best-cheap-tablets-under-150' },
       { label: 'Laptops under $500', href: '/best-laptops-under-500' },

@@ -61,7 +61,7 @@ const HOMEPAGE_CARD_PHOTOS: Record<string, string> = {
   // Logitech G305 LIGHTSPEED, the first pick in the guide
   '/best-budget-gaming-mouse-and-keyboard': 'https://m.media-amazon.com/images/I/31zy93Vq31L._SL500_.jpg',
   // Fire TV Stick 4K Plus, the first pick in the gift guide
-  '/cyber-monday-deals': 'https://m.media-amazon.com/images/I/31yfUxKSAeL._SL500_.jpg',
+  '/tech-gift-guide': 'https://m.media-amazon.com/images/I/31yfUxKSAeL._SL500_.jpg',
   // JBL Tune 530BT, the first pick in the guide
   '/best-wireless-headphones-under-100': 'https://m.media-amazon.com/images/I/41Q12y1rNXL._SL500_.jpg',
 };

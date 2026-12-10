@@ -74,7 +74,7 @@ function HolidayTechDealsBanner() {
       </p>
       <p className="text-sm text-white mb-4">Brands do not pay to be included in our guides.</p>
       <div className="flex flex-col sm:flex-row flex-wrap gap-2">
-        <a href="/cyber-monday-deals" className={linkClass}>
+        <a href="/tech-gift-guide" className={linkClass}>
           Holiday Tech Deals
         </a>
       </div>

@@ -5,7 +5,7 @@ import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 
 const PATH = "/genz-semi-automatic-slingshot-article";
-const AMAZON = "https://www.amazon.com/dp/B0HB4HCB8L?tag=00linktree-pinterest-20";
+const AMAZON = "https://www.amazon.com/dp/B0HB4HCB8L?tag=gadgetsfindswebsite-20";
 const SEO_TITLE = "Semi-Automatic Slingshot: Is It Worth It?";
 const TITLE = "Semi-Automatic Slingshot With a 12-Round Magazine: Is It Worth It?";
 const DESCRIPTION =

@@ -90,7 +90,7 @@ function classifyPage(route, title) {
   const segs = route.split('/').filter(Boolean);
   if (route.startsWith('/black-friday-') && segs.length >= 2) return 'product';
   if (
-    /\/(best-|black-friday-|tech-trends|cyber-monday|amazon-outlet|roborock-vs-|macbook-neo-vs-|samsung-990-pro-vs-|iphone-17-vs-|mini-gadgets$)/.test(
+    /\/(best-|black-friday-|tech-trends|tech-gift-guide|amazon-outlet|roborock-vs-|macbook-neo-vs-|samsung-990-pro-vs-|iphone-17-vs-|mini-gadgets$)/.test(
       route,
     ) ||
     route.includes('/tech-trends-2026')
@@ -309,12 +309,12 @@ articleEntries.unshift({
   keywords: 'home gadgets finds buying guides holiday tech deals',
 });
 
-// Ensure the holiday deals hub is findable as an article even if also classified elsewhere
+// Ensure the gift guide is findable as an article even if also classified elsewhere
 articleEntries.push({
   type: 'article',
-  title: 'Holiday Tech Deals 2026',
-  href: '/cyber-monday-deals',
-  keywords: 'holiday tech deals gifts headphones tvs tablets smart home vacuums cyber monday deals',
+  title: 'Tech Gift Guide 2026',
+  href: '/tech-gift-guide',
+  keywords: 'tech gift guide gifts headphones tvs tablets smart home vacuums holiday',
 });
 
 const entries = [];
@@ -429,7 +429,7 @@ function extractExcerpt(src) {
 }
 
 function inferFeedCategory(href, src, type) {
-  if (/cyber-monday|amazon-outlet|black-friday|deals-this-week/.test(href)) return 'Deals';
+  if (/tech-gift-guide|amazon-outlet|black-friday|deals-this-week/.test(href)) return 'Deals';
   if (/-vs-/.test(href)) return 'Comparison';
   if (/\/tech-trends-2026/.test(href)) return 'News';
   if (/\/(best-|how-we-)/.test(href) || /\bRoundup\b/.test(src)) return 'Buying Guide';

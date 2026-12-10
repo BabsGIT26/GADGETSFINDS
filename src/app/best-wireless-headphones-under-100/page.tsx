@@ -96,7 +96,7 @@ const products: RoundupProduct[] = [
     buy: "Anyone who wants wireless ANC in a small charging case, for the gym, a commute, or a personal item bag.",
     pros: [
       "Active noise cancelling in a compact earbud",
-      "Typically among the lowest prices in this guide",
+      "A budget pick in this guide",
       "Easier to pack than over-ear headphones",
     ],
     cons: [
