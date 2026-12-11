@@ -32,6 +32,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/best-portable-chargers-for-travel',
     '/best-smartwatches-under-350',
     '/best-mini-gadgets-under-30',
+    '/best-e-readers-2026',
+    '/best-streaming-devices-2026',
     '/best-ps5-accessories-2026',
     '/best-budget-robot-vacuums-under-300',
     '/best-mid-range-robot-vacuums-2026',

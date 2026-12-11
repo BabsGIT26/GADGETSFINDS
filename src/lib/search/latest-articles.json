@@ -1,10 +1,28 @@
 {
-  "generatedAt": "2026-12-10T19:28:52.686Z",
+  "generatedAt": "2026-12-11T17:47:41.675Z",
   "articles": [
+    {
+      "title": "Best E-Readers in 2026: Kindle, Kobo and BOOX Compared",
+      "href": "/best-e-readers-2026",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "excerpt": "The best e-readers in 2026: the new Kindle Paperwhite for most readers, the 6-inch Kindle for a pocket-size budget pick, Kindle Colorsoft for comics, Kobo Libra Colour for library books, Kindle Scribe for notes, and BOOX Go Color 7 for Android apps.",
+      "category": "Buying Guide",
+      "image": "/assets/illustrations/tablet.svg"
+    },
+    {
+      "title": "Best Streaming Devices in 2026: Roku, Fire TV, Google TV and Apple TV Compared",
+      "href": "/best-streaming-devices-2026",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "excerpt": "The best streaming devices in 2026: Roku Streaming Stick Plus for most TVs, Fire TV Stick 4K Plus and 4K Max for Alexa homes, Google TV Streamer for smart homes, the new Apple TV 4K for iPhone owners, and Roku Ultra for home theaters.",
+      "category": "Buying Guide",
+      "image": "/assets/illustrations/streaming.svg"
+    },
     {
       "title": "Tech Gift Guide 2026: 12 Picks and Who Each One Suits",
       "href": "/tech-gift-guide",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "publishedAt": "2026-12-10T19:30:03.000Z",
       "updatedAt": "2026-12-10T00:00:00.000Z",
       "excerpt": "Twelve tech gifts for 2026, each with who it suits, who should skip it, and the guide that compares it with alternatives. Live prices come from the listing.",
       "category": "Deals"
@@ -23,7 +41,7 @@
       "href": "/macbook-pro-16-m5-pro",
       "publishedAt": "2026-12-07T09:32:34.000Z",
       "updatedAt": "2026-12-10T00:00:00.000Z",
-      "excerpt": "16.2-inch MacBook Pro with the M5 Pro, 24GB of memory, and a 1TB SSD in Silver. Liquid Retina XDR, not the touch PROLED. Check it on Amazon.",
+      "excerpt": "16.2-inch MacBook Pro with the M5 Pro, 24GB of memory, and a 1TB SSD in Silver. Liquid Retina XDR, not the touch PROLED. Who it suits, how it compares, and what to check before you buy.",
       "category": "Review",
       "image": "/assets/illustrations/laptop.svg"
     },

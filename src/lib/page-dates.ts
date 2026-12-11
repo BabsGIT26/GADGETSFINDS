@@ -48,6 +48,8 @@ export const PAGE_DATES: Record<string, string> = {
   '/whoop-5-mg-screenless': '2026-12-08',
   '/ipad-pro-13-m5': '2026-12-08',
   '/roborock-qrevo-edge-3-pro': '2026-12-08',
+  '/best-e-readers-2026': '2026-12-11',
+  '/best-streaming-devices-2026': '2026-12-11',
   '/best-mesh-wifi-systems-2026': '2026-11-30',
   '/best-mid-range-robot-vacuums-2026': '2026-11-30',
   '/best-podcast-microphones-2026': '2026-11-30',

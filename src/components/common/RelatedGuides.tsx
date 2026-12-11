@@ -41,6 +41,8 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/best-ps5-accessories-2026", title: "Best PS5 accessories", topics: ["gaming", "audio"] },
   { href: "/best-mesh-wifi-systems-2026", title: "Best mesh Wi-Fi systems", topics: ["home", "computing"] },
   { href: "/starlink-mini-kit", title: "Starlink Mini kit", topics: ["home", "travel"] },
+  { href: "/best-e-readers-2026", title: "Best e-readers of 2026", topics: ["mobile", "travel"] },
+  { href: "/best-streaming-devices-2026", title: "Best streaming devices of 2026", topics: ["home", "gaming"] },
   ];
 }
 

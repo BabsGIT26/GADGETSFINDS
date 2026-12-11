@@ -69,6 +69,8 @@ export const ROUTE_ASIN: Record<string, string> = {
   "/samsung-990-pro-vs-9100-pro": "B0DX2DPJZ5",
   "/tech-trends-2026/6g-networks-begin-global-rollout": "B0G4SWDH8P",
   "/best-mesh-wifi-systems-2026": "B08ZK2BHP2",
+  "/best-e-readers-2026": "B0GHTD6Q5C",
+  "/best-streaming-devices-2026": "B0DXY833HV",
   "/best-mid-range-robot-vacuums-2026": "B0GGRSMXKN",
   "/best-podcast-microphones-2026": "B0C2G4PGYS",
   "/led-keychain-light": "B0B74V4861",

@@ -64,11 +64,17 @@ const HOMEPAGE_CARD_PHOTOS: Record<string, string> = {
   '/tech-gift-guide': 'https://m.media-amazon.com/images/I/31yfUxKSAeL._SL500_.jpg',
   // JBL Tune 530BT, the first pick in the guide
   '/best-wireless-headphones-under-100': 'https://m.media-amazon.com/images/I/41Q12y1rNXL._SL500_.jpg',
+  // Kindle Paperwhite (2026), the first pick in the guide
+  '/best-e-readers-2026': 'https://m.media-amazon.com/images/I/61mUPskG7WL._SL500_.jpg',
+  // Roku Streaming Stick Plus, the first pick in the guide
+  '/best-streaming-devices-2026': 'https://m.media-amazon.com/images/I/71HqQO3bKyL._SL500_.jpg',
 };
 
 // Dec 2026: lead with the best, longest buying guides (ordered by body word count,
 // guides ahead of comparisons, deals, single-product reviews and news).
 const FEATURED_ORDER = [
+  '/best-e-readers-2026',
+  '/best-streaming-devices-2026',
   '/best-cheap-tablets-under-150',
   '/best-ps5-accessories-2026',
   '/best-graphics-cards-2026',

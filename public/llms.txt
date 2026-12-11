@@ -1,6 +1,6 @@
 # Gadgets Finds
 
-Gadgets Finds (https://www.gadgets-finds.com) publishes independent buying guides for consumer tech: tablets, laptops, phones, headphones, robot vacuums, smartwatches, mesh Wi-Fi, and gaming accessories.
+Gadgets Finds (https://www.gadgets-finds.com) publishes independent buying guides for consumer tech: tablets, laptops, phones, headphones, robot vacuums, smartwatches, mesh Wi-Fi, e-readers, streaming devices, and gaming accessories.
 
 We research manufacturer specifications and independent reviews. We do not hands-on test every product. Prices come from a live retailer API and include an as-of time; we do not invent ratings or hard-code sale prices. Some links are affiliate links and may earn a commission.
 
@@ -23,6 +23,8 @@ Contact: https://www.gadgets-finds.com/contact-us
 - Best robot vacuums under $300: https://www.gadgets-finds.com/best-budget-robot-vacuums-under-300
 - Best mid-range robot vacuums: https://www.gadgets-finds.com/best-mid-range-robot-vacuums-2026
 - Best mesh Wi-Fi systems: https://www.gadgets-finds.com/best-mesh-wifi-systems-2026
+- Best e-readers of 2026: https://www.gadgets-finds.com/best-e-readers-2026
+- Best streaming devices of 2026: https://www.gadgets-finds.com/best-streaming-devices-2026
 - Best smartwatches under $350: https://www.gadgets-finds.com/best-smartwatches-under-350
 - Best portable chargers for travel: https://www.gadgets-finds.com/best-portable-chargers-for-travel
 - Tech Gift Guide 2026: https://www.gadgets-finds.com/tech-gift-guide
