@@ -141,7 +141,7 @@ export default function Page() {
       ]}
       faqTitle="Mesh Wi-Fi questions"
       faq={[
-        { q: "What is the best mesh Wi-Fi system in 2026?", a: "The Amazon eero 6+ 3-pack for most homes. It is a simple gigabit Wi-Fi 6 mesh and a consistent Amazon best seller. Choose the TP-Link Deco BE23 if you want Wi-Fi 7 and 2.5 GbE ports for less than a flagship kit, or the eero Pro 7 if your internet plan is already multi-gig." },
+        { q: "What is the best mesh Wi-Fi system in 2026?", a: "The Amazon eero 6+ 3-pack for most homes. It is a simple, widely used gigabit Wi-Fi 6 mesh. Choose the TP-Link Deco BE23 if you want Wi-Fi 7 and 2.5 GbE ports for less than a flagship kit, or the eero Pro 7 if your internet plan is already multi-gig." },
         { q: "Is a mesh Wi-Fi system better than a single router?", a: "In a large home, a multi-story house, or a place with dead rooms, yes. Several nodes hand devices off more cleanly than one router plus a cheap extender. A small apartment can still be fine with a single good router." },
         { q: "Do I need Wi-Fi 7 in 2026?", a: "Only if your internet plan is faster than about 1 Gbps or you already have Wi-Fi 7 devices you want to use at full speed. For a typical gigabit plan, Wi-Fi 6 is enough." },
         { q: "Is eero or TP-Link Deco better?", a: "eero is easier to set up and manage, especially if you already use Amazon devices. Deco is often the better value when you want Wi-Fi 7 and faster Ethernet ports. Compare the live prices on the exact 3-packs above." },
