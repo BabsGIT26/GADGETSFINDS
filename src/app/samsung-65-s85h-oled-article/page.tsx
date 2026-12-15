@@ -49,46 +49,97 @@ export default function Page() {
       eyebrow="TVs"
       title={TITLE}
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
+      topCta={false}
+      labels={{ bestFor: "Best in", why: "Why it's good", skip: "Where it falls short" }}
       topics={["gaming", "home"]}
-      answer="The Samsung S85H 65-inch OLED TV is worth buying if you want true OLED contrast and 4K 120Hz gaming without paying for Samsung's brighter QD-OLED models. It is Samsung's 2026 entry OLED. Skip it if your room is very bright or you want Dolby Vision."
+      answer="Yes, with a condition: your room can't be a bright one. The S85H is Samsung's entry OLED for 2026, and in a dim or moderately lit room it gives you perfect blacks, four HDMI 2.1 ports and very low input lag. In a sunny room it struggles, and there's no Dolby Vision. If you watch mostly in the evening, it's an easy recommendation."
       image={{ src: illustrationPath("tv"), alt: "Samsung S85H 65-inch OLED TV" }}
-      cta={{ href: URL, note: "Model QN65S85HAEXZA. In stock when we checked; price and stock change." }}
+      cta={{ href: URL, note: "Model QN65S85HAEXZA. Check that the listing says 65-inch S85H (2026); price and stock change." }}
       bestFor="Movies and console gaming in a dim or average room"
       glance={[
-        ["Screen", "65-inch class, 4K (3840 x 2160) OLED"],
-        ["Refresh", "Up to 120Hz, Motion Xcelerator"],
-        ["Processor", "NQ4 AI Gen2 with Samsung Vision AI"],
-        ["HDR", "OLED HDR, HDR10+ (no Dolby Vision)"],
-        ["Gaming", "FreeSync Premium, G-Sync compatible, ALLM"],
+        ["Panel", "WOLED, 4K (3840 x 2160), glossy finish, 120Hz native"],
+        ["Processor", "NQ4 AI Gen2"],
+        ["HDR", "HDR10+; no Dolby Vision"],
+        ["Gaming", "4 HDMI 2.1 ports, VRR, FreeSync Premium, G-Sync compatible"],
+        ["Measured", "Tom's Guide: 770 nits HDR (10% window), 470 nits SDR, 9.2 ms input lag"],
+        ["Mounting", "300 x 200 mm VESA"],
       ]}
       why={[
-        "OLED pixels light themselves, so black is truly black and there is no blooming around subtitles or bright objects. With 120Hz, VRR and auto low-latency mode, the S85H gets the most out of a PS5 or Xbox Series X. It is the least expensive way into a 65-inch Samsung OLED.",
+        "OLED pixels switch off completely, so a starfield or a dark movie scene has no glow around subtitles or bright objects. Rtings puts it plainly: perfect blacks, with no haloing around bright details.",
+        "Gaming is the other strong point. Tom's Guide calls the Game Mode a highlight and measured 9.2 ms of input lag, and Rtings calls it an excellent gaming TV. A PS5 or Xbox Series X is well served by it, since the four HDMI 2.1 ports mean you don't have to juggle one 120Hz port.",
+        "Viewing angles are wide, too. If the sofa is wide, the picture at the ends won't fall apart.",
       ]}
       skip={[
-        "Skip it if the TV faces big sunny windows: entry OLEDs are less bright than Samsung's QD-OLED and Mini LED sets. Skip it too if you rely on Dolby Vision from streaming apps, since Samsung TVs use HDR10+ instead.",
+        "Brightness. Tom's Guide measured it dimmer than last year's S85F, and Rtings says it can't overcome glare from windows or lamps facing the screen. Its glossy finish does little against reflections.",
+        "No Dolby Vision, which matters if your streaming apps or discs lean on it.",
+        "Rtings notes noticeable stutter in slow pans and wide shots, a side effect of OLED's near-instant response. Some people never notice it. Some can't stop seeing it.",
+        "Sound. Tom's Guide calls it lackluster, so budget for a soundbar.",
       ]}
       sections={[
         {
-          heading: "What the Samsung S85H is",
+          heading: "Who this TV is for",
           body: [
-            "The S85H (model QN65S85HAEXZA) is Samsung's 2026 entry OLED. It uses a WOLED panel, Samsung's NQ4 AI Gen2 processor for 4K AI upscaling, and Color Booster Pro. It runs Tizen with Alexa built in and has 20W speakers with AI Sound Controller.",
+            "Think of the room first. A living room with the blinds drawn after dinner, or a basement media space? That's where this TV pays off. A bright apartment with a south-facing window across from the screen? Look elsewhere.",
+            "Rtings sums it up as best suited to a moderately lit room. I agree with that, and I'd go further: if you watch most of your TV during the day, a brighter LCD will make you happier even though the blacks are worse.",
           ],
         },
         {
-          heading: "Samsung S85H for gaming",
+          heading: "S85H, S85F or something pricier?",
+          body: [
+            "The S85H replaces the 2025 S85F, and Tom's Guide describes the upgrade as incremental: a better-performing OS, more AI features and Wi-Fi 6E in place of Wi-Fi 5. Oddly, the S85H measured dimmer than the S85F in their tests. If you find a good deal on the older set, Tom's Guide says you'd get a similar experience, and I think that's worth a look.",
+            "Above this model, Samsung's site lists the S90H as 'OLED HDR+ with Glare Free' and the S95H as 'OLED HDR Pro with Glare Free', so the glare handling is what you pay extra for. That's the gap that matters most for a lit room.",
+            <Table
+              key="tiers"
+              head={["", "S85H", "S90H", "S95H"]}
+              rows={[
+                ["Samsung's label", "OLED HDR", "OLED HDR+ with Glare Free", "OLED HDR Pro with Glare Free"],
+                ["Glare Free coating", "No", "Yes", "Yes"],
+                ["Room it suits", "Dim to moderate light", "Brighter rooms", "Brighter rooms"],
+              ]}
+            />,
+          ],
+        },
+        {
+          heading: "Gaming",
           body: [
             <>
-              The Premium Gaming Pack covers what current consoles and PCs need: 4K at up to 120Hz, FreeSync Premium and G-Sync compatibility, and auto low-latency mode. If you are building a setup, see our{" "}
-              <a href="/best-gaming-consoles-2026" className={link}>best gaming consoles</a> and{" "}
-              <a href="/best-ps5-accessories-2026" className={link}>best PS5 accessories</a> guides. If you would rather have a bright Mini-LED TV with a native 144Hz panel, read our{" "}
-              <a href="/hisense-75-u6-pro" className={link}>Hisense 75-inch U6 Pro</a> guide.
+              The Premium Gaming Pack means 4K at up to 120Hz, FreeSync Premium and G-Sync compatibility, and auto low-latency mode. Connect the console to an HDMI port, enable 120Hz in the console's video settings, and turn on Game Mode if it doesn't switch on itself. Our{" "}
+              <a href="/best-gaming-consoles-2026" className={link}>best gaming consoles</a>{" "}
+              and{" "}
+              <a href="/best-ps5-accessories-2026" className={link}>best PS5 accessories</a>{" "}
+              guides cover what to plug into it.
+            </>,
+            <>
+              If you'd rather have a bright Mini-LED instead, the{" "}
+              <a href="/hisense-75-u6-pro" className={link}>Hisense 75-inch U6 Pro</a>{" "}
+              guide is the alternative I cover, at a bigger screen size.
             </>,
           ],
         },
         {
-          heading: "Samsung S85H video overview",
+          heading: "Burn-in, honestly",
           body: [
+            "OLED can retain static images permanently if you leave them up for a long time. Rtings flags it as a risk with cumulative exposure to things like a game HUD or a news ticker, though they don't expect it to be an issue with varied use.",
+          ],
+          bullets: [
+            "Varied content: no worries.",
+            "Same game HUD or a news channel for hours every day: think twice.",
+            "PC desktop use: this isn't the best choice for that.",
+            "Leave the TV's pixel-refresh and screen-protection features switched on.",
+          ],
+        },
+        {
+          heading: "Size, distance and fit",
+          body: [
+            "A 65-inch 16:9 screen is about 56.7 inches wide and 31.9 inches tall, before the frame and stand. Measure the TV unit, because the stand feet need to sit on it. Tom's Guide found the dual legs fine but not very sturdy, and the set is only about 1.3 inches deep and feels fragile to carry, so get a second person.",
+            "For 4K, sitting 1 to 1.5 times the diagonal away is a common rule of thumb. For 65 inches that's roughly 5.4 to 8.1 feet.",
+          ],
+        },
+        {
+          heading: "A video from another reviewer",
+          body: [
+            "This embedded video isn't mine. I haven't checked it against the points above, so treat it as extra viewing.",
             <div key="video" className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-muted">
               <iframe
                 className="absolute inset-0 h-full w-full"
@@ -102,65 +153,20 @@ export default function Page() {
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Before you order",
           bullets: [
-            "Confirm the listing is the 65-inch S85H (2026), not an older S85 model.",
-            "Measure your wall or stand: a 65-inch TV is about 57 inches wide.",
-            "Price and stock on this TV change often; recheck before you pay.",
-          ],
-        },
-        {
-          heading: "Is OLED right for your room?",
-          bullets: [
-            "Dim or average living room, mostly evening viewing: an OLED like the S85H is the strongest choice for contrast.",
-            "Bright room with large windows facing the screen: a brighter Mini-LED TV handles glare and daytime viewing better.",
-            "A news ticker, game HUD or PC desktop on screen for hours every day: OLED can retain static images, so vary the content and use the TV's screen-protection settings.",
-            "You rely on Dolby Vision in streaming apps: Samsung uses HDR10+, so choose another brand.",
-          ],
-        },
-        {
-          heading: "Samsung S85H vs Hisense 75-inch U6 Pro",
-          body: [
-            "These are the two TVs we cover in this size range. They take different approaches, and the figures below come from each maker's specs.",
-            <Table
-              key="vs"
-              head={["", "Samsung S85H 65-inch", "Hisense 75-inch U6 Pro"]}
-              rows={[
-                ["Panel", "OLED, self-lit pixels", "Mini-LED backlight"],
-                ["Strength", "Black levels and contrast", "Brightness and a bigger screen"],
-                ["HDR formats", "HDR10+ (no Dolby Vision)", "Check the Hisense listing"],
-                ["Best room", "Dim or average light", "Bright rooms"],
-              ]}
-            />,
-            <>
-              Read the{" "}
-              <a href="/hisense-75-u6-pro" className={link}>Hisense 75-inch U6 Pro guide</a>{" "}
-              if your room gets a lot of daylight.
-            </>,
-          ],
-        },
-        {
-          heading: "Will a 65-inch fit, and how far should you sit?",
-          body: [
-            "A 65-inch 16:9 screen is about 56.7 inches wide and 31.9 inches tall before the frame and stand. Measure your TV unit: the stand feet need to fit on it, not just the screen.",
-            "A common rule of thumb for 4K is to sit between 1 and 1.5 times the screen diagonal away. For 65 inches, that is roughly 5.4 to 8.1 feet (1.65 to 2.5 m). Sitting further back is fine; you just see less of the extra detail 4K offers.",
-          ],
-        },
-        {
-          heading: "Setting it up for a console",
-          bullets: [
-            "Connect the console to an HDMI port the manual lists for 4K at 120Hz; not every port on every TV supports it.",
-            "Turn on Game Mode or let auto low-latency mode switch it on, then enable 120Hz output in the console's video settings.",
-            "Leave the TV's pixel-refresh and screen-protection features on; they help prevent image retention.",
+            "The listing says 65-inch S85H (2026), not an older S85 model.",
+            "Retail packs sometimes carry slightly different model codes, so match QN65S85HAEXZA if that matters to you.",
+            "Recheck the price and stock on the live listing.",
           ],
         },
       ]}
-      faqTitle="Samsung S85H OLED questions"
+      faqTitle="S85H, quick answers"
       faq={[
-        { q: "Is the Samsung S85H a good TV?", a: "Yes, for dim or average rooms. It has OLED contrast, 4K 120Hz and full gaming features. Brighter rooms suit Samsung's QD-OLED or Mini LED models better." },
-        { q: "Does the Samsung S85H support Dolby Vision?", a: "No. Samsung TVs support HDR10+ instead of Dolby Vision." },
-        { q: "Is the S85H good for PS5 and Xbox?", a: "Yes. It supports 4K at 120Hz, variable refresh rate and auto low-latency mode." },
-        { q: "What is the difference between the S85H and S90H?", a: "The S85H is Samsung's entry OLED. The higher S90-series models are generally brighter and cost more; compare current listings before you buy." },
+        { q: "Is it good in a bright room?", a: "Not really. Rtings calls it just okay, because the screen does little to reduce reflections. A dim or moderately lit room is the better home for it." },
+        { q: "Does it have Dolby Vision?", a: "No. Samsung TVs use HDR10+ instead." },
+        { q: "Is it good for PS5 and Xbox?", a: "Yes. It has 4K at 120Hz, VRR and four HDMI 2.1 ports, and Tom's Guide measured 9.2 ms of input lag." },
+        { q: "How does it differ from the S90H?", a: "Samsung lists the S90H with Glare Free and a higher HDR tier. That matters mostly if your room is bright." },
       ]}
       products={["Samsung 65-inch S85H OLED 4K Smart TV"]}
       dealBox={{ productName: "Samsung 65-Inch S85H OLED 4K TV (2026)", href: URL }}

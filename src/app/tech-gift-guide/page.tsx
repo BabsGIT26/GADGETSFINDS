@@ -42,32 +42,32 @@ const PICKS: Pick[] = [
     name: "Fire TV Stick 4K Plus",
     category: "TV & streaming",
     art: "deals",
-    why: "The simplest upgrade for a 4K TV whose built-in apps have become slow or stopped getting updates. Wi-Fi 6 helps where the router is in another room.",
-    skip: "Skip it if the TV is 1080p (a cheaper HD stick does the same job) or already runs a streaming platform the person likes.",
+    why: "The cheap fix for a 4K TV whose built-in apps crawl. It has Wi-Fi 6, Dolby Vision, HDR10+ and Dolby Atmos support, and Amazon's listing now pitches cloud gaming through Xbox Game Pass as well. If the router is a room away from the TV, the Wi-Fi 6 part is the useful bit.",
+    skip: "A 1080p TV gains nothing from the 4K stick, so buy a cheaper one. Anyone who is happy with their TV's own apps should get something else too.",
   },
   {
     asin: "B09B8V1LZ3",
     name: "Echo Dot (5th gen)",
     category: "Smart home",
     art: "smart-home",
-    why: "A low-risk first smart speaker for timers, weather, alarms and background music in a bedroom or kitchen.",
-    skip: "Skip it for someone who wants room-filling music, or who would rather not have a voice assistant listening for a wake word.",
+    why: "My default first smart speaker: timers, weather, alarms and some background music, small enough for a nightstand. If the house already has an eero router, the listing says the Dot also stretches that network by up to 1,000 square feet.",
+    skip: "It won't fill a living room with sound, and anyone who dislikes the idea of a wake-word microphone should skip it. It does have a mic-off button.",
   },
   {
     asin: "B0DC8ZMR1P",
     name: "Echo Show 8",
     category: "Smart home",
     art: "smart-home",
-    why: "A screen makes Alexa more useful in a kitchen: recipes, video calls and a look at a doorbell or camera feed without picking up a phone.",
-    skip: "Skip it if the person will not use voice control; a tablet does the screen jobs better.",
+    why: "The kitchen version of the Dot. The 8.7-inch screen shows recipes, a calendar and camera feeds, and it has an auto-framing camera for video calls. It also acts as a smart home hub, according to the listing, so it can run lights and thermostats without another box.",
+    skip: "If the person never talks to Alexa, a tablet on a stand does the screen jobs better. And it's a lot more money than the Dot for someone who just wants timers.",
   },
   {
     asin: "B0DXM9Y8J1",
-    name: "Ring Indoor Cam",
+    name: "Ring Indoor Cam 2K",
     category: "Smart home",
     art: "smart-home",
-    why: "A plug-in camera for checking on a pet or an entryway. It is small and easy to set up for someone new to smart home gear.",
-    skip: "Saving and reviewing recorded video generally needs a Ring plan; check the current terms. Skip it if the person does not want a subscription.",
+    why: "A plug-in camera for watching a pet or an entry hall. Specs include 2K video, 6x zoom, decent colour in low light and two-way talk. It's easy to set up for someone new to this stuff.",
+    skip: "Saved video generally needs a Ring subscription, so check Ring's current terms before wrapping it. Not a good gift for someone who doesn't want a camera in the house.",
     guide: { href: "/smart-home-security-systems-article", label: "Smart home security systems compared" },
   },
   {
@@ -75,8 +75,8 @@ const PICKS: Pick[] = [
     name: "Blink Outdoor 4",
     category: "Smart home",
     art: "smart-home",
-    why: "Wire-free, so it suits renters and anyone who cannot run power to the spot they want to watch.",
-    skip: "Skip it if you want continuous recording; battery cameras record clips when they detect motion.",
+    why: "Wire-free, so it works for renters or anywhere you can't run power. Blink claims up to two years from the included AA lithium batteries. Video is 1080p, with two-way talk.",
+    skip: "It records clips when it sees motion, not around the clock. The Sync Module Core that ships with it has no local storage, and person detection needs an optional plan. The title also says five-camera system, so confirm what's in the box before you buy.",
     guide: { href: "/smart-home-security-systems-article", label: "Smart home security systems compared" },
   },
   {
@@ -84,8 +84,8 @@ const PICKS: Pick[] = [
     name: "Bose QuietComfort headphones",
     category: "Audio",
     art: "gadget",
-    why: "Over-ear noise cancelling for a commuter or frequent flyer, where comfort over hours matters as much as sound.",
-    skip: "Skip them for the gym or for someone who finds over-ear headphones too warm; earbuds suit that better.",
+    why: "Comfort-first over-ear noise cancelling for commuters and flyers. Bose lists up to 24 hours per charge, a 15-minute charge that adds about 2.5 hours, multipoint pairing, and a cable for when the battery dies.",
+    skip: "They'll feel hot at the gym, and earbuds are better for running. This one is a limited-edition colour, so compare it with the regular colours before paying extra.",
     guide: { href: "/best-noise-cancelling-headphones-2026", label: "Best noise-cancelling headphones" },
   },
   {
@@ -93,8 +93,8 @@ const PICKS: Pick[] = [
     name: "Apple AirPods Pro 3",
     category: "Audio",
     art: "gadget",
-    why: "For an iPhone owner, they pair and switch between Apple devices with the least fuss of any earbuds.",
-    skip: "Skip them for an Android user; several features depend on Apple devices.",
+    why: "For an iPhone user these are the easy answer. Apple says noise cancelling removes up to twice as much noise as AirPods Pro 2, and the earbuds add heart rate sensing and Live Translation, which depends on Apple Intelligence.",
+    skip: "Android owners lose most of what makes them special. If you only want something that sounds decent, there are far cheaper pairs, and Apple's own battery figure is up to 8 hours with noise cancelling on.",
     guide: { href: "/best-noise-cancelling-headphones-2026", label: "Best noise-cancelling headphones" },
   },
   {
@@ -102,8 +102,8 @@ const PICKS: Pick[] = [
     name: "Soundcore P20i",
     category: "Audio",
     art: "gadget",
-    why: "Inexpensive earbuds with a charging case, a sensible stocking filler or a spare pair for the gym bag.",
-    skip: "Skip them if noise cancelling matters; they are basic earbuds.",
+    why: "A stocking-stuffer pair for someone who loses earbuds. Anker quotes 10 hours per charge and 30 with the case. The app has 22 EQ presets and a Find My Earbuds beep for a lost bud.",
+    skip: "No noise cancelling is mentioned anywhere, so a commuter will want a better pair.",
     guide: { href: "/best-wireless-headphones-under-100", label: "Best wireless headphones under $100" },
   },
   {
@@ -111,8 +111,8 @@ const PICKS: Pick[] = [
     name: "Roborock Qrevo 2 Pro",
     category: "Vacuums",
     art: "vacuum",
-    why: "Vacuums and mops, and its dock empties the bin, washes and dries the mops. It suits a home with pets and hard floors where daily cleaning is the chore to remove.",
-    skip: "Skip it for a small flat with one or two rooms; a cheaper robot without a mop station is enough.",
+    why: "For a house with pets and mixed floors where cleaning is the chore everyone avoids. Roborock rates it at 20,000 Pa suction, an edge-reaching FlexiArm mop, mop lifting up to 15 mm, and a dock that empties the bin and washes and dries the mop.",
+    skip: "A small flat with one or two rooms doesn't need a mop station. A cheaper robot will do. The dock also takes real floor space.",
     guide: { href: "/best-mid-range-robot-vacuums-2026", label: "Best mid-range robot vacuums" },
   },
   {
@@ -120,8 +120,8 @@ const PICKS: Pick[] = [
     name: "eufy C10",
     category: "Vacuums",
     art: "vacuum",
-    why: "A self-emptying dock without mopping, for someone who wants to stop emptying a bin every day but does not need wet cleaning.",
-    skip: "Skip it if mopping is the main job.",
+    why: "The pick for people who just hate emptying the bin. A 3 L dust bag in the station is rated by eufy for about 60 days. It's 2.85 inches tall, uses laser navigation and has an extendable side brush for corners.",
+    skip: "It vacuums but doesn't mop. The app also only supports 2.4 GHz Wi-Fi, so check the router first. Suction is rated at 4,000 Pa, which is modest.",
     guide: { href: "/best-budget-robot-vacuums-under-300", label: "Best robot vacuums under $300" },
   },
   {
@@ -129,8 +129,8 @@ const PICKS: Pick[] = [
     name: "Amazon Kids Tablet 8",
     category: "Tablets",
     art: "tablet",
-    why: "Built for young children, with a protective bumper and a parent-controlled kids' service included for a period. A sturdier choice than handing over an adult tablet.",
-    skip: "Skip it for older children who need full Google Play apps for school.",
+    why: "A better idea than handing a toddler your own tablet. In the box: a soft bumper and a year of Kids+ aimed at ages 3 to 5. It has 64 GB of storage and Amazon quotes up to 14 hours of video playback.",
+    skip: "Kids+ auto-renews after the first year, so set a reminder. At that age range it's fine, but a school-age child will want a standard tablet.",
     guide: { href: "/best-cheap-tablets-under-150", label: "Best cheap tablets under $150" },
   },
   {
@@ -138,8 +138,8 @@ const PICKS: Pick[] = [
     name: "UGREEN Nexode 65W",
     category: "Phone accessories",
     art: "gadget",
-    why: "One small charger with three ports can replace separate phone and laptop chargers in a travel bag.",
-    skip: "Skip it if the laptop needs more than 65W; check the laptop's charger rating first.",
+    why: "One small GaN charger with two USB-C ports and one USB-A, and a folding plug. It can replace the laptop brick and a phone charger in a travel bag. UGREEN claims a MacBook Air M3 reaches 51% in 30 minutes.",
+    skip: "A laptop that wants more than 65 W will charge slowly or not at all. Check the charger that came with it. When all three ports are in use, the 65 W gets split between them.",
     guide: { href: "/mini-gan-charger-65w", label: "UGREEN Nexode 65W guide" },
   },
 ];
@@ -156,13 +156,13 @@ export default async function Page() {
             </p>
             <p className={EYEBROW}>Gift guide</p>
             <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
-            <Byline updated="December 8, 2026" sourceNote="Specs from maker pages and retailer listings" />
+            <Byline updated="December 2026" sourceNote="Specs from maker pages and retailer listings" />
             <ProductListJsonLd name={TITLE} url={PATH} products={PICKS.map((pick) => pick.name)} />
             <p className={P}>
-              Twelve gifts, chosen to cover the people most of us buy for: someone with a TV, someone starting with a smart
-              home, a commuter, a family with pets, a young child and a traveller. Each pick says who it suits and who should
-              skip it, and links to the guide that compares it with alternatives. Prices are read live from the listing; a
-              saving appears only when the listing itself shows one.
+              Twelve gifts, because a list of fifty doesn't help anyone choose. They're arranged around the people I'd actually
+              be shopping for: the person with a slow TV, a first-time smart home buyer, a commuter, a house with pets, a
+              toddler, someone who lives out of a travel bag. Everything here comes from maker specs and the listings, not
+              from handling the products. Prices load live, and a saving only shows up when the listing itself shows one.
             </p>
             <div className="mt-6 space-y-6">
               {PICKS.map((pick, index) => (
@@ -173,8 +173,8 @@ export default async function Page() {
                   <div className="p-4 sm:p-5 flex-1">
                     <p className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">{index + 1}. {pick.category}</p>
                     <h2 className="mt-1 text-lg sm:text-xl font-bold text-foreground">{pick.name}</h2>
-                    <p className="mt-2 text-sm sm:text-base text-foreground/80 leading-relaxed"><strong className="text-foreground">Who it suits:</strong> {pick.why}</p>
-                    <p className="mt-2 text-sm sm:text-base text-foreground/80 leading-relaxed"><strong className="text-foreground">Who should skip it:</strong> {pick.skip}</p>
+                    <p className="mt-2 text-sm sm:text-base text-foreground/80 leading-relaxed">{pick.why}</p>
+                    <p className="mt-2 text-sm sm:text-base text-foreground/80 leading-relaxed"><span className="font-semibold text-foreground">Pass if:</span> {pick.skip}</p>
                     {pick.guide ? (
                       <p className="mt-2 text-sm">
                         <a href={pick.guide.href} className="underline decoration-amber-500/80 underline-offset-4">{pick.guide.label}</a>
@@ -194,36 +194,33 @@ export default async function Page() {
               ))}
             </div>
             <PriceDisclaimer className="mt-3" />
-            <h2 className={H2}>How to judge a holiday tech deal</h2>
+            <h2 className={H2}>Reading a holiday deal without getting fooled</h2>
             <p className={P}>
-              A percent off only means something against the right starting price. Many listings show a list price that the
-              product rarely sells at, so a large percentage can still leave a normal price. Open the listing, compare the
-              current price with what similar models cost, and decide whether you would buy it at this price if there were no
-              sale at all.
+              A big percentage off means nothing if the starting price was never real. Plenty of listings show a list price the
+              product barely sells at. I ask one question: would I buy this at today's price if there were no sale tag at all?
+              If yes, fine. If the answer depends on the discount, wait.
             </p>
             <p className={P}>
-              Match the product to the person. Over-ear noise-cancelling headphones suit commuters and open offices, while
-              earbuds suit people who walk or exercise. A streaming stick is a cheap gift for a TV that already works, and a
-              smart display only makes sense for someone who will use voice control. Robot vacuums with a self-emptying dock
-              suit homes with pets or little time, while a basic dockless model is enough for a small flat with hard floors.
+              Matching the gift to the person matters more than the deal. Over-ear headphones suit a commuter, earbuds suit
+              someone who walks or lifts. A streaming stick is a poor present for a TV that already works. A smart display only
+              pays off for a person who'll talk to it. A self-emptying robot suits a busy house with pets, and a small flat with
+              hard floors is fine with something basic.
             </p>
             <p className={P}>
-              Check the details that change by version: storage size, colour, whether the listing is new or renewed, and who
-              sells it. Two listings with the same name can be different models, and returns, warranty and shipping depend on
-              the seller. If you are buying a gift, confirm the return window before you pay.
+              Before you pay, check the version, the colour, whether it's new or renewed, and who the seller is. Two listings
+              with the same name can be different models. If it's a gift, confirm the return window too.
             </p>
-            <h2 className={H2}>Why only twelve</h2>
+            <h2 className={H2}>Why the list is short</h2>
             <p className={P}>
-              Earlier versions of this page listed dozens of products with one line each. A long grid is easy to scroll and hard
-              to decide from, so we cut it to the picks we can explain properly. Each one links to a fuller guide where we
-              compare it with alternatives.
+              Earlier versions of this page were a long grid with one line per product. They were easy to scroll and no help for
+              deciding. Twelve picks I can explain properly seemed better, and each one links to a fuller guide where one exists.
             </p>
             <GuideFaq
-              title="Tech gift guide questions"
+              title="Gift guide FAQ"
               items={[
-                { q: "Is every product on this page on sale?", a: "No. These are gift picks. A card shows a saving only when the live listing includes one, with the time we checked." },
-                { q: "How were these twelve chosen?", a: "To cover common gift situations, using maker specs and the guides linked under each pick. We did not lab-test them; see How we research." },
-                { q: "Does a percent off include a coupon I have to click?", a: "No. The percent is the discount attached to the listing itself. A coupon you have to clip is separate." },
+                { q: "Is everything here discounted?", a: "No. These are gift ideas, not a deals list. A saving shows on a card only when the live listing includes one." },
+                { q: "How did you choose them?", a: "I tried to cover common gift situations, then read the maker specs and the listings. I haven't lab-tested any of them. The How we research page explains the process." },
+                { q: "Does the percentage include coupons?", a: "No. It's the discount attached to the listing. Coupons you have to clip are separate." },
               ]}
             />
             <RelatedGuides current={PATH} />

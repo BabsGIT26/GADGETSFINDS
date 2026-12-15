@@ -38,6 +38,7 @@ function PriceAndLink({ href, asin, label }: { href: string; asin: string; label
   );
 }
 
+
 export default function Page() {
   return (
     <ProductArticle
@@ -45,10 +46,12 @@ export default function Page() {
       eyebrow="Laptops"
       title={TITLE}
       description={DESCRIPTION}
-      updated="November 29, 2026"
+      updated="December 2026"
       showSourceNote
+      topCta={false}
+      labels={{ bestFor: "This page is for", why: "How I'm comparing them", skip: "Neither one, if" }}
       topics={["computing"]}
-      answer="Buy the MacBook Air 13 with the M5 chip if you want more memory, two Thunderbolt ports, and a slightly larger display. Buy the MacBook Neo 13 if you want Apple's smaller, cheaper 13-inch Mac and 8GB of memory plus 256GB of storage are enough for school, writing, and browsing."
+      answer="If you can afford the Air, buy the Air. The Neo is a good cheap laptop, but 8GB of memory is the thing you'll regret in year three, and the ports on it are thin. If the budget is the whole question, the Neo is a fine school and writing machine and I wouldn't talk anyone out of it."
       image={{
         src: illustrationPath("laptop"),
         alt: "MacBook Neo 13 and MacBook Air 13 comparison",
@@ -58,109 +61,94 @@ export default function Page() {
           { asin: AIR_ASIN, alt: "Apple MacBook Air 13 with M5" },
         ],
       }}
-      bestFor="People choosing between Apple's 13-inch Neo and the 13-inch MacBook Air with M5"
+      bestFor="Anyone stuck between Apple's cheapest 13-inch Mac and the M5 Air"
       glance={[
-        ["Neo chip", "A18 Pro, 6-core CPU, 5-core GPU"],
-        ["Air chip (this guide)", "Apple M5"],
-        ["Neo memory / storage", "8GB unified / 256GB SSD on the common listing"],
-        ["Air memory / storage", "16GB / 512GB on the listing we track"],
-        ["Neo display", "13-inch Liquid Retina, 2408 x 1506, 500 nits"],
-        ["Air display", "13.6-inch Liquid Retina, 2560 x 1664"],
-        ["Neo ports", "USB-C (USB 3) + USB-C (USB 2) + headphone jack"],
-        ["Air ports", "MagSafe 3, two Thunderbolt 4, headphone jack"],
+        ["Neo chip", "A18 Pro, 6-core CPU (2 performance, 4 efficiency), 5-core GPU, 60GB/s"],
+        ["Air chip", "M5, 10-core CPU, 8-core GPU, 153GB/s"],
+        ["Memory and storage", "Neo 8GB with 256GB or 512GB; Air 16GB with 512GB on the listing I track"],
+        ["Screens", "Neo 13.0-inch, 2408 x 1506, sRGB; Air 13.6-inch, 2560 x 1664, P3"],
+        ["Ports", "Neo one USB 3, one USB 2; Air two Thunderbolt 4 plus MagSafe"],
+        ["Battery", "Neo 36.5 Wh, up to 16 hours video; Air 53.8 Wh, up to 18 hours"],
+        ["Weight", "Both 2.7 lb"],
       ]}
       why={[
-        "These two laptops sit next to each other in Apple's 2026 lineup, but they are not the same computer. The Neo uses an A18 Pro, the same chip family Apple uses in recent iPhones, with 8GB of unified memory on the 256GB model. The Air uses an M-series chip, ships in configurations with more memory, and keeps the MagSafe and Thunderbolt layout people expect from a MacBook Air.",
-        "This comparison uses manufacturer specs and the exact Amazon listings we link. We did not lab-test either laptop. Live prices come from Amazon and can change; use the time stamp on each price.",
+        "Everything here comes from Apple's spec sheets and the two Amazon listings I link. I haven't had either laptop in my hands, so there are no benchmarks or battery tests, just what the numbers imply.",
+        "Live prices come from Amazon and move around, so I've left them off the text.",
       ]}
       skip={[
-        "You need HDMI, an SD card slot, or a 14- or 16-inch XDR display. That is a MacBook Pro, covered in our MacBook buying guide.",
-        "You already know you need 16GB or more and two external displays. Skip the 256GB Neo and go straight to the Air or a Pro.",
+        "You need HDMI, an SD slot or a bright mini-LED screen. That's a MacBook Pro.",
+        "You know you'll want two external monitors and 16GB or more. Skip the Neo's base model and look at an Air or Pro right away.",
       ]}
       sections={[
         {
-          heading: "The short difference",
+          heading: "The Neo is not a lighter Air",
           body: [
-            "Think of the Neo as the lowest-cost way into a 13-inch Mac. The A18 Pro is rated by Apple for documents, browsing, calls, and streaming. Memory bandwidth on the Neo is listed at 60GB/s, and the 256GB model does not offer a 16GB option. Storage and memory are soldered.",
-            "The MacBook Air 13 with M5 is the everyday thin-and-light Mac in the same size class. It is fanless, so it stays silent, and the listing we track is a 16GB / 512GB configuration. It can drive two external displays. Fast charging on the Air needs a 70W or higher USB-C charger; the US box may include a smaller adapter.",
+            "That's what most people assume, so here's the surprise. Apple lists both at 2.7 lb. The Neo is actually thicker, 0.50 inch against the Air's 0.44. What you save with the Neo is money, and the cost shows up in other places.",
+            "Its chip is an A18 Pro, the same family as recent iPhones, with two performance cores and four efficiency cores. That's plenty for documents, browsing and video calls. Apple gives it 8GB and 60GB/s of bandwidth, and there's no 16GB option on it. The Air's M5 has 153GB/s of bandwidth and ships with 16GB.",
           ],
         },
         {
-          heading: "Display, size, and battery (Apple's ratings)",
-          body: [
-            "The Neo's 13-inch Liquid Retina panel is 2408 by 1506, 219 pixels per inch, and 500 nits, in the sRGB range. Apple lists the 36.5-watt-hour battery at up to 16 hours of video or 11 hours of wireless web, and the laptop is about 2.7 pounds and 0.50 inch thick. The box includes a 20W USB-C adapter.",
-            "The Air 13 uses a 13.6-inch Liquid Retina panel at 2560 by 1664. Apple rates that 13-inch Air at up to 18 hours of video. If you want the exact weight, watt-hours, and adapter in the box, confirm them on the listing, because Apple sells more than one Air configuration.",
+          heading: "Where the Air pulls ahead",
+          bullets: [
+            "Two Thunderbolt 4 ports and MagSafe, against the Neo's single USB 3 port (10Gb/s) plus a USB 2 port that tops out at 480Mb/s.",
+            "Two external displays instead of one. The Neo does a single 4K at 60Hz.",
+            "A P3 screen at 13.6 inches. The Neo's panel is sRGB only, which matters if you edit photos and not much otherwise.",
+            "A 12MP Center Stage camera and four speakers. The Neo has a 1080p camera and two speakers.",
+            "A backlit keyboard and a larger haptic trackpad. Rtings points out that the Neo has neither.",
+            "Wi-Fi 7, where the Neo has Wi-Fi 6E. You'd notice this only on a very good router.",
+            "A bigger battery, 53.8 Wh to 36.5 Wh, and a 40W adapter in the box against the Neo's 20W.",
           ],
         },
         {
-          heading: "Ports and external displays",
+          heading: "Where the Neo makes sense",
           body: [
-            "The Neo has two USB-C ports, and they are not equal. One is USB 3 (up to 10Gb/s) and supports charging and DisplayPort. The other is USB 2 (up to 480Mb/s) and charges. There is a 3.5mm headphone jack. Apple says the Neo can drive one external display at up to 4K and 60Hz while the built-in screen stays on.",
-            "The Air in our MacBook guide has MagSafe 3, two Thunderbolt 4 ports, and a headphone jack. It supports up to two external displays. If you regularly plug in a dock, a display, and a drive at the same time, the Air's Thunderbolt ports are the practical difference, not the screen size.",
-          ],
-        },
-        {
-          heading: "Who should buy the MacBook Neo 13",
-          body: [
-            "Choose the Neo if the job is school, writing, slides, browsing, and streaming, and 8GB plus 256GB will cover your files (with iCloud or another drive for overflow). Silver, Blush, Citrus, and Indigo are color options on the same computer. The 256GB Neo does not have Touch ID; Apple reserves Touch ID for the 512GB Neo.",
+            "Look, it covers more than you'd think. Writing, slides, web research, streaming and Zoom all run fine on 8GB if you don't keep forty tabs and three apps open. For a first laptop, or a spare, the savings are real.",
+            "One gotcha: the 256GB Neo has no Touch ID. Apple puts it only on the 512GB model, so the cheapest version logs in by password. That's a small thing until you've typed it fifty times a day.",
             <>
-              For a longer look at this model alone, see our{" "}
-              <a href="/macbook-neo-13-article" className={link}>
-                MacBook Neo 13 guide
-              </a>
-              .
+              I wrote more about it separately in the{" "}
+              <a href="/macbook-neo-13-article" className={link}>MacBook Neo 13 guide</a>.
             </>,
           ],
         },
         {
-          heading: "Who should buy the MacBook Air 13 (M5)",
-          body: [
-            "Choose the Air if you want more memory, more storage, Thunderbolt, MagSafe, and a slightly larger display, and you are willing to pay more for that. It is the better default for office work that keeps many apps open, light photo editing, and a desk with one or two monitors.",
-            <>
-              The Air and the 14- and 16-inch MacBook Pro sit together in our{" "}
-              <a href="/best-macbooks-2026" className={link}>
-                best MacBook guide for 2026
-              </a>
-              .
-            </>,
+          heading: "My call, by buyer",
+          sub: [
+            {
+              heading: "A student",
+              body: ["Neo if the budget is tight and the work is essays and slides. Air if you'll also edit video, code or keep many apps open, because you can't add memory later."],
+            },
+            {
+              heading: "A home office",
+              body: ["Air. One or two monitors and a hub are normal there, and the Neo's single display output will bother you quickly."],
+            },
+            {
+              heading: "Someone who wants it to last",
+              body: [
+                <>
+                  Air again. The extra memory is the part that keeps a laptop useful. If you're thinking about a Pro, the{" "}
+                  <a href="/best-macbooks-2026" className={link}>best MacBooks of 2026</a>{" "}
+                  guide lays out the options.
+                </>,
+              ],
+            },
           ],
         },
         {
-          heading: "Check today's prices",
+          heading: "Prices and listings",
           body: [
-            "Amazon prices on both listings move. The figures below come from Amazon's data, with the time we fetched them. If a price is missing, the data is stale or Amazon did not return one, and the button still goes to the listing.",
+            "Check the live price for each model below. If a figure is missing, the data is stale, and the button still goes to the listing.",
             <PriceAndLink key="neo" href={NEO_URL} asin={NEO_ASIN} label="Check the MacBook Neo 13 on Amazon" />,
             <PriceAndLink key="air" href={AIR_URL} asin={AIR_ASIN} label="Check the MacBook Air 13 (M5) on Amazon" />,
-          ],
-        },
-        {
-          heading: "Check these on the listing",
-          bullets: [
-            "Match the chip, memory, and storage to the configuration you want. Do not rely on the product name alone.",
-            "Prefer a listing sold new, not Renewed, unless you are deliberately buying renewed.",
-            "On the Neo, confirm whether the model includes Touch ID. The 256GB model does not.",
-            "Memory and storage cannot be upgraded later on either laptop.",
+            "Match chip, memory and storage on the listing, not just the name, and pick a new unit unless you want a renewed one on purpose. Neither laptop can be upgraded later.",
           ],
         },
       ]}
-      faqTitle="MacBook Neo vs Air questions"
+      faqTitle="Neo or Air, the usual questions"
       faq={[
-        {
-          q: "Is the MacBook Neo just a cheaper MacBook Air?",
-          a: "No. The Neo uses an A18 Pro chip and, on the common 256GB listing, 8GB of memory and mixed USB-C ports. The Air uses an M-series chip, Thunderbolt, and MagSafe, and the configuration we track has 16GB of memory.",
-        },
-        {
-          q: "Can the MacBook Neo run the same apps as the Air?",
-          a: "Both run macOS apps written for Apple silicon. The difference is headroom: the Neo's 8GB and 60GB/s memory bandwidth are aimed at documents, browsing, and streaming, not at heavy creative work.",
-        },
-        {
-          q: "Which one is better for students?",
-          a: "The Neo can be enough for writing, slides, and a browser if 8GB and 256GB are realistic for your files. Pick the Air if you keep more apps open, store files on the laptop, or want Thunderbolt and Touch ID on the configuration you buy.",
-        },
-        {
-          q: "Should I buy a MacBook Pro instead?",
-          a: "Yes, if you need HDMI, an SD slot, or an XDR display, or you export long video timelines. Those models are in our MacBook buying guide, not on this page.",
-        },
+        { q: "Is the Neo basically a cheaper Air?", a: "Not quite. It has a phone-class chip, 8GB of memory and one fast port. The Air has an M5, 16GB on the listing here, two Thunderbolt ports and MagSafe." },
+        { q: "Will the Neo run the same apps?", a: "Yes, both run Apple silicon Mac apps. The difference is how much you can have open and how heavy the work can get." },
+        { q: "Which one for a student?", a: "I'd say Neo for essays and browsing on a budget, Air for anything creative or technical." },
+        { q: "What about a MacBook Pro?", a: "Only if you need HDMI, an SD slot, a brighter screen or long exports. Those are in the MacBook guide." },
       ]}
       products={[
         "Apple MacBook Neo 13-inch (A18 Pro, 8GB, 256GB)",

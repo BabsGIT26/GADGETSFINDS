@@ -24,63 +24,78 @@ export default function Page() {
       eyebrow="Phones"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 2026"
       showSourceNote={false}
+      topCta={false}
+      labels={{ bestFor: "Who it's for", why: "What's actually new", skip: "Think twice if" }}
       topics={["mobile"]}
-      answer="The iPhone 18 Pro Max in Black, with 512GB, unlocked, is Apple's largest non-folding phone. The main camera has a mechanical variable aperture, the chip is the A20 Pro, and Apple rates the battery as the longest in an iPhone."
+      answer="The iPhone 18 Pro Max is the one to buy if you want the biggest screen and the longest battery Apple makes. The headline camera change, a variable aperture, is less exciting than it sounds, and the phone is heavy at 249 g. If you already own a 17 Pro Max, I'd sit this year out."
       image={{ src: illustrationPath("phone"), alt: "Apple iPhone 18 Pro Max in Black", tight: true }}
       cta={{ href: URL, asin: ASIN, hidePrice: true }}
-      bestFor="Someone who wants the biggest iPhone, 512GB of storage, and a phone that is not locked to one carrier"
+      bestFor="People who want the largest iPhone, plenty of storage and an unlocked phone"
       glance={[
-        ["Display", "6.9-inch OLED, 2868 × 1320, 1–120Hz, 3,000 nits"],
-        ["Chip", "A20 Pro, 12GB RAM"],
-        ["Storage", "512GB, Black aluminum unibody"],
-        ["Main camera", "48MP Fusion, variable aperture f/1.48 to f/4"],
-        ["Other cameras", "48MP ultra wide, 48MP telephoto, 18MP front"],
-        ["Battery", "Up to 45 hours of video playback"],
-        ["Charging", "About 50% in 15 minutes on a 60W+ USB-C adapter"],
-        ["Wireless", "Apple C2 5G, Wi-Fi 7, Bluetooth 6, Thread"],
-        ["Size", "163.4 × 78.0 × 8.75 mm, 249 g"],
-        ["In the box", "Phone and a 1 m USB-C cable. No power adapter."],
+        ["Screen", "6.9-inch OLED, 2868 x 1320, 460 ppi, up to 120Hz, 3000 nits outdoor peak"],
+        ["Chip", "A20 Pro (2 super cores, 4 efficiency), 7-core GPU, 12GB RAM per reviews"],
+        ["Rear cameras", "48MP main (f/1.48 to f/4), 48MP ultra wide, 48MP 4x telephoto"],
+        ["Front camera", "18MP Center Stage"],
+        ["Battery", "Apple rates video playback at up to 45 hours"],
+        ["Charging", "Wired about 50% in 15 minutes with a 60W adapter; MagSafe and Qi2 to 25W"],
+        ["SIM", "Dual eSIM only"],
+        ["Size", "163.4 x 78.0 x 8.75 mm, 249 g"],
+        ["In the box", "Phone and a 1 m USB-C cable, no adapter"],
       ]}
       why={[
-        "Apple's main 24 mm Fusion camera is 48MP and, for the first time on an iPhone, uses a six-blade variable aperture that moves between f/1.48, f/1.8, f/2.8 and f/4. That is hardware control of depth of field and low-light exposure, not a portrait mode. The ultra wide is 48MP at 13 mm. The telephoto is 48MP, listed at 8x optical-quality zoom, with a wider optical-quality range up to 16x and digital zoom up to 40x. The front camera is an 18MP Center Stage camera with Face ID.",
-        "The A20 Pro has a 6-core CPU, a 7-core GPU and a dual 16-core Neural Engine, with 12GB of RAM. Apple pairs it with a new vapor chamber so the phone can hold speed during 4K/120 fps ProRes, games and on-device Apple Intelligence on iOS 27. Video includes 4K Dolby Vision up to 120 fps, ProRes and ProRes RAW, Apple Log 2 and Genlock. 512GB is the useful size if you keep 4K video and RAW photos on the phone.",
-        "U.S. unlocked models are eSIM only. There is no nano-SIM tray. The phone can store eight or more eSIM profiles, with two active at once. Check that your carrier supports eSIM before you switch.",
+        "The new part is the main camera's physical iris. It's a six-blade aperture stepping through f/1.48, f/1.8, f/2.8 and f/4. Digital Camera World, reviewing it, wasn't convinced it matters for most photos, since on a sensor this small the depth-of-field change is subtle. I'd agree: treat it as a nice extra, not a reason to upgrade.",
+        "The 48MP telephoto is 4x (100 mm) natively. Apple's 8x figure is an optical-quality crop of that sensor, and the 16x range goes further with digital help. Digital Camera World also found long zoom trails the best Chinese flagships.",
+        "What I'd actually get excited about is battery. Apple rates video playback at up to 45 hours, against 36 on the smaller 18 Pro. Digital Camera World reported about a day and a half in its own mixed use, and Expert Reviews named battery in its headline.",
+      ]}
+      skip={[
+        "You have a 17 Pro Max. Digital Camera World's verdict is that there's little here to justify upgrading, and Expert Reviews says it looks very much like last year's phone, with the same camera plateau and the same aluminum and glass body.",
+        "Pocketability matters. At 249 g and 6.9 inches it's a two-handed phone, and Expert Reviews lists 'big and heavy' as a con. The 18 Pro has the same camera system in a 211 g body.",
+        "Your carrier still hands you a physical SIM. Apple lists dual eSIM only and says it isn't compatible with physical SIM cards.",
       ]}
       sections={[
         {
-          heading: "Display, battery and the Black finish",
+          heading: "Why I'd still pick it over the smaller Pro",
           body: [
-            "The screen is a 6.9-inch Super Retina XDR OLED at 2868 × 1320, 460 pixels per inch. ProMotion runs from 1Hz to 120Hz, including an Always-On display. Apple lists an anti-reflective coating and 3,000 nits of peak outdoor brightness.",
-            "Apple rates video playback at up to 45 hours, and streamed video at 40 hours. In ordinary use that is a day and a half to two days, not a number you should treat as a promise for heavy camera or game use. A 60W or higher USB-C adapter reaches about 50% in 15 minutes. MagSafe and Qi2 are listed at up to 25W, which is about 50% in 30 minutes. The box has a braided 1 m USB-C cable and no power adapter.",
-            "The body is a color-matched Black aluminum unibody with Ceramic Shield 2 on the front and color-matched Ceramic Shield glass on the back. Apple rates it IP68. U.S. models use Apple's C2 5G modem, including sub-6 GHz and mmWave, which Apple says uploads faster and draws about 15% less power, plus the N1 chip for Wi-Fi 7, Bluetooth 6 and Thread.",
+            "Everything that matters for photos is shared between the two. The cameras, the A20 Pro and the 3000-nit peak outdoor brightness match. The Max gets the big screen, a bigger battery (45 hours of video against 36) and Apple's own 'typical use' figure of up to 30 hours against 24.",
+            "So the decision is really size. If you watch video, read on the phone or use maps in the car, take the Max. If the phone lives in a jeans pocket, take the Pro and don't feel bad.",
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Display and body",
+          body: [
+            "Apple lists the screen as a 6.9-inch Super Retina XDR OLED with adaptive refresh up to 120Hz, an always-on mode, an anti-reflective coating and 2,000,000:1 typical contrast. Peak outdoor brightness is 3000 nits. The front is Ceramic Shield 2, the frame is aluminum, and the rating is IP68.",
+            "Black is a quiet color. Apple's other finishes are Silver, Glacier and Burgundy.",
+          ],
+        },
+        {
+          heading: "Charging, and the charger you won't find in the box",
+          body: [
+            "The box has a 1 m USB-C cable and nothing else. For Apple's quick-charge figure of about 50% in 15 minutes you need a 60W adapter that supports Adjustable Voltage Supply, which is sold separately. MagSafe at 35W or higher gets about 50% in 30 minutes per Apple, and wireless charging is capped at 25W.",
+            "If you already have a good USB-C laptop charger, it may do the job, but check its PD specs first.",
+          ],
+        },
+        {
+          heading: "A few buying notes",
           bullets: [
-            "The listing should be the Black 512GB unlocked iPhone 18 Pro Max, sold new.",
-            "U.S. unlocked units have no physical SIM tray. Confirm eSIM with your carrier.",
-            "The fastest wired charge needs your own 60W or higher USB-C adapter.",
-            "249 g and a 6.9-inch screen is a two-handed phone. The smaller iPhone 18 Pro is the same camera system if pocket size matters more.",
-          ],
-        },
-        {
-          heading: "How it fits the other phone guides",
-          body: [
+            "Match the listing: Black, 512GB, unlocked, new.",
+            "Check your carrier handles eSIM before you port a number.",
+            "A case adds noticeable weight to an already heavy phone.",
             <>
-              For a wider look at this year's phones, including smaller flagships, see our{" "}
-              <a href="/best-phones-2026" className={link}>best phones of 2026</a>.
+              Comparing flagships? Our{" "}
+              <a href="/best-phones-2026" className={link}>best phones of 2026</a>{" "}
+              covers the field.
             </>,
           ],
         },
       ]}
-      faqTitle="iPhone 18 Pro Max questions"
+      faqTitle="Before you spend the money"
       faq={[
-        { q: "Does the iPhone 18 Pro Max battery last two days?", a: "Apple rates it at up to 45 hours of video playback, which is the longest figure the company has put on an iPhone. Heavy camera, navigation or game use will drain it faster than video playback." },
-        { q: "Is a charger in the box?", a: "No. The box includes a 1 m USB-C cable. A 60W or higher USB-C adapter is what Apple cites for a 50% charge in about 15 minutes." },
-        { q: "Will this unlocked iPhone take a physical SIM?", a: "Not the U.S. unlocked model. It is Dual eSIM only. Check your carrier before you rely on a nano-SIM." },
-        { q: "What is different about the main camera?", a: "The 48MP Fusion camera has a mechanical variable aperture, listed at f/1.48, f/1.8, f/2.8 and f/4. Earlier iPhones used a fixed aperture on the main camera." },
+        { q: "How long will the battery last?", a: "Apple says up to 45 hours of video and 30 hours of typical use. Digital Camera World got about a day and a half from mixed use, so I'd plan on that rather than the headline figure." },
+        { q: "Is there a charger included?", a: "No. Just a 1 m USB-C cable." },
+        { q: "Does it take a physical SIM?", a: "No. It's dual eSIM only, with two active at once and room for eight or more stored." },
+        { q: "Is the variable aperture worth it?", a: "For most people, not really. Think of it as a tool for people who like manual control, and don't pay extra for it alone." },
       ]}
       products={["Apple iPhone 18 Pro Max Black 512GB Unlocked"]}
       dealBox={{ productName: "iPhone 18 Pro Max (Black, 512GB, unlocked)", href: URL }}

@@ -55,105 +55,101 @@ export default function Page() {
       eyebrow="Laptops"
       title={TITLE}
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       showSourceNote={false}
+      topCta={false}
+      labels={{ bestFor: "Made for", why: "What's inside", skip: "Pass on it if" }}
       topics={["computing"]}
-      answer="The MacBook Neo 13-inch is Apple's small laptop with an A18 Pro chip, 8GB of unified memory, and a 256GB SSD. Buy it for school, writing, browsing, and streaming."
+      answer="The MacBook Neo is Apple's cheap laptop, and it knows it. An A18 Pro chip from the iPhone family, 8GB of memory and a 256GB drive make a good machine for essays, slides and streaming, and a frustrating one for anything bigger. I like it for a student on a budget. I wouldn't hand one to someone who edits video or lives in forty browser tabs."
       image={{ src: illustrationPath("laptop"), alt: "Apple MacBook Neo 13-inch", tight: true }}
       cta={{ href: URL, asin: ASIN, hidePrice: true }}
-      bestFor="School, writing, browsing, and streaming, if 8GB and 256GB are enough"
+      bestFor="Students and light users who can live with 8GB and cloud storage"
       glance={[
-        ["Chip", "A18 Pro, 6-core CPU, 5-core GPU"],
-        ["Memory", "8GB unified, not upgradeable"],
-        ["Storage", "256GB SSD"],
-        ["Display", "13-inch Liquid Retina, 2408 by 1506"],
-        ["Battery", "Up to 16 hours of video, 11 hours of web"],
-        ["Ports", "USB 3 and USB 2, both USB-C, plus a headphone jack"],
+        ["Chip", "A18 Pro, 6-core CPU (2 performance, 4 efficiency), 5-core GPU"],
+        ["Memory", "8GB unified, no other option"],
+        ["Storage", "256GB here; 512GB adds Touch ID"],
+        ["Screen", "13.0-inch IPS, 2408 x 1506, 219 ppi, 500 nits, sRGB"],
+        ["Battery", "36.5 Wh; Apple says 16 hours of video, 11 of web"],
+        ["Ports", "USB 3 (10Gb/s), USB 2 (480Mb/s), headphone jack"],
+        ["Weight", "2.7 lb, 0.50 in thick"],
       ]}
       why={[
-        "Apple built this as the small, cheaper Mac. The A18 Pro has a 6-core CPU (2 performance cores and 4 efficiency cores), a 5-core GPU, a 16-core Neural Engine, and a media engine that decodes AV1. The 13-inch Liquid Retina panel is 2408 by 1506, 219 pixels per inch, and 500 nits, in the sRGB range. A 1080p FaceTime camera, Wi-Fi 6E, and Bluetooth 6 are included.",
-        "The body is recycled aluminum, about 2.7 pounds and 0.50 inch thick. Apple rates the 36.5-watt-hour battery at up to 16 hours of video streaming or 11 hours of wireless web, and the box includes a 20W USB-C adapter.",
+        "Apple's spec sheet lists a 1080p camera, Wi-Fi 6E, Bluetooth 6, dual speakers and a 20W adapter, and says the body is recycled aluminum. Colors are Silver, Blush, Citrus and Indigo.",
+        "Rtings, which bought a 512GB unit to test, says the keyboard has no backlight and calls the screen low on contrast. They also found the Neo is fanless and can throttle on long, complex jobs. Those are real points to weigh, and they aren't in Apple's marketing.",
+      ]}
+      skip={[
+        "You edit video, run virtual machines or keep a big browser session open all day. 8GB can't be increased.",
+        "You need more than one external monitor. The Neo supports one display.",
+        "You type in the dark. No backlit keys, per Rtings.",
       ]}
       sections={[
         {
-          heading: "What the A18 Pro is for",
+          heading: "Is 8GB enough?",
           body: [
-            "The chip is the same family Apple uses for Apple Intelligence on the iPhone. On this laptop it is enough for documents, a browser with many tabs, video calls, and streaming. It is not a substitute for an M-series MacBook Pro. The memory bandwidth Apple lists is 60GB/s, and every Neo ships with 8GB. There is no 16GB option.",
+            "For most of what this laptop is aimed at, yes. Documents, slides, a browser, Zoom, Spotify: fine. Rtings' verdict is that it handles productivity and even light photo and video work, but struggles with heavy multitasking.",
+            "I think the honest rule is this. If you can't picture your work today needing more than a browser and an office suite, 8GB is okay. If you're even a little unsure, you're the person who ends up wishing for 16GB, and there's no way to add it.",
           ],
         },
         {
-          heading: "Ports and the display",
+          heading: "What the A18 Pro means in practice",
           body: [
-            "There are two USB-C ports, and they are not equal. One is USB 3, up to 10Gb/s, and it also does charging and DisplayPort. The other is USB 2, up to 480Mb/s, and it charges. A 3.5mm headphone jack is on the side. The Neo can drive one external display at up to 4K and 60Hz while the built-in screen stays on.",
-            "The Liquid Retina panel is bright enough for a desk and a classroom. It is not a mini-LED or OLED screen, so contrast and HDR are not the reason to buy it.",
+            "It's an iPhone-family chip: two performance cores, four efficiency cores, a 5-core GPU and a 16-core Neural Engine, with 60GB/s of memory bandwidth. Compare that with the M5's 153GB/s in the Air. The Neo isn't slow. It's just built for lighter work, and when you push it, the memory and the lack of a fan are what you'll hit first.",
           ],
         },
         {
-          heading: "Who the 256GB Neo is for",
+          heading: "The two USB-C ports are not twins",
           body: [
-            "Buy it for a student or anyone whose files live in iCloud, Google Drive, or a school account. Writing, slides, spreadsheets, and video calls are the job. Silver, Blush, Citrus, and Indigo are the same computer. Pick the color. Do not expect the color to change the chip or the memory.",
-            <>
-              If you want 16GB of memory, Touch ID, and a brighter everyday Mac, start with the{" "}
-              <a href="/macbook-neo-vs-air-m5" className={link}>Neo vs Air comparison</a> or the{" "}
-              <a href="/best-macbooks-2026" className={link}>MacBook Air on our MacBook guide</a>.
-            </>,
+            "One is USB 3 at up to 10Gb/s, and it also does DisplayPort. The other is USB 2 at 480Mb/s and only really suits a keyboard dongle or a charger. Apple says it drives one external display at up to 4K and 60Hz.",
           ],
-        },
-        {
-          heading: "Check these before you buy",
           bullets: [
-            "Confirm the listing says 256GB and 8GB, sold new, not Renewed.",
-            "The 256GB model does not have Touch ID. The 512GB Neo does.",
-            "Memory and storage cannot be added later.",
-            "The box includes a 20W USB-C power adapter.",
+            "Monitor or fast drive: use the USB 3 port.",
+            "Charging: either one works.",
+            "Need three things connected at once? Budget for a small hub.",
           ],
         },
         {
-          heading: "256GB or 512GB Neo?",
+          heading: "256GB or 512GB",
           body: [
-            "Both models use the same A18 Pro chip and the same 8GB of memory. The upgrade buys storage and Touch ID, nothing else.",
+            "Same chip and same 8GB either way. The difference is storage and Touch ID.",
             <Table
               key="tiers"
               head={["", "256GB Neo", "512GB Neo"]}
               rows={[
-                ["Chip and memory", "A18 Pro, 8GB", "A18 Pro, 8GB"],
-                ["Storage", "256GB", "512GB"],
+                ["Memory", "8GB", "8GB"],
                 ["Touch ID", "No", "Yes"],
-                ["Pick it if", "Files live in the cloud or a school account", "You keep photos, music or offline video on the laptop"],
+                ["Works best when", "Your files sit in iCloud, Google Drive or a school account", "You keep photos, music or offline video on the machine"],
               ]}
             />,
+            "Rtings notes Touch ID only comes on the 512GB, so the cheapest Neo uses a password every time. I'd weigh that more than the extra storage if the laptop is shared or you're signing in constantly.",
           ],
         },
         {
-          heading: "Is 8GB of memory enough?",
+          heading: "Neo or something else",
           body: [
-            "For a browser, documents, slides, video calls and streaming, 8GB on a Mac is workable, and it is what this laptop is designed for. It becomes the limit when you keep dozens of tabs open next to a video call, edit high-resolution video, or run large creative apps. Memory cannot be added later, so if any of those describe your next few years, the Neo is the wrong Mac.",
+            <>
+              If 16GB, a backlit keyboard and Thunderbolt matter, head to the{" "}
+              <a href="/macbook-neo-vs-air-m5" className={link}>Neo vs Air comparison</a>{" "}
+              or the{" "}
+              <a href="/best-macbooks-2026" className={link}>MacBook Air in our MacBook guide</a>.
+              Rtings calls the Air the better pick for anything heavier, mentioning its better display, bigger trackpad, backlit keyboard and longer battery.
+            </>,
+            "The Neo is still the cheaper way in. Just be honest about whether you're shopping on price alone or on what you'll need in four years.",
           ],
         },
         {
-          heading: "Plan your ports",
+          heading: "Listing checks",
           bullets: [
-            "Use the USB 3 port for an external display or a fast drive; it is the only one that supports a monitor.",
-            "Keep the USB 2 port for a mouse, a keyboard dongle or charging.",
-            "If you need more than two devices at once, add a small USB-C hub.",
-          ],
-        },
-        {
-          heading: "Who should look at a different Mac",
-          bullets: [
-            "Students in video, design or music production: the 8GB limit will show up quickly in large projects. Look at a MacBook Air or Pro in our MacBook guide.",
-            "Anyone who wants to keep the laptop for many years and expects to do more than documents and browsing: more memory is the safer long-term choice.",
-            "People who need two external monitors: the Neo drives one.",
-            "If none of those apply, the Neo covers school, writing, browsing, streaming and video calls, and its battery life is the main thing you gain over older, cheaper laptops.",
+            "256GB and 8GB, sold new.",
+            "Neither memory nor storage can be added later.",
           ],
         },
       ]}
-      faqTitle="MacBook Neo 13-inch questions"
+      faqTitle="Neo, quickly"
       faq={[
-        { q: "Is the MacBook Neo good for school?", a: "Yes, if 8GB of memory and 256GB of storage cover your files. The battery rating is up to 16 hours of video or 11 hours of web use, and the laptop weighs about 2.7 pounds." },
-        { q: "Does the 256GB MacBook Neo have Touch ID?", a: "No. Apple reserves Touch ID for the 512GB Neo. The 256GB model uses a password for login and Apple Pay." },
-        { q: "Can you upgrade the memory or the SSD?", a: "No. 8GB of unified memory and the 256GB SSD are soldered. Buy the size you need." },
-        { q: "How many ports does it have?", a: "Two USB-C ports and a headphone jack. One USB-C port is USB 3 and can drive a display. The other is USB 2. It supports one external display up to 4K at 60Hz." },
+        { q: "Is it good for school?", a: "Yes, for writing, slides, research and video calls. Apple rates the battery at up to 16 hours of video. Rtings measured nearly 12 hours of video playback, which is still a full school day." },
+        { q: "Why no Touch ID on this one?", a: "Apple only fits it on the 512GB model. The 256GB version relies on a password." },
+        { q: "Can I upgrade it later?", a: "No. Memory and the SSD are fixed." },
+        { q: "Does it have a fan?", a: "No. That keeps it silent, but sustained heavy work can make it slow down." },
       ]}
       products={["Apple 2026 MacBook Neo 13-inch, A18 Pro, 8GB, 256GB"]}
       dealBox={{ productName: "MacBook Neo 13-inch", href: URL }}

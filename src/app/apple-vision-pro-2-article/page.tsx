@@ -26,110 +26,102 @@ export default function Page() {
       eyebrow="Tech explainers"
       title={TITLE}
       description={DESCRIPTION}
-      updated="November 29, 2026"
+      updated="December 2026"
       showSourceNote={false}
+      topCta={false}
+      labels={{ bestFor: "Written for", why: "Why I wrote this", skip: "Skip this page if" }}
       topics={[]}
-      answer="Apple has not announced a product called Vision Pro 2. The headset Apple sells now is Apple Vision Pro with the M5 chip, introduced on October 15, 2025, with a new Dual Knit Band and visionOS 26 features at launch. There is no official release date, price, or spec sheet for a Vision Pro 2, because Apple has not introduced one."
+      answer="No. As of mid-December 2026, Apple hasn't announced a Vision Pro 2. The headset it sells is Apple Vision Pro with the M5 chip, which it introduced on October 15, 2025, and Apple kept the plain name. If you've seen a date or a spec sheet for a Vision Pro 2, it came from a rumor, not from Apple."
       image={{ src: illustrationPath("vr"), alt: "Illustration for an Apple Vision Pro 2 status guide", tight: true }}
-      bestFor="People searching for Vision Pro 2 who want a clear official-versus-rumor split"
+      bestFor="Anyone who searched for Vision Pro 2 and wants to know what's real"
       glance={[
-        ["Has Apple announced Vision Pro 2?", "No, as of November 29, 2026"],
-        ["Current official headset", "Apple Vision Pro with M5 (announced October 15, 2025)"],
-        ["Official VP2 date or price", "None"],
-        ["Where to check the current model", "Apple's store and newsroom, not rumor roundups"],
+        ["Vision Pro 2 announced?", "No"],
+        ["What Apple sells now", "Vision Pro with M5 and the Dual Knit Band, introduced October 15, 2025"],
+        ["Battery per Apple", "Up to 2.5 hours general use, up to 3 hours video"],
+        ["Reported next headset", "Not before late 2028 or early 2029, per Bloomberg's Mark Gurman"],
+        ["Best place to check", "Apple's store and newsroom"],
       ]}
       why={[
-        "The Vision Pro 2 search is mostly people trying to learn whether a successor exists or whether they should buy the headset Apple already sells. The useful answer is short: it has not been announced. The rest of this page is context, not a review.",
-        "We have not used Vision Pro in a lab, and we do not rate it. Prices change, so this page does not list a dollar amount; check Apple's store for the current figure.",
+        "People keep searching for Vision Pro 2, and the results are a mess of rumor posts written like product pages. I'd rather give you the short, boring answer and show where each claim comes from.",
+        "This isn't a review, and I don't score or rate the headset. I haven't left a price on the page, since Apple adjusts it. Check Apple's store for the current figure.",
       ]}
       skip={[
-        "You want a hands-on review or a score. We do not test headsets here.",
-        "You want us to confirm a rumor about cancellation, a cheaper “Air” model, or smart glasses. Apple has not announced those products either; reports from analysts are labeled as reports below.",
+        "You want a review of the headset itself. This is a status explainer.",
+        "You're hoping I can confirm a leak. I can only tell you who reported what, and when.",
       ]}
       sections={[
         {
-          heading: "What Apple has actually announced",
+          heading: "What you can actually buy today",
           body: [
             <>
-              On October 15, 2025, Apple said it was upgrading Vision Pro with the M5 chip and a Dual Knit Band, and that the headset would be available to pre-order that day, with in-store availability beginning October 22, 2025. Apple's account of the chip, band, battery, display rendering, and visionOS 26 features is in its{" "}
+              On October 15, 2025, Apple said it was updating Vision Pro with the M5 chip and a new Dual Knit Band, with in-store availability starting October 22. According to the{" "}
               <a href="https://www.apple.com/newsroom/2025/10/apple-vision-pro-upgraded-with-the-m5-chip-and-dual-knit-band/" className={link} rel="noopener noreferrer" target="_blank">
-                October 15, 2025 newsroom post
+                company's announcement
               </a>
-              . Apple kept the Vision Pro name; it did not call this model Vision Pro 2.
+              , the M5 renders about 10 percent more pixels on the micro-OLED displays, can raise the refresh rate to 120Hz, and gives up to two and a half hours of general use or three hours of video per charge.
             </>,
             <>
-              If you are deciding whether to buy a headset today, the official product to evaluate is that M5 Vision Pro. Check{" "}
+              That's the current product. Apple didn't call it Vision Pro 2, and its own{" "}
               <a href="https://www.apple.com/apple-vision-pro/" className={link} rel="noopener noreferrer" target="_blank">
-                Apple's Vision Pro pages
+                Vision Pro page
               </a>{" "}
-              for the current configuration, storage options, and price. We do not hard-code a price here because Apple can change it.
+              still just says Apple Vision Pro with the M5 chip.
             </>,
           ],
         },
         {
-          heading: "What reports say about a successor — and what they are not",
-          body: [
-            "Apple does not comment on unreleased products. Any date you see for “Vision Pro 2” in 2026 comes from reporters or analysts, not from an Apple keynote or newsroom post.",
+          heading: "What the reports say, in order",
+          bullets: [
             <>
-              In mid-2026, analyst Ming-Chi Kuo wrote that plans for a second Vision Pro and a lighter Vision Air had been dropped as Apple shifted work toward smart glasses, a claim summarized by{" "}
+              June 3, 2026: analyst Ming-Chi Kuo wrote that a second Vision Pro and the lighter Vision Air had been dropped as Apple pivots to smart glasses.{" "}
               <a href="https://www.macrumors.com/2026/06/03/kuo-vision-pro-successors-nixed/" className={link} rel="noopener noreferrer" target="_blank">
-                MacRumors on June 3, 2026
+                MacRumors summarized it
               </a>
-              . Bloomberg's Mark Gurman has separately reported that a next enclosed headset is not expected soon, with some coverage placing a possible return in the late 2020s, and that Apple is also working on glasses. These are reports. They can be wrong, incomplete, or overtaken by a later Apple announcement.
+              , and also noted that Mark Gurman disagreed, saying a Vision Pro 2 was in testing but the category was on ice.
             </>,
-            "Until Apple holds an event or updates its newsroom, the accurate public fact remains: there is no announced Vision Pro 2.",
+            <>
+              September 28, 2026: per{" "}
+              <a href="https://www.macrumors.com/2026/09/28/apple-working-on-four-new-vision-pro-concepts/" className={link} rel="noopener noreferrer" target="_blank">
+                MacRumors
+              </a>
+              , Gurman reported Apple is exploring four concepts for a revamped headset, codenamed N224, that probably won't arrive before late 2028 or early 2029. He said the work was on "life support" while Apple focuses on smart glasses, with no guarantee a new headset ships at all.
+            </>,
           ],
         },
         {
-          heading: "Should you wait?",
+          heading: "My read",
           body: [
-            "Waiting for a product that has not been announced is a gamble. If Vision Pro does the work you need now — developers building spatial apps, or people who already know they want this kind of headset — the M5 model is the current official choice. If you are only curious and do not have a use for it, there is no reason to rush, and there is also no official successor on the calendar to wait for.",
-            "If Apple announces a new headset, we will update this page. Until then, do not trust a preorder listing or a leaked “spec sheet” that does not come from Apple.",
+            "Two respected sources, two different answers, and neither one is Apple. That tells me the plan is unsettled, even inside the company. I'd treat any specific date as a guess.",
+            "What I take from it: the earliest anyone is claiming is more than two years out, and the likeliest products in between are glasses, not another headset. So waiting for 'the next one' means waiting a long time for something that may not exist.",
+          ],
+        },
+        {
+          heading: "Buy now or skip?",
+          body: [
+            "If you have a real use for it today, such as building spatial apps or wanting a private giant screen, the M5 headset is the current product and nothing official is coming to replace it soon. If you're only curious, there's no deadline. Don't buy on a fear of missing a launch that Apple hasn't announced.",
+            "And don't trust a pre-order page or a spec sheet that isn't on apple.com. If Apple does announce a new headset, I'll update this page.",
           ],
         },
         {
           heading: "Related reading",
           body: [
             <>
-              See our{" "}
-              <Link href="/tech-trends-2026" className={link}>
-                2026 tech trends
-              </Link>
-              , the{" "}
-              <Link href="/tech-trends-2026/6g-networks-begin-global-rollout" className={link}>
-                6G timeline explainer
-              </Link>
-              , and the{" "}
-              <Link href="/tesla-optimus-gen-3-article" className={link}>
-                Tesla Optimus Gen 3 status page
-              </Link>
-              . For phones you can buy now, use our{" "}
-              <Link href="/best-phones-2026" className={link}>
-                2026 phone guide
-              </Link>
-              .
+              More explainers on the site: the{" "}
+              <Link href="/tech-trends-2026" className={link}>2026 tech trends</Link>{" "}
+              page, the{" "}
+              <Link href="/tech-trends-2026/6g-networks-begin-global-rollout" className={link}>6G timeline</Link>, and the{" "}
+              <Link href="/tesla-optimus-gen-3-article" className={link}>Tesla Optimus Gen 3 status page</Link>. For phones you can buy today, there's the{" "}
+              <Link href="/best-phones-2026" className={link}>2026 phone guide</Link>.
             </>,
           ],
         },
       ]}
-      faqTitle="Vision Pro 2 questions"
+      faqTitle="Vision Pro 2, quick answers"
       faq={[
-        {
-          q: "Has Apple announced Vision Pro 2?",
-          a: "No, as of November 29, 2026. Apple has not published a Vision Pro 2 name, date, or price.",
-        },
-        {
-          q: "What Vision Pro can I buy now?",
-          a: "Apple Vision Pro with the M5 chip, announced on October 15, 2025. Apple did not call that model Vision Pro 2. Check Apple's website for the current price and configurations.",
-        },
-        {
-          q: "Is Vision Pro 2 cancelled?",
-          a: "Apple has not said it cancelled a Vision Pro 2, because it has not announced one. Analyst and reporter accounts about a pause or a shift toward glasses are not Apple announcements.",
-        },
-        {
-          q: "Should I wait for a cheaper Apple headset?",
-          a: "Apple has not announced a cheaper headset. If you need Vision Pro for work or development now, evaluate the current M5 model. If you do not have a use for it, you can wait without watching for an official successor date, because none exists.",
-        },
+        { q: "Is there a Vision Pro 2?", a: "Not officially. Apple hasn't announced one. The M5 model from October 2025 is what it sells." },
+        { q: "Is it cancelled?", a: "Apple hasn't said so. Kuo reported in June that successors were dropped; Gurman says work continues but is on 'life support'. Both are reports, not announcements." },
+        { q: "When might a new headset arrive?", a: "Gurman's reporting points to late 2028 or early 2029 at the soonest, and he adds there's no guarantee." },
+        { q: "Should I wait for a cheaper one?", a: "Apple hasn't announced a cheaper headset. If the current model solves a problem for you now, I wouldn't wait on a rumor." },
       ]}
       products={[]}
     />

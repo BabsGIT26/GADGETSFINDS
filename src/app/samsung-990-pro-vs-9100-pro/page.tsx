@@ -45,10 +45,12 @@ export default function Page() {
       eyebrow="Storage"
       title={TITLE}
       description={DESCRIPTION}
-      updated="November 29, 2026"
+      updated="December 2026"
       showSourceNote
+      topCta={false}
+      labels={{ bestFor: "Read this if", why: "The short version", skip: "Neither drive is for you if" }}
       topics={["computing", "gaming"]}
-      answer="Buy the Samsung 9100 PRO if your motherboard has a PCIe 5.0 x4 M.2 slot and you want the higher rated speed. Buy the Samsung 990 PRO if your slot is PCIe 4.0, you are upgrading a PS5, or you want the same work at a lower cost. On a Gen4 slot the 9100 PRO cannot deliver its 14,700 MB/s rating."
+      answer="It comes down to your M.2 slot. If your board has a PCIe 5.0 x4 slot, the 9100 PRO is the one that can use it. If it doesn't, or you're upgrading a PS5, buy the 990 PRO and pocket the difference, because Samsung's own rated numbers say the faster drive will be capped to Gen4 speeds anyway."
       image={{
         src: illustrationPath("ssd"),
         alt: "Samsung 990 PRO and 9100 PRO NVMe SSDs",
@@ -58,103 +60,87 @@ export default function Page() {
           { asin: PRO9100_ASIN, alt: "Samsung 9100 PRO 2TB SSD" },
         ],
       }}
-      bestFor="People choosing between Samsung's PCIe 4.0 990 PRO and PCIe 5.0 9100 PRO"
+      bestFor="You're deciding between Samsung's PCIe 4.0 990 PRO and its PCIe 5.0 9100 PRO"
       glance={[
-        ["990 PRO interface", "PCIe 4.0 x4, NVMe"],
-        ["9100 PRO interface", "PCIe 5.0 x4, NVMe"],
-        ["990 PRO peak read (Samsung)", "Up to 7,450 MB/s"],
-        ["9100 PRO peak read (Samsung)", "Up to 14,700 MB/s"],
-        ["990 PRO peak write (Samsung)", "Up to 6,900 MB/s"],
-        ["9100 PRO form (this listing)", "M.2 2280, no heatsink, 2.38mm"],
-        ["PS5", "Both can work; the slot is PCIe 4.0 and a heatsink is required"],
+        ["Interface", "990 PRO PCIe 4.0 x4; 9100 PRO PCIe 5.0 x4, both NVMe"],
+        ["Rated reads (2TB)", "990 PRO up to 7,450 MB/s; 9100 PRO up to 14,800 MB/s"],
+        ["Rated writes (2TB)", "990 PRO up to 6,900 MB/s; 9100 PRO up to 13,400 MB/s"],
+        ["Endurance and warranty", "Both 2TB drives: 1,200 TBW or 5 years, per Samsung"],
+        ["Cache", "Both have 2GB of LPDDR DRAM on the 2TB model"],
+        ["The listing I track", "9100 PRO 2TB bare M.2 2280 stick, max 2.38 mm thick"],
       ]}
       why={[
-        "Samsung sells these as two different generations, not as two versions of the same drive. The 990 PRO is the current high-end PCIe 4.0 model. The 9100 PRO is the PCIe 5.0 model, with a much higher rated sequential speed and more need for a motherboard heatsink.",
-        "This page compares the families using Samsung's published ratings and the Amazon listings we link. We did not benchmark either drive. DRAM size and TBW vary by capacity, so confirm those on the exact SKU. Prices are live from Amazon and can change.",
+        "These aren't two versions of one drive. They're two generations. Samsung says the 9100 PRO is about twice as fast as the 990 PRO on paper, and it is, but only in a slot that can carry that traffic.",
+        "I haven't benchmarked either. Everything below is Samsung's spec sheets, Sony's PS5 requirements, and published reviews, with my own read of what that means for a normal buyer.",
       ]}
       skip={[
-        "Your computer only has SATA or a non-M.2 slot. Neither of these drives will fit.",
-        "You want a drive with a heatsink already attached. The 2TB 9100 PRO listing we track is a bare stick; some 990 PRO listings are sold the same way.",
+        "Your machine only has SATA or a non-M.2 slot. Neither will fit.",
+        "You need a drive with a heatsink already attached. The 2TB 9100 PRO listing I track is a bare stick.",
       ]}
       sections={[
         {
-          heading: "The decision in one sentence",
+          heading: "Start with your slot",
           body: [
-            "If the M.2 slot is PCIe 5.0 x4 and you will actually fill that bandwidth (large game libraries, 4K or 8K media, or frequent big file moves), the 9100 PRO is the one that can use the slot. If the slot is PCIe 4.0, or you are installing the drive in a PS5, the 990 PRO is usually the sensible buy, because the 9100 PRO will be capped at Gen4 speed and typically costs more.",
+            "Open the motherboard manual. Plenty of boards have one Gen5 M.2 slot and two or three Gen4 ones, and it's usually the Gen4 slot that's free. If yours is Gen4, the 9100 PRO will still run, but you'd be paying extra for headroom you can't reach.",
+            "If the slot is Gen5 and you move large files often (video projects, big game libraries, scratch disks), then the 9100 PRO has an actual reason to exist. Most people don't do that every day.",
           ],
         },
         {
-          heading: "What the rated speeds actually mean",
+          heading: "Rated speed versus what you'll feel",
           body: [
-            "Samsung rates the 990 PRO at up to 7,450 MB/s sequential read and 6,900 MB/s sequential write. It rates the 9100 PRO at up to 14,700 MB/s sequential read. Those are peak numbers on a matching slot, not a promise of twice-as-fast everyday apps.",
-            "Most games, office work, and photo libraries will not feel a 14,700 MB/s number. The gap shows up more in large sequential transfers and in work that already saturates a fast Gen4 drive. If your board is Gen4, treat the two as roughly the same speed class and compare price, capacity, and warranty on the listing.",
+            "Samsung lists the 990 PRO 2TB at up to 7,450 MB/s read and 6,900 MB/s write, and the 9100 PRO 2TB at up to 14,800 and 13,400. Those are sequential peaks. Loading a game, opening Lightroom or booting Windows rarely rides on sequential speed alone, so the day-to-day difference between them is much smaller than the numbers suggest.",
+            "My advice is to buy for the work that's slow on your machine today. If nothing is, a 990 PRO is more than enough, and the savings could go into capacity.",
           ],
         },
         {
-          heading: "Heat, heatsinks, and motherboards",
+          heading: "Heat is the 9100 PRO's real cost",
           body: [
-            "PCIe 5.0 drives run warmer than Gen4 drives at full speed. Our 9100 PRO 2TB guide notes a bare MZ-VAP2T0B/AM stick (about 2.38mm thick) and that you should plan on a motherboard heatsink, with about 8W while the drive is reading. The 990 PRO also benefits from a cover, but it is the less demanding of the two in a typical PC.",
-            "Confirm that the slot is the one you think it is. Many mid-range boards still have a mix of PCIe 4.0 and 5.0 M.2 slots. The 9100 PRO will work in a Gen4 slot, but you pay for a speed rating you cannot use.",
+            "Gen5 drives have a reputation for running hot. Tom's Hardware's review of the 9100 PRO is more reassuring than I expected: it peaked at 67°C in their testing and mostly stayed under 60°C, which they put 15 to 25°C below the first throttling point. They still wouldn't want it in many laptops, and neither would I.",
+            "The listing I track is a bare 2TB stick, so plan on the heatsink that came with your motherboard or buy one. Samsung also sells heatsink versions of the 9100 PRO, which are worth a look if your board has no cover.",
           ],
         },
         {
-          heading: "PlayStation 5",
+          heading: "PS5 owners",
           body: [
-            "A PS5 expansion bay is a PCIe 4.0 slot. Sony's published minimum is 5,500 MB/s, which both families clear on paper. You still need a heatsink, and the finished height (drive plus heatsink) has to stay within 11.25mm.",
+            "The PS5's expansion slot is PCIe Gen4 x4, and Sony recommends a drive that reads at 5,500 MB/s or faster. The slot itself is Gen4, so a Gen5 drive's extra rating goes unused, and Sony warns that not every game will behave exactly like it does on the internal SSD, whatever the drive's speed. The 9100 PRO has nothing extra to give you here.",
             <>
-              The 9100 PRO will not run at 14,700 MB/s in a PS5. For a console-only purchase, a 990 PRO or another Gen4 drive sold with a PS5-fit heatsink is the simpler path. See our{" "}
-              <a href="/best-ps5-accessories-2026" className={link}>
-                PS5 accessories guide
-              </a>
-              . If you need one large drive, the 990 PRO is also sold in a 4TB size; check that the listing names the exact capacity and whether a heatsink is included.
+              Sony's limit for the drive plus heatsink is 11.25 mm thick (8.0 mm above the board, 2.45 mm below), and you need a cooling structure either way. So for a console, get a 990 PRO or another Gen4 drive sold with a PS5-fit heatsink. Our{" "}
+              <a href="/best-ps5-accessories-2026" className={link}>PS5 accessories guide</a>{" "}
+              has the rest of the shopping list.
             </>,
           ],
         },
         {
-          heading: "Capacity and the listings we track",
+          heading: "Capacity, model numbers and listings",
           body: [
-            "Both lines are sold in more than one capacity. DRAM and TBW (the warranty write rating) scale with capacity, so read those on the exact SKU, not from a different size. After formatting, a '2TB' drive has about 1.86TB of usable space, because Samsung counts 1,000 gigabytes per terabyte and Windows counts 1,024.",
-            <>
-              The 2TB 9100 PRO we track is model MZ-VAP2T0B/AM (also labelled MZ-VAP2T0BW), sold without a heatsink. Check that the model number on the listing matches before you buy. The 2TB 990 PRO listing below is the same capacity, so the live prices are easier to compare.
-            </>,
+            "The 2TB 9100 PRO I track is model MZ-VAP2T0BW (the Amazon listing may show MZ-VAP2T0B/AM). Samsung's page for it lists a maximum 80.15 x 22.15 x 2.38 mm size and 9.0 g weight. Confirm the model number matches before you pay, because Amazon titles for SSDs are messy.",
+            "A '2TB' drive formats to roughly 1.86TB in Windows. That's a difference in how terabytes are counted, not a defect.",
           ],
         },
         {
-          heading: "Check today's prices",
+          heading: "Live prices",
           body: [
-            "The prices below come from Amazon's data, with the time we fetched them. If a price is hidden, that data is more than 24 hours old or Amazon did not return one. The button still opens the listing.",
+            "Prices come from Amazon's data with a timestamp. If one is missing, the data is stale or wasn't returned, but the button still opens the listing.",
             <PriceAndLink key="990" href={PRO990_URL} asin={PRO990_ASIN} label="Check the Samsung 990 PRO 2TB on Amazon" />,
             <PriceAndLink key="9100" href={PRO9100_URL} asin={PRO9100_ASIN} label="Check the Samsung 9100 PRO 2TB on Amazon" />,
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Quick checklist",
           bullets: [
-            "Confirm the model number, capacity, and whether a heatsink is included. Names on Amazon listings are often messy.",
-            "Match the drive to a PCIe 5.0 x4 slot if you are paying for the 9100 PRO's rated speed.",
-            "For a PS5, budget for a heatsink and the 11.25mm height limit.",
-            "Prefer a listing sold new, not renewed, unless you are deliberately buying renewed.",
+            "Model number and capacity match what you want.",
+            "Heatsink or no heatsink, and whether your board has one.",
+            "PS5: total height 11.25 mm or less.",
+            "New, not renewed.",
           ],
         },
       ]}
-      faqTitle="990 PRO vs 9100 PRO questions"
+      faqTitle="Common questions"
       faq={[
-        {
-          q: "Is the Samsung 9100 PRO always faster than the 990 PRO?",
-          a: "Only on a PCIe 5.0 x4 slot, and mainly in large sequential transfers. On a PCIe 4.0 board or in a PS5, the 9100 PRO cannot use its 14,700 MB/s rating and lands in the same speed class as the 990 PRO.",
-        },
-        {
-          q: "Can I put a 9100 PRO in a PCIe 4.0 motherboard?",
-          a: "Yes, it should run at Gen4 speed. You will not see the headline PCIe 5.0 rate, so compare the price with a 990 PRO before you pay extra.",
-        },
-        {
-          q: "Which is better for a gaming PC?",
-          a: "If the board has a free PCIe 5.0 x4 slot under a heatsink, the 9100 PRO can use it. If the slot is Gen4, or you would rather spend the difference on a larger drive, the 990 PRO is enough for games.",
-        },
-        {
-          q: "Do these drives include a heatsink?",
-          a: "The 2TB 9100 PRO listing we track does not. 990 PRO listings vary. Read the model number and the photos, and plan a motherboard cover or a separately sold heatsink if the stick is bare.",
-        },
+        { q: "Is the 9100 PRO always faster?", a: "Only in a PCIe 5.0 x4 slot, and mostly for large sequential transfers. In a Gen4 slot or a PS5 it can't reach its rating." },
+        { q: "Will it work in an older motherboard?", a: "It should, at Gen4 speed. Compare the price to the 990 PRO before paying for speed you won't get." },
+        { q: "Which for a gaming PC?", a: "If you have a free Gen5 slot and a cover, the 9100 PRO is a fine choice. Otherwise the 990 PRO plays games the same, and I'd take the extra capacity." },
+        { q: "Do they come with a heatsink?", a: "The 2TB 9100 PRO listing I track doesn't. Samsung sells separate heatsink versions, so read the model number and photos." },
       ]}
       products={["Samsung 990 PRO 2TB NVMe SSD", "Samsung 9100 PRO 2TB NVMe SSD"]}
     />

@@ -48,108 +48,72 @@ export default function Page() {
       eyebrow="Robot vacuums"
       title={TITLE}
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       topics={["home"]}
-      answer="The Roborock Saros Z70 is worth buying only at a deep discount. It is an excellent flagship vacuum and mop with a self-washing dock, but the OmniGrip arm that picks up socks is a bonus, not a reason to pay list price. Compare today's Amazon price with the list price before you buy."
+      topCta={false}
+      labels={{ why: "The good part", skip: "When I'd walk away", bestFor: "Buy it if" }}
+      answer="Short version: the Saros Z70 is a very good robot vacuum with an arm stapled on, and the arm is the weakest part of the package. I'd only buy it on a real discount, because the cleaning and mopping are what you'll use every day and you can get most of that from cheaper Roborock models."
       image={{ src: illustrationPath("vacuum"), alt: "Roborock Saros Z70 robot vacuum and mop" }}
-      cta={{ href: URL, note: "Black, model B0DSLBZV3F. In stock and sold by Roborock when we checked; price and stock change." }}
-      bestFor="Mixed floors and low furniture, bought on sale"
+      cta={{ href: URL, note: "Listing is for the black Saros Z70. Stock and pricing change, so check the seller before you order." }}
+      bestFor="you want the arm out of curiosity and can get the robot at a clear discount"
       glance={[
-        ["Suction (Roborock)", "22,000Pa"],
-        ["Height", "3.14 in"],
-        ["Arm", "OmniGrip, lifts light items up to about 300g"],
-        ["Climbs", "Thresholds up to about 4cm (AdaptiLift)"],
-        ["Dock", "Empties dust, washes and dries mops, refills water"],
+        ["Suction", "22,000 Pa (Roborock's rating)"],
+        ["Height", "About 8 cm (3.1 in)"],
+        ["Arm", "OmniGrip, lifts objects up to about 300 g"],
+        ["Dust bin / dock bin", "180 ml robot, 2.5 L dock (per TechRadar's spec table)"],
+        ["Thresholds", "About 4 cm per Roborock, 3.8 cm measured by Rtings"],
       ]}
       why={[
-        "Under the arm, it is one of Roborock's best vac-mops: very high rated suction, mops that lift about 22mm on carpet, an extending side brush and mop for corners, and a dock that does almost all of the maintenance. At 3.14 inches tall it fits under more sofas than most flagship robots.",
+        "Set the arm aside and this is a seriously good machine. Rtings called its hard-floor pickup outstanding and its mopping great, and gave it credit for fitting under very low furniture. There's no tall LiDAR puck on top, so that low height is real.",
+        "The dock does the chores. It empties the bin, washes the mop pads with hot water, dries them and tops up the tank. Most of the reasons people hate mopping robots are handled there.",
       ]}
       skip={[
-        "Skip it if you are buying it for the arm. It can pick up socks and tissues, but it is not a robot that tidies shoes, cables or toys, and owner feedback on the arm is mixed. Skip it too if you have little floor space for a large dock, or if the price is back near list.",
+        "I'd walk away if the arm is the whole reason you're looking. TechRadar's reviewer couldn't get it to tidy anything automatically, and said the arm works best when you drive it yourself from the app. It also ships with arm functions switched off until you set them up.",
       ]}
       sections={[
         {
-          heading: "What the Roborock Saros Z70 does",
+          heading: "What the arm does and doesn't do",
           body: [
-            "The Saros Z70 is a flagship robot vacuum and mop. It vacuums and mops hard floors and low carpet in one run, lifts the mops on carpet, and returns to a dock that empties the bin, washes and dries the mops and refills its water tank.",
-            "Its headline feature is OmniGrip, a folding five-axis arm. Roborock says it can lift light objects up to about 300 grams, like socks or tissues, and move them out of the way before cleaning.",
+            "Roborock calls it OmniGrip. It folds into a hatch in the body and can pick up objects up to about 300 g, so socks and tissues, not shoes, cables or toys. TechRadar's review put it bluntly: automated tidying was buggy, the list of objects it recognises was short, and remote control from the app was the part that worked well. TechRadar says Roborock has more supported objects and fixes in the pipeline, but I can't promise what a future update will do.",
+            "My own read: an arm that moves a sock out of the vacuum's path is a nice trick. It isn't worth hundreds of dollars on top of a robot that already cleans well. If you'll pick up the floor before every run anyway, you're paying for a feature you'll switch off.",
           ],
         },
         {
-          heading: "Saros Z70 features that matter",
+          heading: "Two things reviewers flagged",
           bullets: [
-            <><strong>3.14-inch height:</strong> reaches under lower sofas and beds than most docked robots.</>,
-            <><strong>FlexiArm:</strong> the side brush and mop extend into corners and along baseboards.</>,
-            <><strong>AdaptiLift:</strong> raises the body to cross thresholds up to about 4cm.</>,
-            <><strong>22,000Pa:</strong> Roborock's peak suction rating. Real pickup still depends on the brush, the floor and the setting.</>,
+            "Rtings noted the robot retracts its side brush on carpet, which leaves edges and corners on rugs less clean than on hard floor. If most of your home is carpeted, that matters.",
+            "TechRadar reported a rattle on its review unit and a noisy dock at times. One unit, so it may not be typical.",
+            "On r/Roborock there are owner threads about the FlexiArm side-brush mechanism failing and being replaced. It's anecdotal, and the posters say they aren't claiming every robot does it, but it's worth reading before you buy.",
           ],
         },
         {
-          heading: "Is the Saros Z70 worth it at its price?",
+          heading: "Z70 or something cheaper?",
           body: [
-            "At full list price, no: you are paying a large premium for the arm. At a deep discount, it becomes a fair price for a top-tier vac-mop with the arm as an extra.",
+            "For most households, the cheaper route wins. Roborock's own docked robots handle mopping and self-emptying for far less, and I'd start with those unless you specifically need the low body or the arm.",
             <>
-              If you want the dock and mopping without the arm, compare the Roborock Qrevo S Pro in our{" "}
-              <a href="/roborock-vs-roomba-2026" className={link}>Roborock vs Roomba comparison</a>, or the docked models in our{" "}
-              <a href="/best-mid-range-robot-vacuums-2026" className={link}>mid-range robot vacuums guide</a>. On a tight budget, see the{" "}
+              Two places to start: the Roborock Qrevo S Pro in our{" "}
+              <a href="/roborock-vs-roomba-2026" className={link}>Roborock vs Roomba comparison</a>, or the docked models in the{" "}
+              <a href="/best-mid-range-robot-vacuums-2026" className={link}>mid-range robot vacuums guide</a>. If you want a robot that clears raised thresholds instead of one with an arm, the{" "}
+              <a href="/roborock-qrevo-edge-3-pro" className={link}>Qrevo Edge 3 Pro</a> is the better match. On a tight budget, see the{" "}
               <a href="/best-budget-robot-vacuums-under-300" className={link}>best robot vacuums under $300</a>.
             </>,
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Checklist before ordering",
           bullets: [
-            "The listing should say Black and B0DSLBZV3F.",
-            "Buy from Amazon or Roborock's own store, not an unknown third-party seller.",
-            "Leave floor space and an outlet for the dock.",
-            "The robot needs 2.4GHz Wi-Fi for the app.",
-          ],
-        },
-        {
-          heading: "Saros Z70 vs Qrevo Edge 3 Pro",
-          body: [
-            "Both are Roborock flagships, and they solve different problems. The figures are Roborock's published ratings.",
-            <Table
-              key="vs"
-              head={["", "Saros Z70", "Qrevo Edge 3 Pro"]}
-              rows={[
-                ["Suction rating", "22,000Pa", "36,000 Pa"],
-                ["Arm", "Yes, light items up to about 300g", "No"],
-                ["Thresholds", "Up to about 4cm", "Up to about 88 mm two-step"],
-                ["Height", "3.14 in", "About 80 mm with the LiDAR lowered"],
-                ["Pick it if", "Socks and small clutter stop your robot", "Thresholds and rugs stop your robot"],
-              ]}
-            />,
-            <>
-              The{" "}
-              <a href="/roborock-qrevo-edge-3-pro" className={link}>Qrevo Edge 3 Pro guide</a>{" "}
-              explains which homes need its climbing.
-            </>,
-          ],
-        },
-        {
-          heading: "Will the arm help in your home?",
-          bullets: [
-            "It helps if the floor is usually clear except for light, soft items: socks, tissues, a small towel.",
-            "It does not replace tidying. Shoes, cables, toys and anything heavier than about 300g still need to be picked up first.",
-            "It adds moving parts. A simpler flagship without the arm has less to go wrong over several years.",
-            "If you already tidy before the robot runs, the arm adds little and you can save money with a model without it.",
-          ],
-        },
-        {
-          heading: "What the spec sheet does not tell you",
-          body: [
-            "Running costs are part of the price. The dock uses bags, and the robot uses filters, brushes, mop pads and, if you choose, cleaning solution. Check the price and availability of those parts before you buy any flagship.",
-            "The dock is large and needs an outlet and clear floor space in front of it. Measure the spot first, and keep it away from stairs and thick rugs so the robot can dock straight.",
+            "Is the discount large? At the full list price I wouldn't buy it.",
+            "Do you have room for the dock? TechRadar lists it at about 38 x 47.5 x 49 cm.",
+            "Will you use the app to drive the arm? If not, you're paying for something that mostly sits in a hatch.",
           ],
         },
       ]}
-      faqTitle="Roborock Saros Z70 questions"
+      faqTitle="Saros Z70 FAQ"
       faq={[
-        { q: "Is the Roborock Saros Z70 worth it?", a: "Only at a big discount. It is a very good vac-mop with a self-washing dock, but the arm alone does not justify the list price." },
-        { q: "What can the Saros Z70 arm pick up?", a: "Light items up to about 300 grams, such as socks and tissues, according to Roborock. It does not reliably move shoes, cables or clutter." },
-        { q: "How tall is the Roborock Saros Z70?", a: "3.14 inches, low enough to clean under many sofas and beds." },
-        { q: "Does the Saros Z70 mop carpet?", a: "No. It lifts its mops about 22mm when it detects carpet, so it can vacuum rugs without wetting them." },
+        { q: "Is it worth buying?", a: "Only at a big discount. The vacuum and mop are excellent by Rtings' and TechRadar's accounts, but the arm doesn't justify a flagship premium by itself." },
+        { q: "What can the arm pick up?", a: "Light things up to roughly 300 g, like socks and tissues, according to Roborock. Not shoes, cables or anything heavy." },
+        { q: "Will it wet my carpets?", a: "No. The mop pads lift about 2.2 cm when it detects carpet, per TechRadar's spec table." },
+        { q: "Is it quiet?", a: "TechRadar mentioned the dock can be noisy at times and its review unit rattled. I'd check recent owner posts for your batch." },
       ]}
       products={["Roborock Saros Z70"]}
       dealBox={{ productName: "Roborock Saros Z70", href: URL }}

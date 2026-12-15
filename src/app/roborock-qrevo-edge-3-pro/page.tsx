@@ -47,83 +47,87 @@ export default function Page() {
       eyebrow="Robot vacuums"
       title="Roborock Qrevo Edge 3 Pro: Which Homes Actually Need It"
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       topics={["home"]}
-      answer="The Qrevo Edge 3 Pro is for homes that stop ordinary robot vacuums: tall door thresholds, stepped room dividers, thick rug edges and low sofas. If your floors are flat and your furniture sits high, most of what you pay for here goes unused, and a mid-range docked Roborock will clean the same rooms."
+      topCta={false}
+      labels={{ why: "What it fixes", skip: "Who should look elsewhere", bestFor: "Fits" }}
+      answer="Most people shopping for a flagship robot vacuum don't have a suction problem. They have a doorway problem. The Qrevo Edge 3 Pro is built around that: a chassis that lifts over raised thresholds and a low profile that slips under furniture. If your floors are flat and your sofa sits on tall legs, I'd save the money and buy a cheaper docked Roborock."
       image={{ src: illustrationPath("vacuum"), alt: "Illustration of a robot vacuum on its dock" }}
-      cta={{ href: URL, note: "Check that the listing is the Qrevo Edge 3 Pro and is sold new." }}
-      bestFor="Homes with high thresholds, rugs and low furniture"
+      cta={{ href: URL, note: "Make sure the listing says Qrevo Edge 3 Pro and not an older Qrevo model." }}
+      bestFor="Homes with raised door tracks, stepped room dividers or low sofas"
       glance={[
-        ["Suction (Roborock rating)", "36,000 Pa"],
-        ["Thresholds", "Up to 45 mm single, 88 mm two-step (Roborock)"],
-        ["Height", "About 80 mm with the LiDAR lowered"],
-        ["Mopping", "Two spinning pads that extend to edges and detach at the dock"],
-        ["Dock", "Empties the bin, washes pads in hot water, dries them, refills water"],
+        ["Suction", "36,000 Pa (Roborock's rating, asterisked on its page)"],
+        ["Climbing", "1.77 in single threshold, 3.46 in double-level (Roborock)"],
+        ["Robot size", "352 x 350 x 79.8 mm, 4.96 kg"],
+        ["Dock", "402 x 494 x 450 mm, warm-water refill, dirt-sensing re-wash"],
+        ["Not published", "Battery capacity, runtime, bin and tank sizes (on Roborock's US page)"],
       ]}
       why={[
-        "Most robot vacuums give up at a sliding-door track or a thick rug edge. Roborock's AdaptiLift chassis lifts the body to climb a single step of about 45 mm or a two-step threshold of about 88 mm, and the LiDAR turret drops into the body so the robot can get under furniture that blocks taller robots. Those two features solve problems that a bigger suction number does not.",
+        "Roborock's own page says the AdaptiLift chassis climbs 1.77 inches on a single step and 3.46 inches on a two-level one. That second number is the interesting one. A lot of older houses have a door track, then a tile border, then a rug edge, all within a few inches. Plenty of robots stall on that sequence.",
+        "The other half is height. With the LiDAR turret retracted the robot is 79.8 mm tall, so it fits under furniture that blocks robots with a fixed puck on top.",
       ]}
       skip={[
-        "Skip it if you live in a flat apartment with no raised thresholds and furniture on tall legs. Skip it too if you do not want ongoing costs: dock bags, filters, brushes, mop pads and cleaning solution all need replacing on a flagship like this.",
+        "If everything in your home is on one flat level and the sofa has a hand-width of clearance, nothing in the headline features applies to you. I'd also pass if you want a battery number before buying. Roborock's US page doesn't list one, and I'd rather not pay flagship money without it.",
       ]}
       sections={[
         {
-          heading: "Does your home need it? A quick check",
+          heading: "Grab a tape measure first",
+          body: [
+            "Three measurements decide whether this robot makes sense, and none of them take more than five minutes.",
+          ],
           bullets: [
-            "Measure your highest door threshold. Under about 2 cm, most docked robots cope; between 2 and 4.5 cm, a climbing robot helps; stepped dividers up to about 8.8 cm are what this model is built for.",
-            "Measure the gap under your sofa and bed. If it is under about 10 cm, a slim robot with a retractable turret reaches dust that taller robots miss.",
-            "Count your rugs. Automatic mop detachment matters most when you have rugs in several rooms, because the robot can vacuum them without wetting them.",
-            "If you answered no to all three, start with our mid-range guide instead.",
+            "Your tallest threshold. Under about 2 cm, nearly every docked robot copes. Between 2 and 4.5 cm you start to want a climbing chassis. Past that, up to the 8.8 cm two-level figure Roborock quotes, this is one of the few machines designed for it.",
+            "The gap under your sofa and bed. Anything over 8 cm and the retractable turret is irrelevant to you.",
+            "How many rooms have rugs. Roborock lists three liftable designs on this model and says carpet care has to be switched on in the app, so expect a little setup rather than a plug-and-forget experience.",
+            "Score zero out of three and the answer is simple: read the mid-range guide linked below instead.",
           ],
         },
         {
-          heading: "Qrevo Edge 3 Pro vs Roborock Saros Z70",
+          heading: "Where it sits next to the Saros Z70",
           body: [
-            "Both are Roborock flagships. The Saros Z70 adds a folding arm that moves light items such as socks; the Edge 3 Pro puts its money into climbing and mopping. The figures below are Roborock's published ratings.",
+            "These two get cross-shopped because they're both Roborock flagships, but they're solving different problems. The Z70 spends its budget on a folding arm that moves socks. The Edge 3 Pro spends it on getting over things and under things. For my money the second is the more useful trick in a normal house.",
             <Table
               key="vs"
               head={["", "Qrevo Edge 3 Pro", "Saros Z70"]}
               rows={[
                 ["Suction rating", "36,000 Pa", "22,000 Pa"],
-                ["Thresholds", "Up to about 88 mm two-step", "Up to about 40 mm"],
-                ["Low furniture", "Retractable LiDAR, about 80 mm", "About 80 mm (3.14 in) body"],
-                ["Arm", "No", "Yes, lifts items up to about 300 g"],
-                ["Pick it if", "You have thresholds and rugs", "You want the arm and have flat floors"],
+                ["Threshold climbing", "3.46 in double-level, 1.77 in single (Roborock)", "About 4 cm per Roborock; Rtings measured 3.8 cm"],
+                ["Body height", "79.8 mm", "About 8 cm (3.1 in)"],
+                ["Arm", "None", "OmniGrip, up to about 300 g"],
+                ["I'd pick it for", "Thresholds, rugs, low furniture", "People who really want the arm"],
               ]}
             />,
             <>
-              Read our{" "}
-              <a href="/roborock-saros-z70-article" className={link}>Saros Z70 guide</a>{" "}
-              for the arm, or the{" "}
+              The arm side of that story gets its own write-up in the{" "}
+              <a href="/roborock-saros-z70-article" className={link}>Saros Z70 article</a>. If the price gap bothers you, the{" "}
               <a href="/best-mid-range-robot-vacuums-2026" className={link}>mid-range robot vacuums guide</a>{" "}
-              for docked robots that cost less.
+              covers docked models that cost a lot less.
             </>,
           ],
         },
         {
-          heading: "What the spec sheet does not tell you",
+          heading: "About that 36,000 Pa",
           body: [
-            "Suction in pascals is a peak figure measured by the maker. How much dirt a robot picks up from carpet depends just as much on the brush, the floor and the cleaning mode, so treat 36,000 Pa as a sign of headroom, not a promise that it cleans twice as well as an 18,000 Pa robot.",
-            "A very slim robot can also wedge itself under furniture with angled or low cross-bars. Plan to watch the first few runs and add no-go zones in the app where it gets stuck.",
-            "The hot-water mop wash and warm-air drying reduce smell from damp pads, but they use more electricity and the dock needs a nearby outlet and floor space. Measure the spot before you order.",
+            "Roborock puts an asterisk on it. Peak suction in pascals is measured by the maker, and it says very little about how a robot does on a rug, where brush design and mode settings matter more. The Saros Z70 is rated at 22,000 Pa, and Rtings still called its hard-floor pickup outstanding. So treat the bigger number as headroom, not as proof this robot cleans a third better.",
+            "The mop is more concrete. Roborock lists warm-water mopping, an edge-reaching FlexiArm mop, and a dock that watches how dirty the pads are and re-washes them. That's the part I'd look forward to if I hated handling dirty mop cloths.",
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Before you order",
           bullets: [
-            "The listing should name the Qrevo Edge 3 Pro, not an older Qrevo Edge.",
-            "Buy from Amazon or Roborock's own store, not an unknown seller.",
-            "The app works with Matter, Alexa and Google Assistant; you still need the Roborock app for setup.",
-            "Check the price of replacement bags, filters and mop pads before you commit.",
+            "Confirm the product name on the listing, and that it ships new from Roborock or Amazon.",
+            "The dock is about 40 by 49 cm and 45 cm tall. Find the wall space and an outlet first.",
+            "Look up the cost of dust bags and mop cloths. Roborock doesn't tell you here, and it adds up over a few years.",
+            "It's a fresh model. Wait for a few months of owner posts on r/roborock if you can, particularly about app bugs and docking.",
           ],
         },
       ]}
-      faqTitle="Roborock Qrevo Edge 3 Pro questions"
+      faqTitle="Quick answers"
       faq={[
-        { q: "How high a threshold can the Qrevo Edge 3 Pro climb?", a: "Roborock rates it for single thresholds up to about 45 mm and two-step thresholds up to about 88 mm." },
-        { q: "Will it wet my rugs?", a: "The robot can leave its mop pads at the dock before vacuuming carpets, so rugs stay dry." },
-        { q: "Is it worth it over a mid-range Roborock?", a: "Only if your home has the problems it solves: high thresholds, low furniture or many rugs. On flat floors a mid-range docked model is the better buy." },
-        { q: "Does it work with Alexa or Google?", a: "Yes. It also supports Matter, according to Roborock." },
+        { q: "What's the tallest threshold it can handle?", a: "Roborock says 3.46 inches (about 88 mm) for a double-level step and 1.77 inches (45 mm) for a single one. Both figures carry a footnote on its page, so expect lower real-world results on slippery or uneven edges." },
+        { q: "Do I need this over a cheaper Roborock?", a: "Only if your home has the problems it was designed for. On flat floors a mid-range docked model does the same daily job for much less." },
+        { q: "Does it have a robotic arm?", a: "No. That's the Saros Z70. This model puts the money into climbing, low height and warm-water mopping." },
+        { q: "How long does the battery last?", a: "I can't tell you. Roborock's US product page doesn't publish battery capacity or runtime, so I won't guess a number." },
       ]}
       products={["Roborock Qrevo Edge 3 Pro"]}
       dealBox={{ productName: "Roborock Qrevo Edge 3 Pro", href: URL }}

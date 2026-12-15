@@ -49,44 +49,58 @@ export default function Page() {
       eyebrow="Outdoor gadgets"
       title={TITLE}
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       topics={["deals"]}
-      answer="This semi-automatic slingshot is worth it if you want faster target practice than a classic slingshot: a 12-round magazine feeds 8mm steel balls so you can shoot repeatedly without loading each one by hand. It has a CNC aluminum frame and a fiber optic sight. It is a practice tool for adults, not a hunting slingshot."
+      topCta={false}
+      labels={{ why: "What you're paying for", skip: "I'd pass if", bestFor: "Suits" }}
+      answer="Is it worth it? If you like backyard target practice and get bored picking up one steel ball at a time, yes, it's a fun toy. The magazine is the entire point. If you want power, accuracy you can count on, or a first slingshot to learn form, I'd buy a plain frame and spend the difference on ammo. And check your local law before ordering, because slingshot rules vary a lot."
       image={{ src: illustrationPath("gadget"), alt: "Semi-automatic slingshot with magazine" }}
-      cta={{ href: AMAZON, note: "In stock when we checked on November 22, 2026. Price and contents change on Amazon." }}
-      bestFor="Adults doing backyard or range target practice"
+      cta={{ href: AMAZON, note: "The listing is by MPLERVEN. Check that it ships to your area and that steel balls are or aren't included." }}
+      bestFor="adults who want quick strings of shots at a paper or can target"
       glance={[
-        ["Frame", "CNC aircraft-grade aluminum"],
-        ["Loading", "Magazine-fed, magnetic reload"],
-        ["Magazine", "12 rounds"],
-        ["Ammo", "8mm steel balls"],
+        ["Frame", "CNC machined aluminum (listing says aircraft-grade)"],
+        ["Feed", "Magazine with magnetic loading"],
+        ["Capacity", "12 rounds per the listing"],
+        ["Ammo", "8 mm steel balls"],
         ["Sight", "Adjustable fiber optic"],
-        ["In the box", "Spare bands and parts; steel balls may not be included"],
+        ["Box contents", "Spare bands and parts; steel balls may not be included"],
       ]}
       why={[
-        "The magazine is the reason to buy it: you shoot a full string of targets, then reload in one go. The aluminum frame is light and comes apart for cleaning, and spare bands and parts are included.",
+        "A classic slingshot makes you fiddle with every ball. This one holds twelve, and the next one drops into place after each pull. You still draw the bands every time, so it isn't a machine gun, whatever the listing title implies with its \"rapid fire\" wording. It's a faster rhythm for target practice.",
+        "Because the frame is machined aluminum and comes apart for cleaning, it should be easier to look after than a one-piece plastic frame. That's from the listing's description, not from my own handling.",
       ]}
       skip={[
-        "Skip it if you want maximum power or a classic single-shot frame, or if slingshots are restricted where you live. It is for adult target practice only.",
+        "You want a hunting tool or raw power. The listing calls it recreational and for outdoor target practice, and that's how I'd treat it. I'd also skip it if you've never shot a slingshot. Learn form on a simple frame first.",
+        "You live somewhere that restricts slingshots. See the legal section below.",
       ]}
       sections={[
         {
-          heading: "What a semi-automatic slingshot is",
+          heading: "Magazine or classic frame",
           body: [
-            "A semi-automatic or auto-loading slingshot holds several steel balls in a magazine and loads the next one after each shot. You still draw the bands for every shot, but you skip picking up and seating each ball by hand.",
+            "I think this is the real question, so here's how I'd split it.",
+            <Table
+              key="vs"
+              head={["", "This one", "A simple classic frame"]}
+              rows={[
+                ["Loading", "Magazine, magnetic reload", "One ball at a time, by hand"],
+                ["Rhythm", "Faster strings", "Slow and deliberate"],
+                ["Ammo", "Locked to 8 mm steel", "Flexible"],
+                ["Maintenance", "More parts to clean and keep in order", "Almost none"],
+              ]}
+            />,
+            "A magazine only helps once you can already hit what you aim at. Before then, it just lets you miss twelve times faster.",
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Odd things in the listing",
           bullets: [
-            "What is in the box: the seller says steel balls are a bonus and may not ship with every order.",
-            "Ammo size: it takes 8mm steel balls; check before reusing ammo you already own.",
-            "Local laws and a safe backstop for target practice.",
-            "Eye protection for you and anyone nearby.",
+            "The title and description mention a \"dual magazine\" while the bullets say a built-in 12-round magazine. I couldn't tell how those fit together from the page.",
+            "Steel balls are described as a free bonus that may be left out of some orders. Budget for ammo.",
+            "Shipping to some regions is restricted for items like this, so confirm the listing delivers to your address before you plan around it.",
           ],
         },
         {
-          heading: "Semi-automatic slingshot video",
+          heading: "Video",
           body: [
             <div key="video" className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-muted">
               <iframe
@@ -101,53 +115,25 @@ export default function Page() {
           ],
         },
         {
-          heading: "Magazine-fed or classic slingshot?",
+          heading: "Law and safety, in that order",
           body: [
-            <Table
-              key="vs"
-              head={["", "Magazine-fed (this one)", "Classic single-shot"]}
-              rows={[
-                ["Loading", "12 balls feed automatically", "One ball seated by hand each time"],
-                ["Pace", "Faster strings of shots", "Slower, more deliberate"],
-                ["Ammo", "Must match the magazine (8mm steel)", "More flexible"],
-                ["Moving parts", "More to clean and maintain", "Almost none"],
-                ["Best for", "Rapid target practice", "Learning form and accuracy"],
-              ]}
-            />,
-            "If you have never used a slingshot, a classic frame teaches form more simply. The magazine earns its place once you want to shoot a full string of targets without stopping.",
+            "Per U.S. LawShield, slingshot rules differ by state and city. It notes that wrist-braced slingshots are illegal in New York under Penal Law 265.01 and that New Jersey treats slingshots as dangerous weapons without an explainable lawful purpose, plus a list of cities that ban wrist-rocket types. I haven't confirmed whether this model has a wrist brace, so check the product photos and your local rules.",
           ],
-        },
-        {
-          heading: "Safety and the law",
           bullets: [
-            "Check your local rules first. Some places restrict slingshots, especially wrist-braced or high-powered ones, or limit where you can shoot them.",
-            "Wear impact-rated eye protection, and make sure anyone nearby does too. Steel balls can rebound from hard targets.",
-            "Shoot only at targets with a safe backstop, such as a catch box or a heavy curtain trap, and never toward people, animals, windows or roads.",
-            "Store it and the ammunition out of reach of children.",
-          ],
-        },
-        {
-          heading: "Ammo and band care",
-          body: [
-            "Use the 8mm steel balls the magazine is designed for. Glass marbles, clay balls or a different size can jam the feed or break inside the mechanism.",
-            "Latex bands wear out. Check them before each session for nicks or thinning near the pouch and replace them as soon as you see damage; a band that snaps can hit your hand or face. Spare bands are included, according to the seller.",
-            "Start close to the target, around 10 metres, and move back as your groupings tighten.",
-          ],
-        },
-        {
-          heading: "Setting up a safe practice area",
-          body: [
-            "A catch box is the simplest backstop: a sturdy box with a heavy hanging curtain or several layers of old fabric inside, so balls lose their speed and drop to the bottom instead of bouncing back. Hang paper targets or cans in front of it.",
-            "Pick a spot where nothing behind the target can be hit if you miss: no windows, cars, paths or neighbours' gardens. Shoot downward slightly if you can, toward the ground behind the target.",
-            "Collect the steel balls after each session. Left in grass, they can damage a lawnmower and are a risk to pets.",
+            "Eye protection for you and anyone standing near. Steel can bounce off hard targets.",
+            "A proper backstop: a catch box with a heavy hanging curtain or layers of fabric, so balls stop instead of rebounding.",
+            "Nothing valuable or alive behind the target. Not windows, cars, pets, a neighbor's yard.",
+            "Check the bands before each session. Latex nicks and thins, and a snapped band can hit your hand or face.",
+            "Pick the balls up afterwards. They're hard on lawnmowers and pets.",
+            "Keep it and the ammo away from kids.",
           ],
         },
       ]}
-      faqTitle="Semi-automatic slingshot questions"
+      faqTitle="Slingshot FAQ"
       faq={[
-        { q: "How does a semi-automatic slingshot work?", a: "A magazine holds several steel balls and feeds the next one after each shot, so you do not load each ball by hand. You still pull the bands for every shot." },
-        { q: "What ammo does this slingshot use?", a: "8mm steel balls. The seller says they may not be included in every order." },
-        { q: "Is a semi-automatic slingshot good for hunting?", a: "No. It is built for rapid target practice, not maximum power." },
+        { q: "Does it fire by itself?", a: "No. You pull the bands for every shot. The magazine only handles the loading." },
+        { q: "What size balls does it take?", a: "8 mm steel, according to the listing. Don't try marbles or clay in the magazine." },
+        { q: "Can I hunt with it?", a: "That isn't what the listing sells it for, and hunting rules vary by place. I'd treat it as a target toy." },
       ]}
       products={["Semi-automatic slingshot"]}
       dealBox={{ productName: "Semi-Automatic Slingshot", href: AMAZON }}

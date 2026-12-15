@@ -16,7 +16,7 @@ const SYSTEMS: [string, string, string, string, string][] = [
   ["SimpliSafe", "DIY", "Self or paid professional", "No", "Simple, flexible plans"],
   ["Abode", "DIY", "Self or paid professional", "No", "HomeKit and tinkerers"],
   ["ADT Command", "Professional", "Professional", "Usually", "Hands-off protection"],
-  ["Vivint", "Professional", "Professional", "Usually", "Whole-home automation"],
+  ["Vivint", "Professional", "Professional", "Depends on how you pay", "Whole-home automation"],
 ];
 
 const cell = "p-3 text-muted-foreground";
@@ -55,18 +55,20 @@ export default function Page() {
       eyebrow="Smart home"
       title={TITLE}
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       topics={["home"]}
+      topCta={false}
       disclosure={false}
-      answer="The best smart home security system for most people is a DIY kit you install yourself: Ring Alarm Pro if your home runs on Alexa, SimpliSafe if you want the simplest setup and flexible monitoring, or Abode if you use Apple HomeKit. Choose ADT or Vivint only if you want professional installation and monitoring and accept a contract."
-      image={{ src: illustrationPath("smart-home"), asin: "B08HSTJPM5", alt: "Ring Alarm Pro security kit with keypad and sensors", caption: "Ring Alarm Pro, the top pick in this comparison." }}
-      bestFor="Choosing between DIY and professionally installed alarms"
+      labels={{ why: "How I'm judging these", bestFor: "Helps with" }}
+      answer="Most people should buy a DIY kit and skip the contract. Which one comes down to the phone and speaker you already own: Ring Alarm Pro if you live in Alexa and Ring, SimpliSafe if you want something you can set up on a Saturday morning, Abode if Apple Home is your world. ADT and Vivint make sense when you'd rather pay someone to do all of it."
+      image={{ src: illustrationPath("smart-home"), asin: "B08HSTJPM5", alt: "Ring Alarm Pro security kit with keypad and sensors", caption: "Ring Alarm Pro, the kit I'd start with for Alexa households." }}
+      bestFor="deciding between DIY and professionally installed alarms"
       why={[
-        "We compare the five systems most people shortlist, using each company's published features. Prices and plans change often, so we do not quote them here: check the brand's site for current kit and monitoring prices before you decide.",
+        "I'm going off company documentation and what named reviewers have written, not off installing any of these. Prices and plan names move around, so I'm leaving dollar figures out. Check each brand's own site for current numbers. A couple of the reviews I lean on are a few years old, and I'll say so where it matters.",
       ]}
       sections={[
         {
-          heading: "Smart home security systems compared",
+          heading: "The five at a glance",
           body: [
             <div key="table" className="overflow-x-auto rounded-xl border border-border">
               <table className="w-full text-sm border-collapse min-w-[560px]">
@@ -93,52 +95,51 @@ export default function Page() {
         },
         {
           id: "ring-alarm-pro",
-          heading: "1. Ring Alarm Pro: best for Alexa homes",
+          heading: "1. Ring Alarm Pro: the Alexa and Ring pick",
           sub: [
-            { heading: "Why we picked it", body: ["The base station doubles as an eero Wi-Fi 6 router, so the alarm and your Wi-Fi live in one box. Installation is DIY, professional monitoring is optional, and it works closely with Echo devices and Ring cameras and doorbells."] },
-            { heading: "Who should skip it", body: ["Google Home and Apple HomeKit users, and anyone who does not want a subscription for video history and backup internet."] },
+            { heading: "What's good on paper", body: ["The base station has an eero Wi-Fi 6 router inside it, plus battery backup and a 4G cellular fallback. Android Central's 2021 review pointed out that you can store Ring camera footage locally on it, but that part sits behind a paid Ring plan. If you already own Echo speakers or Ring cameras, it's the tidiest fit."] },
+            { heading: "The catch", body: ["It doesn't support Google Home, per that same review, and you'll end up paying a Ring plan to unlock the best bits. Anyone not in Amazon's ecosystem should look at the next two."] },
           ],
         },
         {
           id: "simplisafe",
-          heading: "2. SimpliSafe: best for easy setup",
+          heading: "2. SimpliSafe: the one you can set up in an afternoon",
           sub: [
-            { heading: "Why we picked it", body: ["Fully wireless sensors, no long-term contract, and monitoring plans you can change month to month. It works with Alexa and Google Assistant."] },
-            { heading: "Who should skip it", body: ["People who want deep smart home automation. Cameras are sold separately and the app is simpler than Ring's or Abode's."] },
+            { heading: "Why it's here", body: ["Wireless sensors, and SimpliSafe's support pages say its monitoring plans are paid monthly with no contracts. It has several tiers, from self-monitoring with camera recordings up to plans with 24/7 outdoor camera monitoring."] },
+            { heading: "Know before you buy", body: ["SimpliSafe says it doesn't work with Apple HomeKit. Alexa and Google can arm the system but can't disarm it by voice, on purpose, and integrations need a monitoring plan. If smart-home automation is the point of your purchase, Abode is the better choice."] },
           ],
         },
         {
           id: "abode",
-          heading: "3. Abode: best for HomeKit and DIY fans",
+          heading: "3. Abode: for Apple Home people and tinkerers",
           sub: [
-            { heading: "Why we picked it", body: ["The widest smart home support of the DIY kits, including Apple HomeKit, Alexa and Google, plus a free self-monitoring option and automations you can build yourself."] },
-            { heading: "Who should skip it", body: ["Anyone who wants plug-and-forget simplicity: there are more settings to learn."] },
+            { heading: "What stands out", body: ["Abode supports Apple Home, Alexa and Google, and you can run it self-monitored with no contract. 9to5Mac's long-time owner wrote in February 2026 that it exposes the door, window and motion sensors to Apple Home, which is why he still recommends it."] },
+            { heading: "The trap", body: ["Not every Abode kit does HomeKit. That same writer warned that only the iota All-in-One and the smart security gateway act as HomeKit bridges, and that the cheaper kit leaves you stuck in Abode's own app. Check the model name before you add anything to the cart."] },
           ],
         },
         {
           id: "adt-command",
-          heading: "4. ADT Command: best professional monitoring",
+          heading: "4. ADT Command: someone else does the work",
           sub: [
-            { heading: "Why we picked it", body: ["Professional installation, professional 24/7 monitoring and a touchscreen panel, from the largest US alarm company. It works with Alexa and Google Assistant."] },
-            { heading: "Who should skip it", body: ["Renters and budget buyers: installation fees, higher monthly costs and multi-year contracts are common. Read the terms before signing."] },
+            { heading: "The appeal", body: ["Professional installation, professional monitoring and the biggest name in the business. If you don't want to think about sensors, this is the least homework."] },
+            { heading: "The costs that aren't on the box", body: ["ADT's terms list a 36-month monitoring contract on its installed packages (24 months in California). Reviews.org's ADT Command write-up, dated 2022, noted smart-home integrations came only on the top monitoring tier. I'd read the current contract fully before signing, and I'd steer renters toward a DIY kit."] },
           ],
         },
         {
           id: "vivint",
-          heading: "5. Vivint: best for whole-home automation",
+          heading: "5. Vivint: security plus a smart home",
           sub: [
-            { heading: "Why we picked it", body: ["Professionally installed security that also controls locks, lights, thermostats and cameras from one panel and app."] },
-            { heading: "Who should skip it", body: ["Anyone who wants to own the equipment outright or avoid financing and long agreements."] },
+            { heading: "Why you'd pick it", body: ["Vivint's Smart Hub controls the alarm and the rest of the house, and installation is done by a technician. It's the most polished system here for people who want one panel and one app."] },
+            { heading: "Check the money side", body: ["Vivint's financing page lists a month-to-month option if you pay for equipment upfront, and a financing option over 36 to 60 months. So there's more than one way to buy. Compare the total cost of each, and make sure you know whether you own the equipment."] },
           ],
         },
         {
-          heading: "How to choose a home security system",
+          heading: "Four questions that settle most choices",
           sub: [
-            { heading: "DIY or professional", body: ["DIY kits cost less and move with you. Professional systems handle installation and response for you, usually with a contract."] },
-            { heading: "Monitoring", body: ["Self-monitoring sends alerts to your phone. Professional monitoring calls you and dispatches help. Most DIY kits let you add it later."] },
-            { heading: "Smart home platform", body: ["Pick the system that works with what you already use: Alexa, Google Home or Apple HomeKit."] },
-            { heading: "Backup", body: ["Look for cellular and battery backup so the alarm still works during an internet or power outage."] },
-            { heading: "Privacy", body: ["Check where video is stored, whether it can stay local, and who can access it."] },
+            { heading: "Own it or rent it?", body: ["A DIY kit moves with you. A professional system is built for one address, and it usually comes with a longer agreement."] },
+            { heading: "Who responds?", body: ["Self-monitoring just pings your phone. Professional monitoring calls you, and sends help if you don't pick up. Most DIY brands let you add it later, so you don't have to decide on day one."] },
+            { heading: "What's your ecosystem?", body: ["Alexa, Google Home or Apple Home decide this faster than any feature list. Abode and SimpliSafe differ on exactly this point."] },
+            { heading: "What happens in an outage?", body: ["Look for battery backup plus cellular. Ring Alarm Pro's cellular fallback is the clearest example here."] },
           ],
         },
         {
@@ -146,49 +147,38 @@ export default function Page() {
           body: [
             <Table
               key="situations"
-              head={["Your situation", "Start with", "Why"]}
+              head={["If you", "Start with", "Reason"]}
               rows={[
-                ["You rent or move often", "SimpliSafe", "Wireless, no long contract, packs up when you move"],
-                ["Your home runs on Alexa and Ring cameras", "Ring Alarm Pro", "One app, and the base station is also a Wi-Fi router"],
-                ["You use Apple Home", "Abode", "The DIY option with HomeKit support"],
-                ["You want someone else to handle everything", "ADT Command", "Professional install and monitoring"],
-                ["You want locks, lights and thermostat in one system", "Vivint", "Professional install with whole-home automation"],
+                ["Rent or move often", "SimpliSafe", "Wireless, no contract, goes in a box when you leave"],
+                ["Have Echo speakers and Ring cameras", "Ring Alarm Pro", "One app, and the base station doubles as a router"],
+                ["Live in Apple Home", "Abode (right kit)", "Native HomeKit support, but only with certain hubs"],
+                ["Want it all handled", "ADT Command", "Professional install and monitoring"],
+                ["Want locks, lights and thermostat on one panel", "Vivint", "Professional install, whole-home control"],
               ]}
             />,
           ],
         },
         {
-          heading: "What to compare besides the kit price",
-          bullets: [
-            "Monitoring: self-monitoring is often free; professional monitoring is a monthly plan.",
-            "Video history: many camera systems need a paid plan to save and review recordings.",
-            "Installation: DIY is free; professional installation can carry a fee.",
-            "Contract length and cancellation terms: read these before signing with ADT or Vivint.",
-            "Backup: cellular and battery backup keep the alarm working during an outage, and may need a plan.",
-          ],
-        },
-        {
-          heading: "A sensible starter setup",
+          heading: "If I were starting from zero",
           body: [
-            "For a typical apartment or small house, start with a base station, a keypad, a contact sensor on every exterior door, and one motion sensor covering the main path through the home. Add window sensors on ground-floor windows, then cameras only where you actually want to see video, such as the front door. It is cheaper to add sensors later than to pay for ones you do not need.",
+            "I'd buy the base station, a keypad, a contact sensor for every exterior door and one motion sensor on the main walkway. That's it for month one. Add ground-floor window sensors later, and put a camera only where you actually want video, usually the front door. Extra sensors are easy to add. Paying for ones you never needed isn't.",
           ],
         },
         {
-          heading: "Privacy questions to ask before you buy",
+          heading: "Video and privacy, briefly",
           bullets: [
-            "Where is video stored: in the company's cloud, on a local hub, or both? Local storage keeps footage in your home.",
-            "Does the system support end-to-end encryption for video, and is it on by default?",
-            "Who can request your footage, and what is the company's policy on sharing it?",
-            "Can you turn indoor cameras off automatically when you are home? Many systems link this to the alarm mode.",
+            "Find out whether footage lives in the company's cloud, on a local hub, or both.",
+            "Ask who can request it, and under what policy.",
+            "See if indoor cameras switch off automatically when you're home.",
           ],
         },
       ]}
-      faqTitle="Home security system questions"
+      faqTitle="Home security FAQ"
       faq={[
-        { q: "What is the best smart home security system?", a: "For most people, a DIY system: Ring Alarm Pro for Alexa homes, SimpliSafe for easy setup, or Abode for HomeKit. ADT and Vivint suit people who want professional installation." },
-        { q: "Is professional monitoring worth it?", a: "If you want someone to respond when you cannot check your phone, yes. If you mainly want alerts and video, self-monitoring is enough." },
-        { q: "Do smart security systems work without Wi-Fi?", a: "Many keep working locally, and systems with cellular backup can still send alarms during an internet outage. Check each system's backup options." },
-        { q: "Which home security systems have no contract?", a: "Ring, SimpliSafe and Abode can be used without long-term contracts. Professionally installed systems like ADT and Vivint usually require one." },
+        { q: "Which of these has no contract?", a: "Ring, SimpliSafe and Abode are all sold without long contracts. ADT's terms list a 36-month contract on installed packages, and Vivint offers both month-to-month and financed options." },
+        { q: "Does SimpliSafe work with Apple Home?", a: "SimpliSafe's support page says it does not integrate with HomeKit at this time." },
+        { q: "Is professional monitoring worth paying for?", a: "If nobody's home to check the phone, yes. If you mostly want alerts and a camera feed, self-monitoring is plenty." },
+        { q: "What if the internet goes down?", a: "Systems with cellular backup, like Ring Alarm Pro, can still reach the monitoring service. Check how each kit handles it before buying." },
       ]}
       products={["Ring Alarm Pro", "SimpliSafe", "Abode", "ADT Command", "Vivint"]}
     />

@@ -29,46 +29,45 @@ export default function Page() {
       eyebrow="Tech explainers"
       title={TITLE}
       description={DESCRIPTION}
-      updated="November 29, 2026"
+      updated="December 2026"
       showSourceNote={false}
       topics={[]}
-      answer="This hub collects dated explainers for technology people keep searching in 2026 — especially topics where headlines run ahead of a product you can buy. Each page states what companies and standards bodies have actually announced, labels rumors as rumors, and skips scores, fake ratings, and invented prices."
+      topCta={false}
+      labels={{ bestFor: "For" }}
+      answer="Some tech stories get far ahead of anything you can actually buy. 6G, Tesla's humanoid robot and a second Apple Vision Pro are three of the ones people ask me about most. This page is the short version of where each stands in December 2026, with links to the longer write-ups."
       image={{ src: illustrationPath("gadget"), alt: "Illustration for 2026 tech trend explainers", tight: true }}
-      bestFor="Readers who want a status check before they treat a rumor as a launch"
+      bestFor="a quick status check before you take a rumor for a launch"
       sections={[
         {
-          heading: "Explainers in this collection",
+          heading: "Where things stand",
           body: [
             <>
               <Link href="/tech-trends-2026/6g-networks-begin-global-rollout" className={link}>
-                When will the first commercial 6G network arrive?
+                6G
               </Link>
-              {" "}
-              — Not in 2026. 3GPP Release 21 is scheduled to freeze in late 2028 and early 2029. First commercial systems are generally discussed for 2029 or 2030.
+              : not available, not close. 3GPP's first 6G release (Release 21) isn't due to freeze until December 2028, and Qualcomm's industry coalition is aiming at commercial systems from 2029.
             </>,
             <>
               <Link href="/tesla-optimus-gen-3-article" className={link}>
-                Tesla Optimus Gen 3: what is confirmed
+                Tesla Optimus Gen 3
               </Link>
-              {" "}
-              — Tesla has not publicly unveiled Gen 3. It said in October 2026 that Fremont production had begun, and it has not published a consumer price.
+              : Tesla said in October that Optimus production had begun at Fremont. It hasn't shown Gen 3 in public, and reporting on the December 3 shareholder meeting says there was no reveal and no date. No consumer price exists.
             </>,
             <>
               <Link href="/apple-vision-pro-2-article" className={link}>
-                Has Apple announced Vision Pro 2?
+                Vision Pro 2
               </Link>
-              {" "}
-              — No. The headset Apple sells now is Vision Pro with the M5 chip, announced in October 2025.
+              : Apple hasn't announced one. The current headset is the Vision Pro with the M5 chip, announced October 15, 2025. Bloomberg's Mark Gurman reported in May 2026 (via MacRumors) that a successor is at least two years away.
             </>,
           ],
         },
         {
-          heading: "Buying guides if you came here to shop",
+          heading: "If you came to shop instead",
           body: [
             <>
-              If you wanted a product, not a timeline, start with the{" "}
+              Skip the timelines and go straight to the guides:{" "}
               <Link href="/best-phones-2026" className={link}>
-                best phones of 2026
+                phones
               </Link>
               ,{" "}
               <Link href="/best-laptops-developers-2026" className={link}>
@@ -80,22 +79,22 @@ export default function Page() {
               </Link>
               , or{" "}
               <Link href="/tech-gift-guide" className={link}>
-                holiday tech deals and gifts
+                holiday tech gifts
               </Link>
               .
             </>,
           ],
         },
       ]}
-      faqTitle="About these explainers"
+      faqTitle="About this page"
       faq={[
         {
-          q: "Are these product reviews?",
-          a: "No. They are status pages. We do not give ratings, and we do not invent prices or launch dates.",
+          q: "Are these reviews?",
+          a: "No. They're status checks built from company statements and named news outlets. There are no ratings and no prices.",
         },
         {
-          q: "How often are they updated?",
-          a: "When a company or standards body makes a public change that affects the answer. Each page shows the date it was last updated.",
+          q: "How current are they?",
+          a: "Each page shows its update date. I revise them when a company or standards body announces something that changes the answer.",
         },
       ]}
       products={[]}

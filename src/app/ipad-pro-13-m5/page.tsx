@@ -47,84 +47,100 @@ export default function Page() {
       eyebrow="Tablets"
       title="iPad Pro 13-inch (M5, 256GB): Who Should Buy It, and What the Base Model Leaves Out"
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
+      topCta={false}
+      labels={{ bestFor: "Fits", why: "What you're paying for", skip: "Wrong tablet if" }}
       topics={["mobile", "computing"]}
-      answer="Buy the 256GB 13-inch iPad Pro if the screen is the point: drawing, photo editing, or reading and annotating large documents. The base storage tier is a real compromise, though. It has fewer CPU cores and less memory than the 1TB and 2TB models, and most people will spend extra on a keyboard, a pencil and a faster charger. If you mainly browse and stream, a cheaper iPad does the same job."
+      answer="Get this one if the screen is the whole reason you want an iPad Pro: drawing, retouching photos, reading big PDFs with a pencil in your hand. Just be clear about what 256GB means here. It's the 9-core, 12GB version of the M5, and the 10-core chip with 16GB doesn't show up until you reach 1TB. If you mostly stream and browse, I'd save the money and buy a regular iPad."
       image={{ src: illustrationPath("tablet"), alt: "Illustration of a 13-inch tablet" }}
       cta={{ href: URL, note: "13-inch, M5, 256GB, Wi-Fi, Space Black. Check that the listing is new, not renewed." }}
-      bestFor="Artists, photo editors and note-takers who want the largest iPad screen"
+      bestFor="Illustrators, photo editors and heavy note-takers who want the biggest iPad panel"
       glance={[
-        ["Screen", "13-inch tandem OLED, 2752 x 2064, 10-120Hz"],
-        ["Chip (256GB tier)", "M5 with a 9-core CPU, 10-core GPU, 12GB memory"],
-        ["Thickness and weight", "5.1 mm; 579 g (Wi-Fi model)"],
-        ["Port", "One Thunderbolt / USB 4 port"],
-        ["In the box", "Tablet, USB-C cable, 20W adapter"],
+        ["Screen", "13-inch tandem OLED, 2752 x 2064 at 264 ppi, 10 to 120Hz"],
+        ["Chip at 256GB", "M5, 9-core CPU (3 performance, 6 efficiency), 10-core GPU, 12GB memory"],
+        ["Size", "5.1 mm thick, 579 g for the Wi-Fi model"],
+        ["Battery", "38.99 Wh; Apple rates it at up to 10 hours of web or video"],
+        ["Port", "One Thunderbolt / USB 4 (up to 40Gb/s)"],
+        ["In the box", "Tablet, 1 m USB-C cable, 20W adapter"],
       ]}
       why={[
-        "The 13-inch tandem OLED is the reason this tablet exists. It is the biggest, highest-contrast screen Apple puts in an iPad, and at 5.1 mm it is still light enough to hold in one hand for reading. For drawing and photo work, screen size matters more than raw chip speed, and the M5 has far more headroom than those apps need today.",
+        "It's the display. A 13-inch tandem OLED panel that Apple rates at 1000 nits full-screen for SDR and 2,000,000:1 contrast, in a slab only 5.1 mm thick. Nothing else Apple sells draws or reads as well.",
+        "The M5 is almost beside the point. I doubt Procreate, Lightroom or Notability come close to using it, so I wouldn't pay extra for chip speed. Pay for the glass.",
       ]}
       skip={[
-        "Skip it if the tablet will mostly be used for video, web and email. You would be paying for a screen and a chip you rarely use. Skip the 256GB tier specifically if you record or edit long 4K video on the device; that work needs more storage than this model has.",
+        "You mostly watch video, browse and answer email. That's an expensive way to do it, and a cheaper iPad handles all of it.",
+        "You shoot and cut long 4K video on the tablet itself. 256GB goes quickly, and you can't add storage later.",
       ]}
       sections={[
         {
-          heading: "What the 256GB tier gives up",
+          heading: "The 256GB model is a slightly different tablet",
           body: [
-            "Apple splits the iPad Pro line by storage, and the split is about more than space. According to Apple's specs, the 256GB and 512GB models get a 9-core CPU and 12GB of memory, while the 1TB and 2TB models get a 10-core CPU, 16GB of memory and the option of nano-texture glass. For drawing, notes and photo edits, the lower tier is not a bottleneck. For heavy multitrack video or large 3D files, it can be.",
-            "Storage is the tighter limit. Apps, offline video and a photo library fill 256GB faster than most people expect, and the storage cannot be upgraded later. If you plan to keep this iPad for five years, decide now whether your files live in the cloud or on the device.",
+            "Apple's spec sheet splits the M5 iPad Pro by storage, and most reviews skip over it. The 256GB and 512GB models have a 9-core CPU (3 super cores, 6 efficiency) and 12GB of unified memory. The 1TB and 2TB models get a 10-core CPU (4 super cores), 16GB and the nano-texture glass option.",
+            "For sketching, notes and photo work, that gap won't show up day to day. Where it bites is memory-hungry projects. Drawing apps tend to limit layer counts by canvas size and RAM, and a multi-camera video edit will want every gigabyte it can get.",
+            "The nano-texture point matters more than people expect. If you draw near a bright window or under office lighting, matte glass is the upgrade I'd care about, and you can't get it on this tier. Glossy glass plus a screen protector is the compromise.",
           ],
         },
         {
-          heading: "The real cost: what most buyers add",
+          id: "storage",
+          heading: "Storage is the real limit",
           body: [
-            "The box has the tablet, a cable and a 20W adapter. The extras below are not required, but they are what turns this into the laptop replacement or drawing tablet it is marketed as. Compare the total, not just the tablet price.",
+            "Offline downloads, a photo library and a handful of big creative apps fill 256GB faster than you'd guess. There's no card slot. The one USB-C port supports Thunderbolt / USB 4 speeds, so an external SSD is a reasonable fix, but it's one more thing to carry.",
+            "If you keep work in iCloud or a drive and treat the iPad as a window onto it, 256GB is fine. If you want everything on the device for five years, step up to 512GB. I'd rather do that than buy this tier and fight it.",
+          ],
+        },
+        {
+          heading: "What the box doesn't include",
+          body: [
+            "You get the tablet, a cable and a 20W adapter. That's it. Most people end up adding some of this:",
             <Table
               key="extras"
-              head={["Add-on", "Why people buy it", "Can you skip it?"]}
+              head={["Add-on", "What it's for", "Could you skip it?"]}
               rows={[
-                ["Apple Pencil Pro", "Drawing, handwriting and marking up PDFs", "Yes, if you only type and watch"],
-                ["Magic Keyboard", "Typing, a trackpad, and a second USB-C port for charging", "Yes; any Bluetooth keyboard works for basic typing"],
-                ["60W or faster USB-C charger", "Apple quotes fast charging only with a higher-wattage adapter than the 20W one included", "Yes, if overnight charging is fine"],
-                ["A case", "The aluminum shell is thin and the screen is large", "Only if it never leaves the desk"],
+                ["Apple Pencil Pro", "Squeeze, barrel roll and haptic feedback on top of the basics", "Yes, if you never draw or annotate"],
+                ["Apple Pencil (USB-C)", "Cheaper, works with hover on this iPad per Apple's compatibility page", "Maybe. Apple's spec page lists tilt sensitivity but not pressure sensitivity, which matters for illustration"],
+                ["Magic Keyboard", "Function row, big trackpad, and a USB-C port for pass-through charging", "Yes, any Bluetooth keyboard types fine"],
+                ["A 60W charger", "Apple's 50% in about 30 minutes figure assumes a 60W or higher adapter, not the 20W one", "Yes, if you charge overnight"],
+                ["A case or screen protector", "A 5.1 mm aluminum slab with a big glass front is easy to damage", "Only if it never leaves the desk"],
               ]}
             />,
+            "Add it up before you decide. A Magic Keyboard and a Pencil Pro can cost a good fraction of the tablet again, and that's the number to compare against a MacBook.",
           ],
         },
         {
-          heading: "13-inch or 11-inch?",
+          heading: "13-inch or 11-inch",
           body: [
-            "The 13-inch model is better for split-screen work, drawing at a larger scale and reading full-page PDFs without zooming. The 11-inch is easier to hold in bed and to carry in a small bag. If the tablet will live on a desk or in a backpack, pick the 13-inch. If you will hold it for hours at a time, try both sizes in a store first.",
+            "I'd take the 13 for drawing and for any work with two apps side by side. iPadOS 26's windowing makes the extra space useful in a way it wasn't a couple of years ago. The 11-inch wins on carrying and one-handed reading in bed.",
+            "At 579 g, the 13-inch is lighter than most 13-inch laptops by a long way, but it's still a lot to hold up at arm's length. If you read lying down, hold a friend's before you commit.",
+            "AppleInsider's reviewer put it bluntly: if you own the M4 13-inch, there's nothing here for you. I agree. The M5 is a small step, so it's an upgrade for people on older iPads, not on last year's.",
+          ],
+        },
+        {
+          heading: "Where it sits next to our other guides",
+          body: [
             <>
-              Not sure you need a Pro at all? Our{" "}
+              If you're only reading and streaming, our{" "}
               <a href="/best-cheap-tablets-under-150" className={link}>cheap tablets guide</a>{" "}
-              covers tablets for streaming and reading, and our{" "}
+              is the saner place to start. And if you really want a keyboard-first machine, the{" "}
               <a href="/best-macbooks-2026" className={link}>MacBook guide</a>{" "}
-              is the better place to start if a keyboard is the main way you will use it.
+              covers laptops that run full desktop software, which iPadOS still doesn't.
             </>,
           ],
         },
         {
-          heading: "One port: plan for it",
-          body: [
-            "There is a single Thunderbolt / USB 4 port. It is fast, and it can drive an external display, but you cannot charge, connect an SSD and use a monitor at the same time without a hub or the Magic Keyboard's pass-through port. If you edit photos from a camera card, budget for a USB-C card reader or hub.",
-          ],
-        },
-        {
-          heading: "Check these before you buy",
+          heading: "Listing checks",
           bullets: [
-            "The listing should say 13-inch, M5, 256GB and Wi-Fi. Cellular models cost more and weigh slightly more.",
-            "Make sure it is sold new. Renewed iPads appear in the same search results.",
-            "The Apple Pencil Pro is the current pencil for this model; older pencils may not pair. Check compatibility on Apple's site.",
-            "Recheck the live price on Amazon. It changes often.",
+            "Look for 13-inch, M5, 256GB, Wi-Fi in the title. Cellular models differ in weight and cost.",
+            "Make sure it says new. Renewed units show up in the same results.",
+            "The live price changes often, so check it on the product page.",
           ],
         },
       ]}
-      faqTitle="iPad Pro 13-inch (M5) questions"
+      faqTitle="Quick answers"
       faq={[
-        { q: "Is the 256GB iPad Pro enough?", a: "For drawing, notes, documents and streaming, yes. For storing large video projects on the device, no. Choose 512GB or more, or plan to work from an external drive." },
-        { q: "What is different on the 1TB and 2TB models?", a: "Apple lists a 10-core CPU and 16GB of memory for those tiers, plus the option of nano-texture glass. The 256GB model has a 9-core CPU and 12GB." },
-        { q: "Does it come with a fast charger?", a: "No. A 20W adapter is in the box. Apple quotes its fast-charge figure with a higher-wattage USB-C adapter, sold separately." },
-        { q: "Can it replace a laptop?", a: "For writing, email and photo editing, often yes, with a keyboard. For desktop apps that are not on iPadOS, no. A MacBook is simpler if a keyboard is the main way you work." },
+        { q: "Is 256GB enough?", a: "For drawing, notes, PDFs and streaming, yes. For long video projects stored on the device, no. Get 512GB or work off an external SSD." },
+        { q: "Why does Apple give the 1TB model a faster chip?", a: "It's how Apple tiers the line: 1TB and 2TB get a 10-core CPU and 16GB of memory, the lower tiers get 9 cores and 12GB. It's in the spec sheet, and it's a way of nudging people to the expensive models." },
+        { q: "Will my old Apple Pencil work?", a: "Only the Apple Pencil Pro and the Apple Pencil (USB-C) are listed for this model. A first or second-generation Pencil won't pair." },
+        { q: "Can it replace my laptop?", a: "For writing, email and photo edits, often. For desktop-only apps, no. If a keyboard is how you'll mostly work, a MacBook is the simpler buy." },
       ]}
       products={["Apple iPad Pro 13-inch (M5, 256GB)"]}
       dealBox={{ productName: "iPad Pro 13-inch (M5, 256GB)", href: URL }}

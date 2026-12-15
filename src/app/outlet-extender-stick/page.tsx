@@ -22,41 +22,46 @@ export default function Page() {
       eyebrow="Home"
       title={TITLE}
       description={DESCRIPTION}
+      updated="December 2026"
       topics={["home", "deals"]}
-      answer="An outlet extender stick plugs into a wall outlet hidden behind a couch, bed or desk and brings the sockets up to where you can reach them, without moving furniture. The one we link adjusts from about 23 to 35 inches, has 6 AC outlets plus USB ports and a 360° rotating head."
+      topCta={false}
+      labels={{ why: "Why it's handy", skip: "Don't use one for", bestFor: "Good for" }}
+      answer="You know the outlet: dead center behind the sofa, or pinned under a bed frame, and you've been unplugging the lamp to charge your phone because you can't be bothered to shove the furniture. An extender stick fixes that for not much money. This one telescopes from about 23 to 35 inches and puts six AC sockets and four USB ports within reach."
       image={{ src: illustrationPath("outlet"), alt: "Outlet extender stick behind a couch" }}
-      cta={{ href: AMAZON, note: "Price and stock change on Amazon." }}
-      bestFor="Outlets blocked by a sofa, bed or heavy desk"
+      cta={{ href: AMAZON, note: "Brand on the listing is ITOFOLK. Check the seller and current stock before you order." }}
+      bestFor="a hidden wall outlet behind a sofa, bed or heavy desk"
       glance={[
-        ["Length", "Adjustable, about 23 to 34.8 in"],
-        ["Outlets", "6 AC plus USB ports"],
-        ["Head", "Rotates 360°"],
-        ["Safety", "Overload switch with reset"],
+        ["Reach", "23 to 34.8 in, adjustable (listing)"],
+        ["Sockets", "6 AC, plus 2 USB-A and 2 USB-C"],
+        ["Head", "Rotates 360 degrees"],
+        ["Protection", "Overload switch with reset (listing)"],
+        ["Wattage", "Not stated clearly in the listing I read"],
       ]}
       why={[
-        "It solves one annoying problem cheaply: you stop crawling behind the sofa to plug in a lamp or a charger. Renters who cannot move furniture or add outlets get usable sockets at arm's height, and the USB ports charge a phone without a separate adapter.",
+        "It's a low-effort fix for renters. You can't cut a new outlet in a wall you don't own, and moving a loaded bookcase every time is silly. The pole sits flat against the wall, the head swivels, and the sockets end up at about armrest height.",
       ]}
       skip={[
-        "Skip it if you need a long run across a room (use a proper extension cord) or a surge protector for a TV and console setup on the floor.",
+        "Space heaters, hair dryers, air fryers and anything else that pulls a lot of power. A six-socket stick is for lamps, chargers and a router, not for heating elements.",
       ]}
       sections={[
         {
-          heading: "How an outlet extender stick works",
+          heading: "The part I'd read twice: safety",
           body: [
-            "The stick plugs straight into the wall outlet and telescopes upward behind the furniture, with the sockets at the top. The rotating head lets it fit an outlet that is mounted sideways or in a tight corner. Most people just let it rest against the wall; it needs no tools to install.",
+            "This is a power strip on a stick, and the same rules apply. A wall outlet in a typical US home is on a 15 or 20 amp circuit, and everything you plug into the stick shares that one outlet. The US Consumer Product Safety Commission's guidance on extension cords says overheating usually comes from overloading, and that anything running hot is a warning sign.",
+            "The listing says it has an overload switch with a reset, which is a good sign. It doesn't give me a clear wattage rating. I'd want that number printed on the product, and a UL, ETL or CSA mark, before I bought. If I couldn't find either, I'd pass.",
+            "One practical thing: don't bury it. If the sofa cushions press against warm sockets all evening, that's the wrong place for a loaded device. Leave air around it.",
           ],
         },
         {
-          heading: "What to check before you buy an outlet extender",
+          heading: "Measure before you click",
           bullets: [
-            "The shortest and longest length: measure from the outlet to the top of your sofa or headboard.",
-            "The number and type of outlets: AC only, or AC plus USB-A and USB-C.",
-            "Whether the head rotates and how far.",
-            "Overload protection, and the total load you plan to plug in.",
+            "Outlet to top of the sofa back or headboard. Add a few inches so the sockets clear the top.",
+            "How you'll use it. Phone chargers and a lamp are fine. A TV, console and sound system on the floor is a job for a surge protector.",
+            "Orientation of the outlet. If it's sideways or in a corner, the swivel head helps, though I'd still check that the plug fits flush against the wall.",
           ],
         },
         {
-          heading: "Outlet extender stick video",
+          heading: "Quick video look",
           body: [
             <div key="video" className="relative aspect-[16/9] w-full overflow-hidden rounded-2xl bg-muted">
               <iframe
@@ -71,11 +76,11 @@ export default function Page() {
           ],
         },
       ]}
-      faqTitle="Outlet extender questions"
+      faqTitle="Before you buy"
       faq={[
-        { q: "How do I reach an outlet behind a couch?", a: "Use an outlet extender stick. It plugs into the hidden outlet and raises the sockets to the top of the couch so you can plug things in without moving it." },
-        { q: "Is an outlet extender safe?", a: "Choose one with overload protection and do not plug in more than its rated load. Avoid running heaters or other high-power appliances through it." },
-        { q: "Can I use an outlet extender behind a bed?", a: "Yes. Measure from the outlet to the top of the headboard and choose a stick that reaches that height." },
+        { q: "Will it work behind a bed?", a: "Yes, if it's tall enough. Measure from the outlet to the top of the headboard, and compare that with the 23 to 35 inch range on the listing." },
+        { q: "Can I run a space heater through it?", a: "No. Heaters draw a lot of power and the CPSC specifically warns about overloading cords. Plug those straight into the wall." },
+        { q: "Does it replace a surge protector?", a: "Not necessarily. The listing mentions overload protection, which is a different thing. If you're protecting a TV or computer, buy a proper surge protector." },
       ]}
       products={["Outlet extender stick"]}
       dealBox={{ productName: "Outlet Extender Stick for Behind Couch", href: AMAZON }}

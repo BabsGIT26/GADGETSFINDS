@@ -47,85 +47,88 @@ export default function Page() {
       eyebrow="Internet"
       title="STARLINK Mini Kit: Who It Suits, and How to Power It Away From Home"
       description={DESCRIPTION}
-      updated="December 8, 2026"
+      updated="December 2026"
       topics={["home", "travel"]}
-      answer="The Starlink Mini is the Starlink to buy if the internet has to move with you: a van, a boat, a cabin or a job site. It draws little enough power to run from a car outlet or a portable power station. It is not the best choice for a fixed home, where a Standard Starlink or a wired connection gives more room for a busy household. You also need a Starlink service plan; the hardware alone does not get you online."
+      topCta={false}
+      labels={{ why: "Why the Mini, not the big dish", skip: "Not for you if", bestFor: "Made for" }}
+      answer="The Mini is a travel dish. That's the whole pitch. It's small enough for a backpack, it has the Wi-Fi router built in, and it sips power compared with the bigger Starlink kits. If your internet needs are at a fixed address, I'd look at the Standard kit or a wired line first. And remember the kit doesn't come with service: you pay Starlink separately for a plan."
       image={{ src: illustrationPath("gadget"), alt: "Illustration of a compact satellite dish" }}
-      cta={{ href: URL, note: "Hardware only. A Starlink service plan is bought separately from Starlink." }}
-      bestFor="RVs, vans, boats, remote work and off-grid backup"
+      cta={{ href: URL, note: "Hardware only. Starlink service is bought from Starlink." }}
+      bestFor="vans, boats, cabins and trips where nothing else gets a signal"
       glance={[
-        ["Size", "298.5 x 259 x 38.5 mm; about 1.1 kg"],
-        ["Router", "Built in, dual-band Wi-Fi 5, up to 128 devices"],
-        ["Power draw", "25-40W on average (Starlink)"],
-        ["Power input", "12-48V DC, or 100W USB-C PD with Starlink's cable"],
-        ["Weather rating", "IP67; -30 to 50°C"],
+        ["Size and weight", "298.5 x 259 x 38.5 mm, 1.10 kg (1.16 kg with kickstand)"],
+        ["Power", "25 to 40 W average, 12 to 48 V DC input"],
+        ["Wi-Fi", "Wi-Fi 5, dual-band, up to 128 devices, about 112 m² coverage"],
+        ["Field of view", "110 degrees"],
+        ["Weather", "IP67 with the DC cable and plug fitted, -30 to 50 C"],
       ]}
       why={[
-        "The Mini puts the dish and the Wi-Fi router in one flat unit about the size of a laptop. Bigger Starlink kits need a separate router and more power, which is fine on a roof and awkward in a backpack. The low power draw is the practical reason to choose it: it can run for a working day from the kind of battery many campers already carry.",
+        "I'd call this a Starlink for people who move. Everything is in one flat panel, so there's no separate router to carry and no motor to pack. Starlink's own spec sheet puts the average draw at 25 to 40 W, which is why a mid-size power station can keep it going for a working day.",
+        "The Verge's Thomas Ricker, who works remotely from a Sprinter van, said the Mini used less than half the energy of his larger Standard Actuated dish and router. His speed table is worth a look too: roughly 74 Mbps average download on the Mini at home, against about 148 on the bigger dish, and about 155 with the Mini on a van roof.",
       ]}
       skip={[
-        "Skip it if you want internet for one fixed home where fiber, cable or a Standard Starlink is available. Skip it too if your site has heavy tree cover: a small dish is more sensitive to obstructions, and no setting fixes a blocked view of the sky.",
+        "It's the wrong buy for a house that has good fiber or cable. It's also a poor choice under thick trees. The Mini's 110 degree field of view is narrow, and The Verge's review makes the same point: trees are the enemy.",
       ]}
       sections={[
         {
-          heading: "How long will it run on a battery?",
+          heading: "Power math, since that's what everybody asks",
           body: [
-            "Starlink rates the Mini at 25 to 40 watts on average. That makes battery planning simple arithmetic: divide the battery's usable watt-hours by the draw. The table below is our own estimate, with 15% taken off for conversion losses. Real numbers depend on weather, heating in cold conditions and how many devices are connected.",
+            "Take the usable watt-hours of your battery and divide by the draw. I knocked about 15% off for conversion losses. These are my estimates, not measured figures, and cold weather or snow melt can push consumption up.",
             <Table
               key="runtime"
-              head={["Battery capacity", "At 25W", "At 40W"]}
+              head={["Battery", "At 25 W", "At 40 W"]}
               rows={[
                 ["256 Wh", "about 8.5 hours", "about 5.5 hours"],
                 ["500 Wh", "about 17 hours", "about 10.5 hours"],
                 ["1,000 Wh", "about 34 hours", "about 21 hours"],
               ]}
             />,
-            "If you run it from a vehicle, use the DC input (12 to 48 volts) rather than an inverter: converting 12V to mains and back wastes power. Starlink also sells a USB-C cable for 100W USB-C PD power banks and chargers.",
+            "Feed it DC where you can. From a vehicle, a 12 V supply into the DC input avoids the inverter losses you'd get by going up to mains and back down. For a power bank you need 100 W USB-C PD (20 V, 5 A minimum) plus Starlink's USB-C to barrel cable, which is a separate accessory. The Verge made the same complaint about that cable.",
           ],
         },
         {
-          heading: "Starlink Mini or Standard Starlink?",
+          heading: "Mini vs the Standard kit",
           body: [
+            "Roughly: the Mini wins on weight, power draw and setup, and the Standard kit wins on raw speed. For one person working from a van I'd take the Mini without much thought. For a family at a rural property, I'd go Standard.",
             <Table
               key="vs"
-              head={["", "Starlink Mini", "Standard Starlink kit"]}
+              head={["", "Mini", "Standard kit"]}
               rows={[
-                ["Router", "Built into the dish", "Separate router box"],
-                ["Portability", "Backpack-sized, about 1.1 kg", "Larger dish, meant for a fixed mount"],
-                ["Power", "Low, runs on 12V DC", "Higher, usually mains power"],
-                ["Best for", "Travel, boats, backup", "A household that stays put"],
+                ["Router", "Built in", "Separate box"],
+                ["Moves easily", "Yes, 1.1 kg", "No, meant to stay mounted"],
+                ["Power", "25 to 40 W", "More; Ricker measured over double"],
+                ["Orientation", "Manual, with app help", "Motorized on some versions"],
               ]}
             />,
             <>
-              If you already have broadband and only need better Wi-Fi coverage at home, a satellite dish is the wrong tool. See our{" "}
-              <a href="/best-mesh-wifi-systems-2026" className={link}>mesh Wi-Fi guide</a>.
+              If what you actually need is better Wi-Fi inside a house that already has an internet line, don't buy a dish. Read the{" "}
+              <a href="/best-mesh-wifi-systems-2026" className={link}>mesh Wi-Fi guide</a> instead.
             </>,
           ],
         },
         {
-          heading: "What the spec sheet does not tell you",
+          heading: "Things that trip people up",
           body: [
-            "The plan matters as much as the hardware. Starlink sells different service plans for fixed and mobile use, and what you can do on the move depends on the plan you choose. Read the current plan terms on Starlink's site before you buy the kit.",
-            "The Mini has a 110-degree field of view and a small surface, so trees, roofs and canyon walls cause more dropouts than on a bigger dish. Use the Starlink app's obstruction check before you settle on a spot.",
-            "Wi-Fi 5 is fine for a few laptops and phones. For a large house with many people streaming, connect the Mini to a separate router or mesh system through its Ethernet port.",
+            "The plan. Starlink offers different plans for fixed and mobile use, and the terms change, so read the current page on Starlink's site before ordering the hardware.",
+            "Weatherproofing has a catch. Starlink's sheet rates it IP67 only with the DC cable and plug installed, and says it's no longer IP67 with a standard RJ45 cable. If you want Ethernet to your own router in the rain, think about that.",
+            "The kickstand is for a table or the ground. Ricker noted the Mini is so light it might blow away. On a roof you want a proper mount.",
           ],
         },
         {
-          heading: "Check these before you buy",
+          heading: "Listing check",
           bullets: [
-            "The listing should say Starlink Mini Kit, sold new.",
-            "Confirm Starlink service is available where you will use it, and which plan you need.",
-            "Check what is in the box: kickstand, DC cable and power supply. The USB-C power cable may be sold separately.",
-            "Plan a mount: the kickstand is for the ground or a table, not for a moving vehicle.",
+            "It should read Starlink Mini Kit and ship new.",
+            "In the box per Starlink: the dish with built-in Wi-Fi, kickstand, pipe adapter and flat mount, a 15 m DC cable and a power supply.",
+            "Check that Starlink service covers the region you'll actually use it in.",
           ],
         },
       ]}
-      faqTitle="STARLINK Mini Kit questions"
+      faqTitle="Questions I'd ask first"
       faq={[
-        { q: "Does the Starlink Mini need a subscription?", a: "Yes. You need an active Starlink service plan. The kit alone does not connect to the internet." },
-        { q: "Can the Starlink Mini run from a car?", a: "Yes. It accepts 12 to 48V DC, so it can run from a vehicle's 12V supply with the right cable, or from a portable power station." },
-        { q: "How much power does it use?", a: "Starlink rates it at 25 to 40 watts on average." },
-        { q: "Is it waterproof?", a: "It is rated IP67 with the cable and plug fitted, and for temperatures from -30 to 50°C." },
+        { q: "Do I have to pay for service?", a: "Yes. The kit alone gets you nowhere. You need an active Starlink plan." },
+        { q: "Can I run it from my car?", a: "It takes 12 to 48 V DC, so yes, with the right cable. Starlink's spec sheet lists the input as 12 to 48 V at 60 W." },
+        { q: "Does it work in the rain?", a: "The sheet lists IP67 with the DC cable and plug installed and an operating range of -30 to 50 C. Keep that cable setup in mind." },
+        { q: "Is the built-in Wi-Fi enough for a house?", a: "Starlink says up to 112 m² and 128 devices. For a bigger place, I'd plug the Mini's Ethernet port into your own router or mesh system." },
       ]}
       products={["STARLINK Mini Kit"]}
       dealBox={{ productName: "STARLINK Mini Kit", href: URL }}
