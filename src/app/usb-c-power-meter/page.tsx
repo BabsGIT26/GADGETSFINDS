@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
     title: "USB-C Power Meter: What It Shows and Tips",
-    description: "Eversame USB-C power meter: an inline tester with a color screen showing volts, amps and watts from 4.5\u201324V and 0\u20133A. Who needs one, limits and how to use it.",
+    description: "Eversame USB-C power meter: an inline tester with a color screen showing volts, amps and watts from 4.5 to 24V and 0 to 3A. Who needs one, limits and how to use it.",
     kind: "meter",
     cardTitle: "Eversame USB-C Power Meter",
   });
@@ -20,45 +20,58 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/meter.svg",
   "category": "Tools",
   "name": "Eversame USB-C Power Meter",
-  "intro": "The Eversame USB-C power meter is a small inline tester that sits between a charger and a device and shows the voltage, current and power flowing through the cable on a 1.44-inch colour screen. It reads 4.5 to 24V and 0 to 3A, and comes with a short braided USB-C cable.",
-  "short": "A USB-C power meter is the simplest way to answer questions like is my phone actually fast charging, is this cable bad, or how many watts does my laptop draw. This Eversame model covers everyday phone and small-laptop charging well. It is limited to 3A (up to about 60W at 20V) and 24V, so it cannot read high-power 100W-plus laptop charging, and it is directional, so plug it in the right way round.",
-  "whoFor": "Power meters are handy for gadget fans who buy several chargers and cables, parents trying to work out which cable in the drawer is the slow one, and anyone checking whether a charger delivers what it claims. They are also useful for spotting a failing power bank or a phone that charges slowly because of a dirty port.",
+  "headings": {
+    "whoFor": "Who needs a cable tester",
+    "goodFit": "Reasons to buy",
+    "skipIf": "Reasons to pass",
+    "specs": "What the PD-ES reads",
+    "details": "What the numbers mean",
+    "strengths": "What I like on paper",
+    "drawbacks": "What bugs me",
+    "alternatives": "Things to test with it",
+    "tips": "Using it without confusion"
+  },
+  "intro": "This is the Eversame PD-ES, a small inline tester that sits between a charger and whatever you're charging. A 1.44-inch colour screen shows volts, amps and watts as they pass through. It reads 4.5 to 24V and up to 3A, and ships with a 50 cm braided USB-C cable.",
+  "short": "It's a cheap way to stop guessing about chargers and cables. Good for phones, earbuds and small-laptop chargers. It tops out at 3A, so don't buy it expecting to read a 100W laptop brick at full tilt.",
+  "whoFor": "Anyone with a drawer of unlabeled cables. Once you've got five or six, one of them is almost certainly slow, and this is the quickest way to find out which. It also settles arguments about whether a charger actually does what the box says. If you own one charger and one cable, honestly, skip it.",
   "goodFit": [
-    "want to check if a phone is fast charging",
-    "need to find slow or damaged cables",
-    "compare chargers and power banks",
-    "are curious how much power gadgets draw"
+    "Have mystery cables and want to sort the good from the bad",
+    "Wonder whether your phone is really fast charging",
+    "Like checking what a power bank actually delivers"
   ],
   "skipIf": [
-    "need to measure 100W, 140W or 240W charging",
-    "want detailed protocol analysis and data logging",
-    "only own one charger and cable",
-    "want a meter that works in both directions automatically"
+    "Charge a 100W or 140W laptop and want to see the whole load",
+    "Need Bluetooth or an app",
+    "Expect it to work when plugged in either way round"
   ],
   "specs": [
     [
+      "Model",
+      "Eversame PD-ES"
+    ],
+    [
       "Voltage range",
-      "4.5–24V"
+      "4.5 to 24V"
     ],
     [
       "Current range",
-      "0–3A"
+      "0 to 3A"
     ],
     [
       "Max measurable power",
-      "About 60W (20V × 3A); 24V × 3A is the upper input limit"
+      "About 60W (20V × 3A)"
     ],
     [
       "Display",
-      "1.44-inch colour LCD"
+      "1.44-inch colour LCD, rotatable, 4 buttons"
     ],
     [
-      "Readings",
-      "Voltage, current, power, plus capacity and energy totals"
+      "Screens",
+      "Main readout, protocol ID, data recording, cable resistance, voltage and current graphs, settings"
     ],
     [
-      "Fast-charge triggering",
-      "QC 2.0 and QC 3.0"
+      "Protocol detection",
+      "PD 2.0/3.0 and QC 2.0/3.0 (per listing)"
     ],
     [
       "Included",
@@ -66,107 +79,108 @@ const DATA: ProductGuideData = {
     ],
     [
       "Orientation",
-      "Directional: one side to the charger, the other to the device"
+      "Fixed input and output, single-sided USB-C"
+    ],
+    [
+      "Connectivity",
+      "None. No Bluetooth or app"
     ]
   ],
-  "specsNote": "Specs are taken from the Eversame listing and included manual. We could not reach an official Eversame product page.",
+  "specsNote": "Pulled from the Eversame PD-ES listing text and a retailer spec page. I couldn't find a maker page, so every figure here is seller listing text that I haven't been able to confirm independently.",
   "details": [
-    "Charging is a negotiation. A USB-C charger offers several voltage and current levels, and the device picks one. A power meter shows the result: for example, 9V at 2.2A is about 20W, typical of iPhone fast charging, while 5V at 1A means the phone has fallen back to slow charging. If the reading is low, try another cable first; it is the most common cause.",
-    "Because this model is rated to 3A, it can only pass standard USB-C current. Cables and chargers rated for 5A, used for 100W and higher laptop charging, need a 5A meter. Plugging a 100W laptop through this meter will limit it to 3A, which still works but slower, and you will not see the full figure.",
-    "The meter has a defined input and output side. Plug the charger into the input and the cable to the device into the output. Reversed, it may not show readings or pass power correctly. Leave it in place only for testing, not as a permanent adapter."
+    "What you're looking at is a negotiation result. A charger offers several voltage and current pairs and the phone picks one. So 9V at 2.2A is roughly 20W, which looks like a normal iPhone fast charge, and 5V at 1A means it dropped back to slow charging. Before you blame the charger, swap the cable. A worn or cheap cable is a more common cause than a bad brick.",
+    "The 3A ceiling matters. At 20V that's 60W. A 100W laptop charger needs a 5A cable, and the meter can't pass that, so what you'd see is capped. For testing a phone charger or a 45W laptop charger, fine. For anything larger, you need a 5A meter.",
+    "It has quirks. The listing itself warns that it's a single-sided design: if the screen stays dark, flip the USB-C plug over. One reviewer on a retailer listing also said amps sometimes didn't register until the cable was turned around. And the input side and output side are not interchangeable. Screen goes dark after about 30 seconds to save power."
   ],
   "strengths": [
     [
-      "Answers charging questions fast",
-      "See volts, amps and watts at a glance."
+      "Shows what's actually happening",
+      "Volts, amps and watts at once, plus running mAh and mWh totals when you're timing a power bank."
     ],
     [
-      "Finds bad cables",
-      "Swap cables while watching the reading to spot slow ones."
+      "Cable resistance test",
+      "More useful than it sounds if you've got a pile of unmarked cables."
     ],
     [
-      "Colour screen",
-      "Easy to read and shows running energy totals."
-    ],
-    [
-      "Cable included",
-      "Comes with a short braided USB-C cable."
-    ],
-    [
-      "Cheap",
-      "Costs about the same as a decent cable."
+      "Good cable in the box",
+      "A 50 cm braided USB-C cable comes with it, which saves a purchase."
     ]
   ],
   "drawbacks": [
     [
-      "3A limit",
-      "Cannot measure 100W-plus charging accurately."
+      "3A ceiling",
+      "Past about 60W it won't show you the real number."
     ],
     [
-      "24V max",
-      "USB PD 3.1 extended power (28V and above) is out of range."
+      "24V ceiling",
+      "Newer 28V and higher USB PD 3.1 profiles are out of range."
     ],
     [
-      "Directional",
-      "Must be plugged in the right way round."
+      "Fussy about orientation",
+      "Input and output are fixed, and some owners say they had to flip the cable to get a reading."
     ],
     [
-      "Basic features",
-      "No data logging or detailed protocol analysis."
+      "No app or Bluetooth",
+      "The listing says so itself. Logged data stays on the device."
+    ],
+    [
+      "Seller specs only",
+      "I couldn't find a maker page, so numbers like accuracy are taken on trust."
     ]
   ],
   "alternatives": [
     {
       "href": "/mini-gan-charger-65w",
       "name": "UGREEN Nexode 65W 3-port charger",
-      "text": "a charger worth testing: see how its power splits between ports."
+      "text": "the obvious thing to test. Plug two devices in and watch how the power splits."
     },
     {
       "href": "/ugreen-nexode-mini-30w",
       "name": "UGREEN Nexode 30W charger",
-      "text": "check what your phone actually draws from a 30W charger."
+      "text": "see what your phone really draws before deciding if you need more than 30W."
     },
     {
       "href": "/usb-c-cable-organizer",
       "name": "UGREEN magnetic cable clips",
-      "text": "once you know which cables are good, keep them tidy."
+      "text": "once the good cables are sorted from the bad, this keeps the good ones from tangling."
     },
     {
       "href": "/best-portable-chargers-for-travel",
       "name": "Best portable chargers for travel",
-      "text": "power banks you can test with the meter."
+      "text": "power banks to run a mAh test on."
     }
   ],
   "tips": [
-    "Plug the charger into the meter's input side and the device into the output side.",
-    "Test cables one at a time with the same charger and phone to compare fairly.",
-    "Check readings when the phone battery is below 50%; phones charge slowly when nearly full.",
-    "Remember the 3A limit when testing laptop chargers.",
-    "Reset the capacity counter before measuring how much a power bank delivers."
+    "Always charger to input, device to output. If the screen stays dark, flip the cable before assuming it's dead.",
+    "Use one charger and one phone while comparing cables, or the test means nothing.",
+    "Test below 50% battery. Phones taper off when they're nearly full, which looks like a bad cable but isn't.",
+    "Reset the mAh counter before timing a power bank.",
+    "Don't leave it on as a permanent adapter."
   ],
   "faq": [
     {
-      "q": "What does a USB-C power meter show?",
-      "a": "Voltage, current and power, plus running totals of capacity (mAh) and energy (Wh). That tells you how fast a device is charging."
+      "q": "Can I check a 100W laptop charger with it?",
+      "a": "Not properly. The meter reads up to 3A, so about 60W at 20V. You need a 5A-rated meter for that."
     },
     {
-      "q": "Can it measure 100W laptop charging?",
-      "a": "No. It reads up to 3A, so about 60W at 20V. High-power laptop charging needs a 5A-rated meter."
+      "q": "The screen stays blank. Is it broken?",
+      "a": "Probably not. Check that the charger goes into the input side, then flip the USB-C cable over. The listing says the tester is single-sided by design."
     },
     {
-      "q": "Why does it show nothing when I plug it in?",
-      "a": "Check the direction. The charger goes into the input side and the device into the output side."
-    },
-    {
-      "q": "Can it tell me if my cable is bad?",
-      "a": "Yes. Try different cables with the same charger and phone; a bad cable shows lower current or slow-charging voltage."
-    },
-    {
-      "q": "Does it slow down charging?",
-      "a": "It passes power through, but it limits current to 3A. For phones and most small devices, that has no effect."
+      "q": "How do I know if a cable is bad?",
+      "a": "Same charger, same phone, different cables. A weak cable shows lower current or a drop to 5V. The built-in resistance test gives you a number to compare."
     }
   ],
-  "sources": []
+  "sources": [
+    {
+      "label": "DokkanTech: Eversame PD-ES USB-C power meter specs",
+      "url": "https://www.dokkantech.com/products/eversame-usb-c-power-meter-tester-with-braided-usb-c-to-usb-c-cable"
+    },
+    {
+      "label": "Retailer listing text for the Eversame USB-C power meter tester",
+      "url": "https://digitalcorp.org/product/eversame-usb-c-power-meter-tester-voltmeter-ammeter-load-tester-voltage-and-current-monitor-with-braided-c-to-c-cable-1-5ft-50cm-test-cable-speed-pd-2-0-3-0-qc-2-0-3-0-4-0"
+    }
+  ]
 };
 
 export default function Page() {

@@ -2,7 +2,7 @@ import Link from "next/link";
 import Header from "@/components/common/Header";
 import Footer from "@/app/homepage/components/Footer";
 import AmazonDealBox from "@/components/common/AmazonDealBox";
-import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
 import { EYEBROW, H1 } from "@/lib/layout";
 import GuideFaq, { ShortAnswer, type FaqItem } from "@/components/common/GuideFaq";
 import Byline from "@/components/common/Byline";
@@ -28,6 +28,8 @@ export type ProductGuideData = {
   sources: { label: string; url: string }[];
   back?: { href: string; label: string };
   updated?: string;
+  /** Per-page wording for the section headings, so the guides do not all share one template. */
+  headings?: { whoFor?: string; goodFit?: string; skipIf?: string; specs?: string; details?: string; strengths?: string; drawbacks?: string; alternatives?: string; tips?: string };
 };
 
 const h2 = "text-2xl md:text-3xl font-bold text-foreground mt-12 mb-4";
@@ -36,6 +38,7 @@ const p = "text-foreground/80 leading-relaxed mb-4";
 /** Shared layout for single-product guides. Prices come only from the live API, with an "as of" time. */
 export default function ProductGuide({ data }: { data: ProductGuideData }) {
   const back = data.back ?? { href: "/mini-gadgets", label: "Mini Gadgets" };
+  const hd = data.headings ?? {};
   return (
     <>
       <Header />
@@ -50,38 +53,30 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
           <Byline updated={data.updated ?? "December 2026"} />
           <p className="text-muted-foreground mb-6 leading-relaxed">{data.intro}</p>
 
-          <LivePrice url={data.amazon} className="mb-3" />
-
-          <div className="mb-6">
-            <a href={data.amazon} rel="sponsored nofollow noopener" className="inline-block bg-amber-400 hover:bg-amber-500 text-black font-bold px-6 py-3 rounded-md">
-              VIEW ON AMAZON
-            </a>
-          </div>
-
           <div className="mb-10 flex justify-center">
             <ProductPhoto url={data.amazon} fallback={data.fallback} alt={data.name} />
           </div>
 
           <ShortAnswer>{data.short}</ShortAnswer>
 
-          <h2 className={h2}>Who it is for</h2>
+          <h2 className={h2}>{hd.whoFor ?? "Who it is for"}</h2>
           <p className={p}>{data.whoFor}</p>
           <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div className="rounded-xl border border-border bg-card p-5">
-              <h3 className="font-semibold text-foreground mb-2">A good fit if you</h3>
+              <h3 className="font-semibold text-foreground mb-2">{hd.goodFit ?? "A good fit if you"}</h3>
               <ul className="list-disc pl-5 text-foreground/80 space-y-1">
                 {data.goodFit.map((t) => <li key={t}>{t}</li>)}
               </ul>
             </div>
             <div className="rounded-xl border border-border bg-card p-5">
-              <h3 className="font-semibold text-foreground mb-2">Skip it if you</h3>
+              <h3 className="font-semibold text-foreground mb-2">{hd.skipIf ?? "Skip it if you"}</h3>
               <ul className="list-disc pl-5 text-foreground/80 space-y-1">
                 {data.skipIf.map((t) => <li key={t}>{t}</li>)}
               </ul>
             </div>
           </div>
 
-          <h2 className={h2}>Key specs</h2>
+          <h2 className={h2}>{hd.specs ?? "Key specs"}</h2>
           <div className="overflow-x-auto rounded-xl border border-border mb-3">
             <table className="w-full text-sm">
               <tbody>
@@ -96,24 +91,24 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
           </div>
           <p className="text-xs text-muted-foreground mb-4">{data.specsNote}</p>
 
-          <h2 className={h2}>What to know before you buy</h2>
+          <h2 className={h2}>{hd.details ?? "What to know before you buy"}</h2>
           {data.details.map((t) => <p key={t.slice(0, 40)} className={p}>{t}</p>)}
 
-          <h2 className={h2}>Strengths</h2>
+          <h2 className={h2}>{hd.strengths ?? "Strengths"}</h2>
           <ul className="space-y-3 mb-4">
             {data.strengths.map(([t, d]) => (
               <li key={t} className="text-foreground/80 leading-relaxed"><strong className="text-foreground">{t}.</strong> {d}</li>
             ))}
           </ul>
 
-          <h2 className={h2}>Drawbacks</h2>
+          <h2 className={h2}>{hd.drawbacks ?? "Drawbacks"}</h2>
           <ul className="space-y-3 mb-4">
             {data.drawbacks.map(([t, d]) => (
               <li key={t} className="text-foreground/80 leading-relaxed"><strong className="text-foreground">{t}.</strong> {d}</li>
             ))}
           </ul>
 
-          <h2 className={h2}>Alternatives on Gadgets Finds</h2>
+          <h2 className={h2}>{hd.alternatives ?? "Alternatives on Gadgets Finds"}</h2>
           <ul className="space-y-3 mb-4">
             {data.alternatives.map((a) => (
               <li key={a.href} className="text-foreground/80 leading-relaxed">
@@ -122,7 +117,7 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
             ))}
           </ul>
 
-          <h2 className={h2}>Tips before and after you buy</h2>
+          <h2 className={h2}>{hd.tips ?? "Tips before and after you buy"}</h2>
           <ul className="list-disc pl-5 text-foreground/80 space-y-2 mb-10">
             {data.tips.map((t) => <li key={t} className="leading-relaxed">{t}</li>)}
           </ul>

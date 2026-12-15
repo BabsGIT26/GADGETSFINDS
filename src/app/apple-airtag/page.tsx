@@ -21,149 +21,163 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/tracker.svg",
   "category": "Tracking",
   "name": "Apple AirTag (2nd generation)",
-  "intro": "Apple's second-generation AirTag, announced in January 2026, keeps the same small coin shape as the original but adds a newer Ultra Wideband chip for longer-range Precision Finding, a louder speaker and upgraded Bluetooth. It works with the Find My network, which uses hundreds of millions of nearby Apple devices to report where a lost item is.",
-  "short": "For iPhone owners, the 2nd-generation AirTag is the simplest way to keep track of keys, bags and luggage. It needs no charging for about a year, finds items from farther away than the first model with a recent iPhone, and plugs into Find My with no extra app. It does not work with Android phones, and it needs a holder to attach to most things.",
-  "whoFor": "The AirTag is built for people already using an iPhone, and ideally a recent one. Precision Finding, the on-screen arrow that guides you to the tag, is where the new model improves the most, and that extended range needs an iPhone 15 or later or iPhone Air (Apple excludes the 16e and 17e from the longer range). Older iPhones still find the tag, just with the earlier range. If your household mixes iPhone and Android, a tracker that can choose between Find My and Google's Find Hub may suit you better.",
+  "headings": {
+    "whoFor": "Is it for you",
+    "goodFit": "A smart buy if you",
+    "skipIf": "A poor fit if you",
+    "specs": "What Apple lists",
+    "details": "How it finds things, and where it can't",
+    "strengths": "What's better this time",
+    "drawbacks": "What hasn't changed",
+    "alternatives": "Other ways to not lose things",
+    "tips": "Getting it set up"
+  },
+  "intro": "Apple's second-generation AirTag arrived in January 2026 in the same coin shape as the original. Inside, it has a newer Ultra Wideband chip, a louder speaker and an upgraded Bluetooth chip. It reports its position through Apple's Find My network, which means other people's iPhones do the legwork when yours is out of range.",
+  "short": "If you own an iPhone, this is still the default tracker, and the update is more than cosmetic. The finding arrow works from farther away and the chime is easier to hear. If you use Android, forget it. And if you already own a first-gen AirTag that works fine, I wouldn't rush to replace it.",
+  "whoFor": "iPhone people who lose keys, bags or suitcases. The headline improvement, longer Precision Finding range, only applies with an iPhone 15 or newer or iPhone Air; Apple excludes the 16e and 17e. Older iPhones still locate the tag, with the earlier range. A household that mixes iPhone and Android is a poor fit, because only Apple devices can set one up.",
   "goodFit": [
-    "use an iPhone and want setup with one tap",
-    "lose keys, bags or luggage and want an arrow that leads you to them",
-    "prefer a coin battery you can swap yourself over recharging",
-    "want unknown-tracker alerts and anti-stalking protections built in"
+    "Use an iPhone, ideally a recent one",
+    "Want a battery you can swap yourself",
+    "Check luggage on flights and want to share its location with an airline",
+    "Lose things in big spaces where range matters"
   ],
   "skipIf": [
-    "use Android as your main phone",
-    "want to slip a tracker into a wallet card slot (the AirTag is 8 mm thick)",
-    "do not want to buy a holder or key ring as well",
-    "need live GPS tracking for a car, child or pet"
+    "Use Android as your main phone",
+    "Want a tracker for a wallet slot. This one is 8 mm thick",
+    "Hate buying a holder. There's no keyring hole",
+    "Want real-time GPS for a pet or a car"
   ],
   "specs": [
     [
       "Size",
-      "31.9 mm diameter × 8.0 mm thick"
+      "31.9 mm across, 8.0 mm thick"
     ],
     [
       "Weight",
       "11.8 g"
     ],
     [
-      "Water and dust resistance",
-      "IP67"
+      "Water and dust",
+      "IP67, 1 m for up to 30 minutes"
     ],
     [
       "Battery",
-      "User-replaceable CR2032 coin cell"
+      "User-replaceable CR2032"
     ],
     [
-      "Wireless",
-      "Second-generation Ultra Wideband chip, upgraded Bluetooth, NFC for Lost Mode"
+      "Radios",
+      "Second-generation Ultra Wideband, upgraded Bluetooth, NFC for Lost Mode"
     ],
     [
-      "Precision Finding range",
-      "Up to 50% farther than 1st gen with iPhone 15 or later or iPhone Air (not iPhone 16e or 17e), iOS 26"
+      "Precision Finding",
+      "Up to 50% farther than the previous generation (iPhone 15 or later, iPhone Air, not 16e or 17e)"
     ],
     [
       "Speaker",
-      "About 50% louder, audible up to 2× farther (Apple figures)"
+      "50% louder, audible from up to 2x farther (Apple)"
+    ],
+    [
+      "Requires",
+      "iPhone on iOS 26 or iPad on iPadOS 26, plus an Apple Account"
     ],
     [
       "Apple Watch",
-      "Precision Finding on Apple Watch Series 9, Ultra 2 or later with watchOS 26.2.1"
+      "Precision Finding on Series 9 or later and Ultra 2 or later, watchOS 26.2.1"
     ],
     [
-      "Network",
-      "Apple Find My"
+      "Temperature",
+      "-20 to 60°C operating"
     ]
   ],
-  "specsNote": "Specs and requirements are from Apple's January 2026 newsroom announcement and Apple Support's AirTag (2nd generation) tech specs page.",
+  "specsNote": "All from Apple's newsroom post of January 2026 and Apple Support's tech specs page for the 2nd-generation AirTag. These are Apple's own figures.",
   "strengths": [
     [
-      "Better Precision Finding",
-      "The newer UWB chip extends the range where your iPhone can point you directly to the tag, which matters in big rooms, car parks and airports."
+      "Precision Finding range",
+      "The most meaningful upgrade, though only with a recent iPhone."
     ],
     [
-      "Louder speaker",
-      "Apple says the speaker is about 50% louder and can be heard from up to twice as far away, helpful when keys are under a cushion."
+      "A louder chime",
+      "Apple says 50% louder. Good news for keys under cushions."
     ],
     [
-      "Huge finding network",
-      "Find My uses nearby Apple devices to report a lost AirTag's location anonymously, which works well in towns and cities."
+      "Find My network",
+      "Hard to beat for reach in cities."
     ],
     [
-      "No charging routine",
-      "A standard CR2032 battery typically lasts around a year and costs little to replace."
+      "Replaceable battery",
+      "A CR2032 from a shop, no charging."
     ],
     [
-      "Privacy protections",
-      "Unknown-tracker alerts on iPhone and Android help stop AirTags being used to follow people."
+      "Share Item Location",
+      "Useful for luggage."
     ]
   ],
   "drawbacks": [
     [
       "iPhone only",
-      "You need an Apple device to set up and locate an AirTag; Android phones can only detect unknown tags."
+      "Android phones can only warn you about unknown tags."
     ],
     [
-      "No built-in loop",
-      "There is no hole for a key ring, so most people buy a holder, which adds to the cost."
+      "No keyring hole",
+      "Plan to buy a holder."
     ],
     [
-      "Too thick for wallets",
-      "At 8 mm it creates a bulge in slim wallets; card-shaped trackers fit better there."
+      "8 mm thick",
+      "Awkward in wallets."
     ],
     [
-      "Not real-time GPS",
-      "Location updates depend on nearby Apple devices, so remote areas can show old locations."
+      "Not live tracking",
+      "Update frequency depends on passing Apple devices."
     ]
   ],
   "alternatives": [
     {
       "href": "/keysmart-smartcard-tracker",
       "name": "KeySmart SmartCard Gen 3",
-      "text": "a 1.8 mm rechargeable card tracker for wallets, available in versions for Find My or Google Find Hub."
+      "text": "a card-shaped tracker for wallets. It's the one to get if the AirTag's thickness is the problem."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "small everyday-carry ideas, including accessories that pair well with a tracker."
+      "text": "a few small carry items to pair with it."
     },
     {
       "href": "/led-keychain-light",
       "name": "RovyVon Aurora A8 keychain light",
-      "text": "a good companion on the same key ring if you want a light as well as a tracker."
+      "text": "hangs on the same ring."
     },
     {
       "href": "/magnetic-phone-stand-wallet",
       "name": "ESR magnetic wallet stand",
-      "text": "if your main worry is losing cards, keeping them on the phone is another option."
+      "text": "cards that stay on the phone instead of the wallet."
     }
   ],
   "tips": [
-    "Update to iOS 26 or later before setup to get the new Precision Finding range and features.",
-    "Turn on Lost Mode in Find My as soon as something goes missing, so anyone who taps the AirTag with an NFC phone sees your message.",
-    "Use Share Item Location to give an airline a temporary link if checked luggage is delayed.",
-    "Some CR2032 batteries have a bitter coating that can stop them making contact; if a new battery does not work, try another brand.",
-    "Keep AirTags out of reach of small children because the coin battery is dangerous if swallowed."
+    "Update to iOS 26 first. Apple lists it as a requirement.",
+    "Turn on Lost Mode the minute something goes missing. Anyone who taps the tag with an NFC phone sees your message.",
+    "If a new battery doesn't work, try a different brand. Some coin cells have a coating that blocks contact.",
+    "Keep it away from small children. A coin cell is a swallowing hazard."
   ],
   "faq": [
     {
-      "q": "What is new in the 2nd-generation AirTag?",
-      "a": "Apple lists a second-generation Ultra Wideband chip for up to 50% more Precision Finding range with supported iPhones, a speaker about 50% louder, upgraded Bluetooth, and Precision Finding from a supported Apple Watch."
+      "q": "What's actually new?",
+      "a": "A second-gen Ultra Wideband chip for up to 50% more Precision Finding range, a speaker 50% louder, upgraded Bluetooth, and Precision Finding on a supported Apple Watch."
     },
     {
-      "q": "Does the new AirTag work with older iPhones?",
-      "a": "Yes, it works with iPhones that support the current iOS, but the longer Precision Finding range needs iPhone 15 or later or iPhone Air, excluding iPhone 16e and 17e."
+      "q": "Does it work with an iPhone 14?",
+      "a": "It works with phones that run iOS 26. The longer range needs an iPhone 15 or newer, or an iPhone Air, per Apple's footnote."
     },
     {
-      "q": "Can I use an AirTag with Android?",
-      "a": "No. Android phones can detect an unknown AirTag travelling with them, but you need an Apple device to set one up and find it."
+      "q": "Can I use one with Android?",
+      "a": "No. Android phones can warn you if an unknown AirTag is traveling with you, but they can't set one up."
     },
     {
-      "q": "How long does the battery last and can I replace it?",
-      "a": "It uses a standard CR2032 coin cell that you can replace yourself. Battery life depends on use; about a year is typical for coin-cell trackers. Find My warns you when it is low."
+      "q": "Can I drop it in water?",
+      "a": "Apple rates it IP67, which means up to 1 metre for 30 minutes. It's not made for swimming."
     },
     {
-      "q": "Is the AirTag waterproof?",
-      "a": "It is rated IP67, which covers dust and immersion in shallow water for a short time. It is not meant for swimming or long submersion."
+      "q": "How does it help with lost luggage?",
+      "a": "Share Item Location gives an airline a temporary link to the tag's position. Apple says it expires after seven days."
     }
   ],
   "sources": [
@@ -177,9 +191,10 @@ const DATA: ProductGuideData = {
     }
   ],
   "details": [
-    "Precision Finding uses Ultra Wideband radio to measure the distance and direction between your iPhone and the tag, then shows an arrow and the distance on screen. The second-generation chip extends that range by up to 50% with supported iPhones, which means the arrow appears sooner when you are hunting for keys across a large house or a bag on a busy luggage belt. With older iPhones you still get the Find My map and the sound, just not the extra range.",
-    "When an AirTag is out of Bluetooth range of your devices, it relies on the Find My network. Any nearby Apple device can pick up its signal and report the location to you, encrypted and anonymous. That works very well in cities and airports and less well in remote places, where updates can be hours apart. It is not a live GPS tracker and is not designed for tracking people or pets in real time.",
-    "The AirTag has no hole or loop of its own. Apple and many other brands sell key rings, luggage tags and adhesive holders; budget for one when you buy the tag. Apple's FineWoven key ring is shown in the launch photos, but any holder made for the AirTag shape fits the new model."
+    "The arrow on your iPhone comes from Ultra Wideband. The chip measures distance and direction to the tag. Apple says the second-gen chip lets Precision Finding start from up to 50 percent farther away than before. In practice that's the difference between hunting for a bag across a car park with just a sound, or already having an arrow pointing at it.",
+    "When the tag isn't near your phone, Find My takes over. Passing Apple devices detect the tag over Bluetooth and report an approximate location, anonymously, back to you. It works well where there are lots of people. In a remote place, updates can be hours apart. This isn't a live GPS tracker, and Apple says it's meant for objects, not people or pets.",
+    "Share Item Location is the feature I'd actually remember. You can give an airline a temporary link to your bag's position. Apple quotes SITA as saying airlines using it saw baggage delays fall by 26 percent. That's Apple's press release, relaying a third party, so take it as indicative. The link expires after seven days.",
+    "Some practical gaps. No hole for a keyring, so budget for a holder. At 8 mm it's too fat for a slim wallet. And Apple's page doesn't spell out battery life as a figure; the footnote just says it varies, so don't plan around an exact number."
   ]
 };
 

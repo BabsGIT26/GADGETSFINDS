@@ -20,138 +20,143 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/cleaner.svg",
   "category": "Screen Care",
   "name": "YTT Touchscreen Cleaner Spray and Cloth",
-  "intro": "The YTT touchscreen cleaner is a small two-in-one bottle: a cleaning spray on one end and a microfiber cloth built into the cap. It is made for wiping fingerprints and smudges off phones, tablets, laptop screens and car touchscreens, and is small enough for a bag, desk drawer or car door pocket.",
-  "short": "If you want a simple way to keep phone and car screens clean on the go, a pocket spray with a built-in cloth is convenient and cheap. The key is using it the right way: spray onto the cloth, not the screen, and wipe gently. For heavy grime, a wider separate microfiber cloth works better than the small built-in pad.",
-  "whoFor": "It suits commuters who want a clean phone screen, drivers who share a car touchscreen, parents dealing with sticky tablets and anyone who works at a laptop all day. The all-in-one design means you always have both the liquid and the cloth together.",
+  "headings": {
+    "whoFor": "Who ends up using one",
+    "goodFit": "Fits you if you",
+    "skipIf": "Not worth it if you",
+    "specs": "What the listing says",
+    "details": "Cleaning advice and the spray-on-screen problem",
+    "strengths": "The case for it",
+    "drawbacks": "The case against",
+    "alternatives": "Pair it with",
+    "tips": "Using it properly"
+  },
+  "intro": "The YTT touchscreen cleaner is a lipstick-sized bottle. One end is a fine-mist spray, the other is a microfiber pad built into the body. It's sold for phones, tablets, laptops and car touchscreens, and it's meant to live in a bag or a door pocket.",
+  "short": "It's a convenience product, and I'd treat it as one. A damp microfiber cloth does most of what this does, and Apple says that outright. What you're paying for is not having to carry both bits separately. Fine for a car console. Overkill if you already own a decent cloth.",
+  "whoFor": "Mostly people who keep losing the loose cloth. Drivers who want something in the console for a fingerprinted infotainment screen. Parents dealing with a sticky tablet. Anyone who wants a clean phone before a video call. It won't make sense for you if you clean a big TV or monitor, because the pad is tiny.",
   "goodFit": [
-    "want a cleaner you can carry in a bag or car",
-    "clean phone, tablet and car screens often",
-    "want the cloth and spray in one piece",
-    "prefer a gentle cleaner to wipes"
+    "Keep a screen cleaner in a car, bag or desk",
+    "Want the liquid and the cloth to stay together",
+    "Have a phone, tablet or car display to wipe, not a TV",
+    "Don't want to think about it"
   ],
   "skipIf": [
-    "need to clean large TVs or monitors often",
-    "want disinfecting wipes for hard surfaces",
-    "prefer to use only a dry microfiber cloth",
-    "want a refillable glass bottle"
+    "Already own a decent microfiber cloth and a spray bottle of water",
+    "Have a large TV or desktop monitor",
+    "Want to know exactly what's in the spray",
+    "Need to disinfect, not just wipe off fingerprints"
   ],
   "specs": [
     [
       "Format",
-      "Pocket spray bottle with microfiber cloth in the cap"
-    ],
-    [
-      "Use on",
-      "Phones, tablets, laptops, car touchscreens and other electronics"
-    ],
-    [
-      "Colour",
-      "Grey (as listed)"
+      "Two-in-one: fine mist spray plus built-in microfiber pad"
     ],
     [
       "Size",
-      "Compact, pocket and bag size"
+      "Pocket size, described as lipstick-sized on a related YTT listing"
     ],
     [
-      "Cloth",
-      "Built-in microfiber pad"
+      "Listed uses",
+      "Phones, tablets, laptops, monitors, TVs and car touchscreens"
+    ],
+    [
+      "Warranty",
+      "2 years (seller's claim)"
+    ],
+    [
+      "Volume",
+      "Not stated on the listing"
+    ],
+    [
+      "Ingredients",
+      "Not stated on the listing"
     ]
   ],
-  "specsNote": "Details from the linked YTT listing. We could not find an official YTT product page, so ingredient and volume details should be checked on the packaging.",
+  "specsNote": "From the YTT listing. There's no official YTT product page I could find, and the listing gives no volume or ingredient list, so check the bottle. One listing field reports a weight of 1.65 pounds, which can't be right for a pocket spray, so I've ignored it.",
   "details": [
-    "Screen makers recommend a gentle approach. Apple's cleaning guidance, for example, says to use a soft, lint-free cloth, avoid abrasive materials and avoid spraying cleaners directly onto a device. The safe way to use any screen spray is to mist it onto the cloth, then wipe the screen, so no liquid runs into ports, speaker grilles or the edges of a laptop display.",
-    "Most smudges on a phone are skin oil. A slightly damp microfiber cloth lifts oil better than a dry one, which mostly spreads it around. Wipe in straight lines or small circles with light pressure, then buff with a dry part of the cloth. Avoid kitchen roll and tissues, which can leave lint and fine scratches on coatings.",
-    "Car touchscreens often have anti-glare coatings that can be damaged by household glass cleaners containing ammonia or alcohol in high concentration. A screen-specific spray used on a cloth is gentler. Check your car manual for any specific advice and clean the screen when the car is off and the screen is cool."
+    "There's one thing on the listing I'd push back on: the instructions say to apply a small amount of mist to the screen, then wipe. Apple's support page says the opposite: don't spray cleaners directly onto the item, don't use aerosol sprays, and use only a soft lint-free cloth. Whatever you own, the safer habit is a light mist onto the pad first. That also stops liquid running into speaker grilles and the edges of a laptop display.",
+    "Most of what's on a phone screen is skin oil. A slightly damp microfiber lifts it better than a dry one, which mostly smears it around. Light pressure, straight lines, then buff dry. Kitchen roll and tissues leave lint and can scratch coatings.",
+    "Apple's page also allows 70 percent isopropyl alcohol wipes on hard surfaces, including displays. So a spray like this isn't solving a problem a damp cloth couldn't. What it does solve is convenience and the lost cloth. The listing says it won't damage screen coatings, but it doesn't name the ingredients, so I can't tell you why that would be true. For a car screen, I'd follow the car's manual first."
   ],
   "strengths": [
     [
-      "Two in one",
-      "Spray and cloth in one piece, so you always have both."
+      "It stays together",
+      "Spray and cloth in one object, which is the main selling point."
     ],
     [
-      "Pocket-sized",
-      "Fits a bag, glovebox or desk drawer."
+      "Fits a console or a jacket pocket",
+      "Small enough that you'll actually leave it somewhere."
     ],
     [
-      "Works on many screens",
-      "Phones, tablets, laptops and car displays."
-    ],
-    [
-      "Cheaper than wipes",
-      "One bottle lasts many cleanings."
-    ],
-    [
-      "Gentler than household cleaners",
-      "Made for screens rather than glass or kitchens."
+      "Nothing to run out of separately",
+      "One bottle, one pad, one thing to remember."
     ]
   ],
   "drawbacks": [
     [
-      "Small cloth",
-      "The built-in pad is small for big laptop screens or TVs."
+      "No ingredients or volume published",
+      "I can't tell you what's in the spray, and neither can the listing."
     ],
     [
-      "Cloth gets dirty",
-      "It needs washing or replacing over time."
+      "Tiny pad",
+      "Wiping a big screen means lots of passes."
     ],
     [
-      "Limited listing details",
-      "Volume and ingredients are not clearly published online."
+      "Instructions say spray the screen",
+      "That's not what Apple recommends."
+    ],
+    [
+      "The pad can't be swapped",
+      "Once it's loaded with oil, you replace the whole bottle."
     ],
     [
       "Not a disinfectant",
-      "It cleans smudges; it is not a disinfecting wipe."
+      "It cleans fingerprints. Nothing more is claimed."
     ]
   ],
   "alternatives": [
     {
       "href": "/mini-electric-air-duster",
       "name": "Fanttik B10 Pro Max air duster",
-      "text": "blow dust out of keyboards and ports before wiping screens."
+      "text": "blow loose dust off the screen and out of the keyboard first so you're not dragging grit around under the cloth."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "more small desk and car gadgets."
+      "text": "other small things that live in a bag."
     },
     {
       "href": "/usb-c-cable-organizer",
       "name": "UGREEN magnetic cable clips",
-      "text": "tidy the desk while you are cleaning it."
+      "text": "if the desk's a mess too."
     },
     {
       "href": "/best-cheap-tablets-under-150",
       "name": "Best cheap tablets under $150",
-      "text": "tablets that will thank you for a clean screen."
+      "text": "cheap tablets collect fingerprints. This is the sort of thing you'd use on one."
     }
   ],
   "tips": [
-    "Turn off the device or car screen before cleaning; smudges are easier to see on a black screen.",
-    "Spray onto the cloth, not directly onto the screen.",
-    "Wipe gently; pressing hard does not clean better and can damage coatings.",
-    "Wash the microfiber cloth in warm water without fabric softener, and let it air dry.",
-    "Keep the bottle out of hot cars in summer for long periods."
+    "Mist the pad, not the screen.",
+    "Turn the display off. Fingerprints show up on black glass.",
+    "The pad is part of the bottle, so once it's grubby you're wiping with a dirty pad. Replace the whole thing then."
   ],
   "faq": [
     {
-      "q": "Is it safe for iPhone and iPad screens?",
-      "a": "Use it the way device makers recommend for any cleaner: spray onto the soft cloth, not the screen, wipe gently and keep liquid away from openings. Check the packaging for ingredients."
+      "q": "Is it OK for an iPhone screen?",
+      "a": "The listing says so, but I'd still follow Apple's rule: soft lint-free cloth, nothing sprayed directly on the device."
     },
     {
       "q": "Can I use it on a car touchscreen?",
-      "a": "Yes, it is listed for car touchscreens. Spray onto the cloth and wipe gently, with the screen off and cool. Check your car manual for any specific advice."
+      "a": "The listing mentions car displays. Mist the pad, wipe lightly, and check the car manual if the screen has a special coating."
     },
     {
-      "q": "Can I use it on a laptop or TV screen?",
-      "a": "It works on laptop screens and small displays. For big TVs, a larger separate microfiber cloth is easier."
+      "q": "What's actually in it?",
+      "a": "The listing doesn't say. Look at the bottle."
     },
     {
-      "q": "Does it disinfect?",
-      "a": "It is a screen cleaner for smudges and fingerprints, not a disinfectant."
-    },
-    {
-      "q": "How do I clean the cloth?",
-      "a": "Rinse or wash the microfiber in warm water without fabric softener and let it dry fully before putting it back."
+      "q": "Do I even need it?",
+      "a": "If you've got a microfiber cloth, probably not. It's a convenience buy."
     }
   ],
   "sources": [

@@ -70,6 +70,7 @@ export default async function Roundup({
   titleClassName,
   compactPicks = false,
   howWePicked,
+  labels = {},
 }: {
   path: string;
   eyebrow: string;
@@ -105,6 +106,8 @@ export default async function Roundup({
   compactPicks?: boolean;
   /** Pass false to hide the section, or custom copy to replace the default. */
   howWePicked?: ReactNode | false;
+  /** Per-page wording for the repeated sub-headings, so every guide does not read the same. */
+  labels?: { why?: string; buy?: string; skip?: string; verdict?: string; method?: string; quick?: string };
 }) {
   // The generic hero illustration is dropped once real product photos are on the page.
   const items = await Promise.all(products.map((product) => amazonItemFor({ url: product.url })));
@@ -117,7 +120,7 @@ export default async function Roundup({
   const picks = products
     .filter((product) => product.url)
     .slice(0, 3)
-    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, photoAsin: product.photoAsin, image: product.image }));
+    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, photoAsin: product.photoAsin, image: product.image, anchor: product.id }));
   return (
     <>
       <Header />
@@ -132,12 +135,13 @@ export default async function Roundup({
           <h1 className={titleClassName ?? H1}>{title}</h1>
           <Byline updated={updated} />
           <TopPicks
-            title="Quick answer"
+            title={labels.quick ?? "Quick answer"}
             answer={answer}
             picks={picks}
             note={picksNote}
             plainLabels={plainLabels}
             compactMobile={compactPicks}
+            buttons={false}
           />
           {intro.map((paragraph, index) => (
             <p key={index} className={P}>
@@ -217,7 +221,7 @@ export default async function Roundup({
                     </li>
                   ))}
                 </ul>
-                <h3 className={H3}>Why it is on this list</h3>
+                <h3 className={H3}>{labels.why ?? "Why it is on this list"}</h3>
                 {product.body.map((paragraph, index) => (
                   <p key={index} className={P}>
                     {paragraph}
@@ -225,7 +229,7 @@ export default async function Roundup({
                 ))}
                 {product.buy ? (
                   <>
-                    <h3 className={H3}>Who should buy it</h3>
+                    <h3 className={H3}>{labels.buy ?? "Who should buy it"}</h3>
                     <p className={P}>{product.buy}</p>
                   </>
                 ) : null}
@@ -255,7 +259,7 @@ export default async function Roundup({
                 ) : null}
                 {product.skip ? (
                   <>
-                    <h3 className={H3}>Who should skip it</h3>
+                    <h3 className={H3}>{labels.skip ?? "Who should skip it"}</h3>
                     <p className={P}>{/^[a-z]/.test(product.skip) ? `Skip it if ${product.skip}` : product.skip}</p>
                   </>
                 ) : null}
@@ -296,7 +300,7 @@ export default async function Roundup({
 
           {howWePicked !== false ? (
             <section id="how-we-picked" className="site-scroll">
-              <h2 className={H2}>How we picked</h2>
+              <h2 className={H2}>{labels.method ?? "How we picked"}</h2>
               {howWePicked ? (
                 howWePicked
               ) : (
@@ -327,7 +331,7 @@ export default async function Roundup({
           ) : null}
 
           <section className="rounded-2xl border-2 border-amber-400 bg-amber-400/10 p-5 md:p-6 mt-12">
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-3">Final verdict</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-foreground mb-3">{labels.verdict ?? "Final verdict"}</h2>
             {verdict.map((paragraph) => (
               <p key={paragraph.slice(0, 40)} className={P}>
                 {paragraph}

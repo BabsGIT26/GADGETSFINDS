@@ -21,33 +21,43 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/tracker.svg",
   "category": "Tracking",
   "name": "KeySmart SmartCard Gen 3 Wallet Tracker",
-  "intro": "The KeySmart SmartCard Gen 3 is a credit-card-sized tracker just 1.8 mm thick, made to sit in a wallet card slot. It recharges on any standard Qi wireless charging pad and, depending on the version, links to Apple's Find My or Google's Find Hub network so you can see where your wallet is on a map.",
-  "short": "If your wallet is the thing you most often misplace, a card tracker fits where a coin-shaped tag cannot. The SmartCard Gen 3 is thin, waterproof and rechargeable, with KeySmart quoting up to 11 months per charge. Before you buy, check which network the listing supports: the Amazon listing linked here is labelled for Android and Google Find Hub, so iPhone users should look for the Find My version.",
-  "whoFor": "This card is for people who carry a slim wallet or card holder and want to find it if it slips out of a bag or is left in a taxi. Because it is the size of a bank card, it disappears into the wallet instead of making a bump like an 8 mm round tag. KeySmart says the card links to one phone at a time and works with either Find My or Find Hub. Android use needs units marked Works with Android and a phone on Android 9 or later.",
+  "headings": {
+    "whoFor": "Who this is for",
+    "goodFit": "Why you'd want one",
+    "skipIf": "Why you might not",
+    "specs": "What KeySmart claims",
+    "details": "Where it falls short, according to owners",
+    "strengths": "What it gets right",
+    "drawbacks": "Complaints and limits",
+    "alternatives": "Other ways to avoid losing things",
+    "tips": "Sensible habits"
+  },
+  "intro": "KeySmart's SmartCard Gen 3 is a 1.8 mm tracker the size of a bank card. It slides into a wallet slot, charges on a Qi wireless pad, and reports its location through either Google's Find Hub or Apple's Find My network, depending on which version you set up.",
+  "short": "It solves a real problem, which is that a round tag won't fit in a wallet, and 1.8 mm will. But I'd go in with low expectations. Owner complaints on KeySmart's own store page keep circling the same things: false left-behind alerts, random beeping, and slow warranty support. If you can live with that, it's a smart idea. If you want the most dependable tracker, buy an AirTag and a holder.",
+  "whoFor": "Someone who loses a slim wallet, and uses either an iPhone or an Android phone, not both in the same house. Also fine for a passport holder or card case. The Amazon link on this page is the Android and Google Find Hub version. iPhone users need the Find My listing instead, so check before ordering.",
   "goodFit": [
-    "want to track a wallet, passport holder or card case",
-    "prefer recharging once or twice a year over buying coin batteries",
-    "want a waterproof tracker that survives a wash cycle scare",
-    "use a phone that matches the version you buy (Find My or Find Hub)"
+    "Carry a slim wallet and want to find it",
+    "Prefer recharging twice a year to replacing coin cells",
+    "Have a Qi wireless pad already"
   ],
   "skipIf": [
-    "need one tracker that works on both iPhone and Android in the same household",
-    "want left-behind alerts on Android (KeySmart says Find Hub does not offer them)",
-    "do not own a Qi wireless charger (none in the box)",
-    "want to track keys, where a small round tag fits better"
+    "Want the most reliable tracker on the market",
+    "Need an on-screen arrow to the item (there's no Ultra Wideband)",
+    "Don't own a Qi charger",
+    "Want left-behind alerts that don't misfire"
   ],
   "specs": [
     [
       "Thickness",
-      "1.8 mm (about two bank cards)"
+      "1.8 mm"
     ],
     [
       "Battery",
-      "150mAh rechargeable, up to 11 months per charge (KeySmart figure)"
+      "150mAh rechargeable, up to 11 months per charge (KeySmart)"
     ],
     [
       "Charging",
-      "Qi wireless pad, about 4 hours for a full charge; charger not included"
+      "Qi wireless pad, charger not included. KeySmart's help centre says about 4 hours"
     ],
     [
       "Water resistance",
@@ -55,115 +65,114 @@ const DATA: ProductGuideData = {
     ],
     [
       "Bluetooth range",
-      "Up to 200 ft (60 m)"
+      "Up to 200 ft (60 m) per KeySmart's spec sheet"
     ],
     [
       "Chip",
       "KeySmart Atlas Gen 3"
     ],
     [
-      "Networks",
-      "Apple Find My or Google Find Hub, depending on version; links to one phone"
+      "Network",
+      "Google Find Hub or Apple Find My, depending on the version set up"
     ],
     [
-      "Android requirement",
-      "Android 9 or later, Works with Android labelled units"
+      "Android",
+      "Android 9 or later for Find Hub versions"
+    ],
+    [
+      "Warranty",
+      "2 years (KeySmart)"
     ],
     [
       "Not compatible with",
       "Apple Watch chargers"
     ]
   ],
-  "specsNote": "Specs from KeySmart's SmartCard product page and help-centre spec sheet. Battery life depends on how often the card is located and used.",
+  "specsNote": "From KeySmart's own SmartCard Gen 3 page and the Amazon listing for the Android version. Battery life, range and chip claims are KeySmart's. I haven't seen an independent test of them.",
   "strengths": [
     [
-      "Wallet-friendly shape",
-      "At 1.8 mm it fits a card slot and leaves no visible bulge, unlike round trackers."
+      "Fits in a wallet",
+      "1.8 mm is about two credit cards thick."
     ],
     [
-      "Rechargeable on any Qi pad",
-      "No coin batteries to buy; drop it on the same pad you use for your phone a couple of times a year."
+      "No coin batteries",
+      "A pad and a few hours, a couple of times a year."
     ],
     [
-      "Waterproof",
-      "The IPX8 rating means rain, spills and even a trip through a washing machine are less of a worry."
-    ],
-    [
-      "Uses big finding networks",
-      "Find My and Find Hub use nearby phones to report its location, so it is not limited to Bluetooth range."
-    ],
-    [
-      "Faster chip",
-      "KeySmart says the Atlas Gen 3 chip connects more reliably and uses about 30% less power than earlier versions."
+      "IPX8",
+      "It should survive a drop in a puddle."
     ]
   ],
   "drawbacks": [
     [
+      "Mixed owner reports",
+      "False alerts, odd beeping and slow support turn up in reviews on KeySmart's site."
+    ],
+    [
       "Pick the right version",
-      "Each card works with one network; the listing linked here is the Android version, so check before ordering if you use an iPhone."
+      "Android and iPhone versions are separate listings."
     ],
     [
-      "No Precision Finding arrow",
-      "It relies on Bluetooth and the network map, not Ultra Wideband, so you will not get the AirTag-style on-screen arrow."
+      "No arrow",
+      "No Ultra Wideband, so no AirTag-style direction finder."
     ],
     [
-      "Feature gaps on Android",
-      "KeySmart notes that Find Hub does not support left-behind alerts."
+      "Left-behind alerts on Android",
+      "KeySmart says Find Hub doesn't support them."
     ],
     [
       "Charger sold separately",
-      "You need your own Qi pad, and Apple Watch chargers will not work."
+      "And Apple Watch chargers won't work."
+    ],
+    [
+      "Battery claim is the maker's",
+      "Also, one owner reported swelling."
     ]
   ],
   "alternatives": [
     {
       "href": "/apple-airtag",
       "name": "Apple AirTag (2nd generation)",
-      "text": "better for keys and bags on iPhone, with Ultra Wideband Precision Finding and a replaceable battery."
+      "text": "better for keys and bags on iPhone. Arrow, louder chime, swappable battery."
     },
     {
       "href": "/magnetic-phone-stand-wallet",
       "name": "ESR magnetic wallet stand",
-      "text": "keeps up to five cards stuck to your iPhone, so the phone and the cards travel together."
+      "text": "cards that live on the phone, which you're less likely to lose than a wallet."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "more small everyday-carry ideas."
+      "text": "cheaper everyday carry ideas."
     },
     {
       "href": "/ultra-slim-magnetic-power-bank",
       "name": "UGREEN MagFlow Air 5000mAh",
-      "text": "its Qi2 charging face can also be handy for topping up phones on the go."
+      "text": "a thin battery for the phone you track it with, if the phone is what dies first."
     }
   ],
   "tips": [
-    "Check the listing title or box for Find My or Works with Android before you buy, and buy the version that matches your phone.",
-    "Charge the card fully before setup; KeySmart quotes about four hours on a Qi pad.",
-    "Put it in the same slot every time so you do not mistake it for a bank card.",
-    "Set a calendar reminder to recharge every few months instead of waiting for a low-battery warning.",
-    "If you change phones, remove the card from your account first so it can be linked to the new phone."
+    "Confirm the listing matches your phone before ordering.",
+    "Charge it fully before setup.",
+    "If left-behind alerts are noisy, check which places you've marked safe. Turning the alert off defeats the purpose, though.",
+    "Keep it in the same slot so you don't mistake it for a bank card."
   ],
   "faq": [
     {
-      "q": "Does the KeySmart SmartCard work with iPhone and Android?",
-      "a": "Each card works with one network: Apple Find My or Google Find Hub. KeySmart says Android use needs units labelled Works with Android and Android 9 or later. The Amazon listing linked on this page is the Android version."
+      "q": "Does it work with iPhone and Android?",
+      "a": "KeySmart says one card can be set up for Find My or Find Hub. On Amazon they sell separate listings by phone. The one linked here is the Android version."
     },
     {
       "q": "How long does the battery last?",
-      "a": "KeySmart quotes up to 11 months on a charge from the 150mAh battery. Frequent ringing and locating will shorten that."
-    },
-    {
-      "q": "How do I charge it?",
-      "a": "Place it on any standard Qi wireless charging pad for about four hours. A charger is not included, and Apple Watch chargers are not compatible."
+      "a": "KeySmart quotes up to 11 months. Ringing it often will shorten that."
     },
     {
       "q": "Is it waterproof?",
-      "a": "It is rated IPX8, the highest standard rating for water, so it handles rain and accidental submersion."
+      "a": "KeySmart rates it IPX8."
     },
     {
-      "q": "Can it be shared with family members?",
-      "a": "It links to one phone account at a time. Find My and Find Hub each have their own sharing features; check the current options in your phone's app."
+      "q": "Is it as reliable as an AirTag?",
+      "a": "I haven't found a head-to-head test. The AirTag has Apple's network, an arrow on recent iPhones and a replaceable battery. The SmartCard's advantage is the shape, and that's the reason to buy it."
     }
   ],
   "sources": [
@@ -177,9 +186,10 @@ const DATA: ProductGuideData = {
     }
   ],
   "details": [
-    "Card trackers trade some features for their shape. There is no room for an Ultra Wideband chip or a big speaker in 1.8 mm, so finding the SmartCard relies on the map in Find My or Find Hub, Bluetooth signal strength and a small built-in buzzer. For wallets that is usually enough: you can see which café or taxi it was left in, then ring it once you are close.",
-    "The network choice matters. Apple's Find My uses nearby iPhones, iPads and Macs to report a tracker's position; Google's Find Hub uses nearby Android phones that have the feature turned on. Each SmartCard registers with one of these networks and one phone account. KeySmart sells versions labelled for each, and the Amazon listing on this page is the Android, Find Hub version, so iPhone users should pick the Find My listing instead.",
-    "Recharging on a Qi pad is simple, but it does take about four hours to fill the 150mAh cell. KeySmart quotes up to 11 months of battery life, and the phone app warns you when it is getting low, so most people will only charge it a couple of times a year."
+    "A 1.8 mm card has no room for a loud speaker or an Ultra Wideband chip, so you're finding it by map and by ringing it when you're close. That's enough for knowing whether you left the wallet at the café or in a taxi. It isn't enough for hunting through a messy flat, where an AirTag's arrow would help.",
+    "Reviews on KeySmart's store page are blunt about what goes wrong. Some owners report left-behind alerts firing a couple of times a day even with the wallet in a back pocket. A few report random beeps with no pattern. One reports a swollen battery after about six months, which is only a single report, but worth knowing about with any pouch battery in a wallet. One reviewer said Bluetooth range indoors was much shorter than the spec suggests, and a couple describe slow warranty support. These are customer posts on the maker's site, not tests, but they point the same direction.",
+    "The network question is simple once you know. KeySmart says one card can work with Find My or Find Hub, but you set it up with one network and one phone account. On Amazon, they sell separate listings by phone type. The one linked here is the Android version for Find Hub, and Google's network doesn't offer left-behind alerts, per KeySmart.",
+    "Charging is easy enough: put it on a pad for a few hours. KeySmart's quoted 11 months is its own figure. If you ring it a lot, that shrinks."
   ]
 };
 

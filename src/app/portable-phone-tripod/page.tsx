@@ -20,152 +20,170 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/tripod.svg",
   "category": "Photo",
   "name": "JOBY GripTight ONE Micro Stand",
-  "intro": "The JOBY GripTight ONE Micro Stand is a small phone clamp paired with a detachable micro tripod. The spring-loaded clamp grips phones between about 2.2 and 3.6 inches wide, and the fold-out stand turns it into a desk or tabletop tripod for video calls, time-lapses and group photos. The clamp has a standard 1/4-20 thread, so it also fits larger tripods and mounts.",
-  "short": "If you want a phone tripod that lives in a pocket or bag and gets out of the way, the GripTight ONE Micro Stand is a long-running, simple design. It is ideal on tables and desks, for calls, recipes and timer shots, but it is too short for standing-height filming and is not built for heavy phones in big cases on uneven ground.",
-  "whoFor": "The Micro Stand suits travellers who want group shots with a timer, people who take video calls on their phone, and creators who need a quick tabletop angle. Because the clamp has a standard tripod thread, you can also use it on a full-size tripod, a selfie stick or a flexible GorillaPod later.",
+  "headings": {
+    "whoFor": "What it's for",
+    "goodFit": "Why you'd carry it",
+    "skipIf": "Why you might not",
+    "specs": "Measurements",
+    "details": "Clamp, legs and height",
+    "strengths": "Where it helps",
+    "drawbacks": "Where it stops being enough",
+    "alternatives": "Other ways to prop a phone",
+    "tips": "A few habits that help"
+  },
+  "intro": "The JOBY GripTight ONE Micro Stand is two things in one: a spring clamp that holds phones between 2.2 and 3.6 inches wide, and a detachable metal mini tripod with folding legs and a small ball head. Folded, it's about 8.5 cm tall, so it goes in a coat pocket.",
+  "short": "A good tabletop tripod, and an honest one: it's small, light, and cheap, and it's not going to give you eye-level shots on its own. I like it mostly because it uses the standard 1/4-20 connector, so you aren't locked into JOBY's own legs. If you want height or a remote, look elsewhere.",
+  "whoFor": "Anyone who wants something to prop the phone for a call, a recipe video, a timer group shot or a time-lapse on a table, and who values a thing they'll actually bring with them over one that's more capable. Not for people who film while walking or want a flexible-leg tripod to wrap around a pole.",
   "goodFit": [
-    "want a tripod that fits in a pocket",
-    "take video calls or watch videos on a phone at a desk",
-    "shoot timer group photos or time-lapses on tables",
-    "may later want to put the phone on a bigger tripod"
+    "Want a tripod you'll actually carry",
+    "Take timer photos on walls, tables and café chairs",
+    "Shoot calls or recipe videos at a desk"
   ],
   "skipIf": [
-    "need eye-level height without a table",
-    "use a large phone in a thick case near the clamp's limit",
-    "want to wrap legs around poles (look at flexible-leg tripods)",
-    "need a mount with built-in Bluetooth remote"
+    "Need eye-level height without a table",
+    "Want legs that wrap around a branch or railing",
+    "Have a very wide phone in a thick case",
+    "Want a remote shutter included"
   ],
   "specs": [
     [
       "Phone width",
-      "About 56–91 mm (2.2–3.6 in)"
+      "56 to 91 mm (2.2 to 3.6 in), including the case"
     ],
     [
       "Clamp",
-      "Spring-loaded GripTight ONE mount"
+      "Spring-loaded with TPE rubber grip pads"
     ],
     [
       "Stand",
-      "Detachable micro tripod with fold-out legs"
+      "Detachable metal tripod, ball head, folding legs"
     ],
     [
-      "Thread",
-      "1/4-20 standard tripod thread on the clamp"
+      "Connector",
+      "1/4-20"
     ],
     [
-      "Orientation",
-      "Portrait or landscape"
+      "Materials",
+      "ABS plastic, TPE, stainless steel"
+    ],
+    [
+      "Size",
+      "3.4 × 1.8 × 8.5 cm (about 1.34 × 0.71 × 3.35 in)"
     ],
     [
       "Weight",
-      "About 46 g (1.6 oz)"
+      "46 g (1.6 oz)"
+    ],
+    [
+      "Warranty",
+      "Limited 1-year (B&H listing)"
     ],
     [
       "Model",
-      "JOBY JB01493"
+      "JB01493, white/silver per B&H"
     ]
   ],
-  "specsNote": "Specs from retailer spec sheets (B&H) for JOBY model JB01493. We could not find a current JOBY product page for this model; check the listing for any revision.",
+  "specsNote": "From B&H's spec sheet and JOBY's printed quick guide. B&H lists the white/silver model I checked as no longer available, so the colour you get may be a sibling version (JB01492 is the black one) with the same dimensions.",
   "details": [
-    "The GripTight ONE clamp is the core of the product. A spring pulls the jaws together, so you stretch it open, drop the phone in, and let go. Width matters more than screen size: most phones without cases sit well within the 2.2 to 3.6-inch range, but large phones in rugged cases can get close to the limit, so measure your phone's width including the case.",
-    "The micro stand legs are short, which keeps the whole kit tiny but means the phone sits only a few centimetres above the table. For video calls you can raise it on a book or a stack of boxes. For travel photos, put it on a wall, rock or café table and use the camera timer or a Bluetooth remote.",
-    "The standard 1/4-20 thread is what makes it last. Detach the stand and the clamp screws onto almost any camera tripod, monopod, light stand or mount, so it stays useful if you upgrade your tripod later."
+    "The clamp is a spring jaw. You pull it open, drop the phone in, and let go. JOBY and B&H both say the 56 to 91 mm range includes the case, which matters, because most buyers measure the phone alone and then it won't fit. A rugged case on a big phone is the thing to check.",
+    "B&H describes a detachable metal tripod with grippy feet and legs that fold in for storage. There's a ball head to aim the phone, which is more useful than it sounds. A fixed-angle stand makes you stack books under it.",
+    "The standard 1/4-20 connector is the reason I like it. Nothing ties you to one accessory. JOBY's printed guide also shows a 325 g figure. I read that as the maximum phone weight, but the icon doesn't say so, so I can't state it as fact. Fine for any normal phone either way."
   ],
   "strengths": [
     [
-      "Pocket-sized",
-      "Folds down small enough for a jacket pocket."
+      "Properly small",
+      "About 46 g and under 9 cm folded."
     ],
     [
-      "Quick to use",
-      "Spring clamp grabs the phone in a second, in portrait or landscape."
+      "Metal stand with ball head",
+      "You can aim the phone instead of propping it."
+    ],
+    [
+      "Fits cases",
+      "The 56 to 91 mm range includes a case."
     ],
     [
       "Standard thread",
-      "The 1/4-20 socket fits regular tripods and mounts."
-    ],
-    [
-      "Light",
-      "About 46 g, so it adds nothing noticeable to a bag."
-    ],
-    [
-      "Simple design",
-      "No batteries or apps to manage."
+      "Works with other 1/4-20 gear."
     ]
   ],
   "drawbacks": [
     [
-      "Low height",
-      "The stand keeps the phone close to the table."
-    ],
-    [
-      "Not for big rugged cases",
-      "Very wide phones in thick cases may be near the clamp's maximum."
-    ],
-    [
-      "Small footprint",
-      "Less stable on uneven surfaces or in wind."
+      "Low",
+      "Barely lifts the phone off the table."
     ],
     [
       "No remote",
-      "You need the phone's timer or a separate remote."
+      "Use the timer or buy a Bluetooth shutter."
+    ],
+    [
+      "Wide cases are a problem",
+      "The upper limit is 91 mm."
+    ],
+    [
+      "Colour availability",
+      "B&H lists the model I checked as discontinued."
+    ],
+    [
+      "Light on feet",
+      "In wind or on a slope, a 46 g stand could easily go over."
     ]
   ],
   "alternatives": [
     {
       "href": "/magnetic-phone-stand-wallet",
       "name": "ESR magnetic wallet stand",
-      "text": "a kickstand on the back of a MagSafe iPhone for watching videos, with card storage."
+      "text": "a kickstand and card slot on the back of a MagSafe iPhone, with nothing else to carry."
     },
     {
       "href": "/anker-maggo-power-bank",
       "name": "Anker MagGo Power Bank 10K",
-      "text": "a battery with a built-in stand for long video sessions."
+      "text": "a battery with a stand built in, for watching video."
     },
     {
       "href": "/ultra-mini-webcam",
       "name": "OBSBOT Meet 2",
-      "text": "a dedicated 4K webcam if you mainly want better video calls on a computer."
+      "text": "if the real goal is better video calls on a computer."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "more pocket accessories."
+      "text": "more pocket tools."
     }
   ],
   "tips": [
-    "Measure your phone's width with its case before buying.",
-    "Put the phone in the clamp centred, so it does not tip the stand sideways.",
-    "Use the camera timer or a cheap Bluetooth remote to avoid shaking the phone when you press the shutter.",
-    "For video calls, raise the stand so the camera is near eye level.",
-    "Keep the clamp attached to a bigger tripod for steady landscape and night shots."
+    "Measure the phone with its case on. The limit is 91 mm.",
+    "Centre the phone in the clamp so the weight doesn't tip the legs.",
+    "Use the timer to avoid shake.",
+    "Raise it on a book for calls so the camera's closer to eye level.",
+    "If you buy a bigger tripod later, try the clamp on it first."
   ],
   "faq": [
     {
-      "q": "Will my phone fit the JOBY GripTight ONE?",
-      "a": "The clamp fits phones about 2.2 to 3.6 inches (56–91 mm) wide. Measure your phone with its case, since rugged cases can push wide phones near the limit."
+      "q": "Does the width limit include the case?",
+      "a": "Yes. JOBY and B&H both give 2.2 to 3.6 inches including the case."
     },
     {
-      "q": "Can I use it on a normal tripod?",
-      "a": "Yes. The clamp has a standard 1/4-20 thread, so it screws onto most camera tripods, monopods and mounts."
+      "q": "Can I put it on a regular tripod?",
+      "a": "JOBY lists a 1/4-20 connector, the standard camera thread, so it should mate with ordinary tripod gear. Check which end carries it on the version you get."
     },
     {
-      "q": "Is it tall enough for video calls?",
-      "a": "On its own it sits low on a table. For calls, set it on a book or box so the camera is closer to eye level."
+      "q": "Can I use it for video calls?",
+      "a": "Yes, but it sits low. Put it on a book."
     },
     {
-      "q": "Does it work in landscape and portrait?",
-      "a": "Yes, you can mount the phone either way."
-    },
-    {
-      "q": "Does it include a remote?",
-      "a": "No. Use the camera timer or a separate Bluetooth shutter remote."
+      "q": "Does it come with a remote?",
+      "a": "No. Use the phone's timer or buy a separate shutter."
     }
   ],
   "sources": [
     {
       "label": "B&H: JOBY GripTight ONE Micro Stand (JB01493) specs",
       "url": "https://www.bhphotovideo.com/c/product/1321821-REG/joby_jb01493_griptight_one_micro_stand.html"
+    },
+    {
+      "label": "JOBY: GripTight ONE Micro Stand quick guide (PDF via B&H)",
+      "url": "https://www.bhphotovideo.com/lit_files/920247.pdf"
     }
   ]
 };

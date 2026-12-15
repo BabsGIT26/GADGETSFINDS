@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
     title: "ESR Magnetic Wallet Stand: Fit and Tips",
-    description: "ESR's magnetic wallet stand holds five cards on a MagSafe iPhone, folds into a kickstand and blocks RFID scans. Who it suits, key specs, drawbacks and options.",
+    description: "ESR's magnetic wallet stand holds up to five cards on a MagSafe iPhone and folds into a kickstand. Who it suits, key specs, drawbacks and options.",
     kind: "phone-stand",
     ogImage: "https://www.gadgets-finds.com/og/card/magnetic-phone-stand-wallet",
     cardTitle: "ESR Magnetic Wallet Stand (5 cards)",
@@ -21,145 +21,147 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/phone-stand.svg",
   "category": "Phone",
   "name": "ESR Magnetic Wallet Stand (5 cards)",
-  "intro": "ESR's Classic Magnetic Wallet Stand is a card holder that snaps onto the back of a MagSafe iPhone and opens into a kickstand. It holds up to five cards, blocks RFID scans, and uses a stronger 3,200 g magnetic hold so it does not slide off as easily as many cheaper wallets.",
-  "short": "If you want to leave the separate wallet at home and carry a few essential cards on your phone, this ESR wallet is a practical choice: it holds more cards than most MagSafe wallets, doubles as a stand for video, and includes a magnetic ring for cases without magnets. It adds thickness and has to come off for wireless charging, so it suits light carry rather than a full wallet's worth of cards.",
-  "whoFor": "It is aimed at iPhone owners who carry an ID, a bank card or two and a transit card, and want them attached to the phone. The fold-out stand is handy for watching videos on a train or making a video call on a desk. ESR says it is compatible with iPhone 12 and later MagSafe models (including 17e) and phones in Apple or ESR magnetic cases, but not with the iPhone 12 mini or 13 mini.",
+  "headings": {
+    "whoFor": "Who would carry it",
+    "goodFit": "Handy if you",
+    "skipIf": "Not for you if you",
+    "specs": "What ESR says",
+    "details": "The RFID contradiction and the rest",
+    "strengths": "The better bits",
+    "drawbacks": "Where it gets awkward",
+    "alternatives": "Other ways to carry cards or prop a phone",
+    "tips": "Day to day"
+  },
+  "intro": "ESR's Classic Magnetic Wallet Stand snaps onto the back of a MagSafe iPhone, holds a handful of cards and folds out into a kickstand. ESR says its magnets are twice as strong as Apple's own MagSafe wallet.",
+  "short": "A good way to leave the bulky wallet at home on days you carry two or three cards. The kickstand is the underrated part. Just know two things before you buy: it has to come off to charge wirelessly, and ESR's own page contradicts itself on RFID blocking, so I wouldn't buy it for that.",
+  "whoFor": "Mostly iPhone owners who carry an ID, a bank card and a transit pass, and who watch things on their phone in bed or on trains. Not for people with a pile of cards, and not for anyone who charges wirelessly all day. It also doesn't fit the iPhone 12 mini or 13 mini.",
   "goodFit": [
-    "carry up to five cards and want them on your phone",
-    "watch videos or video-call often and want a stand",
-    "use a MagSafe iPhone or a magnetic case",
-    "want RFID blocking for contactless cards"
+    "Carry a few cards and want them on the phone",
+    "Watch video or video-call, so a kickstand earns its place",
+    "Have an iPhone with MagSafe or a magnetic case",
+    "Hate stuffing a wallet into a back pocket"
   ],
   "skipIf": [
-    "carry lots of cards, receipts or cash",
-    "charge wirelessly many times a day and do not want to remove the wallet",
-    "use an iPhone 12 mini or 13 mini",
-    "want the slimmest possible phone"
+    "Carry cash and a pile of cards",
+    "Charge wirelessly through the day",
+    "Own an iPhone 12 or 13 mini",
+    "Are buying it mainly for RFID protection"
   ],
   "specs": [
     [
-      "Capacity",
-      "Up to 5 cards: 3 card slots plus a clear ID window"
+      "Cards",
+      "Up to 5, with 3 card slots and a clear ID window (ESR doesn't give the per-slot split)"
     ],
     [
-      "Magnetic hold",
-      "3,200 g holding force (ESR figure)"
+      "Magnet strength",
+      "3,200 g holding force, 'twice as strong as Apple's MagSafe wallet' (ESR)"
     ],
     [
       "Stand",
-      "Fold-out stand for portrait or landscape viewing"
-    ],
-    [
-      "Security",
-      "Built-in RFID blocking"
+      "Folds out for portrait or sideways viewing"
     ],
     [
       "Card access",
-      "20 mm oval slot at the bottom to push cards out"
+      "20 mm oval push slot at the bottom"
+    ],
+    [
+      "Magnetic stripe cards",
+      "ESR says an anti-degaussing lining protects them"
     ],
     [
       "Compatibility",
-      "iPhone 12 and later with MagSafe (incl. 17e), Apple or ESR magnetic cases; not iPhone 12/13 mini"
+      "iPhone 12 series and later with MagSafe, including 17e. Not iPhone 12 mini or 13 mini"
     ],
     [
       "Non-magnetic cases",
-      "Works with an ESR Universal Ring (the linked listing includes a ring)"
+      "Needs ESR's Universal Ring"
     ],
     [
-      "Material",
-      "Vegan leather finish"
+      "Charging",
+      "Must be removed for wireless charging (ESR FAQ)"
     ]
   ],
-  "specsNote": "Specs are from ESR's product page for the Classic Magnetic Wallet Stand for 5 cards; the included ring is listed on the linked Amazon listing.",
+  "specsNote": "From ESR's product page for the Classic Magnetic Wallet Stand for 5 cards. Heads up: that page says both that the wallet has built-in RFID blocking and, in its FAQ, that it does not block RFID signals. I've treated RFID protection as unproven.",
   "strengths": [
     [
-      "Holds more than most",
-      "Five cards, including a clear window for ID, is more than the two or three many magnetic wallets take."
+      "It doubles as a stand",
+      "Saves buying a separate one."
     ],
     [
       "Strong magnets",
-      "ESR rates the hold at 3,200 g, which helps it stay put when sliding the phone into a pocket."
+      "By ESR's account, stronger than Apple's own wallet."
     ],
     [
-      "Built-in stand",
-      "The wallet folds into a kickstand, so you do not need a separate phone stand."
-    ],
-    [
-      "RFID blocking",
-      "Shields contactless cards from casual scanning."
-    ],
-    [
-      "Ring for other cases",
-      "The included ring lets it work with non-magnetic cases on supported iPhones."
+      "Clear ID window",
+      "You can show a card without taking it out."
     ]
   ],
   "drawbacks": [
     [
-      "Remove it to charge wirelessly",
-      "Cards and the wallet block MagSafe and Qi charging, so it has to come off first."
+      "Off for wireless charging",
+      "ESR's FAQ says so plainly."
     ],
     [
-      "Extra thickness",
-      "A full wallet makes the phone noticeably thicker in a pocket."
+      "RFID claims are contradictory",
+      "ESR's page says yes and no."
     ],
     [
-      "Can shift on big camera bumps",
-      "Some owners mention it sits close to the lowest camera on large Pro phones; check the alignment."
+      "Vague card count",
+      "Five is the headline, but the slot list doesn't obviously add up."
     ],
     [
-      "Not for mini models",
-      "ESR says it does not fit the iPhone 12 mini or 13 mini."
+      "Adds thickness",
+      "A wallet on the back makes the phone fatter."
+    ],
+    [
+      "Mini phones excluded",
+      "Not for iPhone 12 or 13 mini."
     ]
   ],
   "alternatives": [
     {
       "href": "/keysmart-smartcard-tracker",
       "name": "KeySmart SmartCard Gen 3",
-      "text": "a card-shaped tracker that can live in a wallet slot so you can find your cards if they go missing."
+      "text": "a card-shaped tracker for the day the wallet itself goes missing."
     },
     {
       "href": "/portable-phone-tripod",
       "name": "JOBY GripTight ONE Micro Stand",
-      "text": "a dedicated phone clamp and mini tripod for steadier video and photos."
+      "text": "a proper clamp and tripod if you want a steady stand for video."
     },
     {
       "href": "/anker-maggo-power-bank",
       "name": "Anker MagGo Power Bank 10K",
-      "text": "a magnetic battery with its own stand, if charging matters more than carrying cards."
+      "text": "a magnetic battery with its own stand. Charging matters more than cards."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "other low-cost phone accessories."
+      "text": "other cheap phone add-ons."
     }
   ],
   "tips": [
-    "Never stick the wallet on a phone on a wireless charger; remove it first to avoid heat and stray magnets near the cards.",
-    "Hotel key cards and some old magnetic-stripe cards can be erased by strong magnets; chip and contactless cards are fine.",
-    "If you use a case, choose a MagSafe-compatible one or fit the included ring centred on the phone's charging coil.",
-    "Use the bottom slot to push cards out instead of prying them, which keeps the slots from stretching.",
-    "Load your most-used card nearest the push slot."
+    "Take it off before putting the phone on a wireless charger.",
+    "Use the bottom slot to push cards out, rather than prying.",
+    "Put the card you use most nearest the slot.",
+    "If you use a non-magnetic case, centre the ring on the back before sticking it."
   ],
   "faq": [
     {
-      "q": "Which phones does the ESR wallet stand work with?",
-      "a": "ESR lists iPhone 12 and later MagSafe models, including the 17e, and phones in Apple or ESR magnetic cases. It does not fit the iPhone 12 mini or 13 mini. Other phones need a magnetic ring."
+      "q": "Does it work with my phone?",
+      "a": "ESR lists iPhone 12 series and later with MagSafe, including the 17e, and phones in Apple or ESR magnetic cases. Not the 12 mini or 13 mini."
     },
     {
-      "q": "Will it damage my cards?",
-      "a": "Chip and contactless cards are not affected by the magnets. Hotel key cards and older magnetic-stripe cards can sometimes be demagnetised, so keep those elsewhere."
+      "q": "Can I charge wirelessly with it on?",
+      "a": "No. ESR's FAQ says it must come off."
     },
     {
-      "q": "Can I charge my phone wirelessly with it attached?",
-      "a": "No. Take the wallet off before using MagSafe or a Qi charger."
+      "q": "Does it block RFID?",
+      "a": "ESR's page contradicts itself. The product copy says it does, the FAQ says it doesn't. I wouldn't count on it."
     },
     {
       "q": "How many cards fit?",
-      "a": "Up to five: three in the card slots plus one in the clear ID window, according to ESR."
-    },
-    {
-      "q": "Does it really block RFID?",
-      "a": "ESR says it has built-in RFID blocking for cards inside the wallet. It does not stop you paying with your phone."
+      "a": "ESR says five. It lists three slots and a clear ID window, so I'd expect four comfortably."
     }
   ],
   "sources": [
@@ -169,9 +171,9 @@ const DATA: ProductGuideData = {
     }
   ],
   "details": [
-    "Magnetic wallets rely on the ring of magnets inside a MagSafe iPhone or a MagSafe case. Thick, non-magnetic cases weaken the hold a lot, so if you use a case, make sure it says MagSafe compatible. For a non-magnetic case, the included ring can be stuck on, but it needs to be centred so it does not block wireless charging when the wallet is off.",
-    "The stand works by folding the wallet's back panel out at an angle, so the phone rests against it in portrait or landscape. That is handy for watching a show on a plane tray or keeping a recipe on screen in the kitchen. Because it is held by magnets rather than a hinge on the phone itself, a firm tap can knock it off, so it is best on flat surfaces.",
-    "Five cards is the practical limit: an ID, two payment cards, a transit card and a membership card is a typical load. Fill it beyond that and the cards become hard to remove and the magnetic hold weakens as the wallet bulges."
+    "Start with the RFID mess. ESR's product copy calls it 'built-in RFID blocking'. A few paragraphs down, the FAQ answers 'Does it block RFID signals?' with 'No', and says contactless payments work with cards inside. Both can't be true. If you want to stop card-skimming, buy a proper RFID sleeve. For day-to-day carry, the wallet is just a wallet.",
+    "Magnets are the whole point. ESR claims 3,200 g of holding force and an extra strip of magnets for alignment. That's a claim about the wallet alone, and it'll drop with a thick or non-magnetic case. Take care that you use a MagSafe case, or ESR's own Universal Ring on a plain one, centred on the phone.",
+    "On the stand: it's handy, but it's a lean-back angle, not a precise one. Fine for a show on a tray table, less so for typing. Card count is also vague. ESR says five cards, but it only lists three slots and an ID window, so I'd plan on four to be safe and push cards out by the bottom slot rather than pulling."
   ]
 };
 

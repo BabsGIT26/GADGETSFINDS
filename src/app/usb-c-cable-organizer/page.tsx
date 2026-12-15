@@ -20,151 +20,152 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/cable.svg",
   "category": "Desk",
   "name": "UGREEN Magnetic Cable Management Clips",
-  "intro": "UGREEN's magnetic cable clips are small adhesive holders that keep charging cables at the edge of a desk, nightstand or car dashboard instead of dropping behind it. Each clip has a magnetic lock that closes over the cable in about a second and a base that rotates 360°, so the cable can be pulled in any direction.",
-  "short": "If you are tired of fishing USB-C cables off the floor behind your desk, magnetic clips like these are a cheap, tidy fix. They hold cables where you want them, open with one hand and turn to follow the cable. The adhesive is the weak point: clean the surface first, and check that your thickest cable fits.",
-  "whoFor": "These clips suit anyone with a few charging cables at a desk or bedside table, people who share a car and keep losing the charging cable down the side of the seat, and anyone tidying a home office. UGREEN sells them in multi-packs, so one pack can cover a desk, a nightstand and a car.",
+  "headings": {
+    "whoFor": "Where these make sense",
+    "goodFit": "Buy them if you",
+    "skipIf": "Skip them if you",
+    "specs": "Details worth checking",
+    "details": "Why the magnet matters, and what the adhesive has to do",
+    "strengths": "Good points",
+    "drawbacks": "Limits",
+    "alternatives": "Goes well with",
+    "tips": "Sticking them down properly"
+  },
+  "intro": "These are small stick-on cable clips from UGREEN. Each has a base that spins 360° and a magnetic flap that closes over the cable. You stick one to the edge of a desk or bedside table, and the charging cable stops sliding behind it.",
+  "short": "Cable clips are about the least exciting gadget there is, and I still think they're worth a few dollars. These fix one annoying thing: the cable that falls off the desk. Check the 7.5 mm limit and the surface you're sticking them to, because adhesive is where this kind of product fails.",
+  "whoFor": "Anyone who plugs in at the same spot every day: bedside, desk, car dash. They're good when you want the cable to stay put but you also want to grab it with one hand. Not much use for thick power cables, and no help at all if what you really have is a bird's nest of cords behind a TV.",
   "goodFit": [
-    "keep losing cables behind a desk or nightstand",
-    "want one-handed cable grabbing",
-    "charge phones, earbuds and watches at the same spot",
-    "want a tidy desk without drilling"
+    "Keep a charger cable at a nightstand or desk edge",
+    "Hate cables dropping out of reach",
+    "Rent, so you can't drill or screw anything in",
+    "Charge in the car and want the cable to stay on the dash"
   ],
   "skipIf": [
-    "need to manage thick power cords or monitor cables",
-    "have textured, dusty or soft surfaces where adhesive will not hold",
-    "want hidden under-desk cable trays",
-    "rent and cannot risk adhesive marks"
+    "Have cables thicker than 7.5 mm, like heavy power leads",
+    "Plan to stick them on fabric, textured or dusty surfaces",
+    "Need to manage a dozen cables, where a tray is better"
   ],
   "specs": [
     [
       "Type",
-      "Adhesive cable holders with magnetic lock"
+      "Self-adhesive clips with a magnetic flap"
     ],
     [
       "Rotation",
-      "360° rotating base"
+      "360° base"
     ],
     [
       "Locking",
-      "Magnetic closure, about 1 second"
+      "Magnetic, about one second per the listing"
     ],
     [
-      "Cable size",
-      "Fits common charging cables; check thickness on the listing (about 7.5 mm max reported for this series)"
+      "Max cable thickness",
+      "7.5 mm"
     ],
     [
       "Mounting",
-      "Strong adhesive pad"
+      "Adhesive pad, suited to smooth clean surfaces"
     ],
     [
       "Pack size",
-      "Multi-pack (varies by listing)"
+      "Varies by marketplace. UGREEN's other regional listings show 6 clips"
     ],
     [
-      "Uses",
-      "Desk, nightstand, home office, car"
+      "Colour",
+      "Black"
     ]
   ],
-  "specsNote": "Details from the linked UGREEN listing and UGREEN's announcement of the 360° rotating magnetic cable organizer; we could not find a dedicated UGREEN US product page with full specs.",
+  "specsNote": "From the UGREEN listing and UGREEN's announcement of the rotating magnetic organizer. I couldn't find a standalone UGREEN US page, so adhesive strength and weight limits are not published figures.",
   "details": [
-    "The clever bit is the magnetic lock. Older cable clips need you to push the cable into a tight slot, which takes two hands and stresses the cable. Here the cover snaps shut with magnets once the cable is in place and opens with a flick, so you can pull a cable out while holding your phone in the other hand.",
-    "The rotating base means the clip turns to match where the cable is pulled from. That reduces sharp bends at the clip, which are a common reason cables fray near the connector. Place the clips so the cable end hangs a few centimetres over the edge, where it is easy to grab.",
-    "Adhesive is only as good as the surface. Smooth wood, laminate, glass and metal work best. Wipe the area with isopropyl alcohol, let it dry, press the clip firmly for 30 seconds and wait a few hours before hanging cables on it."
+    "Ordinary cable clips make you push the wire into a slot. That's a two-handed job and it wears the cable's jacket. These close with magnets, so you open the flap, drop the cable in, let it shut. UGREEN claims about a second.",
+    "The rotating base is the less obvious feature. Because the clip turns to follow the cable, the cable leaves at whatever angle you pull it. Fewer sharp bends at the clip means less strain at the point where cables usually fail. It's sound reasoning, though UGREEN gives no durability numbers.",
+    "The sticky pad is the part I can't vouch for, because the listing doesn't give a holding figure. The listing says smooth, clean surfaces: desks, tables, glass, dashboards. Textured plastic, powdery paint or fabric are out. If you're renting, test it on a patch of the desk that won't show."
   ],
   "strengths": [
     [
       "One-handed use",
-      "The magnetic lock opens and closes in about a second."
+      "Flap opens and closes without needing a second hand."
     ],
     [
       "Rotating base",
-      "Turns to follow the cable and reduces sharp bends."
+      "The cable keeps its natural angle."
     ],
     [
-      "No tools",
-      "Sticks on with an adhesive pad."
+      "No drilling",
+      "Peel and stick."
     ],
     [
-      "Works in cars too",
-      "Keeps a charging cable on the dash or console."
-    ],
-    [
-      "Cheap",
-      "A multi-pack costs less than one replacement cable."
+      "Cheap to try",
+      "A small pack costs less than a replacement cable, so the downside is small."
     ]
   ],
   "drawbacks": [
     [
-      "Adhesive limits",
-      "Will not stick well to textured, dusty or soft surfaces."
+      "Adhesive depends on your desk",
+      "Smooth surfaces only. Textured or dusty spots won't hold."
     ],
     [
-      "Cable thickness",
-      "Thick braided or power cables may not fit."
+      "7.5 mm limit",
+      "Thicker cords won't go in."
     ],
     [
-      "Can leave residue",
-      "Removing adhesive pads can mark some finishes."
+      "Residue on removal",
+      "Adhesive can mark some finishes when you peel it off."
     ],
     [
-      "Not for big cable runs",
-      "For many cables under a desk, a tray or sleeve works better."
+      "Not for many cables",
+      "For a cluster of cords, a tray or sleeve is tidier."
+    ],
+    [
+      "No published numbers",
+      "Nothing from UGREEN on adhesive strength or lifespan."
     ]
   ],
   "alternatives": [
     {
       "href": "/mini-gan-charger-65w",
       "name": "UGREEN Nexode 65W 3-port charger",
-      "text": "one charger for three cables reduces the clutter in the first place."
+      "text": "three devices off one plug means fewer cables to clip in the first place."
     },
     {
       "href": "/mini-electric-air-duster",
       "name": "Fanttik B10 Pro Max air duster",
-      "text": "clean the desk before you stick down the clips."
+      "text": "blow dust off the desk before you stick anything down."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "more cheap desk upgrades."
+      "text": "other small desk upgrades."
     },
     {
       "href": "/usb-c-power-meter",
       "name": "USB-C power meter",
-      "text": "check which of your cables actually fast charge."
+      "text": "find out which of your cables are worth clipping up and which should go in the bin."
     }
   ],
   "tips": [
-    "Clean the surface with isopropyl alcohol and let it dry before sticking the clips.",
-    "Press each clip firmly for 30 seconds and wait a few hours before use.",
-    "Leave a few centimetres of cable hanging past the clip so it is easy to grab.",
-    "Measure your thickest cable against the listing's maximum before buying.",
-    "In hot cars, adhesive softens; mount clips out of direct sun."
+    "Wipe the spot with isopropyl alcohol and let it dry.",
+    "Press hard for about 30 seconds, then leave it a few hours before hanging a cable on it.",
+    "Let a couple of centimetres of cable hang past the clip so it's easy to grab.",
+    "In a hot car, mount it out of direct sun. Adhesive softens."
   ],
   "faq": [
     {
-      "q": "Will these clips hold thick cables?",
-      "a": "They are designed for typical charging cables. Very thick braided cables or power cords may not fit, so check the listing's maximum cable size."
+      "q": "What's the thickest cable that fits?",
+      "a": "The listing says 7.5 mm. That covers phone chargers and earbud wires, but not heavy power leads."
     },
     {
-      "q": "Do the magnets affect my phone or cards?",
-      "a": "The magnets are small and sit in the clip, not on your devices. Keep magnetic-stripe cards away from any magnet as a general rule."
+      "q": "Will the magnets hurt a phone or bank card?",
+      "a": "They're small and tucked inside the clip. Still, I'd keep magnetic-stripe cards away from any magnet."
     },
     {
-      "q": "Can I remove them later?",
-      "a": "Yes, but adhesive can leave residue or marks on some finishes. Warm the pad gently and peel slowly."
-    },
-    {
-      "q": "Do they work in a car?",
-      "a": "Yes, on smooth, clean surfaces. Heat can weaken adhesive, so avoid spots in direct sun."
-    },
-    {
-      "q": "How many come in a pack?",
-      "a": "Pack sizes vary by listing; check the listing for the exact count."
+      "q": "Can I take them off later?",
+      "a": "Yes, though adhesive can leave marks on some finishes. Warm it with a hairdryer and peel slowly."
     }
   ],
   "sources": [
     {
-      "label": "UGREEN cable organizer announcement (AAPL Ch., in Japanese)",
+      "label": "UGREEN magnetic cable organizer announcement (AAPL Ch., in Japanese)",
       "url": "https://applech2.com/archives/20260427-ugreen-360-rotatable-magnetic-cable-organizer.html"
     }
   ]

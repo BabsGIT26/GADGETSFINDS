@@ -21,160 +21,170 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/gadget.svg",
   "category": "Cooling",
   "name": "Black Shark FunCooler 5 Magnetic Phone Cooler",
-  "intro": "The Black Shark FunCooler 5 (BR50) is a clip-on phone cooler for mobile gaming and streaming. It uses a 20W Peltier (thermoelectric) plate to pull heat out of the back of the phone and a 6,500 RPM fan to blow it away, attaching by magnet to MagSafe iPhones or with spring clips to other phones.",
-  "short": "If your phone gets hot and slows down during long gaming sessions, livestreams or navigation in a hot car, an active Peltier cooler like the FunCooler 5 can keep it noticeably cooler and help it hold performance. It needs its own USB-C power from a 20W or stronger adapter or power bank, and it adds a lot of bulk, so it is a gaming accessory rather than something you leave attached.",
-  "whoFor": "The FunCooler 5 is built for mobile gamers playing demanding titles, streamers and creators who record long clips, and anyone who uses a phone as a sat-nav in summer. Phones reduce their processor speed when they get hot to protect themselves, which shows up as stuttering frame rates and dimmer screens. Cooling the back of the phone delays that throttling.",
+  "headings": {
+    "whoFor": "The honest audience",
+    "goodFit": "Makes sense if you",
+    "skipIf": "Probably not worth it if you",
+    "specs": "BR50 at a glance",
+    "details": "How it works, and what the numbers hide",
+    "strengths": "What's good",
+    "drawbacks": "What's less good",
+    "alternatives": "Other gear on the site",
+    "tips": "Setup advice"
+  },
+  "intro": "Black Shark's FunCooler 5 (model BR50) clamps onto the back of your phone and cools it with a thermoelectric Peltier plate and a small fan. It sticks by magnet to MagSafe-style iPhones, and non-magnetic phones get spring-loaded clip arms. It needs a cable to a power source the whole time.",
+  "short": "A Peltier cooler like this does one specific job well: it keeps a phone from throttling during long gaming sessions, streams or hot-car navigation. It isn't an everyday add-on. It's thick, it's tethered, and the manual wants a 27W charger. If you play casually, skip it.",
+  "whoFor": "Mobile gamers who play demanding titles for an hour or more, and streamers who film for a while. Phones slow themselves down when they get hot, and you notice that as dropping frame rates and a dimmer screen. Cooling the back of the case delays that. Anyone else will find the cable and bulk annoying within a day.",
   "goodFit": [
-    "play demanding mobile games for long sessions",
-    "stream or record video on your phone",
-    "use a MagSafe iPhone or a phone 66–85 mm wide",
-    "have a 20W-plus USB-C charger or power bank to run it"
+    "Play long sessions of graphics-heavy games",
+    "Stream or record from the phone",
+    "Have a MagSafe iPhone, or a phone 66 to 85 mm wide for the clips"
   ],
   "skipIf": [
-    "want a cooler that runs without a cable",
-    "play casual games for short periods",
-    "want something pocketable to leave on the phone",
-    "game in humid rooms where condensation could form"
+    "Mostly play puzzle or casual games",
+    "Don't want to hold a phone with a cable and a 27 mm slab on the back",
+    "Game in humid rooms with a cold plate against a phone",
+    "Expect wireless charging to keep working"
   ],
   "specs": [
     [
       "Cooling",
-      "20W Peltier (TEC) semiconductor plate"
+      "20W Peltier (TEC) plate, up to 35°C drop claimed"
     ],
     [
       "Fan",
-      "4010 size, 7 blades, up to 6,500 RPM"
+      "7 blades, up to 6,500 RPM"
     ],
     [
       "Mounting",
-      "12N magnet for iPhone 12 and later, plus clips for phones 66–85 mm wide"
+      "Magnet for iPhone 12 and newer, clips for 66 to 85 mm wide phones (per listing)"
     ],
     [
       "Modes",
-      "Silent mode (about 30 dB) and Overclock mode"
+      "Starts in overclock mode, one press switches to mute mode"
     ],
     [
       "Lighting",
-      "RGB lighting with selectable effects"
+      "18 RGB lights, three effect settings"
     ],
     [
       "Airflow",
-      "Exhaust vents up and down, away from your hands"
+      "Vents at top and bottom"
     ],
     [
       "Size and weight",
-      "60 × 60 × 27 mm, 82.5 g"
+      "27 mm thick, about 85 g (retail listings vary slightly)"
     ],
     [
       "Power",
-      "USB-C, 5V; needs a 20W or stronger adapter (not included)"
+      "USB-C. Manual says a 27W or higher adapter and a 3A or higher cable"
     ],
     [
-      "Claimed cooling",
-      "Up to 35°C drop at the cooling plate (Black Shark figure)"
+      "App",
+      "Optional app (per manual) for settings"
     ]
   ],
-  "specsNote": "Specs from Black Shark's FunCooler 5 product page and listing. Real temperature drops depend on the phone, case, room temperature and game.",
+  "specsNote": "Taken from the BR50 user manual (ManualsLib copy), a reseller listing, and Black Shark's product page, which is thin. The 35°C figure is Black Shark's number and likely describes the plate under no load, not your phone's processor.",
   "details": [
-    "A Peltier plate works by moving heat from one side of a semiconductor to the other when current flows through it. The cold side touches your phone; the hot side is cooled by the fan. That is far more effective than a plain fan clip, which can only blow room-temperature air. The 35°C figure Black Shark quotes refers to the cold plate itself, not to how much cooler the phone's processor gets, which will be less.",
-    "Because the plate can get colder than the surrounding air, condensation is possible in humid conditions. Most coolers, including this one, include modes that limit how cold the plate runs. Use Silent mode in humid rooms and remove any thick case so the plate touches the phone directly, which improves cooling and reduces moisture risk.",
-    "The cooler needs its own power. Black Shark recommends a USB-C adapter of at least 20W. You can run it from a power bank, but the Peltier plate draws a lot, so expect that bank to drain much faster than when charging a phone."
+    "How it works: current across a Peltier plate moves heat from one face to the other. The cold side touches your phone. The hot side gets blown off by the fan. That's a very different thing from a plain clip-on fan, which can only push room-temperature air around.",
+    "The 35°C drop claim deserves a pinch of salt. It's the plate temperature, not the chip. A phone's processor will end up cooler, but by less, and it depends a lot on the case and what you're running.",
+    "Power is the part people overlook. The manual calls for a 27W or higher adapter and a 3A cable, while the listing marketing mentions a 20W plate. If you plug it into a weak charger or a small power bank, don't expect full cooling. And a power bank will drain much faster than it would charge a phone, because the plate eats power the entire time.",
+    "Condensation is a physics issue with any Peltier cooler. A cold surface in humid air gathers moisture. I haven't found a maker statement on how it handles this, so I'd take the case off, play in a dry room, and let the plate warm up before sliding the phone into a pocket."
   ],
   "strengths": [
     [
-      "Active Peltier cooling",
-      "Cools well below room temperature, more effective than fan-only clips."
+      "Real active cooling",
+      "Peltier plus fan can pull the back of the phone well below room temperature, which a fan-only clip can't."
     ],
     [
-      "Two ways to mount",
-      "Magnet for MagSafe iPhones and clips for other phones."
+      "Fits more than iPhones",
+      "Magnet for MagSafe, clips for the rest."
     ],
     [
-      "Quiet option",
-      "Silent mode runs at about 30 dB for streaming or late-night play."
+      "Mute mode",
+      "One press drops the fan noise for streaming."
     ],
     [
-      "Airflow away from hands",
-      "Exhaust vents point up and down rather than into your palms."
-    ],
-    [
-      "Light for its power",
-      "82.5 g is manageable on a phone held in landscape."
+      "Fan vents point away from your hands",
+      "Air goes out the top and bottom, not into your palms."
     ]
   ],
   "drawbacks": [
     [
-      "Needs a cable and charger",
-      "No battery inside, and a 20W adapter is not included."
+      "It's wired",
+      "No battery inside. You hold a phone with a cable dangling off the back."
     ],
     [
-      "Bulky",
-      "27 mm thick and best removed when you put the phone away."
+      "Big power ask",
+      "The manual wants a 27W adapter, which is more than many people have lying around."
+    ],
+    [
+      "27 mm thick",
+      "It's a gaming rig, not an accessory you leave on."
+    ],
+    [
+      "Blocks wireless charging",
+      "Plate and fan sit exactly where the coil is."
     ],
     [
       "Condensation risk",
-      "Cold plates can collect moisture in humid rooms."
-    ],
-    [
-      "Covers wireless charging",
-      "You cannot charge wirelessly with it attached."
+      "I couldn't find the maker saying how it handles this."
     ]
   ],
   "alternatives": [
     {
-      "href": "/best-ps5-accessories-2026",
-      "name": "Best PS5 accessories",
-      "text": "for gamers who also play on a console."
-    },
-    {
       "href": "/anker-maggo-power-bank",
       "name": "Anker MagGo Power Bank 10K",
-      "text": "a magnetic battery for long sessions when the cooler is off."
+      "text": "for playing away from a wall socket. Though a Peltier plate will drain it quickly."
     },
     {
       "href": "/mini-gan-charger-65w",
       "name": "UGREEN Nexode 65W charger",
-      "text": "can power the cooler and charge the phone from one plug."
+      "text": "one plug can run the cooler and charge a laptop or a second device."
+    },
+    {
+      "href": "/best-ps5-accessories-2026",
+      "name": "Best PS5 accessories",
+      "text": "if you'd rather game on a console and stop fighting phone heat."
     },
     {
       "href": "/best-phones-2026",
       "name": "Best phones of 2026",
-      "text": "if your current phone throttles badly, see which models handle heat better."
+      "text": "worth a look if your current phone throttles every time you play."
     }
   ],
   "tips": [
-    "Remove thick cases so the cold plate touches the phone directly.",
-    "Power the cooler with a 20W or stronger USB-C adapter for full cooling.",
-    "Use Silent mode in humid rooms to reduce condensation.",
-    "Wipe the cooling plate with a dry cloth after use.",
-    "Detach the cooler before putting the phone in a pocket or bag."
+    "Use a 27W-plus charger and a 3A cable, the way the manual says.",
+    "Take thick or bulky cases off so the plate touches the phone.",
+    "In a humid room, check the plate for dampness before bagging it.",
+    "Press once to go quiet when you don't need maximum cooling."
   ],
   "faq": [
     {
-      "q": "Does the FunCooler 5 work with Android phones?",
-      "a": "Yes. Besides the magnet for MagSafe iPhones, it has clips that fit phones between 66 and 85 mm wide."
+      "q": "What charger does it need?",
+      "a": "The manual says 27W or above with a 3A cable. Some listings mention 20W, which is the plate's rating. I'd follow the manual."
     },
     {
-      "q": "Does it need to be plugged in?",
-      "a": "Yes. It runs over USB-C and Black Shark recommends a 20W or stronger adapter, which is not included."
+      "q": "Does it work on Android?",
+      "a": "Yes. The clip arms are listed for phones from 66 to 85 mm wide. Use them if your phone isn't magnetic."
     },
     {
-      "q": "Can a phone cooler cause condensation?",
-      "a": "Peltier coolers can get colder than the air, so condensation is possible in humid conditions. Use the lower mode and avoid very humid rooms."
-    },
-    {
-      "q": "Will it make my games run faster?",
-      "a": "It will not make a phone faster than its maximum, but keeping it cool helps it hold top performance for longer instead of slowing down as it heats up."
-    },
-    {
-      "q": "How loud is it?",
-      "a": "Black Shark quotes about 30 dB in Silent mode. Overclock mode is louder."
+      "q": "Will games run faster?",
+      "a": "No. It only helps the phone hold its normal top speed for longer instead of slowing down as it heats up."
     }
   ],
   "sources": [
     {
       "label": "Black Shark: FunCooler 5 product page",
       "url": "https://global.blackshark.com/products/black-shark-funcooler-5"
+    },
+    {
+      "label": "ManualsLib: Black Shark FunCooler 5 user manual (operation page)",
+      "url": "https://www.manualslib.com/manual/4590147/Black-Shark-Funcooler-5.html?page=9"
+    },
+    {
+      "label": "FastChannel: Black Shark FunCooler 5 (BR50) listing",
+      "url": "https://fastchannel.co/products/black-shark-funcooler-5-br50"
     }
   ]
 };

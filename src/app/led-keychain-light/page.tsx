@@ -21,149 +21,163 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/flashlight.svg",
   "category": "EDC",
   "name": "RovyVon Aurora A8 Keychain Flashlight (4th gen)",
-  "intro": "The RovyVon Aurora A8 is a finger-length keychain flashlight that packs up to 650 lumens from a built-in rechargeable battery, plus a strip of coloured sidelights along the body. It charges over USB-C, has a pocket clip, and on the version linked here adds red, white and UV sidelights with a magnetic clip and tail for hands-free use.",
-  "short": "The Aurora A8 is for people who want far more light than a basic keychain torch and like the extra tools that sidelights bring: red light to keep night vision, UV for spotting stains or checking notes, and a soft glow for tents. It is small and rechargeable, but the 650-lumen burst is short and the body gets warm, so think of it as a very capable pocket light, not a replacement for a full-size flashlight.",
-  "whoFor": "Everyday-carry fans, campers, dog walkers, mechanics and anyone who often digs through dark bags or car footwells will get the most out of the A8. The main LED handles the everyday tasks, while the sidelights cover jobs where a bright white beam is wrong: red for reading a map at night without dazzling yourself, UV for pet stains, scorpions or checking banknotes. RovyVon sells several sidelight layouts and two main LED options (cool white or high-CRI neutral white), so check which version a listing ships before you buy.",
+  "headings": {
+    "whoFor": "Who carries one",
+    "goodFit": "Sold on it if you",
+    "skipIf": "Hold off if you",
+    "specs": "What RovyVon lists",
+    "details": "Output, variants and the lockout",
+    "strengths": "What stands out",
+    "drawbacks": "What doesn't",
+    "alternatives": "Other pocket lights and add-ons",
+    "tips": "Getting the most out of it"
+  },
+  "intro": "RovyVon's Aurora A8 (fourth generation) is a 60.5 mm, 17.6 g keychain light with a 650-lumen front LED and a second set of LEDs along the side. On the version linked here that's UV, red and a white sidelight. It charges over USB-C and ships with magnetic clip and tail accessories.",
+  "short": "It's two lights in one: a strong front beam for when you need to see, and sidelights for the odd jobs. The 650-lumen number is a short burst, as on every light this size. Buy it if you want UV and red on a key ring. If you just want a light you'll never think about, the OLIGHT imini 2 is easier to live with.",
+  "whoFor": "Campers, dog walkers, mechanics, and anyone who gets curious about what UV shows up. Red is the better night-vision choice on a trail or in a car. UV is for pet stains, banknote security marks and fluorescent dye. It's all in your pocket. It's fiddly if you hate learning button sequences.",
   "goodFit": [
-    "want a bright light that fits on a key ring",
-    "would use red or UV light for camping, pets or inspection work",
-    "like USB-C charging instead of buying batteries",
-    "want a magnetic tail to stick the light to a car or toolbox"
+    "Want real brightness on a key ring",
+    "Actually have a use for red or UV light",
+    "Like USB-C charging",
+    "Need a magnet to hang the light on a hood or toolbox"
   ],
   "skipIf": [
-    "want a light that runs at full brightness for a long time",
-    "prefer a simple single-mode light with no button sequences to learn",
-    "want a metal body (the A8 is polycarbonate)",
-    "need a weapon-mounted or long-throw search light"
+    "Want full brightness for more than a minute or two",
+    "Want a simple one-mode light",
+    "Want an aluminium body. It's polycarbonate"
   ],
   "specs": [
     [
-      "Max output",
-      "Up to 650 lumens (short burst)"
+      "Front LED",
+      "6500K cool white, up to 650 lumens (4000K high-CRI option is 420 lumens)"
     ],
     [
-      "Main LED options",
-      "6500K cool white (high output) or 5000K neutral white, CRI above 90"
+      "Front levels",
+      "Moon, Low, Medium, High, plus momentary-on"
     ],
     [
       "Sidelights",
-      "Layouts such as UV/red/warm, warm/UV/warm, or amber/red/blue; the Amazon listing here has red, white and UV"
+      "Vary by version. Linked listing: UV (365 nm), red, and white"
     ],
     [
       "Battery",
-      "330mAh built-in rechargeable"
-    ],
-    [
-      "Charging",
-      "USB-C"
+      "330mAh built-in, USB-C, cable not included"
     ],
     [
       "Runtime",
-      "Up to 72 hours on the lowest setting (RovyVon figure)"
+      "Up to 72 hours on Moon mode (RovyVon)"
     ],
     [
-      "Body",
-      "Polycarbonate with pocket clip"
+      "Charge time",
+      "About 60 minutes (Amazon listing)"
+    ],
+    [
+      "Size and weight",
+      "60.5 × 15.6 mm, about 17.6 g"
+    ],
+    [
+      "Materials",
+      "Polycarbonate body, stainless-steel bezel, metal switch"
+    ],
+    [
+      "Rating",
+      "IPX6 and 1.5 m impact. Not for immersion"
     ],
     [
       "Controls",
-      "Single button with lockout and momentary-on"
-    ],
-    [
-      "Water resistance",
-      "IPX6 on the Amazon listing"
+      "One button, electronic lockout (5 quick clicks)"
     ]
   ],
-  "specsNote": "Specs are from RovyVon's Aurora A8 product page; the sidelight layout, magnetic clip and IPX6 rating come from the linked Amazon listing for this version.",
+  "specsNote": "From RovyVon's Aurora A8 G4 page and the Amazon listing for the version linked here. Output and runtime are RovyVon's figures and vary with the sidelight configuration. I couldn't find independent runtime tests.",
   "strengths": [
     [
-      "Very bright for its size",
-      "650 lumens is far beyond typical keychain lights, enough to light a car park or a trail for a moment."
+      "Properly bright",
+      "650 lumens in a 17.6 g body."
     ],
     [
-      "Useful sidelights",
-      "Red, UV and warm sidelights add real functions, from preserving night vision to spotting stains or fluorescent marks."
+      "Real sidelights",
+      "Red keeps your eyes dark-adapted. UV shows marks."
     ],
     [
-      "Lockout mode",
-      "Locking the button stops it switching on in a pocket and draining the battery."
+      "Lockout",
+      "Five clicks, and it stays off in a pocket."
     ],
     [
-      "USB-C charging",
-      "Charges from the same cable as most phones and laptops."
-    ],
-    [
-      "High-CRI option",
-      "The neutral-white version shows colours more naturally, which helps for wiring, first aid or reading labels."
+      "Metal switch and stainless bezel",
+      "The parts you press and the edge that takes knocks aren't plastic."
     ]
   ],
   "drawbacks": [
     [
-      "Short turbo time",
-      "Like all tiny lights, it steps down from maximum output quickly to manage heat and the small 330mAh battery."
+      "Short turbo",
+      "It steps down fast."
     ],
     [
-      "Learning curve",
-      "Several modes and sidelights share one button, so expect to read the manual."
+      "Button patterns",
+      "Front and sidelights share one button."
     ],
     [
       "Plastic body",
-      "The polycarbonate shell is light and lets the glow show through, but scratches more easily than aluminium."
+      "Polycarbonate scratches more than aluminium."
     ],
     [
-      "Version confusion",
-      "Sidelight layouts and LED options vary by listing, so check the exact variant."
+      "Variant confusion",
+      "Sidelight layouts differ per listing."
+    ],
+    [
+      "No cable included",
+      "Per the Amazon listing."
+    ],
+    [
+      "Runtime claim is the maker's",
+      "72 hours is the lowest setting only."
     ]
   ],
   "alternatives": [
     {
       "href": "/olight-imini-2-flashlight",
       "name": "OLIGHT imini 2",
-      "text": "a much simpler, smaller 50-lumen light that turns on when you pull it off its magnetic cap."
+      "text": "simpler, smaller and dimmer: 50 lumens, no buttons, pull it from its cap and it's on."
     },
     {
       "href": "/apple-airtag",
       "name": "Apple AirTag (2nd generation)",
-      "text": "pairs well on the same key ring if you also want to find lost keys."
+      "text": "clips on the same ring if you also want to find the keys."
     },
     {
       "href": "/best-mini-gadgets-under-30",
       "name": "Best mini gadgets under $30",
-      "text": "more pocket gadgets in a similar price range."
+      "text": "cheaper pocket tools."
     },
     {
       "href": "/mini-electric-air-duster",
       "name": "Fanttik B10 Pro Max air duster",
-      "text": "another rechargeable tool with a built-in light for desk and car cleaning."
+      "text": "another rechargeable tool with a built-in lamp."
     }
   ],
   "tips": [
-    "Turn on lockout before putting the light in a pocket or bag.",
-    "Use the lowest main mode or a sidelight for most tasks; it stretches runtime to days.",
-    "Charge it after a long session of high output; the small battery empties quickly at full power.",
-    "Do not shine UV light into eyes, and keep it away from children.",
-    "If you need a light mostly for reading or first aid, pick the high-CRI neutral-white version."
+    "Unlock it before first use. Five clicks, or plug in a cable.",
+    "Lock it before it goes in a pocket.",
+    "Use Moon or Low for most tasks.",
+    "Never shine UV into eyes.",
+    "Pick the 4000K high-CRI version if you care about true colours."
   ],
   "faq": [
     {
-      "q": "How long does the RovyVon A8 last on a charge?",
-      "a": "RovyVon quotes up to 72 hours on the lowest setting. Higher modes use the 330mAh battery much faster, and the 650-lumen burst lasts only a short time before stepping down."
+      "q": "How long does it run?",
+      "a": "RovyVon says up to 72 hours on Moon mode. Higher modes use the 330mAh battery much faster, and 650 lumens drops back after a short time."
     },
     {
-      "q": "What are the sidelights for?",
-      "a": "Red helps keep your night vision and is less disturbing to others, UV makes pet stains and some markings glow, and warm or amber light gives a soft area glow for tents or reading."
+      "q": "What's the red for?",
+      "a": "It keeps night vision and is less glaring for people next to you. Red beacon and flash are also there."
     },
     {
-      "q": "Is the Aurora A8 waterproof?",
-      "a": "The linked Amazon listing gives IPX6, which covers strong water jets and rain. It is not rated for submersion."
+      "q": "Is it waterproof?",
+      "a": "RovyVon says IPX6 and a 1.5 m impact rating. IPX6 doesn't cover immersion."
     },
     {
-      "q": "How does it charge?",
-      "a": "Through a USB-C port on the light, using a standard USB-C cable."
-    },
-    {
-      "q": "Which main LED should I choose?",
-      "a": "The 6500K cool-white version is brighter, while the 5000K high-CRI version shows colours more accurately. The listing tells you which one you are buying."
+      "q": "Does the cable come with it?",
+      "a": "The Amazon listing says no."
     }
   ],
   "sources": [
@@ -173,9 +187,9 @@ const DATA: ProductGuideData = {
     }
   ],
   "details": [
-    "Lumen numbers on tiny flashlights are peak figures. A light the size of a finger cannot shed the heat of 650 lumens for long, so the A8, like its rivals, drops to a lower level after a short burst. In practice the lower and medium modes are what you will use most of the time, and the high mode is there for a quick look across a dark field or car park.",
-    "The sidelights are what set the Aurora series apart. They run on the same battery but at much lower power, which is why RovyVon can quote up to 72 hours at the lowest setting. Red light is popular with astronomers and campers because it does not ruin night vision, and UV is useful for finding pet accidents, checking security marks or spotting leaks with UV dye.",
-    "RovyVon offers the A8 in several layouts, so two listings with similar names may ship different sidelight colours or a different main LED. Read the variant name carefully: the version linked here lists red, white and UV sidelights, a magnetic clip and a magnetic tail."
+    "The 650 lumens won't last. A light this small can't shed the heat, so it steps down quickly. For most things you'll use Low or Medium, and High is a glance across a car park. That's normal for a 330mAh battery. The listing's momentary-on is handy: hold the button for instant high, let go and it's off.",
+    "RovyVon sells the A8 in three sidelight layouts, UV/Red/Warm, Warm/UV/Warm, and Amber/Red/Blue, and two front LEDs. The Amazon listing says red, white and UV. Check the variant on whatever listing you click. They're alternatives, not all on one unit. RovyVon also notes the high-CRI front LED is 4000K, CRI 95 or above, and less bright than the cool-white version.",
+    "Lockout is the feature I'd use first. Five quick clicks locks the button, and the light blinks twice. A key-ring light that switches on in a pocket is a flat battery by lunchtime. The listing also says that plugging in a USB-C cable unlocks it."
   ]
 };
 

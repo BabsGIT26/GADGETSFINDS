@@ -46,6 +46,8 @@ export default function ProductArticle({
   disclosure = true,
   topics,
   after,
+  topCta = true,
+  labels = {},
 }: {
   path: string;
   eyebrow: string;
@@ -80,6 +82,10 @@ export default function ProductArticle({
   topics?: Topic[];
   /** Extra block before the FAQ, e.g. comments. */
   after?: ReactNode;
+  /** False drops the store button under the intro; the one after the article body stays. */
+  topCta?: boolean;
+  /** Per-page wording for the card sub-headings. */
+  labels?: { why?: string; skip?: string; bestFor?: string };
 }) {
   const ctaButton = cta ? (
     <div className="my-6">
@@ -108,7 +114,7 @@ export default function ProductArticle({
           <h1 className={H1}>{title}</h1>
           <Byline updated={updated} sourceNote={showSourceNote ? "Specs from maker pages and retailer listings" : false} />
           <p className={LEAD}>{answer}</p>
-          {ctaButton}
+          {topCta ? ctaButton : null}
           {image.photos?.length ? (
             <div className={`grid gap-4 ${image.photos.length > 1 ? "sm:grid-cols-2" : ""} my-6`}>
               {image.photos.map((photo) => (
@@ -133,7 +139,7 @@ export default function ProductArticle({
               {bestFor ? (
                 <p className="mb-4">
                   <span className="inline-block rounded-full bg-amber-400 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-zinc-950">
-                    Best for
+                    {labels.bestFor ?? "Best for"}
                   </span>{" "}
                   <span className="text-foreground font-medium">{bestFor}</span>
                 </p>
@@ -150,13 +156,13 @@ export default function ProductArticle({
               ) : null}
               {why ? (
                 <>
-                  <h3 className={H3}>Why it is on this list</h3>
+                  <h3 className={H3}>{labels.why ?? "Why it is on this list"}</h3>
                   {why.map((w, i) => (typeof w === "string" ? <p key={i} className={P}>{w}</p> : <div key={i}>{w}</div>))}
                 </>
               ) : null}
               {skip ? (
                 <>
-                  <h3 className={H3}>Who should skip it</h3>
+                  <h3 className={H3}>{labels.skip ?? "Who should skip it"}</h3>
                   {skip.map((w, i) => (typeof w === "string" ? <p key={i} className={P}>{w}</p> : <div key={i}>{w}</div>))}
                 </>
               ) : null}

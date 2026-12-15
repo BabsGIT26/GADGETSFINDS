@@ -21,45 +21,55 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/powerbank.svg",
   "category": "Power",
   "name": "Anker MagGo Power Bank 10K (Qi2)",
-  "intro": "Anker's MagGo Power Bank 10K (model A1654) is a 10,000mAh magnetic battery that snaps to the back of a MagSafe iPhone, charges it wirelessly at up to 15W through Qi2, and folds out a small stand so the phone can stay upright while it charges. A small screen on the side shows how much charge is left.",
-  "short": "If you want one magnetic battery that can refill a modern iPhone roughly once and a half to twice, show you exactly how much charge is left, and prop the phone up for video, the MagGo 10K is a strong, well-documented pick. If you mainly want something thin for a pocket, a 5,000mAh slim pack is easier to carry.",
-  "whoFor": "The MagGo 10K suits iPhone owners who are away from a wall outlet for long days: commuters, travellers, students and anyone who films or streams on the phone. Qi2 certification means the magnets line up the charging coil the same way Apple's MagSafe does, so charging is faster and more consistent than older magnetic packs that only managed 7.5W. The built-in stand also makes it handy on a plane tray or a desk, where you can watch something while the phone tops up.",
+  "headings": {
+    "whoFor": "Who this is built for",
+    "goodFit": "A good match if you",
+    "skipIf": "Probably not if you",
+    "specs": "What Anker publishes",
+    "details": "Capacity, quirks and the stand",
+    "strengths": "Why I'd pick it",
+    "drawbacks": "Why I might not",
+    "alternatives": "Other ways to solve it",
+    "tips": "Setup and care"
+  },
+  "intro": "Anker's MagGo 10K (model A1654) is a 10,000mAh battery that magnets onto the back of a MagSafe iPhone. It charges wirelessly over Qi2 at up to 15W, has one USB-C port, a small screen that reads out percentage and time to full, and a stand that folds out of the back.",
+  "short": "This is the pick if you want one battery that is more than a rescue. The screen and stand are the interesting part, and the capacity is real. It's also 250 g, so I wouldn't want it on my phone in a pocket all day. If thin matters more than capacity, the UGREEN MagFlow Air is the better call.",
+  "whoFor": "iPhone owners who spend long days away from sockets and also like to prop the phone up. Think trains, planes, conference days, or a hotel desk where you want to watch something while it tops up. If you've got an Android phone, Anker itself says it isn't compatible, so that settles it. And if all you need is 30% extra, this is more battery and more weight than you require.",
   "goodFit": [
-    "use a MagSafe iPhone (iPhone 12 or newer, not mini models for the best fit)",
-    "want a charge level you can read at a glance instead of four LEDs",
-    "like propping the phone up for video calls or streaming",
-    "also want a USB-C port to charge earbuds or a second device"
+    "Carry a bag, so 250 g isn't a big problem",
+    "Want a battery with a readable percentage instead of four dots",
+    "Watch video or take calls on a propped-up phone",
+    "Own an iPhone 12 or newer"
   ],
   "skipIf": [
-    "want the thinnest, lightest pack possible",
-    "use an Android phone without magnets or a magnetic case",
-    "mostly need to charge a laptop or tablet",
-    "already carry a 20,000mAh brick and want to keep one battery"
+    "Want a pack that disappears on the back of the phone",
+    "Use an Android phone",
+    "Need to charge two wired things at once. There's one port"
   ],
   "specs": [
     [
       "Capacity",
-      "10,000mAh (38.5Wh, 3.85V)"
+      "10,000mAh, 3.85V, 38.5Wh"
     ],
     [
       "Wireless output",
-      "Qi2 certified, up to 15W"
+      "Qi2 certified, 15W max"
     ],
     [
       "USB-C output",
-      "Up to 27W (5V⎓3A / 9V⎓3A)"
+      "5V/3A or 9V/3A, so up to 27W"
     ],
     [
       "USB-C input",
-      "Up to about 20W (5V⎓3A / 9V⎓2.22A)"
+      "5V/3A or 9V/2.22A, so about 20W"
     ],
     [
       "Recharge time",
-      "About 165 minutes (Anker figure)"
+      "About 165 minutes (Anker)"
     ],
     [
       "Size",
-      "107.3 × 68.8 × 19.8 mm (4.22 × 2.71 × 0.78 in)"
+      "107.3 × 68.8 × 19.8 mm"
     ],
     [
       "Weight",
@@ -67,103 +77,111 @@ const DATA: ProductGuideData = {
     ],
     [
       "Extras",
-      "Smart display, fold-out stand, pass-through charging, 60 cm USB-C cable in the box"
+      "Screen, foldable stand, pass-through charging, 60 cm USB-C cable"
     ],
     [
-      "Compatibility listed by Anker",
+      "Not included",
+      "No trickle mode, no flashlight (Anker's own table)"
+    ],
+    [
+      "Phones Anker lists",
       "iPhone 15, 14, 13 and 12 series"
     ]
   ],
-  "specsNote": "Figures are from Anker's product page and user guide for model A1654. Real-world refills depend on the phone, the case and temperature.",
+  "specsNote": "From Anker's US product page, including its FAQ, and the A1654 user guide. Everything is the maker's own numbers. Anker's own FAQ says to expect an effective 6,000 to 7,000mAh once conversion losses are taken out.",
   "strengths": [
     [
-      "Qi2 speed and alignment",
-      "Certified Qi2 charging at up to 15W lines the coils up magnetically, so the phone charges faster and wastes less energy as heat than unaligned pads."
+      "Real capacity",
+      "38.5Wh is enough for more than a full iPhone charge, even after Anker's own 30 to 45% loss estimate."
     ],
     [
-      "A display that actually helps",
-      "The side screen shows battery percentage and estimated time to full, which takes the guesswork out of whether the pack will last the day."
+      "The display",
+      "It shows percentage and recharge time. After four-LED packs, that matters more than it sounds."
     ],
     [
-      "Built-in stand",
-      "The fold-out stand holds the phone in landscape or portrait for video, recipes or navigation without an extra accessory."
+      "The stand",
+      "Built-in, folds away."
     ],
     [
-      "Wired fast charging too",
-      "The single USB-C port can push up to 27W to a phone, earbuds or a small tablet and doubles as the input for recharging the bank."
-    ],
-    [
-      "Pass-through charging",
-      "You can charge the bank and the phone at the same time from one wall charger, handy in hotel rooms with few outlets."
+      "Wired fast charging",
+      "Up to 27W out of the USB-C port."
     ]
   ],
   "drawbacks": [
     [
-      "Heavy for a pocket",
-      "At 250 g and nearly 2 cm thick, it noticeably adds bulk to the phone; it is better in a bag or jacket pocket."
+      "Heavy",
+      "250 g and 19.8 mm thick. It makes the phone feel like a brick."
     ],
     [
-      "Wireless is slower than wired",
-      "Even at 15W, wireless charging is less efficient than a cable, so you will get fewer full refills from the 10,000mAh cell than the number suggests."
+      "Wireless drops to 5W while USB-C is in use",
+      "Anker says so in its FAQ."
     ],
     [
-      "Only one port",
-      "There is one USB-C port, so you cannot charge two wired devices at once."
+      "Single port",
+      "One USB-C. No second device at the same time."
     ],
     [
-      "Slow-ish to refill",
-      "With about 20W input, Anker quotes around 2 hours 45 minutes for a full recharge."
+      "Takes nearly three hours to refill",
+      "Anker quotes 165 minutes."
+    ],
+    [
+      "No trickle mode",
+      "Some earbuds and trackers draw so little current they're cut off. Anker lists trickle as 'N'."
+    ],
+    [
+      "Android not supported",
+      "Anker states it plainly."
     ]
   ],
   "alternatives": [
     {
       "href": "/ultra-slim-magnetic-power-bank",
       "name": "UGREEN MagFlow Air 5000mAh",
-      "text": "half the capacity but only 8.6 mm thick and about half the weight, for people who want a pocket-friendly top-up."
+      "text": "half the capacity at about half the weight, with a trickle mode that this Anker doesn't have."
     },
     {
       "href": "/best-portable-chargers-for-travel",
       "name": "Best portable chargers for travel",
-      "text": "our wider guide if you also need to charge a laptop or several devices."
+      "text": "for laptops, tablets and long trips where phone-only isn't enough."
     },
     {
       "href": "/magnetic-phone-stand-wallet",
       "name": "ESR magnetic wallet stand",
-      "text": "if what you really want is the stand and card storage rather than extra battery."
+      "text": "if all you wanted was the kickstand."
     },
     {
       "href": "/mini-gan-charger-65w",
       "name": "UGREEN Nexode 65W charger",
-      "text": "a compact wall charger that can refill this bank and a laptop at the same time."
+      "text": "refill this pack and a laptop from one plug."
     }
   ],
   "tips": [
-    "Remove thick or non-magnetic cases. Anker recommends magnetic cases no thicker than about 2.5 mm for reliable wireless charging.",
-    "If the phone stops at 80%, it is usually iOS protecting the battery when it gets warm; let it cool and charging resumes.",
-    "Use the USB-C cable when you need speed, for example before a flight; it is faster and more efficient than wireless.",
-    "Recharge the bank with a 20W or stronger USB-C charger to get Anker's quoted recharge time.",
-    "For air travel, 38.5Wh is well under the common 100Wh carry-on limit, but keep it in your cabin bag, not checked luggage."
+    "Use Apple's magnetic cases or something thin. Anker says avoid cases thicker than 2.5 mm.",
+    "Update iOS first. Anker names 17.4 and 17.2 as the minimums.",
+    "If the phone sticks at 80%, that's iOS pausing for heat. Let it cool.",
+    "Use the cable when you're in a hurry. It's quicker and wastes less energy.",
+    "Keep it in your cabin bag on flights. At 38.5Wh it's under the usual 100Wh limit."
   ],
   "faq": [
     {
-      "q": "How many times can the Anker MagGo 10K charge an iPhone?",
-      "a": "It depends on the model and on whether you charge wirelessly or by cable. Wireless charging loses some energy as heat, so expect roughly one and a half full charges for a recent standard iPhone and fewer for a Pro Max; a cable gets you more."
+      "q": "How many charges is that actually?",
+      "a": "Anker says to expect roughly 6,000 to 7,000mAh of usable power after losses. That's more than one full iPhone charge, though how many more depends on the phone."
     },
     {
-      "q": "Does it work with iPhone 16 or iPhone 17?",
-      "a": "Anker's page lists the iPhone 12 to 15 series. Newer iPhones keep MagSafe magnets and Qi2 support, so they attach and charge, but check Anker's current compatibility list for any model-specific notes."
+      "q": "Will the screen eat the battery?",
+      "a": "Anker doesn't say. It's a small display and I'd expect the effect to be minor."
     },
     {
-      "q": "Can I use it with an Android phone?",
-      "a": "Only with a magnetic ring or magnetic case, and the phone needs Qi or Qi2 wireless charging. The USB-C port works with any USB-C phone."
+      "q": "Does it work with the iPhone 17?",
+      "a": "Anker's page lists the 12 through 15 series. Newer phones should work, since they use the same magnet layout, but that's inference."
     },
     {
-      "q": "Is it allowed on planes?",
-      "a": "At 38.5Wh it is below the usual 100Wh limit for power banks in carry-on bags. Power banks are generally not allowed in checked luggage, and some airlines restrict in-flight use, so check your airline's rules."
+      "q": "Is it allowed on a plane?",
+      "a": "At 38.5Wh it's under the usual 100Wh carry-on limit. Pack it in the cabin, not checked luggage."
     },
     {
-      "q": "Does the screen drain the battery?",
-      "a": "The display turns on briefly when the bank is in use or when you press the button, so its effect on capacity is small."
+      "q": "Can I charge the pack and my phone together?",
+      "a": "Anker lists pass-through charging, so yes. Remember that wireless output drops to 5W whenever the USB-C port is in use."
     }
   ],
   "sources": [
@@ -177,9 +195,10 @@ const DATA: ProductGuideData = {
     }
   ],
   "details": [
-    "The 10,000mAh figure is the capacity of the cells inside at 3.85V. Every power bank loses some energy converting that to the voltage a phone needs, and wireless charging loses more as heat, so the energy that reaches your iPhone is noticeably less than the label. That is normal and applies to every brand; it is why a 10,000mAh magnetic pack gives roughly one and a half refills to a typical iPhone rather than three.",
-    "Qi2 is the open wireless standard built on Apple's MagSafe magnet layout. A Qi2-certified pack like this one aligns itself on the phone and can deliver up to 15W, twice the 7.5W that older magnetic packs offered to iPhones. Newer Qi2.2 products can reach 25W on the latest iPhones; this model tops out at 15W, which is still quick enough to add a meaningful charge during a coffee break.",
-    "Anker's stand folds flat into the back when not in use. In practice it is most useful in landscape for video or in portrait for FaceTime and recipes. Because the bank is fairly heavy, it can make a phone top-heavy on soft surfaces like a bed, so it works best on a table."
+    "The 10,000mAh label is the number on the cells. Anker's own FAQ says energy loss in the cells and conversion circuitry is 30% to 45%, so a full pack delivers an estimated 6,000 to 7,000mAh. That's an honest figure, and it's why 10K doesn't mean three phone charges. Think comfortably more than one full phone charge, not three.",
+    "One quirk worth knowing before you buy: Anker says that if the USB-C port is charging something, the wireless output drops to 5W. So you can't run a cable to your earbuds and still get 15W magnetically. If you pass through a wall charger to refill the bank while the phone charges, check how it behaves.",
+    "The stand is the reason to choose this over a plain pack. It folds flat when not in use, and holds the phone for video or calls. It also adds weight behind the phone, so on a soft surface like a bed I'd expect it to get top-heavy. On a table it should be fine.",
+    "Anker lists iPhone 12 to 15 on its page. Newer iPhones have the same magnets and Qi2, so they should attach and charge, but that's my inference from the standard, not an Anker statement. For the 12 to 13 series, Anker says you need iOS 17.4 or later (iPhone 12) or 17.2 or later (13 and up) to get the full 15W and the charging indicator."
   ]
 };
 

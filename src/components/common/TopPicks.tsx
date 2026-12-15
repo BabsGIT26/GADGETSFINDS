@@ -12,6 +12,8 @@ export type TopPick = {
   photoAsin?: string;
   /** Illustration used when no Amazon photo is available. */
   image?: string;
+  /** Section id on the same page. With buttons={false}, the name links here instead of to the store. */
+  anchor?: string;
 };
 
 function goHref(url: string) {
@@ -26,6 +28,7 @@ export default async function TopPicks({
   disclosure,
   plainLabels = false,
   compactMobile = false,
+  buttons = true,
 }: {
   picks: TopPick[];
   title?: string;
@@ -36,8 +39,10 @@ export default async function TopPicks({
   disclosure?: string;
   plainLabels?: boolean;
   compactMobile?: boolean;
+  /** False drops the store buttons and prices from this box (articles keep them further down). */
+  buttons?: boolean;
 }) {
-  const items = await Promise.all(picks.map((pick) => amazonItemFor({ url: pick.url })));
+  const items = buttons ? await Promise.all(picks.map((pick) => amazonItemFor({ url: pick.url }))) : [];
   const anyPrice = items.some((item) => item && (item.price || item.availability === "OUT_OF_STOCK"));
   return (
     <aside
@@ -77,11 +82,18 @@ export default async function TopPicks({
                 >
                   {pick.label}
                 </span>
-                <p className={compactMobile ? "mt-1 text-[15px] font-bold text-foreground leading-snug md:text-base" : "mt-1 font-bold text-foreground leading-snug"}>{pick.name}</p>
+                <p className={compactMobile ? "mt-1 text-[15px] font-bold text-foreground leading-snug md:text-base" : "mt-1 font-bold text-foreground leading-snug"}>
+                  {!buttons && pick.anchor ? (
+                    <a href={"#" + pick.anchor} className="underline decoration-amber-500/80 underline-offset-4 hover:text-foreground">{pick.name}</a>
+                  ) : (
+                    pick.name
+                  )}
+                </p>
                 <p className={compactMobile ? "text-[13px] text-foreground/80 leading-snug md:text-sm" : "text-sm text-foreground/80 leading-snug"}>{pick.why}</p>
-                <LivePrice url={pick.url} compact className="mt-1" />
+                {buttons ? <LivePrice url={pick.url} compact className="mt-1" /> : null}
               </div>
             </div>
+            {buttons ? (
             <a
               href={goHref(pick.url)}
               rel="sponsored nofollow noopener"
@@ -94,6 +106,7 @@ export default async function TopPicks({
             >
               Check today&apos;s price
             </a>
+            ) : null}
           </li>
         ))}
       </ol>

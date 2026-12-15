@@ -21,20 +21,30 @@ const DATA: ProductGuideData = {
   "fallback": "/assets/illustrations/ssd.svg",
   "category": "Storage",
   "name": "ACASIS Magnetic SSD Enclosure and Dock for iPhone",
-  "intro": "The ACASIS 10Gbps Magnetic Docking Station and SSD Enclosure (model EC-1401) snaps onto the back of a MagSafe iPhone and holds an M.2 NVMe SSD, so you can record video straight to a fast external drive. It also works as a small hub, with HDMI out at 4K60, SD and microSD readers, USB-C and USB-A ports and 100W USB-C power delivery. The SSD itself is sold separately.",
-  "short": "For iPhone videographers who shoot ProRes or Log and keep running out of storage, this ACASIS dock is a neat all-in-one: drive, card reader and hub in one magnetic block. Its listing also mentions a cooling fan to keep the drive from slowing down. You need to buy and install your own NVMe SSD, and larger drives need extra power when used with a phone.",
-  "whoFor": "The best fit is iPhone 15 Pro or later owners who record 4K60 ProRes, which Apple only allows at the highest settings when recording to an external drive. It also makes sense for anyone who wants to move big files between a phone, a laptop and an iPad without cloud uploads. ACASIS says it works with USB-C devices generally, including iPads, MacBooks, Android phones and laptops, as long as the device has a full-function USB-C port.",
+  "headings": {
+    "whoFor": "A narrow audience",
+    "goodFit": "Worth it if you",
+    "skipIf": "Don't bother if you",
+    "specs": "ACASIS's numbers",
+    "details": "What Apple requires, and where the dock gets awkward",
+    "strengths": "Upsides",
+    "drawbacks": "Downsides",
+    "alternatives": "If you're building a rig",
+    "tips": "Before your first shoot"
+  },
+  "intro": "ACASIS's EC-1401 is an M.2 NVMe enclosure that doubles as a small hub and clings to the back of a MagSafe iPhone. You supply the SSD. In return you get a fast place to record ProRes video, plus HDMI, SD and microSD readers, USB-C and USB-A ports, and a 100W power-in port.",
+  "short": "This only makes sense if you shoot ProRes on an iPhone Pro, or you move large video files around a lot. Then it's neat. The drive isn't included, power rules are fussy, and Apple's recording limits matter more than the dock's. Everyone else should buy a plain portable SSD.",
+  "whoFor": "The audience is narrow: iPhone 15 Pro or newer owners recording 4K60 ProRes, who want the phone's storage free. It also suits someone who dumps SD cards from a camera to a phone or iPad and wants card readers on the same block. If you just want backup space for photos, a cheap portable SSD does the job without the fuss.",
   "goodFit": [
-    "shoot ProRes or Log video on a recent iPhone Pro",
-    "want SD and microSD readers and HDMI out in the same block",
-    "already own a spare M.2 NVMe SSD",
-    "move large files between phone and computer often"
+    "Shoot ProRes or Log on an iPhone 15 Pro or newer",
+    "Already have a spare M.2 NVMe SSD",
+    "Like having SD, microSD and HDMI in one lump"
   ],
   "skipIf": [
-    "want a ready-to-use drive with no assembly",
-    "use a phone with a USB 2.0 port (base iPhone 15 and 16 models are limited to USB 2 speeds)",
-    "want the smallest possible SSD",
-    "do not want to carry a power source for 2TB-plus drives"
+    "Own a base iPhone 15 or 16, which has USB 2.0 speeds",
+    "Want something ready to use out of the box",
+    "Only need backup space, not video recording",
+    "Plan to use a hot, power-hungry 2TB drive without external power"
   ],
   "specs": [
     [
@@ -43,98 +53,103 @@ const DATA: ProductGuideData = {
     ],
     [
       "Drive",
-      "M.2 NVMe SSD (not included)"
+      "M.2 NVMe SSD, sold separately"
     ],
     [
-      "Speed",
-      "Up to 10Gbps (USB 3.2 Gen 2)"
+      "Link speed",
+      "10Gbps"
     ],
     [
       "Ports",
-      "HDMI 4K@60, SD 3.0, TF (microSD) 3.0, USB-C, USB-A, USB-C PD 100W input"
+      "HDMI 4K60, SD 3.0, TF 3.0, USB-C, USB-A, USB-C PD 100W in"
     ],
     [
       "Mounting",
-      "Magnetic for MagSafe iPhones"
+      "Magnetic, for MagSafe iPhones"
     ],
     [
-      "Cooling",
-      "Built-in cooling fan (per the Amazon listing)"
+      "Power rule",
+      "1TB or smaller needs no extra power on a phone. 2TB or larger (over 3.3V 1.8A) needs a supply"
     ],
     [
-      "Power with phones",
-      "SSDs of 1TB or smaller need no extra power; 2TB and larger need a power supply"
+      "Compatible with",
+      "iPhone 15 to 18 series, iPad, MacBook, Android, laptops (ACASIS)"
     ],
     [
-      "Colours",
-      "Silver, gray, orange, burgundy"
+      "Warranty",
+      "2 years from delivery (ACASIS)"
     ],
     [
-      "Requirement",
-      "Full-function USB-C port for HDMI and full speed"
+      "Cooling fan",
+      "Mentioned on the Amazon listing, not on ACASIS's own page"
     ]
   ],
-  "specsNote": "Specs from ACASIS's EC-1401 product page and FAQ; the cooling fan is listed on the linked Amazon listing.",
+  "specsNote": "From ACASIS's EC-1401 page and its FAQ, with recording rules from Apple's ProRes support page. I couldn't confirm the cooling fan on ACASIS's own page, so I've left it out of the main claims.",
   "details": [
-    "Apple lets iPhone 15 Pro and later record 4K at 60 frames per second in ProRes only to an external drive, because those files are huge, several gigabytes per minute. An enclosure like this one gives the phone a fast drive to write to. You still need a decent SSD; a mainstream PCIe Gen 3 or Gen 4 NVMe drive is plenty, since the 10Gbps link, around 1,000 MB/s in practice, is the bottleneck.",
-    "Power is the catch. Phones can only supply a limited amount of current over USB-C, and large SSDs draw more. ACASIS says drives of 1TB or smaller run from the phone alone, while 2TB and larger drives need a power supply connected to the 100W PD port. That port also passes power through to the phone, so a small power bank can keep both running during long shoots.",
-    "ACASIS notes the short cable is stiff and should be bent gently a few times at the fold points before first use, especially on iPhone 15 models. It also recommends larger phones such as the Pro Max or Plus models, which give the dock a bigger surface to stick to."
+    "Apple, not ACASIS, sets the rules for recording. Its ProRes page says the drive must write at least 220 MB/s for 4K60, draw no more than 4.5 W, be exFAT, and not be password-encrypted. At 10Gbps, the dock's link tops out around 1,000 MB/s, which is plenty on paper. The problem is the 4.5 W ceiling.",
+    "That ceiling is why ACASIS's FAQ draws a line at 2TB. Bigger NVMe drives pull more than the phone can supply, so you attach a supply to the 100W port. So the drive you slot in matters. A lean, cool-running 1TB drive is the safer pick. A hot Gen 4 flagship may not be.",
+    "A base iPhone 15 or 16 has a USB 2.0 port, so the 10Gbps promise is moot there. And ProRes external recording is only offered on Pro models (15 Pro through 18 Pro, per Apple's list). Check which phone you own before anything else.",
+    "ACASIS's FAQ also says the cable is stiff and should be flexed a few times at the folds before use, especially with iPhone 15 series phones, and it recommends larger phones such as Pro Max or Plus models for the best fit. I'd read that as a hint that the block is heavy for small phones."
   ],
   "strengths": [
     [
       "Records straight to SSD",
-      "Lets supported iPhones use ProRes and Log modes that need an external drive."
+      "On supported iPhones, ProRes goes right to your own drive."
     ],
     [
-      "Hub and reader in one",
-      "HDMI 4K60, SD, microSD, USB-C and USB-A ports save carrying separate adapters."
+      "Hub as well",
+      "HDMI, SD, microSD, USB-C and USB-A without a pile of adapters."
     ],
     [
       "Pass-through power",
-      "100W PD input powers big SSDs and charges the phone."
+      "The 100W PD port feeds a large SSD and the phone."
     ],
     [
-      "Works beyond iPhone",
-      "Also handles iPads, MacBooks and Android phones with full-function USB-C."
-    ],
-    [
-      "Cooling",
-      "A fan helps the SSD hold speed during long recordings."
+      "Not iPhone-only",
+      "ACASIS lists iPad, MacBook, Android and laptops as compatible."
     ]
   ],
   "drawbacks": [
     [
-      "SSD not included",
-      "Add the cost of an NVMe drive."
+      "Drive not included",
+      "Add the price of an NVMe SSD."
     ],
     [
-      "Extra power for big drives",
-      "2TB-plus drives need a power source when used with a phone."
+      "Fussy power rules",
+      "2TB and larger need an external supply on a phone."
     ],
     [
-      "Bulk and weight",
-      "With a drive inside, it adds noticeable weight to the back of the phone."
+      "Heavy on the phone",
+      "A drive in a metal block is noticeable on a smaller handset. ACASIS itself recommends large phones."
     ],
     [
-      "Speed depends on the port",
-      "Phones with USB 2.0 ports, like the base iPhone 15 and 16, cannot reach 10Gbps."
+      "Stiff cable",
+      "ACASIS says to flex it before use."
+    ],
+    [
+      "USB 2.0 phones",
+      "Base iPhone 15 and 16 can't reach the speed."
+    ],
+    [
+      "Fan unconfirmed",
+      "Only the Amazon listing mentions cooling."
     ]
   ],
   "alternatives": [
     {
       "href": "/samsung-990-pro-vs-9100-pro",
       "name": "Samsung 990 Pro vs 9100 Pro",
-      "text": "if you are choosing an NVMe SSD to put inside an enclosure."
+      "text": "if you're picking the SSD, note that the fastest isn't automatically best here because Apple caps power draw."
     },
     {
       "href": "/anker-maggo-power-bank",
       "name": "Anker MagGo Power Bank 10K",
-      "text": "a magnetic battery for long recording days."
+      "text": "a magnetic battery for a long shooting day."
     },
     {
       "href": "/ultra-mini-webcam",
       "name": "OBSBOT Meet 2",
-      "text": "a pocket 4K webcam for creators who also stream from a laptop."
+      "text": "for the laptop side of a creator setup."
     },
     {
       "href": "/mini-gan-charger-65w",
@@ -143,38 +158,42 @@ const DATA: ProductGuideData = {
     }
   ],
   "tips": [
-    "Format the SSD as exFAT so it works with iPhone, Mac and Windows.",
-    "In the iPhone Camera settings, turn on ProRes and choose the external drive as the recording destination.",
-    "Use a 1TB or smaller drive if you want to run from the phone alone.",
-    "Bend the cable gently a few times before first use, as ACASIS recommends.",
-    "Eject the drive in the Files app before unplugging to avoid corrupting footage."
+    "Format as exFAT. Apple requires it for ProRes recording.",
+    "Start with a 1TB or smaller drive if you want to run without a power supply.",
+    "Flex the cable at its folds before first use, like ACASIS says.",
+    "Eject in the Files app before unplugging.",
+    "Test a ten-second clip before an actual shoot to confirm the phone accepts the drive."
   ],
   "faq": [
     {
-      "q": "Does the ACASIS enclosure come with an SSD?",
-      "a": "No. You need to buy an M.2 NVMe SSD separately and install it."
+      "q": "Does it come with an SSD?",
+      "a": "No. You buy an M.2 NVMe drive separately and install it."
     },
     {
-      "q": "Can I record 4K60 ProRes on my iPhone with it?",
-      "a": "On iPhone 15 Pro and later models that support ProRes to external storage, yes, with a fast enough SSD formatted as exFAT."
+      "q": "What does Apple require from the drive?",
+      "a": "At least 220 MB/s writes for 4K60 ProRes, power draw up to 4.5 W, exFAT, and no password encryption, per Apple's ProRes page."
     },
     {
       "q": "Do I need extra power?",
-      "a": "ACASIS says SSDs of 1TB or smaller do not need extra power with a phone. Drives of 2TB or more need a power supply on the PD port. Computers do not need extra power."
+      "a": "ACASIS says drives of 1TB or smaller don't on a phone. 2TB or larger do. Computers don't need it."
     },
     {
-      "q": "Will HDMI work with my phone?",
-      "a": "HDMI needs a full-function USB-C port with video output. Most recent iPhones, iPads and many Android flagships support it; budget phones may not."
+      "q": "Will HDMI work from my phone?",
+      "a": "Only with a full-function USB-C port. A budget Android phone may not output video."
     },
     {
-      "q": "How fast is it?",
-      "a": "The link is rated at 10Gbps, which typically means around 1,000 MB/s in real transfers, depending on the SSD and the device."
+      "q": "Which iPhones can record ProRes to it?",
+      "a": "Apple's ProRes page lists the Pro models from iPhone 15 Pro through iPhone 18 Pro for external recording. Base models can still use it as a plain drive."
     }
   ],
   "sources": [
     {
       "label": "ACASIS: 10Gbps Magnetic Docking Station and SSD Enclosure (EC-1401)",
       "url": "https://www.acasis.com/products/acasis-10gbps-magnetic-docking-station-ssd-enclosure-for-iphone-16-15"
+    },
+    {
+      "label": "Apple Support: About Apple ProRes on iPhone",
+      "url": "https://support.apple.com/en-us/109041"
     }
   ]
 };
