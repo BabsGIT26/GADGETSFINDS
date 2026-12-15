@@ -22,18 +22,19 @@ const products: RoundupProduct[] = [
     name: "Anker Power Bank 20,000mAh 87W (built-in USB-C cable)",
     label: "Best overall",
     url: amz("B0CXDQXC3Q"),
-    why: "The capacity and wattage that fit a normal trip.",
+    why: "The size most trips actually need, with a cable you can't leave at home.",
     specs: [
-      ["Capacity", "20,000mAh"],
+      ["Capacity", "20,000mAh (72Wh)"],
       ["Top output", "87W shared, up to 65W on one device"],
       ["Carry-on", "Yes, under 100Wh (check the label)"],
       ["Size / weight", "6.2 x 2.9 x 1.0 in, 15.5 oz"],
     ],
     body: [
-      "One bank for a phone, a tablet and, in a pinch, a 13- or 14-inch laptop. Up to 65W on one device is enough to top up a light laptop, and the attached USB-C cable means one less thing to dig out of a bag at the gate. Anker says the cable is rated for more than 10,000 bends.",
-      "Anker's numbers: an iPhone 15 Pro to about 58 percent, or a MacBook Air to about 52 percent, in 30 minutes, and a full refill of the bank in about 1.5 hours from a 65W charger. The percentage display tells you how much is left before you leave the hotel.",
+      "This is the one I'd put in my own bag for a week away. It's Anker's A1383, rated 72Wh, with one USB-C port, a USB-A port and a cable that's attached to the body. On Anker's spec sheet the outputs split as 65W on a single USB-C plus 22W on USB-A, 87W in total. That's enough to top up a light 13 or 14-inch laptop slowly, and plenty for a phone and a tablet together.",
+      "Anker quotes an iPhone 15 Pro at about 58 percent in 30 minutes, and a MacBook Air at about 52 percent in the same time. Those are maker numbers measured on a good day. Real results depend on the charger you use for the refill and on how warm the pack gets.",
+      "At 15.5 ounces it's a pound of weight you'll feel in a jacket pocket. I'd carry it in a bag.",
     ],
-    skip: "you only carry a phone. At 15.5 ounces it is heavier than you need; the Nano below is half the weight.",
+    skip: "you only ever charge a phone. The Nano below weighs about half as much and does that job fine.",
     image: IMG,
   },
   {
@@ -41,7 +42,7 @@ const products: RoundupProduct[] = [
     name: "Anker Nano Power Bank 10,000mAh 30W",
     label: "Lightest",
     url: amz("B0C9D7R1B6"),
-    why: "A pocket-size bank for a phone on short trips.",
+    why: "Fits in a pocket and charges one phone nearly twice.",
     specs: [
       ["Capacity", "10,000mAh (36Wh)"],
       ["Top output", "30W USB-C"],
@@ -49,10 +50,10 @@ const products: RoundupProduct[] = [
       ["Size / weight", "4.09 x 2.06 x 1.02 in, 7.58 oz"],
     ],
     body: [
-      "The bank that disappears in a bag. It has a short built-in USB-C cable plus USB-C and USB-A ports, and the 30W cable fast-charges a phone or a small tablet. At 36Wh there is no airline question at all.",
-      "Expect about one and a half to two phone charges, not the three some listings imply. The small screen shows remaining time, and Anker's warranty on this model is 24 months.",
+      "Small enough to forget it's there. It has a short built-in USB-C cable on top of a USB-C and a USB-A port, and a 30W ceiling on the cable and port, which is the number that matters for fast-charging a phone or a small tablet. Anker's page says it recharges itself to 50 percent in 45 minutes. At 36Wh it sits far under any airline's limit.",
+      "Be honest about capacity. Ten thousand mAh at the pack's voltage doesn't translate to ten thousand mAh at your phone's battery, so think of it as roughly one and a half to two phone charges rather than the three some listing blurbs suggest. I'd call that the right size for a day trip or a flight.",
     ],
-    skip: "you need to keep a laptop running. 30W will barely slow a MacBook's battery drain.",
+    skip: "you want to keep a laptop alive. 30W only slows a MacBook's drain a little.",
     image: IMG,
   },
   {
@@ -60,18 +61,19 @@ const products: RoundupProduct[] = [
     name: "Anker Prime Power Bank 27,650mAh 250W",
     label: "Best for laptops",
     url: amz("B0BYP2F3SG"),
-    why: "140W from one port, still under the 100Wh carry-on line.",
+    why: "140W from a single port and still under 100Wh.",
     specs: [
       ["Capacity", "27,650mAh (99.54Wh)"],
       ["Top output", "250W total, up to 140W on one USB-C port"],
       ["Carry-on", "Yes, show the 99.54Wh label"],
-      ["Recharge (Anker)", "About 37 minutes with two chargers at 170W"],
+      ["Recharge (Anker)", "Under 43 minutes at 140W input"],
     ],
     body: [
-      "Buy this when the device that dies is a laptop. One USB-C port delivers up to 140W, which Anker says takes a 16-inch MacBook Pro to about 50 percent in 28 minutes. At 99.54Wh it sits just under the usual 100Wh airline limit for spare batteries.",
-      "Fast recharging needs a serious charger; a 30W phone brick will feel slow. The linked listing is the bank alone; the charging base is a separate bundle.",
+      "The Prime exists for people whose dying device is a laptop. Anker's page rates one USB-C port at up to 140W and says that can take a 16-inch MacBook Pro (M2 Pro) to 50 percent in 28 minutes. The weight is 665 grams, about 23.5 ounces, so it's the heaviest thing on this page by a wide margin.",
+      "The number I like most is 99.54Wh. Airlines use a 100Wh limit for spare batteries, per the FAA, and this pack is right under it. Practically, that makes it the biggest laptop-capable bank you can carry on without asking permission.",
+      "You also need the right charger to refill it fast. A phone brick will take hours. The listing I link is the bank on its own, not the bundle with the charging base.",
     ],
-    skip: "your heaviest device is a phone. It is heavy and expensive, and the 20,000mAh bank does that job with less weight.",
+    skip: "you only carry a phone. It's heavy and costly for that, and the 20,000mAh bank above does it with a lot less weight.",
     image: IMG,
   },
   {
@@ -79,7 +81,7 @@ const products: RoundupProduct[] = [
     name: "Anker Nano 3-in-1 Power Bank 10,000mAh 30W (USB-C)",
     label: "Best all-in-one",
     url: amz("B0CX4992Z8"),
-    why: "Power bank, wall charger and cable in one object.",
+    why: "Power bank, wall charger and cable in one object, for US trips.",
     specs: [
       ["Capacity", "10,000mAh"],
       ["Top output", "30W, plugged in or on battery"],
@@ -87,10 +89,10 @@ const products: RoundupProduct[] = [
       ["Size / weight", "4.25 x 2.01 x 1.22 in, about 8.82 oz"],
     ],
     body: [
-      "Model A1637 folds US wall prongs into the body. In a hotel, plug it into the outlet and it charges your phone and itself; on the move it is a normal 10,000mAh bank with an attached USB-C cable. Anker says it takes an iPhone 15 Pro to about 50 percent in 25 minutes.",
-      "It replaces a bank, a cable and a 30W wall charger, so it is the simplest kit for trips inside the US.",
+      "Model A1637 hides folding wall prongs in the body. In a hotel room you plug it into the outlet and it charges your phone and itself; away from the wall it's an ordinary 10,000mAh bank with an attached cable. Anker says it gets an iPhone 15 Pro to about 50 percent in 25 minutes.",
+      "What I like is how much it saves. One object replaces a bank, a cable and a 30W wall charger. What I don't like is the thickness. It's 1.22 inches, noticeably chunkier than the plain Nano.",
     ],
-    skip: "you travel outside North America often. The prongs are US-style, so you still need a plug adapter, and it is bulkier than the plain Nano.",
+    skip: "you travel outside North America. The prongs are US-style, so you'd still pack a plug adapter.",
     image: IMG,
   },
 ];
@@ -101,44 +103,59 @@ export default function Page() {
       path={PATH}
       eyebrow="Travel tech"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best portable charger for travel for most people is the Anker 20,000mAh 87W power bank with a built-in USB-C cable: several phone charges, enough power for a light laptop, and well under the airline carry-on limit. Choose the Anker Nano 10,000mAh to save weight, and the Anker Prime 27,650mAh when a laptop has to last the flight."
+      answer="For most travelers the best portable charger is the Anker 20,000mAh 87W power bank with the built-in USB-C cable: several phone charges, enough power for a light laptop, and well under the airline carry-on limit. The Anker Nano 10,000mAh saves weight, and the Anker Prime 27,650mAh is the one for a laptop that has to survive a long flight."
       intro={[
-        "All four picks are new Anker listings with USB-C, a charge display and a watt-hour rating under the 100Wh line airlines use for spare lithium batteries. We skip no-name banks on purpose: a printed 50,000mAh on a pack the size of a deck of cards is a warning sign, not a bargain.",
+        "I limited this to Anker, on purpose. Cheap no-name banks with 50,000mAh printed on a pack the size of a deck of cards are a red flag, not a bargain. All four have USB-C, a built-in way to see the charge level and a watt-hour figure under the 100Wh line that airlines use.",
+        "One more thing before the picks. In September 2025 the CPSC announced a recall of about 481,000 Anker power banks, models A1647, A1652, A1257, A1681 and A1689. None of the models below is on that list as far as I can match them, but look at the model number on whatever arrives and check Anker's recall page.",
       ]}
       hero={{ src: IMG, alt: "Portable chargers for travel" }}
       tableTitle="Travel power banks compared"
       tableColumns={["Capacity", "Top output", "Carry-on"]}
       products={products}
+      labels={{
+        quick: "What to buy",
+        why: "Why I picked it",
+        buy: "Who it fits",
+        skip: "Why you might not want it",
+        verdict: "Bottom line",
+        method: "Where this comes from",
+      }}
+      howWePicked={
+        <p className="mb-4 leading-relaxed">
+          Capacity, output and size come from Anker's product pages and spec sheets, the airline rules from the FAA, and the recall list from the CPSC. I didn't run discharge tests. If you want the longer version of how I work, it's on{" "}
+          <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">how we research</a>.
+        </p>
+      }
       extra={[
         {
           id: "airline-rules",
-          heading: "Can you take a power bank on a plane?",
+          heading: "Flying with a power bank",
           body: [
-            "Yes, in carry-on bags only. In the United States, spare lithium-ion batteries and power banks are not allowed in checked luggage. Packs under 100Wh need no airline approval; 101 to 160Wh usually needs approval and is often limited to two; over 160Wh is not allowed on passenger flights.",
-            "Airlines use watt-hours, not milliamp-hours. A 10,000mAh bank is usually about 36 to 38Wh and a 20,000mAh bank in the low 70s. Read the figure printed on the pack, and check your airline's page: some are stricter than the FAA minimum, and some do not let you charge a bank from the seat outlet.",
+            "Power banks go in carry-on only. The FAA says spare lithium-ion batteries, power banks included, must travel in the cabin, with terminals protected from short circuits. Rechargeable batteries are limited to 100 watt hours each. With airline approval you can bring up to two larger ones in the 101 to 160Wh range.",
+            "Airlines count watt-hours, not mAh. As a rough guide, 10,000mAh is about 36Wh and 20,000mAh is about 72Wh, which matches Anker's own figures above. Read the number printed on the pack. The FAA also warns that many airlines set stricter limits on how many banks you can bring, and several limit using one during the flight, so check your carrier before you pack.",
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a travel power bank",
+        heading: "Picking a size: capacity, watts, weight",
         points: [
-          { title: "Capacity", body: "10,000mAh gives a phone one and a half to two charges. 20,000mAh covers a long travel day for a phone and tablet. Go bigger only for a laptop." },
-          { title: "Output", body: "30W is plenty for phones. A laptop needs 65W or more from a single USB-C port; a 16-inch laptop wants 100W or more." },
-          { title: "Built-in cable", body: "An attached USB-C cable is the one you never forget. Check the port count if you charge two devices at once." },
-          { title: "Weight", body: "A 20,000mAh bank weighs about a pound. If the trip is a weekend and you carry only a phone, the lighter Nano is the better companion." },
+          { title: "Capacity", body: "10,000mAh covers a phone once or twice. 20,000mAh handles a full travel day with a phone and a tablet. Go bigger only if a laptop is the thing you're rescuing." },
+          { title: "Output", body: "30W is plenty for phones. A 13 or 14-inch laptop wants 65W from a single USB-C port, and a 16-inch one wants closer to 100W." },
+          { title: "Cable", body: "A cable that's attached is a cable you can't forget, but check there's a spare port for a second device." },
+          { title: "Weight", body: "The 20,000mAh bank weighs close to a pound. On a weekend trip with only a phone, I'd take the Nano." },
         ],
       }}
       verdict={[
-        "Buy the Anker 20,000mAh 87W with the built-in cable for most trips. Drop to the Nano 10,000mAh when weight matters, step up to the Prime 27,650mAh only when a laptop has to survive the flight, and pick the Nano 3-in-1 if you want to stop packing a wall charger on US trips.",
+        "The 20,000mAh 87W is my pick for most trips. If you only need a phone topped up, buy the Nano and enjoy the empty pocket. The Prime is for laptop people, and the 3-in-1 is a neat shortcut if you stay inside the US and are tired of packing a wall charger.",
       ]}
-      faqTitle="Travel power bank questions"
+      faqTitle="Packing a power bank: quick answers"
       faq={[
-        { q: "What is the best portable charger for travel?", a: "The Anker 20,000mAh 87W with the built-in USB-C cable. It charges a phone several times, can help a light laptop, and is under the 100Wh carry-on limit." },
-        { q: "What size power bank is allowed on a plane?", a: "Up to 100Wh in carry-on bags without airline approval. Most 10,000mAh and 20,000mAh banks qualify. Power banks are not allowed in checked bags." },
-        { q: "How many mAh do I need for a trip?", a: "10,000mAh for a phone on a short trip, 20,000mAh for a full travel day with a phone and tablet, and 25,000mAh or more for a laptop." },
-        { q: "Can a power bank charge a laptop?", a: "Yes, if it delivers enough wattage from one USB-C port: about 65W for a 13- or 14-inch laptop, and 100W or more for a 16-inch model." },
+        { q: "Can I take a power bank on a plane?", a: "Yes, in your carry-on only. Under 100Wh needs no approval. Most 10,000mAh and 20,000mAh banks fall under that. They aren't allowed in checked bags." },
+        { q: "How many mAh do I need?", a: "About 10,000 for a phone on a short trip, 20,000 for a full day with a phone and tablet, and 25,000 or more if a laptop is involved." },
+        { q: "Can one of these charge my laptop?", a: "Yes, if one USB-C port can deliver enough power. Roughly 65W for a 13 or 14-inch laptop, and 100W or more for a 16-inch model, which only the Prime here does." },
+        { q: "Are Anker power banks safe to buy?", a: "Anker had a recall in 2025 for specific models. Check the model number on the back of any bank you buy against the CPSC and Anker lists." },
       ]}
       dealBox={{ productName: "Portable Chargers and Power Banks", href: `https://www.amazon.com/s?k=portable+charger+power+bank&tag=${TAG}` }}
     />

@@ -22,7 +22,7 @@ const products: RoundupProduct[] = [
     name: "MacBook Pro 14 (M5, 16GB, 1TB)",
     label: "Best overall",
     url: amz("B0FWD623D1"),
-    why: "Fans, more ports and a bigger SSD for daily development work.",
+    why: "The fan, the ports and the 1TB drive are what coding actually uses.",
     specs: [
       ["Chip", "Apple M5, 10-core CPU, 10-core GPU"],
       ["Memory / storage", "16GB / 1TB"],
@@ -30,10 +30,11 @@ const products: RoundupProduct[] = [
       ["Ports", "3x Thunderbolt 4, HDMI, SDXC, MagSafe 3"],
     ],
     body: [
-      "The best laptop for programming for most developers. The M5 is fast at the single-threaded work that dominates compiles, test runs and IDE indexing, and the fan keeps it at full speed through long builds where the fanless Air slows down. Apple says it runs at the same speed on battery as plugged in.",
-      "The 1TB SSD leaves room for Docker images, simulators and node_modules, and HDMI plus an SD slot mean fewer dongles at a desk. macOS gives you a Unix shell, Homebrew and Xcode, which you need for iPhone and Mac apps.",
+      "If I had to name one laptop for a working developer in 2026, it'd be this. Not because the M5 is magic. It's the same chip family as the Air's, per Apple's spec pages. The difference is that this one has a fan, a 72.4Wh battery and 1TB of storage, so compile times stay steady on the fifth build in a row instead of the first.",
+      "The 1TB matters more than people expect. Docker images, iOS simulators and a few hundred node_modules folders eat 512GB faster than you'd think. HDMI and the SD slot are minor, but at a desk they mean one less dongle in the bag. And if you ship iPhone or Mac apps, Xcode only runs on macOS, which makes this a short conversation.",
+      "Apple also claims the Pro performs the same on battery as plugged in. I'd treat that as a marketing line until owners confirm it, but it's one of the few claims on a laptop spec page that points at how developers really work: on a train, unplugged, running tests.",
     ],
-    skip: "you mostly write web front ends or scripts. The MacBook Air does that for less money and less weight.",
+    skip: "your day is mostly web front ends and scripts. The Air below does that for less money and a lighter bag.",
     image: IMG,
   },
   {
@@ -41,7 +42,7 @@ const products: RoundupProduct[] = [
     name: "MacBook Air 13 (M5, 16GB, 512GB)",
     label: "Best value",
     url: amz("B0GR19X8DC"),
-    why: "Silent, light and fast enough for web, scripting and student work.",
+    why: "Cheapest Mac I'd code on, as long as builds stay short.",
     specs: [
       ["Chip", "Apple M5"],
       ["Memory / storage", "16GB / 512GB"],
@@ -49,10 +50,10 @@ const products: RoundupProduct[] = [
       ["Ports", "2x Thunderbolt 4, MagSafe 3, headphone jack"],
     ],
     body: [
-      "The cheapest Mac we would code on. 16GB of memory is enough for an editor, a browser full of docs, a local dev server and a couple of containers. It has no fan, so it is completely silent, and Apple rates the battery at up to 18 hours of video.",
-      "The trade-off is sustained speed: long builds and heavy test suites make it throttle, and two USB-C ports means a hub at the desk.",
+      "16GB is plenty for an editor, a browser full of docs, a dev server and a couple of containers. The Air is silent, it weighs 2.7 pounds per Apple, and the rated 18 hours of video is the kind of battery that lets you leave the charger at home.",
+      "The catch is thermal. No fan means the chip slows down when a build or a test suite runs for a long time. Two USB-C ports also means a hub on your desk. For a student, a bootcamp grad or someone writing Python and JavaScript, neither of those hurts much.",
     ],
-    skip: "you build large projects, run several VMs or need more than one external display often. Get the MacBook Pro 14.",
+    skip: "you build big projects, run several VMs, or need more than one external monitor on a regular basis. Pay for the Pro 14.",
     image: IMG,
   },
   {
@@ -60,7 +61,7 @@ const products: RoundupProduct[] = [
     name: "MacBook Pro 16 (M5 Max, 36GB, 2TB)",
     label: "Most power",
     url: amz("B0GR1F53WV"),
-    why: "For big codebases, local AI models, VMs and game engines.",
+    why: "Treat it as a portable build server: big repos, VMs, local models.",
     specs: [
       ["Chip", "M5 Max, 18-core CPU, 32-core GPU"],
       ["Memory / storage", "36GB / 2TB"],
@@ -68,10 +69,10 @@ const products: RoundupProduct[] = [
       ["Ports", "3x Thunderbolt 5, HDMI, SDXC, MagSafe 3"],
     ],
     body: [
-      "Buy this when the laptop is your build server. The 18-core CPU cuts full rebuilds of large projects, 36GB of unified memory holds several VMs or a mid-size local language model, and the 32-core GPU helps with Metal, ML and game-engine work.",
-      "The 16-inch screen fits an editor and a terminal side by side without an external monitor. It is heavy and expensive, so only buy it if your workload actually uses the cores and memory.",
+      "This is a tool for a narrow group. Game-engine work, Metal development, large monorepos, several VMs at once, or running mid-size language models locally. The 18-core CPU shortens full rebuilds, and 36GB of unified memory gives those VMs and models somewhere to live. Apple rates this GPU config at 460GB/s of memory bandwidth, which is what local inference leans on.",
+      "The 16.2-inch screen holds an editor and a terminal side by side without a second monitor. But it's heavy to carry. Be honest with yourself about whether your work uses those cores. Most web and mobile developers I'd point to the 14-inch instead.",
     ],
-    skip: "your work is web or mobile development. The 14-inch M5 is much cheaper and lighter and still very fast for it.",
+    skip: "you do web or mobile work. The 14-inch is far cheaper and lighter, and fast enough that you won't notice.",
     image: IMG,
   },
 ];
@@ -82,48 +83,62 @@ export default function Page() {
       path={PATH}
       eyebrow="Laptops"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best laptop for programming for most developers is the MacBook Pro 14 with the M5 chip: fast single-core speed for builds, a fan for long compiles, 1TB of storage and all-day battery. The MacBook Air M5 is the value pick for web and scripting work, and the MacBook Pro 16 M5 Max is for large builds, VMs and local AI models."
+      answer="For most developers the best laptop for programming in 2026 is the MacBook Pro 14 with the M5. It has a fan for long compiles, 1TB of storage and all-day battery. The MacBook Air M5 is the cheaper pick for web and scripting work, and the 16-inch M5 Max is for huge builds, VMs and local AI models."
       intro={[
-        "All three picks are current Apple listings on Amazon with 16GB of memory or more. We compare them on the specs that matter for coding: CPU speed, memory, storage, ports and screen size. If you need Windows or Linux, read the section below the picks first.",
+        "Three Macs, one short list, and a section for people who can't use a Mac. I picked on the things that matter to a coder: sustained CPU speed, memory you can't upgrade later, storage, ports and how much screen you get. Gaming-style specs didn't factor in.",
       ]}
       hero={{ src: IMG, alt: "Laptops for programming" }}
       tableTitle="Programming laptops compared"
       tableColumns={["Chip", "Memory / storage", "Display"]}
       products={products}
+      labels={{
+        quick: "The short answer",
+        why: "Why a developer would want it",
+        buy: "Fits this kind of developer",
+        skip: "Why you might not",
+        verdict: "My pick",
+        method: "Where the specs come from",
+      }}
+      howWePicked={
+        <p className="mb-4 leading-relaxed">
+          I read Apple's tech spec pages for each model and compared them against what owners say about builds, thermals and memory. The numbers are Apple's and the opinions are mine. Method details: {" "}
+          <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">how we research</a>.
+        </p>
+      }
       extra={[
         {
           id: "windows-linux",
-          heading: "Best laptop for programming on Windows or Linux",
+          heading: "If you need Windows or Linux instead",
           body: [
-            "If your stack needs Windows (.NET desktop, DirectX, some enterprise tools) or you want to run Linux on the hardware itself, a Mac is the wrong choice. Look for a laptop with a recent Intel Core Ultra, AMD Ryzen AI or Snapdragon X chip, at least 16GB of memory that is ideally upgradeable, a 1TB SSD and a keyboard you have tried.",
-            "For Linux, business lines such as Lenovo ThinkPad and Dell Pro are the safest choices, because their Wi-Fi, sleep and firmware updates are well supported. A portable Linux laptop with fast single-core speed, 32GB of memory, and a 1TB drive will feel closer to the MacBook Pro 14 on large builds than a fanless 16GB ultraportable will. We do not list specific Windows or Linux models here yet because we could not confirm current listings we would recommend.",
+            "A Mac is the wrong tool when your stack depends on Windows (.NET desktop work, DirectX, some enterprise software) or when you want Linux running directly on the hardware. Then shop for a recent Intel Core Ultra, AMD Ryzen AI or Snapdragon X machine with at least 16GB of RAM, ideally upgradeable, a 1TB SSD and a keyboard you've typed on.",
+            "For Linux, ThinkPads and Dell Pro models are the safe bet, since both brands sell some configurations with Ubuntu or Linux support from the factory. A 32GB machine with a fast single core will feel closer to the MacBook Pro 14 on big builds than a fanless 16GB ultraportable. I'm not naming a Windows or Linux model here because I couldn't confirm a current listing I'd stand behind.",
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a laptop for coding",
+        heading: "What I'd check before paying",
+        intro: "Five things, in the order I'd look at them.",
         points: [
-          { title: "Memory", body: "16GB is the minimum for development in 2026. Choose 32GB or more for Docker, Android emulators or VMs. Memory is not upgradeable on most thin laptops, including every MacBook." },
-          { title: "Processor", body: "Single-core speed decides how fast builds and tests feel. Extra cores help big compiles and parallel test runs." },
-          { title: "Storage", body: "512GB fills up fast with SDKs, containers and simulators. 1TB is the comfortable size." },
-          { title: "Screen and ports", body: "A 14-inch screen is a good balance for travel. If you work at a desk, check how many external monitors the laptop supports and whether it has HDMI." },
-          { title: "Operating system", body: "You need macOS to build iPhone and Mac apps. Windows suits .NET and game development. Linux runs well on business laptops with good driver support." },
+          { title: "RAM first", body: "16GB is where I'd start in 2026. Go to 32GB if Docker, Android emulators or VMs are open all day. Thin laptops, and every MacBook, can't take more memory later." },
+          { title: "Single-core speed", body: "It decides how quick a test run or an IDE index feels. More cores matter for big parallel compiles, not for most daily work." },
+          { title: "Storage", body: "512GB disappears with SDKs, containers and simulators. 1TB is the size where you stop thinking about it." },
+          { title: "Screen and ports", body: "14 inches travels well. At a desk, check how many external monitors it can drive and whether HDMI is built in." },
+          { title: "Operating system", body: "iPhone and Mac apps need macOS. .NET and game development lean Windows. Linux wants a business laptop with good driver support." },
         ],
       }}
       verdict={[
-        "Buy the MacBook Pro 14 M5 if you code every day. Save with the MacBook Air M5 for web, scripting and school work, and step up to the MacBook Pro 16 M5 Max only for heavy builds, VMs or local AI models. Compare every current model in our best MacBooks guide.",
+        "Buy the MacBook Pro 14 if you code every day and the laptop is how you earn money. Buy the Air if your work is web, scripts or school and you'd rather keep the savings. The 16-inch only makes sense when the cores and memory are doing real work.",
+        "Comparing every current Mac, not just the coding ones? I put them side by side in the best MacBooks guide.",
       ]}
-      faqTitle="Programming laptop questions"
+      faqTitle="Before you buy a coding laptop"
       faq={[
-        { q: "What is the best laptop for programming?", a: "For most developers, the MacBook Pro 14 with the M5 chip. It is fast, quiet, has a fan for long builds and lasts all day on battery." },
-        { q: "How much RAM do I need for programming?", a: "16GB for web and general development. 32GB or more if you run Docker, Android emulators, virtual machines or local AI models." },
-        { q: "Is a MacBook Air good enough for programming?", a: "Yes, for web development, scripting and learning to code. It slows down on long builds because it has no fan." },
-        { q: "Is a Mac or Windows laptop better for coding?", a: "A Mac if you build iPhone or Mac apps or want a Unix shell out of the box. Windows if your stack is .NET or game development. Both work for web development." },
-        { q: "What is the best laptop for programming in 2026?", a: "For most developers, the MacBook Pro 14 with the M5 chip, 16GB of memory, and a 1TB drive. It has a fan for long builds, so compile times stay consistent. Step up to the 16-inch M5 Max when you run heavy VMs or local AI models." },
-        { q: "Which portable laptop provides fast build times for development?", a: "The 14-inch MacBook Pro, because it has a fan and a faster chip than the Air while still traveling easily. The Air is lighter, but it throttles on long builds. The 16-inch M5 Max is faster still, at the cost of size and weight." },
-        { q: "Is there a good Linux laptop for developers in 2026?", a: "Yes, but we do not list a specific model here yet. Look at business lines such as Lenovo ThinkPad or Dell Pro with a recent AMD or Intel chip, 32GB of memory if you can, a 1TB SSD, and documented Linux support for Wi-Fi and sleep. A Mac is the wrong choice if you need to run Linux on the hardware itself." },
+        { q: "How much RAM do I really need?", a: "16GB for web and general development. If you keep Docker, Android emulators or VMs running, get 32GB or more, because you can't add it later." },
+        { q: "Is the Air enough, or will I regret it?", a: "For web development, scripting and learning, it's enough. You'd notice the missing fan only on long builds and big test suites." },
+        { q: "Mac or Windows for coding?", a: "Mac if you build iPhone or Mac apps or want a Unix shell out of the box. Windows for .NET and most game development. Web work runs fine on either." },
+        { q: "Is there a good Linux laptop for developers in 2026?", a: "Yes, but I haven't listed one. Look at ThinkPad or Dell Pro lines with a recent AMD or Intel chip, 32GB if you can, a 1TB SSD and documented Linux support for Wi-Fi and sleep." },
+        { q: "Which one keeps build times steady?", a: "The 14-inch Pro, because the fan lets it hold speed. The Air is lighter but slows down on long builds, and the 16-inch is faster but bigger." },
       ]}
       dealBox={{ productName: "Laptops for Programming", href: `https://www.amazon.com/s?k=laptop+for+programming&tag=${TAG}` }}
     />

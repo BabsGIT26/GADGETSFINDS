@@ -24,7 +24,7 @@ const products: RoundupProduct[] = [
     name: "Logitech G305 LIGHTSPEED",
     label: "Best wireless mouse",
     url: amz("B07CMS5Q6P"),
-    why: "A light wireless gaming mouse with a HERO sensor, at a budget price.",
+    why: "Wireless, accurate and cheap, but small and not light.",
     specs: [
       ["Type", "Wireless gaming mouse"],
       ["Key spec", "HERO sensor, up to 12,000 DPI"],
@@ -32,21 +32,17 @@ const products: RoundupProduct[] = [
       ["Power", "One AA battery"],
     ],
     body: [
-      "The G305 is the budget wireless mouse most people should buy first. Logitech's LIGHTSPEED wireless and HERO sensor (up to 12,000 DPI on the listing) are the same ideas you find on more expensive Logitech mice, in a small, light shell. The listing we link is the black model, which had a live price and photo when we checked it for this guide.",
-      "It runs on a single AA battery, so there is no charging cable in daily use, which some people prefer and others do not. Check the listing for Logitech's current battery-life rating. It is a right-handed shape, not a fully ambidextrous office mouse.",
+      "Logitech claims 250 hours of run-to-die battery life from one AA and a HERO sensor tracking from 200 to 12,000 DPI with no smoothing or acceleration. I wouldn't care about the 12,000 number. What matters is whether tracking stays consistent at the setting you actually use, and that's what the no-smoothing claim is about.",
+      "The more useful details come from Rtings, which lists the default weight at 101.7g and calls it heavy compared with many gaming mice. It also says the mouse is small, with an ambidextrous egg shape and two buttons on the left side only. If your hand is large, or you use a palm grip, you may find it cramped. Left-handers get a symmetrical body but side buttons on the wrong side.",
+      "Rtings credits it with great click latency and a solid build, which is more than I'd expect at this price. The AA battery means no charging cable, and also no rechargeable pack, so you'll buy batteries.",
     ],
-    buy: "PC gamers who want a proven wireless mouse without spending flagship money, and who do not mind a AA battery.",
-    pros: [
-      "LIGHTSPEED wireless with a HERO sensor up to 12,000 DPI",
-      "Light shell and a typically low live price",
-      "No dongle-charging cable to manage day to day",
-    ],
+    buy: "Someone with small to medium hands who wants a cable-free mouse without paying flagship money.",
     cons: [
-      "Uses a AA battery instead of a rechargeable pack",
-      "Right-handed shape is not ideal for every grip",
-      "No keyboard in the box — this is the mouse only",
+      "Heavy for a gaming mouse (101.7g per Rtings)",
+      "Small for large hands",
+      "Needs AA batteries",
     ],
-    skip: "you want a wired mouse with no battery to replace, or you need a full-size keyboard in the same purchase. See the G203 and the K55 below.",
+    skip: "you have large hands, you want an ultralight mouse for fast shooters, or you'd rather not buy batteries.",
     image: IMG,
   },
   {
@@ -54,7 +50,7 @@ const products: RoundupProduct[] = [
     name: "Corsair K55 Core TKL",
     label: "Best budget keyboard",
     url: amz("B0FG8DKV2N"),
-    why: "A compact tenkeyless membrane keyboard with RGB, at a starter price.",
+    why: "A quiet membrane keyboard with RGB. Not mechanical, and it doesn't pretend to be.",
     specs: [
       ["Type", "Wired tenkeyless gaming keyboard"],
       ["Key spec", "Membrane keys (not mechanical)"],
@@ -62,21 +58,12 @@ const products: RoundupProduct[] = [
       ["Features (listing)", "8-zone RGB, quiet membrane keys, spill resistant"],
     ],
     body: [
-      "The K55 Core TKL is the keyboard we could verify with a live price and photo in this budget. It is a tenkeyless (no number pad) membrane keyboard, not a mechanical one. Membrane keys are quieter and cheaper; they also feel less clicky than a mechanical switch. The official listing describes 8-zone RGB, quiet membrane keys, and spill resistance. The listing is the North American QWERTY layout in black.",
-      "Tenkeyless is easier to sit close to the mouse, which is why many FPS players prefer it. If you work in spreadsheets all day and want a number pad, this is the wrong layout. We are not calling this a mechanical keyboard, and we did not lab-test the spill-resistance claim — that comes from Corsair's listing.",
+      "Think of this as a tidy starter board. Corsair describes the K55 Core line with rubber-dome membrane keys, wired USB, a 1,000Hz report rate and a spill-resistance claim of 300ml. The Amazon listing for this TKL says eight RGB zones. I couldn't verify the TKL-specific numbers on Corsair's page, so treat those as the listing's claims.",
+      "The tenkeyless layout is the actual gaming advantage. Dropping the number pad gives the mouse more room to swing, which matters if you play at a low sensitivity on a small desk.",
+      "What you give up is feel. Rubber domes are mushier than mechanical switches, and I wouldn't buy this if typing feel matters to you. If you want mechanical switches, you'll have to spend more and shop elsewhere. I couldn't verify a budget mechanical board for this page, so I left one out.",
     ],
-    buy: "PC players who want a compact, inexpensive RGB keyboard and do not need mechanical switches or a number pad.",
-    pros: [
-      "Tenkeyless layout leaves more mouse space",
-      "Typically inexpensive, with a live price on the listing",
-      "Corsair lists spill resistance, media keys, and 8-zone RGB",
-    ],
-    cons: [
-      "Membrane keys, not mechanical switches",
-      "No number pad",
-      "Wired only on this listing",
-    ],
-    skip: "you want mechanical switches, a full-size layout with a number pad, or a wireless keyboard.",
+    buy: "People who want a small, quiet keyboard for a small desk and don't care about switch feel.",
+    skip: "you want mechanical switches, a number pad or a wireless keyboard.",
     image: IMG,
   },
   {
@@ -84,7 +71,7 @@ const products: RoundupProduct[] = [
     name: "Logitech G203",
     label: "Best wired mouse",
     url: amz("B07YN73XN6"),
-    why: "A simple wired gaming mouse with 8,000 DPI, if you do not need wireless.",
+    why: "The cheap wired option. Short, small and very quick on clicks.",
     specs: [
       ["Type", "Wired gaming mouse"],
       ["Key spec", "Up to 8,000 DPI"],
@@ -92,21 +79,12 @@ const products: RoundupProduct[] = [
       ["Buttons", "6 programmable buttons, on-board memory"],
     ],
     body: [
-      "The G203 is the straightforward wired option. Logitech rates it at up to 8,000 DPI, with six programmable buttons and on-board memory so a basic setup can follow the mouse to another PC. The listing we can show with a live price and photo is the white model. Other colors exist; we only recommend a color we could verify.",
-      "Wired means no battery and no wireless dongle, and usually a lower price than the G305. The cable is the trade-off on a crowded desk or a laptop bag. For a first gaming mouse, either Logitech model is a safer buy than a no-name RGB mouse with inflated DPI claims.",
+      "Rtings' verdict is blunt: excellent FPS mouse, outstanding click latency, ambidextrous shape that suits a fingertip grip for any hand size. It also says the body is short, so claw and palm grippers with big hands will probably be unhappy, and the rubber cable isn't very flexible. That cable is the thing to watch if your desk is cramped.",
+      "Logitech lists sensitivity from 200 to 8,000 DPI, with up to five presets in G HUB, and six programmable buttons. That's plenty for any normal setup.",
+      "Compared with the G305, you give up wireless and gain a mouse with no battery to replace. Both are small, so neither solves a big-hand problem.",
     ],
-    buy: "People who want a cheap, reliable wired gaming mouse and do not want to think about batteries.",
-    pros: [
-      "Wired, so there is no battery to replace or charge",
-      "Up to 8,000 DPI, six buttons, and on-board memory",
-      "Typically one of the lowest live prices in this guide",
-    ],
-    cons: [
-      "A cable on the desk",
-      "This live listing is white, not black",
-      "Lower DPI ceiling than the G305's HERO sensor",
-    ],
-    skip: "you want a wireless mouse. Buy the G305 instead.",
+    buy: "Anyone who wants a dependable cheap mouse and doesn't mind a cable.",
+    skip: "you want wireless, or you have big hands and use a palm grip.",
     image: IMG,
   },
 ];
@@ -117,59 +95,70 @@ export default function Page() {
       path={PATH}
       eyebrow="Gaming"
       title={TITLE}
-      updated="December 1, 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best budget gaming mouse is the Logitech G305 if you want wireless, or the Logitech G203 if you want a simple wired mouse. For a budget keyboard, the Corsair K55 Core TKL is a compact membrane tenkeyless we could verify with a live price and photo. Check today's price before you buy."
+      answer="Get the Logitech G305 if you want a wireless mouse, or the G203 if a cable doesn't bother you. For a keyboard, the Corsair K55 Core TKL is a quiet, compact membrane board. Neither mouse suits large hands, which matters more than any spec."
       intro={[
-        "A budget gaming mouse or keyboard should come from a brand that publishes real sensor and switch details. We only listed products whose Amazon listings returned a live price and photo. This is not a mechanical-keyboard shootout, and we did not hands-on test these devices.",
+        "Budget gaming gear has one big trap: spec-sheet numbers that mean nothing. A mouse advertising 25,000 DPI isn't better than one at 8,000 if you play at 800.",
+        "So I picked three products from brands that publish real specs and checked them against Rtings' measurements where I could. I haven't used them. My main warning is about size, because both mice are small.",
       ]}
       hero={{ src: IMG, alt: "Budget gaming mouse and keyboard" }}
-      tableTitle="Budget gaming mouse and keyboard compared"
+      tableTitle="Mice and a keyboard, side by side"
       tableColumns={["Type", "Key spec", "This listing"]}
       products={products}
+      labels={{
+        quick: "At a glance",
+        why: "What you need to know",
+        buy: "Fits",
+        skip: "Don't buy it if",
+        verdict: "Where I land",
+        method: "What I checked",
+      }}
+      howWePicked={false}
       extra={[
         {
           id: "related-gaming",
-          heading: "Related guides",
+          heading: "Playing on a console?",
           body: [
             <p key="related" className="text-muted-foreground leading-relaxed mb-4">
-              For a console instead of a PC desk setup, see{" "}
+              Mice and keyboards are mostly a PC thing. If you're on console, start with{" "}
               <Link href="/best-gaming-consoles-2026" className={link}>
                 the best gaming consoles
-              </Link>
-              {" "}and{" "}
-              <Link href="/best-ps5-accessories-2026" className={link}>
-                the best PS5 accessories
-              </Link>
-              . Graphics cards are in our{" "}
-              <Link href="/best-graphics-cards-2026" className={link}>
-                graphics cards
               </Link>{" "}
-              guide.
+              and{" "}
+              <Link href="/best-ps5-accessories-2026" className={link}>
+                PS5 accessories
+              </Link>
+              . If you're planning a PC, the{" "}
+              <Link href="/best-graphics-cards-2026" className={link}>
+                graphics card guide
+              </Link>{" "}
+              is the next stop. Facts here come from Logitech, Corsair and Rtings. Read the{" "}
+              <Link href="/how-we-research" className={link}>
+                how we research
+              </Link>{" "}
+              page for the process.
             </p>,
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a budget gaming mouse or keyboard",
+        heading: "Hand size first, then everything else",
         points: [
-          { title: "Wireless or wired mouse", body: "The G305 is the wireless pick and uses a AA battery. The G203 is wired, usually cheaper, and has no battery to replace. Pick based on whether you want a clean desk or a cable you never think about." },
-          { title: "Membrane or mechanical keyboard", body: "The K55 Core TKL is a membrane keyboard. Membrane keys are quieter and cost less. Mechanical switches feel different and usually cost more; we did not have a mechanical model we could verify with a live price and photo for this guide." },
-          { title: "Tenkeyless vs full size", body: "A tenkeyless keyboard drops the number pad so the mouse can sit closer. It is a poor choice if you type numbers all day." },
-          { title: "Skip no-name DPI claims", body: "Extremely high DPI numbers on unbranded mice are often marketing. The Logitech figures here are taken from the official listings." },
+          { title: "Check the size", body: "Both mice here are small. Rtings says the G305 might be too small for large hands and calls the G203 short. Measure your hand if you're unsure, or choose a larger mouse." },
+          { title: "Cable or battery", body: "A cable is free but annoying. A AA battery lasts a claimed 250 hours, then you replace it. Neither is a dealbreaker." },
+          { title: "Keyboard feel", body: "Membrane is quiet and cheap, and mechanical feels better. If you type a lot, stretch the budget." },
         ],
       }}
       verdict={[
-        "Buy the Logitech G305 for a wireless gaming mouse, the Logitech G203 if you want wired and simple, and the Corsair K55 Core TKL for a compact budget keyboard. Confirm today's live price on each listing.",
+        "Small hands: the G305 for wireless, the G203 for a cable. Large hands: neither, I'd look at a bigger mouse. The K55 Core TKL is fine as a first keyboard, as long as you accept rubber domes.",
       ]}
-      faqTitle="Budget gaming mouse and keyboard questions"
+      faqTitle="Things people ask"
       faq={[
-        { q: "What is the best budget gaming mouse?", a: "The Logitech G305 is the best budget wireless gaming mouse in this guide, with a HERO sensor and LIGHTSPEED wireless. If you want wired and usually cheaper, buy the Logitech G203. Check today's live price." },
-        { q: "What is the best budget gaming keyboard?", a: "The Corsair K55 Core TKL is the budget keyboard we could verify with a live price and photo: a tenkeyless membrane model with 8-zone RGB and a spill-resistant claim on the official listing. It is not a mechanical keyboard." },
-        { q: "Is a wireless gaming mouse better than a wired one?", a: "Wireless is cleaner on the desk. The G305 uses a AA battery rather than a charging cable in daily use. A wired mouse such as the G203 has no battery and often costs less. Modern branded wireless mice are fine for ordinary play; pick the trade-off you prefer." },
-        { q: "Is the Corsair K55 Core TKL a mechanical keyboard?", a: "No. It uses membrane keys. That keeps the price down and the sound quieter than many mechanical boards. If you specifically want mechanical switches, this is not the right keyboard." },
-        { q: "Do I need a tenkeyless keyboard for gaming?", a: "No, but many players like the extra mouse space. Choose a full-size board if you use the number pad for work or for games that rely on it." },
-        { q: "Can I use these on a laptop or PlayStation?", a: "The mice and keyboard here are aimed at Windows and macOS PCs. Some consoles accept a USB mouse or keyboard, but features and software stay limited. For DualSense and official PS5 add-ons, use our PS5 accessories guide." },
+        { q: "Is 12,000 DPI useful?", a: "Not really. Most players use a few hundred to a couple thousand. The point of a good sensor is consistent tracking, not the biggest number." },
+        { q: "Wired or wireless for a first gaming mouse?", a: "Either works. Wireless is cleaner on the desk. A wired mouse like the G203 has no battery to replace." },
+        { q: "Is the K55 Core TKL mechanical?", a: "No. It uses membrane keys, which are quieter and cheaper but feel softer." },
+        { q: "Do I need a tenkeyless keyboard?", a: "Only for the extra mouse space. If you use the number pad for work, buy a full-size board." },
       ]}
       topics={["gaming", "deals"]}
     />

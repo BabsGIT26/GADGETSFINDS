@@ -25,28 +25,23 @@ const products: RoundupProduct[] = [
     name: "Roku Streaming Stick Plus (2025)",
     label: "Best overall",
     url: amz("B0DXY833HV"),
-    why: "Simple 4K HDR streaming that hides behind the TV and runs off the TV's USB port.",
+    why: "A finger-sized 4K HDR stick that runs off the TV's own USB port.",
     specs: [
-      ["Video", "4K HDR10, HDR10+, HLG (no Dolby Vision)"],
-      ["Wi-Fi", "Wi-Fi 5 (802.11ac)"],
+      ["Video", "4K HDR (no Dolby Vision)"],
+      ["Wi-Fi", "Dual-band"],
       ["Wired network", "No"],
       ["Power", "From the TV's USB port"],
-      ["Remote", "Roku Voice Remote (batteries)"],
-      ["Extras", "AirPlay, Backdrops screensavers"],
+      ["Remote", "Roku Voice Remote (AAA batteries)"],
+      ["Extras", "AirPlay and HomeKit support"],
     ],
     body: [
-      "For most people adding streaming to a TV, this is the easiest recommendation. The Streaming Stick Plus is a small stick (about 3.7 inches long) that plugs straight into an HDMI port and can draw power from the TV's USB port, so there is no extra power brick behind a wall-mounted set. It streams in 4K with HDR10, HDR10+ and HLG, supports AirPlay from iPhones, and comes with a voice remote that also controls TV power and volume.",
-      "Independent reviewers agree on why it wins. Tom's Guide made it its best streaming device overall in November 2026, praising the compact design and simple interface, and Digital Trends named it its best holiday streaming gift on December 7, 2026. Roku's home screen is a plain grid of apps, which is easier for less technical relatives than the content-heavy screens on Fire TV and Google TV, and Roku is not tied to Apple, Google or Amazon, so it works with any phone.",
-      "The trade-offs are known: no Dolby Vision, Wi-Fi 5 rather than Wi-Fi 6, a remote that runs on batteries, and ads on the home screen. Turn off video autoplay in settings so trailers do not start on their own.",
+      "If someone asked which one to buy and I had ten seconds, it'd be this. It plugs straight into an HDMI port, and Roku's page says it powers from the TV alone, with a USB-C to USB-A cable in the box. That sounds minor until you've seen a wall-mounted TV with a power brick dangling behind it. PCMag noted the Plus is efficient enough to run reliably off a TV's USB port without a wall adapter.",
+      "Picture quality is plain 4K HDR. PCMag lists no Dolby Vision or Atmos. I don't think that matters as much as spec sheets make it sound: Samsung TVs don't support Dolby Vision anyway, and on a mid-range set the difference is small enough that most people couldn't pick it out in a blind swap.",
+      "What you give up is real. No Ethernet option, a remote that eats AAA batteries, and banner ads on the home screen (PCMag says they take up less of the screen than Fire TV's or Google TV's). The interface is the selling point: a grid of app tiles, nothing clever, nothing that moves when you don't touch it.",
+      "It also works with AirPlay and HomeKit, so an iPhone owner isn't locked out of casting.",
     ],
-    pros: [
-      "Tiny stick that runs off the TV's USB power",
-      "Simple, neutral Roku interface",
-      "4K with HDR10+ and AirPlay",
-    ],
-    cons: ["No Dolby Vision", "Remote uses batteries", "Home-screen ads"],
-    buy: "Anyone upgrading an older smart TV or a bedroom set, buying for parents or grandparents, or wanting a stick to take on trips.",
-    skip: "your TV supports Dolby Vision and you want it, or you need Ethernet. The Fire TV Stick 4K Plus adds Dolby Vision; the Roku Ultra adds Ethernet and a better remote.",
+    buy: "A bedroom TV, a parent's TV, a travel kit, or any set where the built-in apps have gone slow.",
+    skip: "your TV supports Dolby Vision and you care about it, or the TV sits far from the router. Look at the Fire TV Stick 4K Plus or the Roku Ultra.",
     image: IMG,
   },
   {
@@ -54,7 +49,7 @@ const products: RoundupProduct[] = [
     name: "Amazon Fire TV Stick 4K Plus",
     label: "Best value with Dolby Vision",
     url: amz("B0F7Z4QZTT"),
-    why: "4K with Dolby Vision, HDR10+ and Dolby Atmos on Wi-Fi 6, running the familiar Fire OS app store.",
+    why: "Dolby Vision, HDR10+ and Atmos on Wi-Fi 6, with the older Android-based Fire OS.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
       ["Wi-Fi", "Wi-Fi 6"],
@@ -64,14 +59,11 @@ const products: RoundupProduct[] = [
       ["Remote", "Alexa Voice Remote"],
     ],
     body: [
-      "The Fire TV Stick 4K Plus is the stick to pick if your TV supports Dolby Vision. Amazon renamed its 2023 second-generation Fire TV Stick 4K as the 4K Plus when it launched a new third-generation 4K stick in September 2026, so this is proven hardware with a new name. It handles Dolby Vision, HDR10+ and Dolby Atmos, connects over Wi-Fi 6, and comes with the Alexa Voice Remote, which can also control your TV's power and volume.",
-      "It runs Fire OS, Amazon's Android-based system, which matters in 2026. Trusted Reviews explains that Amazon's newest Fire TV sticks run its new Vega OS instead, and Digital Trends warns that Vega OS no longer supports traditional Android app sideloading. If you rely on a niche app that is not in Amazon's store, the Fire OS-based 4K Plus and 4K Max are the safer Fire TV picks.",
-      "Like every Fire TV, the home screen leans hard on Prime Video and sponsored rows. If you are not an Amazon household, the cleaner Roku interface may suit you better even without Dolby Vision.",
+      "The name is a trap. The Verge reported in October 2025 that Amazon simply renamed the existing 2023 Fire TV Stick 4K to the 4K Plus, with no change to the hardware. Amazon then launched a new Fire TV Stick 4K on September 30, 2026, and its own announcement says that stick runs Vega OS and that older models stay on sale while supplies last.",
+      "So the Plus is the last Fire stick of this type on Fire OS, apart from the Max. Per AFTVnews, Vega OS can't sideload Android apps. Most people never sideload anything. If you use a niche sports app or a local media player, though, that limit is the whole decision.",
+      "The new 4K lists HDR10, HDR10+ and HLG but no Dolby Vision, per Amazon, and Dolby Vision is why I'd still point someone to the Plus. The home screen is the weak spot. It's built around Prime Video and sponsored rows, and if you don't live in Amazon's world you'll scroll past plenty you didn't ask for.",
     ],
-    pros: ["Dolby Vision, HDR10+ and Atmos", "Wi-Fi 6", "Fire OS with the full Amazon app store"],
-    cons: ["Busy, ad-heavy home screen", "Usually needs the included wall adapter", "Pushes Amazon content first"],
-    buy: "Prime Video households, Alexa users, and anyone with a Dolby Vision TV who wants a low-cost stick.",
-    skip: "you want the simplest interface (Roku) or a stick that also controls a large smart home (Google TV Streamer).",
+    skip: "you want a quiet, tidy home screen (Roku), or you'd rather not wonder which Fire OS you're getting.",
     image: IMG,
   },
   {
@@ -79,7 +71,7 @@ const products: RoundupProduct[] = [
     name: "Amazon Fire TV Stick 4K Max (2nd gen)",
     label: "Best for Alexa homes",
     url: amz("B0BP9SNVH9"),
-    why: "Amazon's fastest Fire OS stick, with Wi-Fi 6E, 16GB of storage and the Ambient art mode.",
+    why: "Wi-Fi 6E, 16GB of storage and an art mode, still on Fire OS.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
       ["Wi-Fi", "Wi-Fi 6E"],
@@ -89,14 +81,9 @@ const products: RoundupProduct[] = [
       ["Extras", "Ambient Experience art and widgets"],
     ],
     body: [
-      "The 4K Max is the upgrade pick inside the Fire TV range. Amazon's own device specifications list Wi-Fi 6E support, 16GB of storage and 2GB of memory, double the storage of the 4K Plus. That extra room helps if you install many apps or games, and Wi-Fi 6E can make streaming steadier in busy apartment buildings if your router supports the 6 GHz band.",
-      "It also adds the Ambient Experience, which turns the idle TV into a frame for art, photos and smart-home widgets, and it works as an Alexa hub for viewing compatible cameras and controlling lights by voice. It runs Fire OS 8 rather than Vega OS, so sideloading and the full Fire OS app catalog still work.",
-      "For most people the cheaper 4K Plus is enough. The Max makes sense if you have a Wi-Fi 6E router, a crowded network, or you want the most responsive Fire TV stick.",
+      "AFTVnews's launch coverage of the 2023 model lists Wi-Fi 6E, 2GB of RAM and 16GB of storage, double what the 4K Plus has. Picture quality matches the cheaper stick, so you're paying for headroom: more apps before it complains and a snappier menu. The catch is that Wi-Fi 6E only helps if your router broadcasts a 6 GHz band, and plenty of home routers still don't. Without one, the Max is a slightly quicker Plus that costs more.",
+      "AFTVnews also flags the Ambient Experience (art, photos and widgets on an idle TV) as exclusive to the Max among sticks. Lovely in a living room, pointless in a bedroom. Amazon's own lineup post now calls the Max the premium stick for home theater fans, with Dolby Vision, Atmos and Alexa+ Home Theater.",
     ],
-    pros: ["Wi-Fi 6E", "16GB storage, the most of any Fire TV stick here", "Ambient art mode and Alexa smart-home control"],
-    cons: ["Costs more than the 4K Plus for similar picture quality", "Ad-heavy home screen", "No Ethernet without an adapter"],
-    buy: "Alexa households, gamers who install many apps, and people with a Wi-Fi 6E router or a crowded wireless network.",
-    skip: "you just want Netflix and YouTube on a bedroom TV. The Roku Streaming Stick Plus or Fire TV Stick 4K Plus costs less.",
     image: IMG,
   },
   {
@@ -104,24 +91,23 @@ const products: RoundupProduct[] = [
     name: "Google TV Streamer (4K)",
     label: "Best for smart homes",
     url: amz("B0D8WJYSF9"),
-    why: "A 4K box with Ethernet, 32GB, Dolby Vision and a built-in Thread border router for Matter devices.",
+    why: "A box with gigabit Ethernet, 32GB, Dolby Vision and a Thread border router.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
-      ["Wi-Fi", "Wi-Fi 5"],
+      ["Wi-Fi", "Wi-Fi 5 (802.11ac)"],
       ["Wired network", "Gigabit Ethernet"],
       ["Storage and memory", "32GB storage, 4GB RAM"],
       ["Smart home", "Thread border router, Matter, Google Home panel"],
-      ["Remote", "Voice remote with find-my-remote button"],
+      ["Remote", "Voice remote with a find-my-remote button on the box"],
     ],
     body: [
-      "Google's streaming box replaced the old Chromecast with Google TV, and it is the best choice if you are invested in Google Home. It sits under the TV rather than behind it, has gigabit Ethernet for a stable wired connection, 32GB of storage, and supports Dolby Vision, HDR10+ and Dolby Atmos. Google TV pulls shows from all your services into one personalized home screen and gives access to the large Android TV app catalog.",
-      "The extras are what set it apart. A Google Home panel on the TV lets you view compatible security cameras and adjust lights or the thermostat, and the built-in Thread border router helps Matter smart-home devices connect. Tom's Guide highlighted the smart-home controls and live TV integrations, and Digital Trends picked it as its best gift for smart-home enthusiasts. Gemini also helps with search and can generate custom screensavers.",
-      "It costs much more than a stick, and an HDMI cable is not included, so buy one with it. If you do not use Google Home, a Roku or Fire TV stick delivers the same streaming apps for less.",
+      "This replaced the Chromecast with Google TV, and it's a box now, not a stick. Google's spec page lists 4GB of RAM, 32GB of storage, gigabit Ethernet and HDMI 2.1, so it should age better than any stick here.",
+      "You don't buy it for streaming, because everything on this page runs Netflix. What it adds is Matter and a Thread border router, so it can sit in a smart home setup like a small hub. If you already own Nest cameras and Thread sensors, it may let you retire a separate hub. Android Authority called it the Android TV box to buy for the average user.",
+      "No connected home? Don't pay extra for it. And Google's own page says an HDMI 2.1 cable is required and sold separately, so add one to the order.",
     ],
-    pros: ["Ethernet, 32GB storage and Dolby Vision", "Google Home panel, Thread and Matter", "Remote finder button"],
-    cons: ["Expensive next to sticks", "No HDMI cable in the box", "Wi-Fi 5 only"],
-    buy: "Google Home and Nest households, Android phone owners, and anyone who wants Ethernet and plenty of app storage.",
-    skip: "you only need streaming apps on a secondary TV, or your home runs on Alexa or Apple Home.",
+    pros: ["Ethernet, 32GB, Dolby Vision, Thread and Matter in one box"],
+    cons: ["Wi-Fi 5 only", "Costs more than a stick", "No HDMI cable in the box"],
+    buy: "Google Home or Nest households, and Android phone owners who want one hub for the TV and the smart home.",
     image: IMG,
   },
   {
@@ -129,24 +115,21 @@ const products: RoundupProduct[] = [
     name: "Apple TV 4K (4th generation, 2026)",
     label: "Best for iPhone owners",
     url: amz("B0HMX69N2K"),
-    why: "The fastest, ad-free streaming box, with the A19 chip, Wi-Fi 7, Ethernet and AI Siri.",
+    why: "The best-regarded box here, with a clean interface, Wi-Fi 7 and 128GB.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+"],
       ["Wi-Fi", "Wi-Fi 7"],
       ["Wired network", "Gigabit Ethernet"],
-      ["Chip, memory and storage", "A19, 8GB RAM, 128GB"],
+      ["Chip and storage", "A19, 128GB"],
       ["Smart home", "Thread, Matter, Apple Home hub"],
       ["Remote", "Siri Remote with speaker and Precision Finding"],
     ],
     body: [
-      "Apple released a fourth-generation Apple TV 4K in late 2026, and it is the most capable streaming box you can buy. FlatpanelsHD's detailed review lists an A19 chip with 8GB of RAM, 128GB of storage, Wi-Fi 7 through Apple's N1 chip, gigabit Ethernet, Thread, Bluetooth 6, AV1 video decoding, built-in microphones and a new Siri Remote with a speaker for Precision Finding. AppleInsider notes there is now only one model, so every unit gets Ethernet, Thread and the larger storage.",
-      "The software is the real reason to buy it. tvOS has no home-screen ads, apps launch quickly, and the box works tightly with iPhones: you can type passwords on your phone, use AirPlay, pair up to four HomePods for surround sound, and use it as an Apple Home hub. It is also a capable box for Apple Arcade and controller games.",
-      "The catch is cost. Tom's Guide pointed out that it costs about twice as much as the 2022 model, and full use of AI Siri needs a recent iPhone or iPad that supports Apple Intelligence. Apple does not include an HDMI cable. If you do not live in Apple's world, the Google TV Streamer or Roku Ultra offers most of the picture quality for less.",
+      "Apple released it in late 2026 as a single 128GB model, and Macworld says there are no other options. What Hi-Fi? lists the A19 chip (Apple claims up to 50 percent faster CPU and twice the GPU of the last one), Wi-Fi 7, Bluetooth 6.0 and a dedicated AV1 decoder, though it adds that most buyers won't feel those benefits right away.",
+      "Nobody needs this much hardware to play Netflix. What you're buying is tvOS: a quiet interface, apps that open instantly, passwords typed on your phone, AirPlay that just works, and support for up to four HomePods as a wireless Atmos system. What Hi-Fi? called the picture and sound gains subtle but still named it the best video streamer you can buy.",
+      "The price is the argument against it. What Hi-Fi? says it costs about twice what its predecessor did at launch, and Macworld's headline calls it a high price to pay for excellence. Macworld also says Siri AI isn't totally polished yet and that many features are on older models too.",
     ],
-    pros: ["Fast, ad-free interface", "Wi-Fi 7, Ethernet, 128GB, Thread", "Deep iPhone, HomePod and Apple Home integration"],
-    cons: ["Much more expensive than rivals", "AI Siri needs a recent Apple device", "No HDMI cable in the box"],
-    buy: "iPhone and Mac households, Apple TV+ and Fitness+ subscribers, HomePod owners, and anyone who hates home-screen ads.",
-    skip: "you use Android, want to spend little, or only need the main streaming apps.",
+    skip: "you're on Android, you're watching on a 1080p set, or you'd rather spend the difference on a soundbar.",
     image: IMG,
   },
   {
@@ -154,24 +137,20 @@ const products: RoundupProduct[] = [
     name: "Roku Ultra (2024)",
     label: "Best for home theaters",
     url: amz("B0DF44RTTP"),
-    why: "Roku's best player, with Dolby Vision, Wi-Fi 6, Ethernet and a backlit, rechargeable remote.",
+    why: "Roku's top player: Dolby Vision, Atmos, Wi-Fi 6, Ethernet and a rechargeable backlit remote.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10+, HLG"],
       ["Wi-Fi", "Wi-Fi 6"],
-      ["Wired network", "Ethernet"],
+      ["Wired network", "Ethernet (10/100)"],
       ["Audio", "Dolby Atmos"],
       ["Remote", "Voice Remote Pro (2nd ed.), backlit, rechargeable"],
       ["In the box", "Premium High Speed HDMI cable"],
     ],
     body: [
-      "The Roku Ultra is the Roku to buy for a main living-room TV with a good sound system. It adds what the Streaming Stick Plus leaves out: Dolby Vision, Dolby Atmos, Wi-Fi 6, and an Ethernet port for a wired connection when the router is far away. Roku says the 2024 model is faster than the previous Ultra.",
-      "The remote is a highlight. The Voice Remote Pro (2nd edition) has backlit buttons, a rechargeable battery, hands-free voice control and a lost-remote finder. Digital Trends named the Ultra its best streaming device for movie lovers and noted that Roku includes a Premium High Speed HDMI cable, which Apple and Google do not.",
-      "You get the same simple Roku interface as the cheaper stick, including its home-screen ads. For a bedroom TV, the Streaming Stick Plus gives you most of the experience for much less.",
+      "Same Roku software as the stick, plus what the stick leaves out: Dolby Vision, Atmos, Wi-Fi 6 and an Ethernet port. How-To Geek's review lists a snappy UI, HDMI 2.1b and a backlit USB-C rechargeable remote, and the box includes a Premium High Speed HDMI cable. The remote is the best part. A backlit, rechargeable one with a lost-remote finder is what I'd use most day to day.",
+      "One strange cost-cutting choice: How-To Geek pointed out that the Ethernet port only runs at 10/100, not gigabit. That's still plenty for 4K streaming, since Netflix recommends about 15 Mbps for it, but it feels cheap in this class. They also said the UI still feels slightly clunky.",
     ],
-    pros: ["Dolby Vision and Atmos", "Ethernet and Wi-Fi 6", "Backlit, rechargeable remote with finder", "HDMI cable included"],
-    cons: ["Costs more than the Roku stick", "Home-screen ads", "Overkill for a small TV"],
-    buy: "Home theater owners, families who watch movies in the dark, and anyone who wants Roku with a wired connection.",
-    skip: "your TV is small or does not support Dolby Vision. The Streaming Stick Plus is enough.",
+    buy: "A main living-room TV with a soundbar, where a wired connection and a good remote are worth the extra.",
     image: IMG,
   },
 ];
@@ -182,94 +161,98 @@ export default function Page() {
       path={PATH}
       eyebrow="TV and streaming"
       title={TITLE}
-      updated="December 11, 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best streaming device for most TVs in 2026 is the Roku Streaming Stick Plus: simple, compact 4K HDR streaming powered by the TV's USB port. Pick the Fire TV Stick 4K Plus for low-cost Dolby Vision, the Fire TV Stick 4K Max for Alexa homes and Wi-Fi 6E, the Google TV Streamer for Google Home, the new Apple TV 4K if you own an iPhone, and the Roku Ultra for a home theater."
+      labels={{ quick: "What to buy", why: "My take", buy: "A good match", skip: "Pass on it if", verdict: "What I'd actually buy", method: "Sources and caveats" }}
+      answer="For most TVs I'd buy the Roku Streaming Stick Plus: it's small, simple and runs off the TV's USB port. Take the Fire TV Stick 4K Plus if you want Dolby Vision cheaply, the 4K Max for an Alexa house, the Google TV Streamer if you run Google Home, the new Apple TV 4K if you're deep in iPhone, and the Roku Ultra for a home theater."
       intro={[
-        "A streaming device is often the cheapest way to make an older TV feel new. TV makers stop updating their built-in apps after a few years, menus slow down, and some apps disappear, while a stick or box gets years of updates. 2026 also brought big changes: Apple launched a fourth-generation Apple TV 4K, and Amazon moved its newest Fire TV sticks to Vega OS, which changes which apps you can install.",
+        "Most smart TVs get slow around year three or four. Apps stop updating, menus lag, and one day the app your family uses just isn't there. A cheap stick fixes that, and it's the best-value TV upgrade going.",
         <>
-          This guide is based on research, not lab tests. We compared maker specifications and independent reviews from outlets such as Tom's Guide, Digital Trends, FlatpanelsHD and Trusted Reviews, plus owner feedback, and we do not publish scores or star ratings. If you are still choosing the TV itself, our{" "}
+          2026 added two wrinkles. Apple released a new Apple TV 4K, and Amazon moved its newer Fire TV sticks to its own Vega OS, which changes what you can install. Still picking the TV itself? My{" "}
           <Link href="/samsung-65-s85h-oled-article" className={link}>
             Samsung S85H OLED guide
           </Link>{" "}
-          covers a popular 65-inch option.
+          covers a popular 65-inch set.
         </>,
       ]}
       hero={{ src: IMG, alt: "Streaming devices compared: Roku, Fire TV, Google TV and Apple TV" }}
-      tableTitle="Best streaming devices compared"
+      tableTitle="The six streamers side by side"
       tableColumns={["Video", "Wi-Fi", "Wired network"]}
       products={products}
+      howWePicked={
+        <p className="text-base leading-relaxed text-muted-foreground mb-4">
+          Nothing on this page comes from my own TV setup. Specs come from Roku, Amazon, Google and Apple, and where I lean on an opinion I name the outlet: PCMag, The Verge, AFTVnews, Android Authority, Macworld, What Hi-Fi? and How-To Geek. Who should buy what is my judgment. More in{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>
+          .
+        </p>
+      }
       extra={[
         {
           id: "fire-tv-vega-os",
-          heading: "Fire TV in 2026: Fire OS vs Vega OS, explained",
+          heading: "The Fire TV mess: Fire OS or Vega OS?",
           body: [
-            "Amazon's lineup is more confusing than ever. Starting with the Fire TV Stick 4K Select, Amazon's new sticks run Vega OS, a lightweight system Amazon built itself, instead of the Android-based Fire OS. That includes the Fire TV Stick HD released in 2026 and the third-generation Fire TV Stick 4K launched on September 30, 2026, which is slimmer and can draw power from the TV's USB port. Trusted Reviews confirms the new 4K stick runs Vega OS with Alexa+, while the older hardware now sold as the Fire TV Stick 4K Plus keeps Fire OS.",
-            "Why it matters: Vega OS does not support traditional Android app sideloading, as Digital Trends warns, and not every Fire OS app is available on it yet. The major services (Netflix, Prime Video, YouTube, Disney+, HBO Max and others) are covered, but if you use a niche app, a sports app or a media server client, check that it exists on Vega OS before you buy, or choose a Fire OS model such as the 4K Plus or 4K Max on this page.",
+            "Amazon's lineup is hard to read this year. AFTVnews reports that Amazon confirmed all future Fire TV sticks will run Vega OS, a Linux-based system of its own, with no Android and no sideloading. The Fire TV Stick 4K Select (2025) and the new 4K stick launched on September 30, 2026 are Vega devices. The 4K Plus and 4K Max here keep Fire OS.",
+            "Amazon says the new stick has the big apps plus over 2,000 more added since last year, including Spotify and VLC. A niche sports app or a Kodi-type player might still be missing, so check your specific app before ordering, or buy a Fire OS model.",
           ],
         },
         {
           id: "smart-tv-vs-streaming-stick",
-          heading: "Do you need a streaming device if you have a smart TV?",
+          heading: "Skip the stick if your TV is fine, and pick by ecosystem if it isn't",
           body: [
-            "Not always. If your TV is recent, fast, and has every app you use, you can skip the extra box. A streaming device is worth buying when the TV's menus are slow, an app you need is missing or no longer updated, the remote is frustrating, or you want features the TV lacks, such as AirPlay, a Google Home panel, or Dolby Vision streaming through a better app.",
-            "It also helps when a home has TVs from different brands. Putting the same Roku, Fire TV, Google TV or Apple TV on every set gives everyone one interface and one remote layout, which is especially helpful for older relatives.",
+            "If your TV is a couple of years old, feels quick and has every app you use, leave it alone. Buy a streamer when menus drag, an app is missing, the remote drives you up the wall, or you want something the TV can't do, like AirPlay or a Google Home panel.",
+            "Once you do buy, my rule is to follow the phone. An iPhone household gets the most out of the Apple TV. Google Home plus Android points to the Google TV Streamer, and Alexa speakers everywhere point to a Fire stick. Mixed phones, or relatives who only want it to work, get a Roku. That last one matters if you're the person who answers tech-support calls from your parents: the same Roku on every TV means one remote layout to explain, and that beats any spec sheet.",
+            "Ads are the other tiebreaker. Roku, Fire TV and Google TV all push promoted content on the home screen. PCMag says Roku's banners take up less of it than the other two, and Apple's tvOS is the quietest of the lot. If ads bug you, that alone can justify the Apple price.",
           ],
         },
         {
           id: "hdr-formats",
-          heading: "4K, HDR10+, Dolby Vision and Atmos: what to match",
+          heading: "Dolby Vision, HDR10+ and Atmos: buy only what your TV can show",
           body: [
-            "A streaming device can only output what your TV can show. Check your TV's specifications for 4K, HDR10+, Dolby Vision and Dolby Atmos support, then pick a device that matches. Dolby Vision is supported by many LG, Sony, TCL, Hisense and Vizio TVs, while Samsung TVs use HDR10+ instead, so a Samsung owner loses nothing with the Roku Streaming Stick Plus. Dolby Atmos matters only if you have a soundbar or receiver that decodes it.",
-            "For a 1080p TV, any of these 4K devices still works and simply sends a 1080p picture. Buying a 4K model now means it is ready if you upgrade the TV later.",
+            "The device can't add features the TV lacks. Dolby Vision is common on LG, Sony, TCL, Hisense and Vizio sets. Samsung doesn't support it and uses HDR10+ instead, so a Samsung owner gets nothing extra from the Dolby Vision devices. Atmos only matters with a soundbar or receiver that decodes it. A 4K stick on a 1080p TV simply sends 1080p, so buying 4K now just means you're ready when you swap the TV.",
           ],
         },
         {
           id: "related-guides",
-          heading: "Better Wi-Fi for smoother streaming",
+          heading: "When the buffering is really your Wi-Fi",
           body: [
             <>
-              Buffering is often a Wi-Fi problem rather than a device problem. If the TV is far from the router, either use a device with Ethernet (Google TV Streamer, Apple TV 4K, Roku Ultra) or improve coverage with a mesh system; our{" "}
+              Netflix recommends about 15 Mbps for 4K, which almost any home connection can do, so constant buffering usually points at weak Wi-Fi at the TV. Fix it with a device that has Ethernet (Google TV Streamer, Apple TV 4K, Roku Ultra), or improve coverage with a mesh kit. I compared eero and Deco systems in{" "}
               <Link href="/best-mesh-wifi-systems-2026" className={link}>
                 best mesh Wi-Fi systems
-              </Link>{" "}
-              guide compares eero and Deco kits. Gamers can compare consoles, which also run streaming apps, in our{" "}
+              </Link>
+              . If a console is also on your list, they run streaming apps too, and I covered those in{" "}
               <Link href="/best-gaming-consoles-2026" className={link}>
                 best gaming consoles
-              </Link>{" "}
-              guide, and our{" "}
+              </Link>
+              . And if it's a gift, the{" "}
               <Link href="/tech-gift-guide" className={link}>
                 tech gift guide
               </Link>{" "}
-              has more ideas if a streaming stick is a present.
+              has company for it.
             </>,
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a streaming device",
-        intro: "Match the device to your TV, your phone and the rest of your home, not to the biggest feature list.",
+        heading: "Two checks before you order",
         points: [
-          { title: "Your ecosystem", body: "iPhone household: Apple TV 4K. Google Home or Android: Google TV Streamer. Alexa and Prime Video: a Fire TV stick. Mixed phones or less technical users: Roku, which is neutral and simple." },
-          { title: "Your TV's formats", body: "Check whether the TV supports Dolby Vision or HDR10+. Dolby Vision TVs benefit from the Fire TV 4K Plus, 4K Max, Google TV Streamer, Apple TV 4K or Roku Ultra. Samsung TVs use HDR10+, which every 4K device here supports." },
-          { title: "Stick or box", body: "Sticks hide behind wall-mounted TVs and can travel. Boxes sit on a shelf and add Ethernet, more storage and faster chips. Some new sticks run on the TV's USB power, so you need no extra outlet." },
-          { title: "Wired network", body: "If your Wi-Fi is weak where the TV sits, a box with Ethernet is the most reliable fix. Otherwise newer Wi-Fi (6, 6E or 7) helps in crowded buildings." },
-          { title: "Apps and software", body: "All major services run on every platform here. If you use niche apps or sideload, avoid Vega OS Fire TV models and check app availability first." },
-          { title: "Ads and extras", body: "Roku, Fire TV and Google TV show promoted content on the home screen; Apple TV does not. Consider whether you value a backlit remote, a remote finder, an included HDMI cable, or smart-home controls." },
+          { title: "What your TV displays", body: "Dolby Vision TV: Fire TV 4K Plus or Max, the Google box, Apple TV or the Roku Ultra. Samsung TV: any of them, since HDR10+ is covered widely." },
+          { title: "Sticks versus boxes", body: "Sticks vanish behind a wall mount and fit in a carry-on. Boxes sit on a shelf and bring Ethernet, more storage and quicker chips. If the signal is weak where the TV sits, buy a box with Ethernet before you buy a newer Wi-Fi standard." },
         ],
       }}
       verdict={[
-        "Buy the Roku Streaming Stick Plus for almost any TV: it is simple, compact and powered by the TV. Choose the Fire TV Stick 4K Plus for low-cost Dolby Vision on Fire OS, the Fire TV Stick 4K Max for Alexa homes with a Wi-Fi 6E router, the Google TV Streamer if you run Google Home, the 2026 Apple TV 4K if you own an iPhone and want the fastest ad-free box, and the Roku Ultra for a home theater that needs Ethernet and Dolby Vision.",
+        "I'd put the Roku in the cart and be done. The trap in this category is paying for a spec your TV can't show.",
+        "Where I'd spend more: the Ultra if there's a soundbar and a wired connection, the Apple TV only if everything else you own is Apple, the Google box only if Google Home is already running the house. Where I wouldn't: the 4K Max, unless your router really does speak 6 GHz.",
       ]}
-      faqTitle="Streaming device questions"
+      faqTitle="Quick answers"
       faq={[
-        { q: "What is the best streaming device in 2026?", a: "The Roku Streaming Stick Plus for most TVs. It streams in 4K with HDR10+, runs off the TV's USB port and has the simplest interface. Choose the Apple TV 4K (4th generation) for the most powerful, ad-free experience if you use an iPhone." },
-        { q: "Roku or Fire TV Stick: which is better?", a: "Roku is simpler and brand-neutral, with a plain grid of apps. Fire TV is better for Alexa and Prime Video households and adds Dolby Vision on the 4K Plus and 4K Max. Both have the major streaming apps and show some home-screen ads." },
-        { q: "What is the difference between the Fire TV Stick 4K and the Fire TV Stick 4K Plus?", a: "The Fire TV Stick 4K Plus is the 2023 second-generation 4K stick under a new name and runs the Android-based Fire OS. The third-generation Fire TV Stick 4K, launched in September 2026, runs Amazon's Vega OS, which does not support traditional Android sideloading." },
-        { q: "Is the new Apple TV 4K worth it?", a: "If you live in Apple's ecosystem, yes: it has an A19 chip, 128GB, Wi-Fi 7, Ethernet, no home-screen ads and tight iPhone and HomePod integration. It costs far more than other devices, so Android users and people who only need the main apps should buy a Roku, Fire TV or Google TV device instead." },
-        { q: "Do streaming devices need a subscription?", a: "No. The hardware works without a subscription. You pay separately for services such as Netflix or Disney+, and every platform also offers free ad-supported channels." },
-        { q: "Will a 4K streaming stick work on a 1080p or older TV?", a: "Yes, if the TV has an HDMI port. The device sends a picture at the TV's resolution. HDR and Dolby Vision only work on TVs that support them." },
-        { q: "Do I need an HDMI cable?", a: "Sticks plug directly into the TV. Boxes need an HDMI cable: the Roku Ultra includes one, but the Apple TV 4K and Google TV Streamer do not, so buy a High Speed HDMI cable with them." },
+        { q: "Best one for a parent's TV?", a: "The Roku Streaming Stick Plus. The grid of tiles is easy to explain over the phone and it powers from the TV's USB port." },
+        { q: "Roku or Fire TV, is one clearly better?", a: "No. Roku is simpler and ignores your phone brand. Fire TV leans on Alexa and Prime Video and has Dolby Vision on the 4K Plus and Max. Both show ads." },
+        { q: "How is the new Fire TV Stick 4K different from the 4K Plus?", a: "The 4K Plus is the 2023 stick renamed, with Dolby Vision and Fire OS. The new 4K, launched September 30, 2026, runs Vega OS and lists no Dolby Vision." },
+        { q: "Is the new Apple TV 4K worth it?", a: "Only inside Apple's world. What Hi-Fi? called the gains over the old model subtle." },
+        { q: "Do I need to buy an HDMI cable?", a: "Not for the sticks or the Roku Ultra. Google says its Streamer needs an HDMI 2.1 cable sold separately, so add one." },
       ]}
       topics={["home", "gaming"]}
       dealBox={{ productName: "Streaming Devices", href: `https://www.amazon.com/s?k=4k+streaming+device&tag=${TAG}` }}

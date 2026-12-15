@@ -25,18 +25,19 @@ const products: RoundupProduct[] = [
     name: "Roborock Q7 L5",
     label: "Best overall",
     url: amz("B0F3337BV7"),
-    why: "LiDAR mapping, strong suction and a mop for well under $300.",
+    why: "Real LiDAR mapping and a mop pad at a budget price.",
     specs: [
       ["Navigation", "LiDAR, saves multiple floor maps"],
       ["Suction (Roborock)", "8,000Pa"],
-      ["Mop", "Yes, 270ml water tank, removable pad"],
+      ["Mop", "Yes, damp pad, 3 water levels"],
       ["Dock", "Charging only, no self-empty"],
     ],
     body: [
-      "This is the robot most people under $300 should buy. LiDAR means it maps the home, cleans in straight rows instead of bouncing around, and lets you set no-go zones and room schedules in the Roborock app. Roborock rates it at 8,000Pa, and both brushes are designed to resist hair wrap.",
-      "The mop is a simple drag pad with three water levels. It wipes up dust and light marks on hard floors; it does not scrub dried spills like the spinning mops on pricier stations. The listing is sold by Roborock and shipped by Amazon.",
+      "If you're going to spend under $300, this is the one I'd choose first. The deciding feature is the LiDAR. Roborock's page calls it PreciSense LiDAR navigation, and in practice that means a map, straight cleaning rows, room schedules and no-go zones in the app. Cheaper robots without it bump around and miss strips of floor.",
+      "Roborock rates the suction at 8,000Pa and says both brushes are anti-tangle, with the side brush at 0% hair tangling in its own testing. Treat that as a marketing claim. The part I find more interesting is the combined dustbin and water tank: you empty and refill in one trip, which is convenient and also means the two jobs share a small module.",
+      "The mop is a drag pad. It wipes dust and light marks. It won't scrub dried-on spills the way a spinning mop on a pricier station does. The robot weighs 7.28 pounds and stands 3.89 inches tall, so check your furniture clearance. The listing I link is sold by Roborock and shipped by Amazon.",
     ],
-    skip: "you do not want to empty a bin every day or two. There is no self-empty dock, so look at the eufy C10.",
+    skip: "emptying a bin every day or two will annoy you. There's no self-empty dock, so look at the eufy C10.",
     image: IMG,
   },
   {
@@ -44,18 +45,19 @@ const products: RoundupProduct[] = [
     name: "eufy C10 with self-empty station",
     label: "Best self-empty",
     url: amz("B0GD1XTMFN"),
-    why: "A self-emptying dock and LiDAR mapping, still under $300.",
+    why: "A dock that empties the robot, at a price that doesn't break $300.",
     specs: [
-      ["Navigation", "Laser (LiDAR) mapping"],
+      ["Navigation", "Point laser and multi-infrared"],
       ["Suction (eufy)", "4,000Pa"],
       ["Dock", "Self-empty, 3L bag, about 60 days per bag"],
       ["Height", "2.85 in"],
     ],
     body: [
-      "Pick the C10 if pet hair or a busy household fills a robot bin fast. The robot empties itself into a 3-liter bag in the station, and eufy says one bag lasts about 60 days. LiDAR mapping, schedules and room cleaning work from the eufy app.",
-      "At 2.85 inches tall it fits under more beds and sofas than most docked robots, and an extending side brush reaches into corners. It vacuums only: there is no mop.",
+      "Pet hair is what pushes people to this one. The robot empties itself into a 3-liter bag in the station, and eufy says a bag lasts about 60 days. It's 2.85 inches tall, low enough for many beds and sofas, and it has an extending side brush for corners.",
+      "I'd be careful about the word \"laser\". eufy's own page lists point laser and multi-infrared navigation, which is how it spots obstacles, and I wouldn't assume it behaves like the Roborock's spinning LiDAR for mapping. Check the app features on the listing if room-by-room cleaning matters to you.",
+      "It vacuums and doesn't mop. And you'll be buying dust bags eventually, which is the usual price of a self-empty dock.",
     ],
-    skip: "you want the floor mopped too, or you would rather not buy replacement dust bags. The Roborock Q7 L5 mops and costs less.",
+    skip: "you want mopping too, or you'd rather not keep buying bags. The Q7 L5 mops and typically costs less.",
     image: IMG,
   },
   {
@@ -63,7 +65,7 @@ const products: RoundupProduct[] = [
     name: "Lefant M210 Pro",
     label: "Best under $100",
     url: amz("B0CYL7273B"),
-    why: "The cheapest robot here worth buying, and the slimmest.",
+    why: "Cheapest robot on the page, and the slimmest at 2.99 inches.",
     specs: [
       ["Navigation", "Infrared sensors, no map"],
       ["Runtime (Lefant)", "Up to 120 minutes"],
@@ -71,10 +73,14 @@ const products: RoundupProduct[] = [
       ["Dock", "Charging only"],
     ],
     body: [
-      "A small, quiet robot for a studio, a bedroom or a small apartment with hard floors. It has no roller brush, just a wide suction opening, so hair does not wrap around anything. You get six cleaning modes, three suction levels, schedules in the Lefant app and Alexa or Google Assistant control.",
-      "Without LiDAR it cannot draw a map or clean room by room, and it covers a big home less evenly than the Roborock. For daily upkeep in a small space, that matters less than the price.",
+      "A small robot for a studio or a bedroom with hard floors. Lefant dropped the roller brush and uses a wide suction opening, so hair goes into the bin instead of wrapping around a brush. There are six cleaning modes, three suction levels, a schedule in the app and Alexa or Google Assistant control. It connects on 2.4GHz Wi-Fi only.",
+      "No map, no room-by-room cleaning, no mop. It covers a big home unevenly. For daily upkeep of one small space, that trade is fine and the price is why you'd buy it.",
     ],
-    skip: "you have several rooms or thick carpet. A mapping robot like the Q7 L5 covers a larger home far better for a little more money.",
+    cons: [
+      "Thick carpet is a weak spot for a brushless suction port",
+      "Lefant doesn't publish suction in Pa",
+    ],
+    skip: "you've got several rooms or thick rugs. A mapping robot like the Q7 L5 does a far better job for a modest step up.",
     image: IMG,
   },
 ];
@@ -85,60 +91,72 @@ export default function Page() {
       path={PATH}
       eyebrow="Robot vacuums"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best robot vacuum under $300 for most homes is the Roborock Q7 L5: LiDAR mapping, 8,000Pa of suction and a mop. Choose the eufy C10 if you want a dock that empties the bin for you, and the Lefant M210 Pro if your space is small and your budget is under $100."
+      answer="For most homes the best robot vacuum under $300 is the Roborock Q7 L5: LiDAR mapping, 8,000Pa suction and a mop pad. The eufy C10 is the one to buy if you want a dock that empties the bin, and the Lefant M210 Pro suits a small space on a budget under $100."
       intro={[
-        "Under $300 you are choosing between three things: a map, a mop and a self-empty dock. Very few robots in this price range do all three well, so the picks below each lead with the one that matters most. Every pick is a new listing on Amazon; we do not include renewed units here.",
+        "At this price you pick two of three: a map, a mop, a self-empty dock. Nothing here gets all three. So each pick leads with the thing it does best, and I've tried to be blunt about what you give up. All three are new listings, not renewed units.",
       ]}
       hero={{ src: IMG, alt: "Budget robot vacuums under $300" }}
-      tableTitle="Budget robot vacuums compared"
+      tableTitle="Three budget robot vacuums, side by side"
       tableColumns={["Navigation", "Dock"]}
       products={products}
+      labels={{
+        quick: "Short answer",
+        why: "What to know",
+        skip: "Why I'd skip it",
+        verdict: "What I'd do",
+        method: "Notes on my sources",
+      }}
+      howWePicked={
+        <p className="mb-4 leading-relaxed">
+          These come from the makers' product pages (Roborock, eufy and Lefant) and what owners write, compared with one another. No lab or floor tests from me. See{" "}
+          <a href="/how-we-research" className={link}>how we research</a> for more.
+        </p>
+      }
       extra={[
         {
           id: "older-models",
-          heading: "What about the eufy G30 and Roomba 600?",
+          heading: "Whatever happened to the eufy G30 and Roomba 600?",
           body: [
-            "Older guides still recommend the eufy RoboVac G30 and the iRobot Roomba 600 series. Neither has LiDAR, and we could not find a current new listing for the G30 on Amazon. The Roomba 600 series is mostly sold renewed now. For the same money, the Roborock Q7 L5 maps the home and mops.",
+            "Older guides still recommend the eufy RoboVac G30 and the iRobot Roomba 600 series. Neither has LiDAR. When I looked, I couldn't find a current new listing for the G30 on Amazon, and the Roomba 600 series was mostly renewed units. For similar money, the Q7 L5 maps and mops.",
           ],
         },
         {
           id: "mid-range",
-          heading: "If you can spend more than $300",
+          heading: "Past $300",
           body: [
             <>
-              Mid-range docked robots that empty their bins and wash their mops live in our{" "}
+              Docks that empty the bin and wash the mop pads are in the{" "}
               <Link href="/best-mid-range-robot-vacuums-2026" className={link}>
                 mid-range robot vacuums guide
               </Link>
-              , led by the Roborock Qrevo S Pro.
+              , which starts with the Roborock Qrevo S Pro.
             </>,
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a cheap robot vacuum",
-        intro: "Decide which chore you want to stop doing, then match it to the feature.",
+        heading: "Which chore do you want gone?",
+        intro: "Decide that first, then match the feature.",
         points: [
-          { title: "Navigation", body: "LiDAR robots map the home, clean in rows and let you block off rooms. Robots without it wander and miss spots; they are fine for one or two small rooms." },
-          { title: "Self-empty dock", body: "Worth it with pets or a busy home. Without one you empty a small bin every day or two. Docks need replacement bags." },
-          { title: "Mopping", body: "Budget robots drag a damp pad. It keeps dust down on hard floors but will not scrub dried spills. Spinning mops cost more." },
-          { title: "Height", body: "Measure under your sofa and bed. Robots under about 3 inches tall reach the dust that collects there." },
-          { title: "Wi-Fi", body: "All three picks need 2.4GHz Wi-Fi for the app. Most routers broadcast it, but check if yours is set to 5GHz only." },
+          { title: "Navigation", body: "A LiDAR robot maps the home and lets you block off rooms. Without it, the robot wanders. That's fine for one or two small rooms and a poor idea for a whole house." },
+          { title: "Self-empty dock", body: "Good with pets or a busy household. Otherwise you'll empty a small bin every day or two. Docks need replacement bags." },
+          { title: "Mopping", body: "At this price it's a damp drag pad. It keeps dust down on hard floors and won't lift dried spills." },
+          { title: "Height", body: "Measure the gap under your sofa and bed before buying. The Q7 L5 is 3.89 inches, the C10 is 2.85 and the Lefant is 2.99." },
+          { title: "Wi-Fi", body: "Several budget robots only join 2.4GHz networks. If your router is set to 5GHz only, you'll need to change that for setup." },
         ],
       }}
       verdict={[
-        "Buy the Roborock Q7 L5 unless you have a reason not to. Spend more on the eufy C10 only for the self-empty dock, and save with the Lefant M210 Pro if you live in a small space. If you want a dock that washes mops as well as emptying the bin, see our mid-range robot vacuums guide. For sale prices on those docks, see our robot vacuum deals page.",
+        "Buy the Roborock Q7 L5. It's the smartest purchase here for most homes.",
+        "Pay the little extra for the eufy C10 if emptying a bin is the thing you hate, and take the Lefant if you live in a small place and want a cheap daily sweeper. Want a dock that also washes the mop? That's the mid-range guide, and it costs more.",
       ]}
-      faqTitle="Budget robot vacuum questions"
+      faqTitle="Before you buy a cheap robot vacuum"
       faq={[
-        { q: "What is the best cheap robot vacuum?", a: "The Roborock Q7 L5 for most homes under $300. It has LiDAR mapping, 8,000Pa of suction and a mop pad. If you want a self-empty dock in this budget, look at the eufy C10." },
-        { q: "What is the best robot vacuum under $300?", a: "The Roborock Q7 L5 for most homes. It has LiDAR mapping, 8,000Pa of suction and a mop." },
-        { q: "Is a cheap robot vacuum worth it?", a: "Yes, for daily upkeep. A budget robot keeps dust and hair under control between deep cleans. It will not replace an upright vacuum on stairs or thick rugs." },
-        { q: "Do I need LiDAR on a robot vacuum?", a: "For more than one or two rooms, yes. LiDAR lets the robot map the home, clean efficiently and skip areas you block off." },
-        { q: "Which budget robot vacuum is best for pet hair?", a: "The eufy C10, because the self-empty dock handles a bin that fills fast. The Roborock Q7 L5 also has anti-tangle brushes if you do not need a dock." },
-        { q: "Can a robot vacuum under $300 mop?", a: "Some can. The Roborock Q7 L5 vacuums and mops at the same time with a damp pad, which is fine for light cleaning on hard floors." },
+        { q: "Is a cheap robot vacuum worth it?", a: "For daily upkeep, yes. It keeps hair and dust in check between proper cleans. It won't replace a normal vacuum on stairs or deep rugs." },
+        { q: "Do I need LiDAR?", a: "For more than a room or two, I'd say yes. It lets the robot map the home and skip areas you block off." },
+        { q: "Which one is best for pet hair?", a: "The eufy C10, since the self-empty dock copes with a bin that fills fast. The Q7 L5 is the alternative if you prefer anti-tangle brushes and mopping." },
+        { q: "Can a robot under $300 mop?", a: "The Roborock Q7 L5 can, with a damp pad. That's enough for light work on hard floors, nothing more." },
       ]}
       topics={["home", "deals"]}
       dealBox={{ productName: "Robot Vacuums Under $300", href: `https://www.amazon.com/s?k=robot+vacuum+under+300&tag=${TAG}` }}

@@ -23,7 +23,7 @@ const products: RoundupProduct[] = [
     name: "PlayStation 5 Pro (2TB)",
     label: "Best PlayStation",
     url: amz("B0FTMY4YZ2"),
-    why: "The fastest PS5, for 4K TVs and enhanced games.",
+    why: "More GPU, AI upscaling and 2TB, but only worth it with a 4K TV and enhanced games.",
     specs: [
       ["Storage", "2TB SSD"],
       ["Disc drive", "No (sold separately)"],
@@ -31,17 +31,18 @@ const products: RoundupProduct[] = [
       ["Launched", "November 2024"],
     ],
     body: [
-      "The PS5 Pro has a stronger GPU than the standard PS5, AI upscaling Sony calls PSSR, and a 2TB SSD. The gains show in games Sony labels PS5 Pro Enhanced, on a 4K TV.",
-      "It has no disc drive. If you own PS5 or PS4 discs, budget for Sony's add-on drive.",
+      "Digital Foundry puts the Pro's GPU at 16.7 teraflops, and its big trick is PSSR, Sony's AI upscaler. Sony says more than 100 PS5 games have Pro enhancements. The Verge's review adds the part that matters: the Pro doesn't make every game faster, so you only see the full gain in titles with a specific Pro patch.",
+      "That's why I keep telling people to check their TV before their wallet. On a 4K set with a 120Hz mode, enhanced games look noticeably cleaner. On a 1080p screen, most of that extra resolution gets thrown away.",
+      "There's also no disc drive in the box, and no stand either, per Digital Foundry. If you own physical PS5 or PS4 games, add Sony's drive to your cost. The 2TB SSD is a real plus, since big modern games are 100GB and up.",
     ],
-    skip: "you play on a 1080p TV, or you mostly play older or indie games. The standard PS5 is enough.",
+    skip: "you play on a 1080p TV, you mostly play multiplayer shooters or indie games that already run fine on a regular PS5, or you own a stack of discs.",
   },
   {
     id: "xbox-series-x-digital",
     name: "Xbox Series X Digital Edition (1TB)",
     label: "Best Xbox",
     url: amz("B0DCD9LGHY"),
-    why: "Full Series X power without a disc drive.",
+    why: "Full Series X performance, no disc drive, and a white case.",
     specs: [
       ["Storage", "1TB SSD"],
       ["Disc drive", "No"],
@@ -49,16 +50,18 @@ const products: RoundupProduct[] = [
       ["Launched", "October 2024"],
     ],
     body: [
-      "Same performance as the disc Series X, in white, with no disc drive. It makes the most sense if you play through Game Pass or buy digital.",
+      "This is the Series X with the disc drive deleted. TechRadar's review said that the performance is identical to the disc model and that the console is whisper-quiet, but it also complained that you still get only about 800GB usable on the 1TB drive. Among its listed downsides: the 1TB Series S is arguably better value.",
+      "There's something else you'll want to know before buying. The Verge pointed out that Microsoft doesn't offer a disc drive for this version, so you can't add one later. If you think you might ever want physical games, buy a regular Series X instead.",
+      "If you already pay for Game Pass or you buy digitally on sale, the Digital Edition makes sense. Otherwise it's a hard sell at its price.",
     ],
-    skip: "you buy used discs. A disc console saves more over time.",
+    skip: "you like buying discs, trading games with friends or finding used copies. You can't add a drive to this model.",
   },
   {
     id: "xbox-series-s",
     name: "Xbox Series S (512GB)",
     label: "Best value",
     url: amz("B0D932YWSZ"),
-    why: "The smallest current console, for 1080p and 1440p TVs.",
+    why: "The cheapest way into current Xbox, small enough for a bedroom, with storage you'll outgrow.",
     specs: [
       ["Storage", "512GB SSD"],
       ["Disc drive", "No"],
@@ -66,18 +69,19 @@ const products: RoundupProduct[] = [
       ["Launched", "November 2020"],
     ],
     body: [
-      "The lowest-cost way into current-generation games, and a good second console for a bedroom TV. 512GB fills quickly with big games, so plan on a storage card or regular deletes.",
+      "Microsoft pitches it as the value Xbox, and it is. It's a good fit for a second TV or for a kid's room, and Game Pass makes sense on it because you can try something and delete it.",
+      "The 512GB model is where I'd be careful. After the system takes its share you have very little room, and many modern games are far larger than a quarter of the drive. Microsoft also sells a 1TB version, so check which one the listing is before you pay. Expansion is possible, but it needs a proprietary Xbox storage card, which usually costs more than a standard SSD.",
     ],
-    skip: "you have a 4K TV and care about image quality. That is a Series X or PS5.",
+    skip: "you have a 4K TV and care about picture quality, or you plan to install several big games at once.",
   },
   {
     id: "ps5-ghost-of-yotei-bundle",
     photoAsin: "B0FP6H8BRZ",
-    name: "PlayStation 5 – Ghost of Yōtei Gold Limited Edition bundle",
+    name: "PlayStation 5 Ghost of Yōtei Gold Limited Edition bundle",
     label: "Best collector bundle",
-    why: "A PS5 bundle with a limited gold design.",
-    note: "No Amazon button: when we checked on November 22, 2026, this limited bundle had no featured offer on Amazon. We will add the link back if it returns.",
-    skip: "you do not care about the design or the included game. A standard PS5 plus the game you want usually costs less.",
+    why: "A limited gold PS5 Slim made for fans of Ghost of Yōtei.",
+    note: "No buy button right now. When I checked on November 22, 2026, this limited bundle had no featured offer on Amazon. I'll add the link back if it returns.",
+    skip: "you don't care about the design. A standard PS5 plus the game you want is the cheaper way to get the same console.",
     specs: [
       ["Storage", "Check the listing"],
       ["Disc drive", "Check the listing"],
@@ -85,8 +89,8 @@ const products: RoundupProduct[] = [
       ["Launched", "October 2025"],
     ],
     body: [
-      "A limited-edition PS5 bundle styled for Ghost of Yōtei, Sucker Punch's follow-up to Ghost of Tsushima. Buy it for the design and the game together; the console inside is a PS5.",
-      "Limited bundles sell out and third-party sellers mark them up. Check who sells the listing before you pay.",
+      "Sony announced the bundle in July 2025 alongside Ghost of Yōtei, which came out on October 2, 2025. Sony's own pages describe a white console with a gold pattern inspired by kintsugi, the Japanese way of repairing pottery with gold, and it's built on the Slim model.",
+      "It's a collector's piece first and a console second. Limited bundles disappear and then reappear at inflated prices from third-party sellers, so look at who actually sells the listing before you buy.",
     ],
   },
   {
@@ -94,8 +98,8 @@ const products: RoundupProduct[] = [
     photoAsin: "B0FRGMYJMG",
     name: "PlayStation 5 (standard and Digital Edition)",
     label: "Standard PS5",
-    why: "The PS5 most people need.",
-    skip: "you have a 4K TV and want the sharpest image in enhanced games. That is the PS5 Pro.",
+    why: "The one I'd tell most PlayStation players to buy.",
+    skip: "you own a 4K TV and want the sharpest picture in enhanced games. That's the Pro.",
     specs: [
       ["Storage", "1TB SSD (current Slim models)"],
       ["Disc drive", "Standard: yes. Digital Edition: no"],
@@ -103,8 +107,8 @@ const products: RoundupProduct[] = [
       ["Launched", "Slim models from November 2023"],
     ],
     body: [
-      "For most PlayStation players the standard PS5 is still the right buy; the Pro only pays off on a 4K TV.",
-      "When we checked on Nov 22, 2026, the PS5 Digital Edition listing we used to link was unavailable and the PS5 listing was a renewed unit, so we removed both buttons. Buy a new PS5 sold by Amazon or Sony, and avoid renewed units unless the price makes up for the shorter warranty.",
+      "Honestly, the standard PS5 is the smarter buy for most people. The Pro is nicer but only matters on certain TVs and games. The standard console plays the same library, and it keeps the disc drive in the box.",
+      "A note about this listing: when I checked on November 22, 2026, the PS5 Digital Edition I used to link was unavailable and the PS5 listing was a renewed unit, so I took both buttons off. Buy a new one sold by Amazon or Sony. Renewed is okay only if the discount is big enough to cover a shorter warranty.",
     ],
   },
 ];
@@ -115,36 +119,56 @@ export default function Page() {
       path={PATH}
       eyebrow="Gaming"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best gaming console to buy in 2026 is the PS5 Pro if you play PlayStation games on a 4K TV, and the standard PS5 for everyone else on PlayStation. Xbox players with Game Pass should buy the Xbox Series X Digital, or the Xbox Series S for a smaller TV and a tighter budget."
+      answer="If you play on PlayStation and own a 4K TV, the PS5 Pro is the one to buy. For everyone else on PlayStation, a standard PS5 is the better value. On Xbox, the Series X Digital suits Game Pass players and the Series S suits a small TV and a small budget."
       intro={[
-        "Choose the ecosystem before the hardware: your friends, your saved games and the exclusives you care about matter more than any spec. Then match the console to your TV. A 4K TV makes the PS5 Pro and Series X worth it; a 1080p TV does not. Sony and Microsoft raised US console prices in 2025, so check the live price.",
+        "Skip the spec-sheet comparison for a minute. Start with two questions: which games do you want, and what's your TV?",
+        "Everything else follows from those. A friends list on PlayStation beats any teraflop number, and a 1080p TV makes the most expensive console a waste. Console prices have also risen since launch, so check the live listing before you plan the budget.",
       ]}
       hero={{ src: IMG, alt: "PS5 vs Xbox console buying guide" }}
-      tableTitle="PS5 vs Xbox consoles compared"
+      tableTitle="Five consoles side by side"
       tableColumns={["Storage", "Disc drive", "Target"]}
       products={products.map((product) => ({ ...product, image: IMG }))}
+      labels={{
+        quick: "Quick picks",
+        why: "Where it fits",
+        buy: "Good for",
+        skip: "Don't bother if",
+        verdict: "What I'd do",
+        method: "How this was put together",
+      }}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          Spec and launch details come from Sony and Microsoft. Opinions on the Pro and the Series X Digital draw on
+          Digital Foundry, The Verge and TechRadar, which I credit where I use them. I haven't played on any of these,
+          so treat my picks as research, not a hands-on report. See{" "}
+          <a href="/how-we-research" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
+            how we research
+          </a>
+          .
+        </p>
+      }
       buyingGuide={{
-        heading: "How to choose a gaming console",
+        heading: "Four questions to answer first",
         points: [
-          { title: "Ecosystem", body: "PlayStation has Sony's exclusives and PlayStation Plus. Xbox has Game Pass, which includes Microsoft's own games on day one. Your friends list often decides this." },
-          { title: "Your TV", body: "On a 4K TV, the PS5 Pro and Series X look sharper. On a 1080p TV, the standard PS5 or the Series S gives you nearly the same picture for less." },
-          { title: "Discs or digital", body: "Digital consoles cost less up front, but you cannot buy used or borrowed games. The PS5 Pro has no drive; Sony sells one separately." },
-          { title: "Storage", body: "Big games fill 1TB fast. Budget for an M.2 SSD on PS5 or an expansion card on Xbox if you keep many games installed." },
+          { title: "Who are you playing with?", body: "If your friends are on PlayStation, buy PlayStation. Same for Xbox. Ecosystems lock people in because your library and your party chat live there." },
+          { title: "What's the TV?", body: "A 4K set with a decent HDR panel is what makes the Pro and Series X worth it. A 1080p TV makes the Series S and standard PS5 the sensible choice." },
+          { title: "Do you want discs?", body: "Digital-only consoles can't play physical games, and the Series X Digital can't be upgraded with a drive. The PS5 Pro can, but you buy the drive separately." },
+          { title: "How many big games will you keep installed?", body: "Storage fills quickly. The PS5 has an M.2 slot for a compatible SSD, but Xbox uses a proprietary expansion card that usually costs more." },
         ],
       }}
       verdict={[
-        "PlayStation players with a 4K TV should buy the PS5 Pro; everyone else should buy a new standard PS5. Xbox players with Game Pass should buy the Series X Digital, or the Series S for a smaller TV and budget.",
+        "PS5 Pro if you have a 4K TV and care about picture quality. Standard PS5 for everybody else on PlayStation. Series X Digital for a Game Pass household with a 4K TV, and Series S for a bedroom or a tight budget.",
+        "If I could only keep one recommendation, it would be the standard PS5. It's the one with the fewest reasons to regret it.",
       ]}
-      faqTitle="Console buying questions"
+      faqTitle="Common questions"
       faq={[
-        { q: "Which console is better, PS5 or Xbox?", a: "Neither is better for everyone. Pick PS5 for Sony's exclusives and if your friends play there; pick Xbox if you want Game Pass and Microsoft's games on day one." },
-        { q: "Is the PS5 Pro worth it over the standard PS5?", a: "On a 4K TV with games that are PS5 Pro Enhanced, yes. On a 1080p TV, or for older games, the standard PS5 is enough." },
-        { q: "Does the PS5 Pro have a disc drive?", a: "No. Sony sells the disc drive separately." },
-        { q: "Should I buy a renewed console?", a: "Only when the price gap is large and the warranty is clear. A new console sold by Amazon or the maker is the safer buy." },
-        { q: "What PS5 should I buy in 2026?", a: "Buy the standard PS5 if you play on a 1080p or ordinary 4K TV and want the cheaper option. Buy the PS5 Pro if you have a 4K TV and play games with PS5 Pro Enhanced modes. Remember the Pro has no disc drive unless you add Sony's drive separately." },
-        { q: "What is the best Xbox console in 2026?", a: "The Xbox Series X Digital if you want the more powerful Xbox and you are comfortable buying games without a disc drive. The Series S is the cheaper, less powerful option when you mainly use Game Pass." },
+        { q: "PS5 or Xbox?", a: "Whichever your friends play on, and whichever has the exclusives you want. Game Pass is Xbox's big pull. PlayStation's pull is its first-party games." },
+        { q: "Does the PS5 Pro have a disc drive?", a: "No. Sony sells one separately, so add it to the cost if you play discs." },
+        { q: "Can I add a disc drive to the Xbox Series X Digital?", a: "No. The Verge reported that Microsoft offers no drive for this model." },
+        { q: "Is a renewed console a bad idea?", a: "Not always, but compare the warranty and the discount. A new one sold by Amazon or the maker is the safer pick." },
+        { q: "Is the Series S still worth it?", a: "For a second TV, a child's room or Game Pass on a budget, yes. For a 4K TV or a big library, the small drive and weaker hardware will hold you back." },
       ]}
     />
   );

@@ -25,7 +25,7 @@ const products: RoundupProduct[] = [
     name: "Kindle Paperwhite (2026, 16GB)",
     label: "Best overall",
     url: amz("B0GHTD6Q5C"),
-    why: "The 7-inch, waterproof Kindle with warm light and weeks of battery: the right e-reader for most people.",
+    why: "7-inch, waterproof, warm light, rated for up to 12 weeks of battery.",
     specs: [
       ["Screen", "7-inch E Ink, 300 ppi, flush front"],
       ["Storage", "16GB"],
@@ -35,23 +35,13 @@ const products: RoundupProduct[] = [
       ["Port", "USB-C"],
     ],
     body: [
-      "The Paperwhite is the Kindle to buy unless you have a specific reason to go smaller, add color, or write on the screen. Amazon redesigned the whole Kindle family on October 1, 2026, and the new Paperwhite keeps the formula that made the 2024 model the default recommendation: a 7-inch, 300 ppi E Ink screen, an adjustable warm front light for reading at night, IPX8 water resistance, 16GB of storage, and battery life that Amazon rates at up to 12 weeks. What changed is the build. The screen now sits flush with the front instead of behind a raised border, the device is a little thinner and lighter (Ars Technica lists 204 grams versus 211 grams for the 2024 version), the power button moved off the bottom edge, and the battery is user-replaceable.",
-      "Independent reviews are consistent about what this model is and is not. PCMag kept the Paperwhite at the top of its e-reader list in November 2026 and called it the best e-reader you can buy, while Ars Technica pointed out that the 2026 model has no notable screen or lighting upgrade over the 2024 Paperwhite. Read that as reassurance rather than a warning: the 2024 hardware was already excellent, so the new model is the same strong reading experience in a nicer shell. Amazon says its new display uses an oxide thin-film transistor backplane and has the highest contrast of any Paperwhite, which matters most for crisp text in bright sun.",
-      "One cost to know about: the base Paperwhite shows sponsored lock-screen offers unless you choose the version without ads, which costs more. The Signature Edition adds an aluminum back, 32GB, an auto-adjusting light, double-tap page turns and pogo-pin accessories, but none of that changes how a book looks on the page.",
+      "If you read mostly novels on Kindle, buy this and stop shopping. The cases against it are narrow: you want something smaller, you want color, or you want to write on the screen.",
+      "It's a redesign more than an upgrade. Ars Technica lists it at 204 g, down from 211 g for the 2024 model, with the power button moved to the top-right edge and a battery you can now replace yourself. The same review found no notable screen or lighting gains over the 2024 Paperwhite. I read that as good news. The 2024 screen was already very good.",
+      "That settles the upgrade question for me. Own the 2024 one? Leave it alone. Own a Kindle from two or three generations back? It's a real jump. PCMag still names it its top e-reader pick, and I've got nothing to argue with there.",
+      "Two buying details. The base model shows lock-screen ads unless you pay to remove them. The Signature Edition adds an aluminum back, 32GB, an auto-adjusting light and the pogo pins Amazon's Page Turn Cover needs, but Ars points out it lost the wireless charging the 2024 Signature had. Unless you want that cover, I'd take the regular one.",
     ],
-    pros: [
-      "Sharp 7-inch 300 ppi screen with adjustable warmth",
-      "IPX8 waterproofing for the bath, pool or beach",
-      "Up to 12 weeks of battery per Amazon",
-      "Thinner flush-front design and user-replaceable battery",
-    ],
-    cons: [
-      "Little reason to upgrade from a 2024 Paperwhite",
-      "Lock-screen ads on the base version",
-      "No physical page buttons without an add-on accessory",
-    ],
-    buy: "Anyone who reads novels and non-fiction most days, buys or borrows from the Kindle store, uses Kindle Unlimited, or wants one e-reader that just works for years.",
-    skip: "you mainly read comics, cookbooks or magazines (get the Colorsoft), you borrow most books from a public library through OverDrive (look at the Kobo Libra Colour), or you already own the 2024 Paperwhite.",
+    buy: "Someone who reads most days, buys or borrows Kindle books, and wants a device they can forget about.",
+    skip: "you read mostly comics or cookbooks (see the Colorsoft), you borrow nearly everything from the library (the Kobo is smoother), or you already own the 2024 Paperwhite.",
     image: IMG,
   },
   {
@@ -59,7 +49,7 @@ const products: RoundupProduct[] = [
     name: "Amazon Kindle (2026, 16GB)",
     label: "Best budget Kindle",
     url: amz("B0FXJ9PGSJ"),
-    why: "The smallest, lightest Kindle Amazon has made, for readers who want something truly pocketable.",
+    why: "The smallest, lightest Kindle, for people who want a pocket device.",
     specs: [
       ["Screen", "6-inch E Ink, flush front"],
       ["Storage", "16GB (32GB on the aluminum version)"],
@@ -69,22 +59,10 @@ const products: RoundupProduct[] = [
       ["Port", "USB-C"],
     ],
     body: [
-      "The entry-level Kindle is the one to pick if size matters more than anything else. Amazon calls the 2026 model the most pocket-sized Kindle it has ever made: a 6-inch screen, 16GB of storage, up to 6 weeks of battery, and books that open about 30% faster than on the previous model. It now shares the flush-front glass look of the Paperwhite, and an aluminum-backed version with 32GB is available if you want a more premium feel. The Ebook Reader blog measured the plastic version at about 140 grams, which is noticeably lighter than any Paperwhite.",
-      "Reviewers like the new design but are honest about the value. TechRadar described it as reading an old book with a new cover, and PCMag called it the same old Kindle with a sleeker design. Ars Technica went further and argued that a 2024 Paperwhite beats the 2026 basic Kindle on screen size, front light quality and waterproofing. That is the key trade-off: this Kindle is not waterproof, and Amazon does not list the Paperwhite's adjustable warm light for it. If you read in the bath or at the pool, spend the extra on the Paperwhite.",
-      "Where the small Kindle shines is commuting and travel. It slips into a jacket pocket, works one-handed on a crowded train, and still gives you the full Kindle store, Kindle Unlimited, Audible playback over Bluetooth headphones, and Send to Kindle for documents.",
+      "I'm lukewarm on this one, and so were most of the reviews I read. Ars Technica lists the plastic version at 140 g, nearly 70 g under the Paperwhite, and Amazon says page loads are about 30 percent faster than last year's. TechRadar's complaint list is longer: no warm or auto-adjusting light, no waterproofing, a battery that doesn't last, and a flush screen that can trigger accidental page turns. PCMag found it sluggish at times.",
+      "It earns its place on a commute, held one-handed on a packed train, or in a jacket pocket. Everyone else should buy the Paperwhite. PCMag says the same.",
     ],
-    pros: [
-      "Lightest, most pocketable Kindle",
-      "30% faster book opening than the last model (Amazon claim)",
-      "Flush-front design with an optional aluminum back",
-    ],
-    cons: [
-      "Not waterproof",
-      "Smaller 6-inch page than the Paperwhite",
-      "Shorter rated battery life than the Paperwhite",
-    ],
-    buy: "Commuters, travelers, kids moving up from paper books, and anyone who wants the smallest Kindle rather than the most features.",
-    skip: "you read in the bath or by the pool, you like bigger text with more words per page, or you can stretch to the Paperwhite, which most reviewers see as the better value.",
+    skip: "you read in the bath, you want warm light at night, or the Paperwhite is a price you can stretch to.",
     image: IMG,
   },
   {
@@ -92,7 +70,7 @@ const products: RoundupProduct[] = [
     name: "Kindle Colorsoft (2026, 16GB)",
     label: "Best color Kindle",
     url: amz("B0GHT5P56N"),
-    why: "Paper-like color for comics, cookbooks, travel guides and book covers, inside the Kindle store.",
+    why: "Muted, paper-like color for comics, cookbooks and travel guides.",
     specs: [
       ["Screen", "7-inch color E Ink, flush front"],
       ["Storage", "16GB"],
@@ -102,22 +80,10 @@ const products: RoundupProduct[] = [
       ["Port", "USB-C"],
     ],
     body: [
-      "Colorsoft is the Kindle for readers who want color without a glowing tablet screen. The 2026 model keeps the 7-inch size and waterproof build of the Paperwhite but adds a color E Ink display that Amazon says uses a light guide with nitride LEDs to make color brighter without washing out detail. It is redesigned with the same edge-to-edge, flush-front look as the rest of the 2026 lineup, and you can highlight passages in color.",
-      "Be realistic about what color E Ink looks like. Colors are muted and paper-like rather than vivid, and color images show at a lower resolution than black text. PCMag's review of the 2026 Colorsoft praised the slimmer profile and solid build but noted the familiar color trade-offs, and Expert Reviews said owners of the previous Colorsoft do not need to upgrade. For graphic novels, manga covers, children's picture books, recipe photos and maps in travel guides, though, color makes a real difference compared with gray scale.",
-      "The Colorsoft costs noticeably more than the Paperwhite. If you only read novels, the extra money buys nothing you will see on a page of text, so the Paperwhite remains the better choice for pure reading.",
+      "Color E Ink isn't a tablet screen, and anyone expecting one will be let down. Colors look soft, like a magazine on matte paper, and the-ebook-reader.com notes that color E Ink screens look darker than black-and-white ones. The Colorsoft hasn't escaped that.",
+      "Still, a graphic novel in color is a different thing from the same book in grayscale, and the same goes for a cookbook where the photos matter. The 2026 model shares the Paperwhite's design (126.8 x 174.7 x 6.8 mm, 204 g), keeps the waterproofing, and per the-ebook-reader.com ships ad-free. Expert Reviews called it a very minor upgrade, so if you own last year's Colorsoft there's nothing here for you.",
     ],
-    pros: [
-      "Color E Ink that is easy on the eyes",
-      "Waterproof, with warm light",
-      "Full Kindle store, including color comics and manga",
-    ],
-    cons: [
-      "Color is muted compared with a tablet",
-      "Costs more than the Paperwhite for the same text quality",
-      "Minor upgrade over the previous Colorsoft",
-    ],
-    buy: "Comic, manga and graphic novel readers, cooks who read recipe books, and families sharing picture books on a Kindle account.",
-    skip: "you read only text, or you want vivid color video and web browsing. A tablet from our cheap tablets guide does that better.",
+    buy: "Manga and comics readers, cooks who read recipes off a screen, and families sharing picture books.",
     image: IMG,
   },
   {
@@ -125,33 +91,24 @@ const products: RoundupProduct[] = [
     name: "Kobo Libra Colour",
     label: "Best Kindle alternative",
     url: amz("B0CZXX465Z"),
-    why: "Physical page buttons, color E Ink and built-in library borrowing, without the Kindle store lock-in.",
+    why: "Physical page buttons, color E Ink and Libby/OverDrive library borrowing.",
     specs: [
       ["Screen", "7-inch color E Ink Kaleido 3"],
       ["Storage", "32GB"],
       ["Waterproof", "Yes"],
       ["Page buttons", "Yes, physical"],
       ["Library borrowing", "Built-in OverDrive"],
-      ["Stylus", "Supported (Kobo Stylus 2, sold separately)"],
+      ["Stylus", "Supported (Kobo Stylus, sold separately)"],
     ],
     body: [
-      "The Libra Colour is the e-reader to get if you want to leave Amazon's ecosystem, or simply want buttons. It has a 7-inch color E Ink Kaleido 3 screen, two physical page-turn buttons beside the display, waterproofing, and 32GB of storage. Kobo builds OverDrive library borrowing straight into the home screen, so if your public library uses OverDrive or Libby, you can browse and borrow ebooks on the device itself without a computer.",
-      "The Libra Colour also reads EPUB files natively, which makes it easy to load DRM-free books you buy from other stores. Kobo's own store and the Kobo Plus subscription cover new releases and audiobooks. WIRED's review pointed out that the color screen lets you write and highlight in color directly on the page, but that needs the Kobo Stylus 2, which is an extra purchase. Android Authority called it a favorite Kindle alternative and highlighted how comfortable the buttons make one-handed reading.",
-      "The big limitation is the reverse of its strength: it cannot read books you bought in the Kindle store. If you already own a large Kindle library, switching means re-buying titles or keeping your Kindle for those books.",
+      "If you want out of Amazon's system, or you just miss page buttons, this is the pick. The two physical buttons let you read one-handed without swiping. Android Central lists a 1680 x 1264 panel at 300 ppi for text (lower density for color), IPX8 water protection, and a battery that lasted about two weeks with heavy use.",
+      "The library side is what sold me on paper. Libby and OverDrive are built in, so you borrow on the device instead of starting a loan somewhere else and sending it over. For a heavy borrower that adds up over a year.",
+      "It reads EPUB natively, so DRM-free books from other stores just work. Android Central's gripes were a Kobo store that's nowhere near as extensive as Amazon's and a plastic build. The stylus costs extra, and the reviewer couldn't get their own styluses to connect.",
+      "The big limit: a Kobo can't open books you bought from the Kindle store. With a shelf of Kindle titles you either rebuy or carry two devices.",
     ],
-    pros: [
-      "Physical page-turn buttons",
-      "OverDrive library borrowing built in",
-      "Reads EPUB natively, 32GB of storage",
-      "Color E Ink and stylus support",
-    ],
-    cons: [
-      "No access to Kindle store purchases",
-      "Stylus costs extra",
-      "Color is muted, like all color E Ink",
-    ],
-    buy: "Heavy library borrowers, readers outside the Amazon ecosystem, and anyone who misses physical page buttons.",
-    skip: "your library of books is already on Kindle, or you want the simplest setup with Kindle Unlimited and Audible.",
+    pros: ["Page buttons", "Library loans on the device", "EPUB without conversion, 32GB"],
+    cons: ["Can't open Kindle purchases"],
+    skip: "your books are all on Kindle, or you lean on Kindle Unlimited and Audible.",
     image: IMG,
   },
   {
@@ -169,22 +126,11 @@ const products: RoundupProduct[] = [
       ["Writing", "Notebooks, notes in books and documents"],
     ],
     body: [
-      "The third-generation Kindle Scribe is a big-screen Kindle and a paper-like notebook in one. Its 11-inch display is far larger than any regular Kindle, which suits PDFs, textbooks, sheet music and large-print reading. The pen is included, and you can write in notebooks, mark up documents, and add notes to books. The 2025 redesign made it thinner (5.4 mm versus 5.8 mm, according to the review blog the-ebook-reader.com) and moved to a quad-core processor.",
-      "Reviewers split on it. TechRadar called it the best note-taking Kindle yet and loved writing and reading on it, but noted the taller shape can feel unwieldy; Tom's Guide called it an almost perfect e-reader and note-taker. PCMag was cooler, scoring it as average because of its price and software limits. That spread is useful: the Scribe is excellent if you will write on it often, and expensive if you will mostly read.",
-      "If you want color for highlighting and sketches, Amazon also sells the Kindle Scribe Colorsoft, at a higher price. For pure reading on the go, a 7-inch Paperwhite is lighter and much cheaper.",
+      "This is a different kind of device. TechRadar's spec table lists an 11-inch 300 ppi screen, 5.4 mm thickness and 400 g without case or pen, which is nearly twice a Paperwhite. That much screen suits PDFs, textbooks, sheet music and large print, and you can write in notebooks and mark up documents.",
+      "TechRadar called it the best note-taking Kindle yet but said the extra height makes it cumbersome to hold. Tom's Guide liked it more as a reader than a notebook, and called annotating text inside books clunky. My version: a great notebook, a roomy reader, and awkward in one hand.",
     ],
-    pros: [
-      "Huge 11-inch screen for PDFs and documents",
-      "Pen included, with notebooks built in",
-      "Thin aluminum design",
-    ],
-    cons: [
-      "Expensive if you only read",
-      "Large and tall for one-handed reading",
-      "Not waterproof",
-    ],
-    buy: "Students, professionals who read and annotate PDFs, and anyone who journals or takes meeting notes by hand.",
-    skip: "you read novels in bed or on a commute. A Paperwhite is easier to hold and costs far less.",
+    cons: ["Costs far more than a Paperwhite if you only read", "Not waterproof"],
+    buy: "Students and professionals who annotate PDFs, and people who keep a paper notebook and would rather not.",
     image: IMG,
   },
   {
@@ -192,7 +138,7 @@ const products: RoundupProduct[] = [
     name: "BOOX Go Color 7 (Gen II)",
     label: "Best Android e-reader",
     url: amz("B0F58ZHCX2"),
-    why: "Color E Ink with the Google Play Store, so Kindle, Kobo and library apps all run on one device.",
+    why: "Color E Ink with Google Play, so the Kindle, Kobo and Libby apps all run on one device.",
     specs: [
       ["Screen", "7-inch color E Ink (300 ppi black, 150 ppi color)"],
       ["Storage", "64GB plus microSD"],
@@ -202,22 +148,10 @@ const products: RoundupProduct[] = [
       ["Stylus", "Supported"],
     ],
     body: [
-      "The BOOX Go Color 7 Gen II is for readers whose books live in several places. Because it runs Android with the Google Play Store, you can install the Kindle app, the Kobo app, Libby, comic apps and note apps side by side, instead of choosing one store. PCMag named it the best color e-reader on its November 2026 list, citing its 7-inch color E Ink screen (300 ppi for black text and 150 ppi for color), two programmable page buttons, 64GB of storage with microSD expansion, and stylus support for notes.",
-      "The flexibility comes with trade-offs PCMag also flagged: an older Android version, no official water resistance, and a stylus that lags slightly. Third-party reading apps were built for phones, so they are not as tuned for E Ink as Amazon's or Kobo's own software, and battery life is shorter when apps run in the background.",
-      "Think of it as a tinkerer's e-reader. It rewards people who like to configure refresh modes and app settings, and it can frustrate people who want to open a book and read.",
+      "Think of it as a small Android tablet with an E Ink screen. The Kindle app, Kobo app, Libby and a comic reader can sit side by side, which matters if your books are scattered. PCMag gave it its Editors' Choice for color e-readers, citing the 7-inch screen, page buttons, 64GB with microSD and the note-taking software.",
+      "The downsides are real. PCMag lists an outdated OS, no waterproofing and a stylus that lags slightly. TechRadar was harder on the screen: a yellow hue, ghosting, lacking contrast and significant battery drain on a 2,300mAh battery. It also reports Android 13 and a stylus sold separately. Phone-first reading apps aren't tuned for E Ink the way Amazon's and Kobo's own software is, so expect to spend an evening on refresh settings. This one's for tinkerers.",
     ],
-    pros: [
-      "Google Play Store: Kindle, Kobo and Libby apps on one device",
-      "Programmable page buttons",
-      "64GB plus microSD expansion",
-    ],
-    cons: [
-      "Not waterproof",
-      "Older Android version",
-      "More setup than a Kindle or Kobo",
-    ],
-    buy: "Readers with books spread across several stores, comic readers who use multiple apps, and people who want an E Ink notepad too.",
-    skip: "you want the simplest, most polished reading experience. The Paperwhite or Kobo Libra Colour is easier.",
+    skip: "you want to open a book and read. The Paperwhite or the Libra Colour is far easier.",
     image: IMG,
   },
 ];
@@ -228,54 +162,63 @@ export default function Page() {
       path={PATH}
       eyebrow="E-readers"
       title={TITLE}
-      updated="December 11, 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best e-reader for most people in 2026 is the new Kindle Paperwhite: a sharp 7-inch screen, warm light, waterproofing and weeks of battery. Get the 6-inch Kindle if you want the smallest model, the Kindle Colorsoft for comics and color books, the Kobo Libra Colour for library borrowing and page buttons, the Kindle Scribe for handwritten notes, and the BOOX Go Color 7 if you want Android apps on E Ink."
+      labels={{ quick: "Bottom line", why: "How it reads on paper", buy: "Best match for", skip: "Maybe not if", verdict: "The one-line answer", method: "Where this comes from" }}
+      answer="For most people the new Kindle Paperwhite is the e-reader to buy: a sharp 7-inch screen, warm light, waterproofing and weeks of battery. Take the 6-inch Kindle for the smallest and lightest, the Kindle Colorsoft for comics, the Kobo Libra Colour for library books and page buttons, the Kindle Scribe for handwritten notes, and the BOOX Go Color 7 if you want Android apps on E Ink."
       intro={[
-        "Amazon replaced its whole Kindle lineup in October 2026, so the e-reader you would have bought last year is no longer the newest one on the shelf. The new Kindle, Paperwhite and Colorsoft all share a flush-front screen, thinner bodies and user-replaceable batteries, while Kobo and BOOX keep pushing color screens, page buttons and open file support. This guide sorts out which model fits which reader.",
+        "E-reader specs barely differ from one model to the next, so I don't shop for them by spec. The real questions are where your books live and whether you want color or a pen. Amazon refreshed most of the Kindle range this autumn, which also pushed last year's models down a rung.",
         <>
-          This is a research-based guide. We compared maker specifications, independent reviews from outlets such as PCMag, Ars Technica, TechRadar and WIRED, and owner feedback; we do not publish scores or star ratings. If you would rather read on a backlit screen that also does video and apps, see our{" "}
+          Kobo and BOOX bring color screens, page buttons and looser file support. If you'd rather have video and apps on a backlit screen, you want{" "}
           <Link href="/best-cheap-tablets-under-150" className={link}>
-            best cheap tablets
-          </Link>{" "}
-          guide instead.
+            a cheap tablet
+          </Link>
+          , not any of these.
         </>,
       ]}
       hero={{ src: IMG, alt: "E-readers compared: Kindle, Kobo and BOOX" }}
-      tableTitle="Best e-readers compared"
+      tableTitle="Six e-readers at a glance"
       tableColumns={["Screen", "Storage", "Waterproof"]}
       products={products}
+      howWePicked={
+        <p className="text-base leading-relaxed text-muted-foreground mb-4">
+          I haven't held any of these. What's here comes from the makers' spec sheets and from reviews at PCMag, Ars Technica, TechRadar, Tom's Guide, Android Central, Expert Reviews and the-ebook-reader.com, each credited where I lean on it. Battery figures labelled "Amazon claim" are Amazon's own. The picks and the reasoning are mine. See{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>{" "}
+          for the longer version.
+        </p>
+      }
       extra={[
         {
           id: "kindle-vs-kobo",
-          heading: "Kindle vs Kobo vs BOOX: which ecosystem should you pick?",
+          heading: "Kindle, Kobo or BOOX: it's really a store decision",
           body: [
-            "The device matters less than the store behind it. Kindle e-readers are the easiest choice if you already buy ebooks from Amazon, use Kindle Unlimited, or listen on Audible: your library syncs across the Kindle app on your phone, Whispersync remembers your page, and Send to Kindle handles personal documents. The trade-off is lock-in, because Kindle store books do not move to other brands of e-reader.",
-            "Kobo is the strongest choice for public library borrowers and for people who buy DRM-free EPUB books. OverDrive borrowing is built into the device, EPUB files load natively, and the Kobo Store plus Kobo Plus cover mainstream bestsellers. Kindles can borrow library books too in the US, but you usually start the loan in a browser or the Libby app and send it to your Kindle.",
-            "BOOX takes a third route: it runs Android, so you can install the Kindle, Kobo and Libby apps side by side. That is the most flexible option and also the most fiddly. If you want to open a book and read without setup, pick a Kindle or Kobo; if you want one device for every store and a notebook too, BOOX is worth the learning curve.",
+            "The hardware is close enough that your bookstore should decide this. Buy ebooks from Amazon, use Kindle Unlimited, listen on Audible? Get a Kindle and accept the lock-in, because Kindle store books don't move to other brands.",
+            "Among the 7-inch screens, my order is Paperwhite, then Libra Colour, then Colorsoft, and only because most people read text. The Paperwhite has the better store and software. The Libra Colour gets you buttons, library borrowing built in and 32GB on a similar-sized screen, so I'd steer anyone who borrows more than they buy toward it. Kindles can borrow US library books too, but you usually start the loan from your library's site or Libby and send it across. It's one extra step, every single time, and I'd notice it.",
+            "BOOX is the third road. It runs Android, so every store's app works, and it's the fiddliest of the lot. The Scribe sits outside the contest: 400 g against the Paperwhite's 204 g tells you what it's for.",
           ],
         },
         {
           id: "color-e-ink",
-          heading: "Is a color e-reader worth it in 2026?",
+          heading: "Do you actually need color?",
           body: [
-            "Color E Ink has improved, but it still looks like a printed page in a magazine, not like a phone screen. Colors are soft, and color images are shown at a lower resolution than black text (on the BOOX Go Color 7, for example, 150 ppi for color versus 300 ppi for black). Text on a color screen can also look a touch darker than on a black-and-white Paperwhite, because of the extra color filter layer.",
-            "Color is worth paying for if you read comics, manga, graphic novels, children's picture books, cookbooks or travel guides, or if you like color-coded highlights. If you mostly read novels, a black-and-white screen is sharper, usually cheaper, and lasts longer between charges.",
+            "Probably not, if you read novels. Color E Ink looks like a printed magazine page, and color images render at much lower resolution than black text (the BOOX above is 150 ppi against 300 ppi). The color layer also darkens the page. Comics, manga, children's books, cookbooks and travel guides are worth it. Everyone else gets a sharper page, and usually a lower price, from black and white.",
           ],
         },
         {
           id: "also-consider",
-          heading: "Also worth a look",
+          heading: "Two more worth a look",
           body: [
             <>
-              <strong>Kindle Paperwhite Signature Edition (2026):</strong> the same 7-inch screen as the Paperwhite, plus an aluminum back, 32GB, an auto-adjusting light, double-tap page turns and pogo-pin charging. Amazon's new Page-Turn Cover, which adds physical page buttons, works only with the Signature Edition models.{" "}
+              The Kindle Paperwhite Signature Edition (2026) uses the same 7-inch screen and adds an aluminum back, 32GB, an auto-adjusting light and pogo pins. Those pins are where Amazon's Page Turn Cover attaches, and that cover is the only way to get physical page-turn buttons on a new Kindle.{" "}
               <a href={amz("B0GV621HD7")} rel="sponsored nofollow noopener" className={link}>
                 Check the Paperwhite Signature Edition on Amazon
               </a>
               .
             </>,
             <>
-              <strong>Kobo Clara BW:</strong> a compact 6-inch, waterproof black-and-white Kobo with 16GB and the same OverDrive library borrowing as the Libra Colour. It is the small Kobo to choose over the basic Kindle if you borrow from a library and read by the pool.{" "}
+              The Kobo Clara BW is a 6-inch black-and-white Kobo with 16GB and IPX8 waterproofing, according to Kobo's page. If you read by the pool and borrow from a library, I'd take it over the basic Kindle.{" "}
               <a href={amz("B0D1KV8J76")} rel="sponsored nofollow noopener" className={link}>
                 Check the Kobo Clara BW on Amazon
               </a>
@@ -285,54 +228,48 @@ export default function Page() {
         },
         {
           id: "related-guides",
-          heading: "Reading on the go",
+          heading: "Packing for a long trip",
           body: [
             <>
-              E-readers last weeks on a charge, but a long trip can still drain a phone and headphones. Our{" "}
+              An e-reader lasts weeks on a charge, but your phone and headphones don't. My{" "}
               <Link href="/best-portable-chargers-for-travel" className={link}>
                 portable chargers for travel
               </Link>{" "}
-              guide covers airline-safe power banks with USB-C, which charge every e-reader on this page. To listen to Audible on a Kindle you need Bluetooth headphones, and our{" "}
+              guide covers power banks. Audible on a Kindle needs Bluetooth headphones, so see{" "}
               <Link href="/best-wireless-headphones-under-100" className={link}>
                 budget wireless headphones
               </Link>{" "}
-              and{" "}
+              or{" "}
               <Link href="/best-noise-cancelling-headphones-2026" className={link}>
                 noise-cancelling headphones
-              </Link>{" "}
-              guides have options for every budget. Shopping for someone else? Our{" "}
+              </Link>
+              . Buying one as a present? The{" "}
               <Link href="/tech-gift-guide" className={link}>
                 tech gift guide
               </Link>{" "}
-              lists more ideas.
+              has more ideas.
             </>,
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose an e-reader",
-        intro: "Start with where your books come from, then pick the screen size and features that match how and where you read.",
+        heading: "What I'd check before buying",
         points: [
-          { title: "Store and library first", body: "If your books are on Kindle, stay with a Kindle. If you borrow most books from a public library or buy EPUB files, a Kobo is simpler. If you use several stores, an Android BOOX can run all their apps." },
-          { title: "Screen size", body: "6-inch models (basic Kindle, Kobo Clara) are the most pocketable. 7-inch models (Paperwhite, Colorsoft, Libra Colour, Go Color 7) show more words per page and suit larger fonts. 10 to 11-inch models like the Kindle Scribe are best for PDFs and notes." },
-          { title: "Warm light and waterproofing", body: "An adjustable warm light makes night reading easier on the eyes, and IPX8-style waterproofing lets you read in the bath or at the beach. The Paperwhite, Colorsoft and Kobo Libra Colour have both; the basic 2026 Kindle and the BOOX Go Color 7 are not waterproof." },
-          { title: "Black-and-white or color", body: "Black-and-white E Ink is sharper for text and usually cheaper. Color E Ink is worth it for comics, picture books, cookbooks and color highlights." },
-          { title: "Page buttons and writing", body: "Physical buttons help one-handed reading; the Kobo Libra Colour and BOOX Go Color 7 have them built in, and Amazon sells a button cover for its Signature Editions. If you want to write by hand, choose a stylus model such as the Kindle Scribe." },
-          { title: "Ads and storage", body: "Some Kindles show lock-screen offers unless you buy the ad-free version. 16GB holds thousands of ebooks; more storage mainly matters for audiobooks, comics and PDFs." },
+          { title: "Where your books live", body: "Mostly Kindle: stay on Kindle. Mostly library loans or EPUB: Kobo. A few different stores: BOOX." },
+          { title: "Water, light and buttons", body: "The Paperwhite, Colorsoft and Libra Colour have both warm light and waterproofing. The basic 2026 Kindle and the BOOX don't. Buttons are built into the Libra Colour and Go Color 7, while a Kindle needs the Page Turn Cover, which only works with Signature Edition models." },
+          { title: "Size, ads, storage", body: "Six inches fits a pocket, seven is the default, and the 11-inch Scribe is for PDFs and notes. Black-and-white Kindles show lock-screen offers unless you pay to remove them. 16GB holds thousands of books, so storage only matters for audiobooks, comics and PDFs." },
         ],
       }}
       verdict={[
-        "Buy the 2026 Kindle Paperwhite if you are not sure: it is the best balance of screen, waterproofing, warm light and battery life. Choose the 6-inch Kindle if you want the smallest and lightest model, the Kindle Colorsoft if you read comics or color books, the Kobo Libra Colour if you borrow from a library or want page buttons, the Kindle Scribe if you will write on it, and the BOOX Go Color 7 Gen II if you want Android apps on an E Ink screen.",
+        "Buy the Paperwhite. The people who shouldn't are the ones with a specific habit, and you already know if that's you.",
+        "The one I'd talk you out of is the BOOX, unless fiddling with settings sounds like a good evening. The basic Kindle is fine but forgettable. And if you're shopping for the color, buy it for comics, not because it looks nicer on a novel.",
       ]}
-      faqTitle="E-reader questions"
+      faqTitle="Quick questions, short answers"
       faq={[
-        { q: "What is the best e-reader in 2026?", a: "The 2026 Kindle Paperwhite for most people. It has a 7-inch 300 ppi screen, an adjustable warm light, IPX8 waterproofing and up to 12 weeks of battery per Amazon. The Kobo Libra Colour is the best alternative if you do not want to be tied to the Kindle store." },
-        { q: "Is the new 2026 Kindle Paperwhite worth upgrading to from the 2024 model?", a: "Usually not. Reviewers such as Ars Technica note that the 2026 Paperwhite has no notable screen or lighting upgrade over the 2024 model; the changes are a thinner flush-front design, a moved power button and a user-replaceable battery. It is a strong upgrade from a Paperwhite that is three or more generations old." },
-        { q: "Should I get the basic Kindle or the Kindle Paperwhite?", a: "Get the Paperwhite if you can. It has a larger 7-inch screen, waterproofing, warm light and longer rated battery life. The basic 6-inch Kindle makes sense if you want the smallest, lightest model and will not read near water." },
-        { q: "Can I borrow library books on a Kindle or Kobo?", a: "Yes on both in the US, but it works differently. Kobo e-readers have OverDrive built in, so you browse and borrow on the device. On a Kindle, you typically borrow through the Libby app or your library's website and send the loan to your Kindle. Availability depends on your library." },
-        { q: "Is a color e-reader good for reading novels?", a: "It works, but a black-and-white e-reader is sharper and usually cheaper for text. Color E Ink is worth it for comics, manga, picture books, cookbooks and color highlights." },
-        { q: "Can a Kobo read Kindle books?", a: "Not books bought in the Kindle store, because they are tied to Amazon's apps and devices. A Kobo reads EPUB, PDF and other open formats. An Android e-reader such as the BOOX Go Color 7 can install the Kindle app, which is the main way to read Kindle purchases on a non-Amazon E Ink device." },
-        { q: "How long do e-readers last?", a: "Many last five years or more because the screens use little power and the software needs are light. The 2026 Kindles also have user-replaceable batteries, which should help them last longer. Waterproof models handle spills and bath reading better." },
+        { q: "Upgrade from a 2024 Paperwhite?", a: "Probably not. Ars Technica found no notable screen or lighting gains, so you'd be paying for a lighter body, a moved power button and a replaceable battery." },
+        { q: "Can a Kobo open my Kindle books?", a: "No. Kindle purchases are tied to Amazon's apps and devices. A BOOX with Google Play can install the Kindle app." },
+        { q: "Library books on a Kindle?", a: "Yes in the US, through Libby or your library's site, then sent to the device. A Kobo has Libby and OverDrive built in." },
+        { q: "Is color worth it for novels?", a: "No. Black and white is sharper, cheaper and lasts longer per charge." },
       ]}
       topics={["mobile", "travel"]}
       dealBox={{ productName: "E-Readers", href: `https://www.amazon.com/s?k=e-reader&tag=${TAG}` }}

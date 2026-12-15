@@ -25,18 +25,19 @@ const products: RoundupProduct[] = [
     name: "Amazon eero 6+ (3-pack)",
     label: "Best overall",
     url: amz("B08ZK2BHP2"),
-    why: "The simplest gigabit mesh for most homes, and the one shoppers are actually buying.",
+    why: "The no-fuss gigabit mesh, until your internet plan outgrows it.",
     specs: [
       ["Wi-Fi", "Wi-Fi 6, dual-band, 160 MHz"],
-      ["Coverage (eero, 3-pack)", "Up to 4,500 sq ft, 75+ devices"],
+      ["Coverage (eero, 3-pack)", "Up to 4,500 sq ft"],
       ["Internet plans (eero)", "Up to 1 Gbps"],
-      ["Ports", "Two 1 GbE ports per unit"],
+      ["Ports", "Router has two 1 GbE ports"],
     ],
     body: [
-      "For most households this is the mesh to start with. eero 6+ is a dual-band Wi-Fi 6 system that eero says supports gigabit internet plans, covers up to 4,500 square feet in this 3-pack, and handles 75 or more devices. The eero app walks you through setup, and the units work with earlier eero hardware if you are expanding a network you already have. Each unit also includes a Zigbee smart-home hub.",
-      "When we checked Amazon's Home Wi-Fi & Networking best-seller list on November 30, 2026, eero systems filled most of the top slots, and this 3-pack was among the leading kits. That is sales rank, not a lab test, but it is a useful sign of what people are buying for holiday home upgrades. The listing we link is sold by Amazon.com.",
+      "Most homes don't have a Wi-Fi problem that needs a Wi-Fi 7 fix. They have a router at one end of the house and a dead zone at the other. For that, eero 6+ is the one I'd start with. Per eero's own page it's built for plans up to 1 Gbps, a router plus two extenders cover up to 4,500 square feet, and the company lists 250 or more supported devices. That's well above the 75+ older copy quoted for this kit, so treat the number as a ceiling rather than a promise.",
+      "A detail that's easy to miss: eero says its 6+ extenders have no Ethernet ports and can't connect to a modem, while the router has two 1 GbE ports. So look at what your particular 3-pack contains before you plan any wired backhaul. The app does setup in a few minutes, and these units can join an existing eero network if you're expanding one.",
+      "When I looked on Nov 30, 2026, the listing I link was sold by Amazon.com.",
     ],
-    skip: "you already pay for a multi-gig internet plan, or you want Wi-Fi 7 and 2.5 GbE ports. Look at the Deco BE23 or eero Pro 7 instead.",
+    skip: "you pay for a multi-gig plan or want 2.5 GbE ports. Deco BE23 or eero Pro 7 is the better fit.",
     image: IMG,
   },
   {
@@ -44,7 +45,7 @@ const products: RoundupProduct[] = [
     name: "TP-Link Deco BE23 (3-pack)",
     label: "Best Wi-Fi 7 value",
     url: amz("B0DQP4DNNJ"),
-    why: "A three-pack of Wi-Fi 7 mesh with 2.5 GbE ports, without a flagship price.",
+    why: "Wi-Fi 7 and 2.5 GbE ports without paying flagship money.",
     specs: [
       ["Wi-Fi", "Wi-Fi 7, dual-band BE3600"],
       ["Coverage (TP-Link, 3-pack)", "Up to 6,500 sq ft"],
@@ -52,10 +53,12 @@ const products: RoundupProduct[] = [
       ["Extras", "MLO, AI roaming, HomeShield basic"],
     ],
     body: [
-      "The Deco BE23 is the affordable way to move a home to Wi-Fi 7. Each unit is a dual-band BE3600 node with two 2.5 GbE ports that can be used for a faster wall connection or a wired backhaul. TP-Link quotes coverage up to 6,500 square feet for the 3-pack and lists Multi-Link Operation, 160 MHz channels on the 5 GHz band, and a basic HomeShield plan (a paid Pro plan is extra).",
-      "Tom's Guide named the Deco BE23 its best budget mesh system in its November 24, 2026 roundup, pointing to strong speed for the price and a compact design. It is still dual-band: there is no 6 GHz radio, so it will not use that third band the way a tri-band Wi-Fi 7 system such as eero Pro 7 can. If your internet plan is already above a gigabit, or you want wired backhaul on 2.5 GbE without spending flagship money, this is the kit to open first.",
+      "This is the cheap door into Wi-Fi 7. TP-Link's page lists each node as BE3600: 2882 Mbps on 5 GHz plus 688 Mbps on 2.4 GHz, two 2.5 GbE ports, Multi-Link Operation and 6,500 square feet for the 3-pack. It's dual-band, so there's no 6 GHz radio. That's the thing that separates it from a tri-band kit like eero Pro 7.",
+      "Tom's Guide named it the best budget mesh system in its November 24, 2026 roundup. In their close-range test it hit 1.449 Gbps, which is a lot for the money, and their reviewer liked that any unit can act as the main router. Their number is a single-room test, though, and real homes have walls.",
+      "My own concern is the app side. HomeShield has a free basic tier and a paid tier, and the setup will nudge you toward the paid one. You can ignore it. If your plan is faster than a gigabit and you want a wired backhaul on 2.5 GbE, this is the kit I'd open first.",
     ],
-    skip: "you want the simplest app and an Amazon-managed network, or you need a 6 GHz band and 5 GbE ports. The eero 6+ is easier; the eero Pro 7 is the faster tri-band option.",
+    buy: "People with a 1 to 2 Gbps plan or a few Wi-Fi 7 devices who want to spend less than eero Pro 7 costs.",
+    skip: "you want the simplest app and nothing else to think about, or you need a 6 GHz band and 5 GbE. The eero options are easier, and the Pro 7 is faster.",
     image: IMG,
   },
   {
@@ -63,7 +66,7 @@ const products: RoundupProduct[] = [
     name: "Amazon eero Pro 7 (3-pack)",
     label: "Best for multi-gig plans",
     url: amz("B0C6R9P664"),
-    why: "Tri-band Wi-Fi 7 with 5 GbE ports, for homes that already have a fast internet plan.",
+    why: "Tri-band Wi-Fi 7 with 5 GbE, built for fast fiber plans.",
     specs: [
       ["Wi-Fi", "Wi-Fi 7, tri-band"],
       ["Coverage (eero, 3-pack)", "Up to 6,000 sq ft"],
@@ -71,10 +74,11 @@ const products: RoundupProduct[] = [
       ["Ports", "Two 5 GbE auto-sensing ports per unit"],
     ],
     body: [
-      "eero Pro 7 is the kit to buy when the home already has a multi-gig plan and Wi-Fi 7 phones, laptops, or a fast NAS. eero says the tri-band 3-pack supports plans up to 5 Gbps and covers up to 6,000 square feet. Each unit has two auto-sensing 5 GbE ports, and eero backs these Wi-Fi 7 routers with a three-year warranty.",
-      "The listing linked here is the hardware 3-pack, sold by Amazon.com. Other Amazon listings bundle an auto-renewing eero Plus subscription; the routers work without that plan, so check the title before you check out. eero Plus is optional paid software (security and related extras), not a requirement for basic mesh Wi-Fi.",
+      "The Pro 7 is for a narrow case: you pay for a multi-gig plan, and you own Wi-Fi 7 phones or laptops that can use it. eero says each unit covers 2,000 square feet and supports 200 or more devices, with wireless speeds up to 3.9 Gbps and a three-year warranty. Each one also acts as a Thread, Zigbee and Matter hub for Alexa.",
+      "Tom's Guide gave it its simplicity award and measured the units at 7.1 x 5.8 x 2.6 inches, so they're easy to place on a shelf. Their praise is mostly about setup and automatic updates, not raw speed. That fits what I'd expect from eero.",
+      "On the listing: the one I link is the hardware 3-pack. Some other listings bundle an auto-renewing eero Plus subscription. The routers work without it, so read the title before you pay.",
     ],
-    skip: "your internet plan is 1 Gbps or slower and you do not have Wi-Fi 7 devices yet. The eero 6+ or Deco BE23 will usually be enough, and cheaper.",
+    skip: "your plan is 1 Gbps or less and you don't own Wi-Fi 7 devices yet. The eero 6+ or the Deco will do the same job for less.",
     image: IMG,
   },
 ];
@@ -85,39 +89,53 @@ export default function Page() {
       path={PATH}
       eyebrow="Home Wi-Fi"
       title={TITLE}
-      updated="November 30, 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best mesh Wi-Fi system for most homes in 2026 is the Amazon eero 6+ 3-pack: easy setup, gigabit-class Wi-Fi 6, and the kit people are actually buying. Choose the TP-Link Deco BE23 if you want affordable Wi-Fi 7 and 2.5 GbE ports, and the eero Pro 7 if you already pay for a multi-gig internet plan."
+      answer="The Amazon eero 6+ 3-pack is the best mesh Wi-Fi system for most homes in 2026: easy setup and gigabit-class Wi-Fi 6. If you want affordable Wi-Fi 7 and 2.5 GbE ports, take the TP-Link Deco BE23. Only buy the eero Pro 7 if your internet plan is already multi-gig."
       intro={[
-        "A mesh system uses two or more units so the signal does not die in a far bedroom, a basement, or a backyard office. That is a different job from a portable satellite terminal, and it is also not a 6G product: consumer 6G home routers are not for sale in 2026. These picks are current Wi-Fi 6 and Wi-Fi 7 kits you can set up on the connection you already have.",
+        "A mesh system is just several units that share one network, so the far bedroom, the basement and the backyard office all get a decent signal. It won't speed up your plan. It also isn't a travel product, and consumer 6G routers don't exist yet in 2026. What follows are three Wi-Fi 6 and Wi-Fi 7 kits that work on the internet you already pay for.",
       ]}
       hero={{ src: IMG, alt: "Mesh Wi-Fi systems for the home" }}
       tableTitle="Mesh Wi-Fi systems compared"
       tableColumns={["Wi-Fi", "Ports"]}
       products={products}
+      labels={{
+        quick: "Short answer",
+        why: "How it stacks up",
+        buy: "Who it's really for",
+        skip: "Where it falls short",
+        verdict: "Where I land",
+        method: "Sources",
+      }}
+      howWePicked={
+        <p className="mb-4 leading-relaxed">
+          Specs here come from eero's and TP-Link's own product pages, and the one performance figure I quote is from Tom's Guide's mesh roundup. Everything else is spec-sheet material. How I work: {" "}
+          <a href="/how-we-research" className={link}>how we research</a>.
+        </p>
+      }
       extra={[
         {
           id: "wifi-6-vs-wifi-7",
-          heading: "Do you need Wi-Fi 7, or is Wi-Fi 6 enough?",
+          heading: "Wi-Fi 6 or Wi-Fi 7?",
           body: [
-            "Wi-Fi 6 is enough for a typical gigabit cable or fiber plan, 4K streaming, and a normal mix of phones and laptops. Wi-Fi 7 starts to matter when your plan is faster than 1 Gbps, you want 2.5 or 5 GbE wall ports, or you already own Wi-Fi 7 clients that can use Multi-Link Operation. A new mesh will not make a slow internet plan faster than the speed you pay your ISP for.",
-            "Coverage numbers on the box are manufacturer estimates. Walls, floors, and the place you put the first unit matter more than the headline square footage. Put the primary node near the modem, then spread the others so each one still hears the last.",
+            "A typical gigabit cable or fiber plan, 4K streaming and a normal pile of phones and laptops are all fine on Wi-Fi 6. Wi-Fi 7 starts to pay off when your plan is faster than 1 Gbps, when you want 2.5 or 5 GbE wall ports, or when your own devices support Multi-Link Operation. A new mesh can't make a slow plan faster than what your ISP delivers.",
+            "Coverage numbers on the box are the maker's estimates. In practice, walls and floors matter more than the square footage figure, and so does where you put the first unit. Keep the main node near the modem and space the others so each one can still hear the last.",
           ],
         },
         {
           id: "related-guides",
-          heading: "Home internet vs travel internet",
+          heading: "If you need internet away from home",
           body: [
             <>
-              If you need Wi-Fi that travels — an RV, a cabin, or backup when the home connection fails — see our{" "}
+              Wi-Fi that travels, like an RV, a cabin or backup when home internet goes down, is a different job. My{" "}
               <Link href="/starlink-mini-kit" className={link}>
                 Starlink Mini kit
               </Link>{" "}
-              guide. That is a portable satellite terminal with a built-in Wi-Fi router, not a whole-home mesh. For the status of future cellular networks, see our{" "}
+              guide covers a portable satellite terminal with a built-in router. It isn't a whole-home mesh. For where future cellular networks stand, there's the{" "}
               <Link href="/tech-trends-2026/6g-networks-begin-global-rollout" className={link}>
                 6G networks explainer
               </Link>
-              , which also points back here for today’s home Wi-Fi. Current phones that support Wi-Fi 7 are in our{" "}
+              , and phones that support Wi-Fi 7 are in the{" "}
               <Link href="/best-phones-2026" className={link}>
                 2026 phone guide
               </Link>
@@ -127,25 +145,25 @@ export default function Page() {
         },
       ]}
       buyingGuide={{
-        heading: "How to choose a mesh Wi-Fi system",
-        intro: "Match the kit to your internet plan and the size of the home, not to the newest logo on the box.",
+        heading: "Choosing by your plan and your house",
+        intro: "Don't shop by logo. Start with what you pay your ISP and how big the house is.",
         points: [
-          { title: "Internet plan first", body: "If you pay for about 1 Gbps or less, a gigabit Wi-Fi 6 mesh such as eero 6+ is usually enough. Multi-gig plans benefit from 2.5 or 5 GbE ports and Wi-Fi 7." },
-          { title: "Wired backhaul", body: "If you can run Ethernet between nodes, the mesh is more stable. The Deco BE23 and eero Pro 7 have faster wired ports than the eero 6+." },
-          { title: "App and ecosystem", body: "eero is the simpler Amazon-managed option and works with earlier eero units. TP-Link Deco is more configurable and often cheaper for Wi-Fi 7." },
-          { title: "Subscriptions", body: "Basic mesh Wi-Fi should work without a paid add-on. Skip listings that auto-enroll you in eero Plus or TP-Link HomeShield Pro unless you want that software." },
+          { title: "Your internet speed", body: "Around 1 Gbps or less: a gigabit Wi-Fi 6 mesh like eero 6+ is enough. Faster than that: look at 2.5 or 5 GbE ports and Wi-Fi 7." },
+          { title: "Cables between nodes", body: "If you can run Ethernet between units, do it. The mesh gets steadier. The Deco BE23 and eero Pro 7 have faster wired ports than the eero 6+." },
+          { title: "App", body: "eero is the simpler of the two. TP-Link's Deco app offers more settings and often a lower price for Wi-Fi 7." },
+          { title: "Subscriptions", body: "Basic mesh shouldn't require one. I'd skip listings that sign you up for eero Plus or HomeShield Pro unless you want those extras." },
         ],
       }}
       verdict={[
-        "Buy the Amazon eero 6+ 3-pack unless you have a reason not to. Move up to the TP-Link Deco BE23 for affordable Wi-Fi 7 and 2.5 GbE ports, and to the eero Pro 7 only if you already have a multi-gig plan and Wi-Fi 7 devices.",
+        "Get the eero 6+ unless something in this article talked you out of it. It's the calm, boring choice, and boring is what you want from a router.",
+        "Step up to the Deco BE23 when you want Wi-Fi 7 and 2.5 GbE ports on a budget. Spend on the eero Pro 7 only if a multi-gig plan is already coming into the house.",
       ]}
-      faqTitle="Mesh Wi-Fi questions"
+      faqTitle="Mesh Wi-Fi, answered"
       faq={[
-        { q: "What is the best mesh Wi-Fi system in 2026?", a: "The Amazon eero 6+ 3-pack for most homes. It is a simple, widely used gigabit Wi-Fi 6 mesh. Choose the TP-Link Deco BE23 if you want Wi-Fi 7 and 2.5 GbE ports for less than a flagship kit, or the eero Pro 7 if your internet plan is already multi-gig." },
-        { q: "Is a mesh Wi-Fi system better than a single router?", a: "In a large home, a multi-story house, or a place with dead rooms, yes. Several nodes hand devices off more cleanly than one router plus a cheap extender. A small apartment can still be fine with a single good router." },
-        { q: "Do I need Wi-Fi 7 in 2026?", a: "Only if your internet plan is faster than about 1 Gbps or you already have Wi-Fi 7 devices you want to use at full speed. For a typical gigabit plan, Wi-Fi 6 is enough." },
-        { q: "Is eero or TP-Link Deco better?", a: "eero is easier to set up and manage, especially if you already use Amazon devices. Deco is often the better value when you want Wi-Fi 7 and faster Ethernet ports. Compare the live prices on the exact 3-packs above." },
-        { q: "Will a mesh system work with Starlink or 5G home internet?", a: "Often yes, if you can put the mesh in router or access-point mode behind the modem or terminal. The Starlink Mini is a travel terminal, not a replacement for a whole-home mesh." },
+        { q: "Mesh or one good router?", a: "Mesh wins in big homes, multi-story homes and anywhere with dead rooms. Nodes hand devices over more cleanly than a router with a cheap extender. A small apartment is usually fine with one router." },
+        { q: "Do I need Wi-Fi 7 in 2026?", a: "Mostly no. It matters if your plan is faster than about 1 Gbps or you already own Wi-Fi 7 devices you want to run at full speed." },
+        { q: "eero or Deco?", a: "eero for the easiest setup, Deco for Wi-Fi 7 value. Check live prices on the exact 3-packs above, since the gap changes." },
+        { q: "Does mesh work with Starlink or 5G home internet?", a: "Often, as long as you can put the mesh in router or access-point mode behind the terminal or modem. The Starlink Mini is a travel terminal and not a replacement for a mesh." },
       ]}
       topics={["home", "computing"]}
       dealBox={{ productName: "Mesh Wi-Fi Systems", href: `https://www.amazon.com/s?k=mesh+wifi+system&tag=${TAG}` }}

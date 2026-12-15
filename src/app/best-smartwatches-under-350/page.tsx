@@ -25,7 +25,7 @@ const products: RoundupProduct[] = [
     name: "Apple Watch SE 3 (GPS, 40mm)",
     label: "Best for iPhone",
     url: amz("B0FQFW7M9H"),
-    why: "The current SE, now with an always-on screen.",
+    why: "The SE finally gets an always-on screen and fast charging.",
     specs: [
       ["Works with", "iPhone only"],
       ["Battery (maker rating)", "Up to 18 hours"],
@@ -33,10 +33,12 @@ const products: RoundupProduct[] = [
       ["Case", "40mm, 26.3 g, 50m water resistant"],
     ],
     body: [
-      "The third-generation SE (September 2025) gets Apple's S10 chip and, for the first time on an SE, an always-on display. Notifications, Apple Pay, Siri and workouts work the way iPhone owners expect, and it charges faster than the SE 2.",
-      "The linked listing is the GPS 40mm in Midnight with the small/medium band, not a cellular model or an AppleCare bundle. Switch size on the listing if you want the 44mm case.",
+      "If you have an iPhone, this is where I'd start and probably stop. Apple's spec sheet lists the S10 chip, an always-on LTPO display at 1,000 nits, a temperature sensor, sleep apnea notifications and sleep score. The Verge's review was warm about it, and its main complaints were the thick bezels and wanting a bit more battery.",
+      "Speaking of battery, Apple rates it at 18 hours of normal use and 32 in Low Power Mode, so it's a nightly charger. What changed is how fast: Apple says 15 minutes gives about 8 hours of use, and 8 minutes covers a night of sleep tracking. That makes the charge-it-while-you-shower habit easy.",
+      "What you give up against the pricier Series is ECG and blood oxygen. The Verge argued most people get more from the sleep and cycle features than from those two. I agree, with one exception: if a doctor has told you to watch your heart rhythm, spend the extra.",
+      "The linked listing is the GPS 40mm in Midnight with the small/medium band. The 44mm and cellular versions are separate listings.",
     ],
-    skip: "you want the ECG app or a blood-oxygen sensor, which stay on the Series models, or your phone is Android. The Apple Watch only pairs with an iPhone.",
+    skip: "you use Android, which can't pair with it at all, or you need ECG or SpO2.",
     image: IMG,
   },
   {
@@ -44,7 +46,7 @@ const products: RoundupProduct[] = [
     name: "Samsung Galaxy Watch 7 (40mm, Bluetooth)",
     label: "Best for Android",
     url: amz("B0D1YQKDML"),
-    why: "Sapphire glass, dual-frequency GPS and Samsung's health tools.",
+    why: "Sapphire glass, dual-frequency GPS and plenty of health sensors.",
     specs: [
       ["Works with", "Android, best on Galaxy phones"],
       ["Battery (maker rating)", "About 30 hours (40mm)"],
@@ -52,10 +54,12 @@ const products: RoundupProduct[] = [
       ["Case", "40mm, 28.8 g, 5 ATM and IP68"],
     ],
     body: [
-      "Samsung's 2024 watch is the Android pick that still feels current and usually sells well under its list price. It has a sapphire crystal over a 1.3-inch AMOLED, the 3nm Exynos W1000, and dual-frequency GPS that holds a better line between tall buildings.",
-      "Heart rate, SpO2, skin temperature, ECG and body composition are all here; the sleep-apnea notification needs a compatible Galaxy phone and is a screening feature, not a diagnosis. The linked listing is the 40mm Bluetooth model, US version, sold by Amazon when we checked on November 22, 2026.",
+      "Of the four, this has the most hardware for the money. PhoneArena's spec page lists a 1.3-inch Super AMOLED with sapphire protection, an Exynos W1000 on 3nm, ECG, blood oxygen, a temperature sensor and 5 ATM plus IP68. At 28.8 g it's light.",
+      "The catch is battery. PhoneArena's review of the Watch 7 was headlined as falling short of its battery promises, and the 300mAh cell on the 40mm is small. Plan on charging every night, or at least every second day.",
+      "It's also a 2024 watch. Samsung has since released the Watch 8, and Tom's Guide said it would happily recommend either, with the newer one worth the extra only if you want things like the redesigned case. For the price cap here, the older one is the easy call.",
+      "Some Samsung Health features, like sleep apnea alerts, need a compatible Galaxy phone. The linked model is the 40mm Bluetooth version.",
     ],
-    skip: "you want a week of battery, or you use a non-Samsung Android phone and care most about health features. Several Samsung Health tools are limited on other phones.",
+    skip: "you want a week of battery, or you're on a non-Samsung Android phone and care most about the Samsung-only health features.",
     image: IMG,
   },
   {
@@ -63,7 +67,7 @@ const products: RoundupProduct[] = [
     name: "Garmin Forerunner 165",
     label: "Best for running",
     url: amz("B0CT3SGHXL"),
-    why: "Up to 11 days of battery and real training tools, on any phone.",
+    why: "Days of battery and real training tools on any phone.",
     specs: [
       ["Works with", "iPhone or Android"],
       ["Battery (maker rating)", "Up to 11 days; 19 hours GPS"],
@@ -71,10 +75,12 @@ const products: RoundupProduct[] = [
       ["Case", "43mm, 39 g, 5 ATM"],
     ],
     body: [
-      "A running watch first. Garmin rates it at up to 11 days as a smartwatch, about 4 days with the AMOLED always on, and up to 19 hours of GPS, so a week of runs does not need a charger. Garmin Coach, daily suggested workouts, Pulse Ox, a barometric altimeter and Garmin Pay are included.",
-      "It works with the Garmin app on iPhone and Android, which makes it the one watch here that does not care what phone you own. The linked model is the standard 165, not the 165 Music.",
+      "This is a runner's watch that happens to tell you the time and show your texts. Garmin rates 11 days in smartwatch mode and 19 hours in GPS-only mode. DC Rainmaker's review notes it drops to roughly 4 days with the always-on display switched on, which is the number I'd plan around if you like a screen that's always lit.",
+      "It has a 1.2-inch AMOLED touchscreen, five physical buttons so you can run with wet or gloved hands, a barometric altimeter and Garmin Pay. DC Rainmaker also flagged the GPS as multi-GNSS but not multiband, so tall-building routes are where a dual-frequency watch like the Galaxy Watch 7 should do better.",
+      "The linked model is the regular 165, not the Music version, so there's no offline Spotify.",
+      "One more thing. Garmin released the Forerunner 70 and 170 in May 2026. The 165 is the older design now, which is a reason to compare live prices before you buy.",
     ],
-    skip: "you want to reply to messages and run apps from your wrist, or you need offline music. That is the Music version or a different kind of watch.",
+    skip: "you want to answer messages from your wrist, run apps, or use offline music. That's a different watch.",
     image: IMG,
   },
   {
@@ -82,7 +88,7 @@ const products: RoundupProduct[] = [
     name: "Google Pixel Watch 3 (41mm, Wi-Fi)",
     label: "Best for Pixel phones",
     url: amz("B0D912YVPQ"),
-    why: "A bright screen, Fitbit tracking and clean Wear OS.",
+    why: "Bright screen, Fitbit tracking and clean Wear OS.",
     specs: [
       ["Works with", "Android, best on Pixel"],
       ["Battery (maker rating)", "Up to 24 hours always-on; 36 hours saver"],
@@ -90,10 +96,11 @@ const products: RoundupProduct[] = [
       ["Case", "41mm, about 31 g, 5 ATM and IP68"],
     ],
     body: [
-      "The simplest Wear OS watch, with Google Assistant, Wallet and Maps, and Fitbit for heart rate, SpO2, skin temperature and the ECG app where it is cleared. The Actua screen reaches 2,000 nits, so it is easy to read outdoors, and Google says the 41mm charges to 50 percent in about 24 minutes.",
-      "The linked listing is the 41mm Wi-Fi model in Champagne Gold with the Hazel band, not LTE and not the 45mm.",
+      "Google's own spec page lists a 307mAh battery, up to 24 hours with the always-on display, and a quick charger that reaches 50 percent in about 24 minutes. The display peaks at 2,000 nits. It carries ECG, SpO2, UWB and a Snapdragon W5 chip running Wear OS.",
+      "The reason to buy one is that it feels like Google's own product: Wallet, Maps and Assistant are all first-party, and the Fitbit side supplies the heart and sleep data. The reason not to is that it's two Pixel Watch generations back now, and Google has already released newer ones.",
+      "The linked listing is the 41mm Wi-Fi model, not LTE and not the 45mm.",
     ],
-    skip: "you use an iPhone, or you want more than a day of battery without saver mode. The Forerunner lasts far longer.",
+    skip: "you're on an iPhone, or you don't want to charge every night. The Forerunner outlasts it by a wide margin.",
     image: IMG,
   },
 ];
@@ -104,42 +111,55 @@ export default function Page() {
       path={PATH}
       eyebrow="Smartwatches"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best smartwatch under $350 depends on your phone. For an iPhone, buy the Apple Watch SE 3. For Android, the Samsung Galaxy Watch 7 is the best all-rounder, and the Pixel Watch 3 suits Pixel owners. If you run, or hate charging every night, the Garmin Forerunner 165 lasts up to 11 days and works with both."
+      labels={{ quick: "Short answer", why: "What I make of it", skip: "Not for you if" }}
+      answer="Your phone decides this. On iPhone, buy the Apple Watch SE 3. On Android, the Galaxy Watch 7 gives you the most hardware, and the Pixel Watch 3 makes sense if you own a Pixel. If you run, or you hate charging every night, the Garmin Forerunner 165 works with either phone and lasts days."
       intro={[
-        "All four are new listings with their own GPS, so you can run without your phone. None of them is renewed, and none includes a cellular plan. Before you pay, check the case size, band length and whether the listing says GPS or LTE.",
+        "I haven't worn any of these. What follows comes from the makers' spec sheets and from outlets that did wear them, and I name those where it matters.",
+        "Three of the four aren't the newest in their line, and that's deliberate. Under a $350 cap, last generation is often the sane buy. Apple's Series 12 came out in September 2026 and sits above this budget.",
         <>
-          Newer models such as the Apple Watch Series 12 and Garmin Venu 4 usually sit above this budget. If you mainly want sleep and recovery tracking without a screen, see our{" "}
+          If you want recovery and sleep numbers but no screen on your wrist, my{" "}
           <Link href="/whoop-5-mg-screenless" className={link}>
             WHOOP 5.0 MG guide
           </Link>{" "}
-          instead.
+          covers that instead.
         </>,
       ]}
       hero={{ src: IMG, alt: "Smartwatches under $350" }}
       tableTitle="Smartwatches under $350 compared"
       tableColumns={["Works with", "Battery (maker rating)", "GPS"]}
       products={products}
+      howWePicked={false}
+      extra={[
+        {
+          id: "battery-reality",
+          heading: "Battery numbers, in plain terms",
+          body: [
+            "Three of these will want a charger every night, and one won't. The Apple, Samsung and Pixel watches are all rated in hours, not days, and both Apple and Google quote quick top-ups. If you wear a watch to sleep, the Garmin is the only one here where you don't have to choose between sleep tracking and a full battery at breakfast.",
+            "None of that matters much if you're fine with a short evening charge. It matters a lot if you're not.",
+          ],
+        },
+      ]}
       buyingGuide={{
-        heading: "How to choose a smartwatch",
+        heading: "Choosing between them",
         points: [
-          { title: "Start with your phone", body: "Apple Watch needs an iPhone. Galaxy and Pixel watches need Android and work best with their own brand's phones. Garmin works with both." },
-          { title: "Battery life", body: "Apple and Google watches are built around a nightly charge. Samsung usually lasts a day to a day and a half. Garmin is measured in days, then in GPS hours." },
-          { title: "Health features", body: "All four track heart rate. ECG and sleep-apnea alerts are regulated screening features and vary by model and phone; they are not a diagnosis." },
-          { title: "GPS or LTE", body: "GPS models track runs without a phone. LTE models can also take calls, but they cost more and add a monthly carrier bill." },
-          { title: "Size and band", body: "Case size and band length change the listing. Check both on the Amazon page; a 40mm case fits smaller wrists." },
+          { title: "Phone first", body: "Apple Watch needs an iPhone. Galaxy and Pixel watches need Android and work best with their own brand's phones. The Garmin pairs with both." },
+          { title: "Health sensors", body: "ECG and sleep apnea alerts are screening features and vary by watch and phone. They're useful prompts, not diagnoses." },
+          { title: "GPS or LTE", body: "GPS-only models track a run without your phone. LTE adds calls on the wrist at the cost of a carrier plan. The ones linked here are GPS or Wi-Fi models." },
+          { title: "Fit", body: "Check case size and band length on the listing. A 40mm case sits better on a smaller wrist, and Apple lists wrist fit as 130 to 200mm for the 40mm SE 3." },
         ],
       }}
       verdict={[
-        "Match the watch to the phone first. Buy the Apple Watch SE 3 for an iPhone and the Galaxy Watch 7 for Android, especially on a Samsung phone. Choose the Forerunner 165 as soon as training matters more than apps, and the Pixel Watch 3 if you live in Google's apps and accept a nightly charge.",
+        "iPhone: Apple Watch SE 3, no contest at this budget. Android: Galaxy Watch 7, or the Pixel Watch 3 if you've got a Pixel and want the cleanest software.",
+        "If training matters more than apps, skip all three and buy the Forerunner 165.",
       ]}
-      faqTitle="Smartwatch buying questions"
+      faqTitle="Quick questions"
       faq={[
-        { q: "What is the best smartwatch under $350?", a: "The Apple Watch SE 3 for iPhone, the Galaxy Watch 7 for Android, and the Garmin Forerunner 165 for running on either phone." },
-        { q: "Can an Apple Watch pair with an Android phone?", a: "No. The Apple Watch only pairs with an iPhone. Android owners should look at the Galaxy Watch 7, the Pixel Watch 3 or the Garmin Forerunner 165." },
-        { q: "Which smartwatch has the longest battery life?", a: "The Garmin Forerunner 165, rated at up to 11 days as a smartwatch. The Apple, Samsung and Pixel watches here last about a day or two." },
-        { q: "Do I need an LTE smartwatch?", a: "Only if you want calls and messages without your phone nearby. GPS models track workouts on their own and cost less, with no monthly plan." },
+        { q: "Can I use an Apple Watch with an Android phone?", a: "No. It only pairs with an iPhone, so Android owners should look at the other three." },
+        { q: "Which one has the best battery?", a: "The Forerunner 165, by far: Garmin rates 11 days in smartwatch mode. The other three need a charge about daily." },
+        { q: "Do I need LTE?", a: "Only if you want calls and data without your phone nearby. GPS models record runs on their own and don't need a plan." },
+        { q: "Are older models still worth buying?", a: "Often, yes, at this budget. Newer versions of the Galaxy Watch, Pixel Watch and Forerunner exist. Compare the live price before you decide." },
       ]}
       dealBox={{ productName: "Smartwatches", href: `https://www.amazon.com/s?k=smartwatch&tag=${TAG}` }}
     />

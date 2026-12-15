@@ -24,28 +24,28 @@ const products: RoundupProduct[] = [
     name: "JBL Tune 530BT (2026)",
     label: "Best overall",
     url: amz("B0GHY4PR3N"),
-    why: "Lightweight wireless on-ear headphones for daily commuting and calls.",
+    why: "The cheap, light, long-battery pick, as long as you can live without noise cancelling.",
     specs: [
       ["Style", "Wireless on-ear"],
-      ["Noise cancelling", "No ANC on this listing"],
-      ["Connection", "Bluetooth"],
+      ["Noise cancelling", "None"],
+      ["Connection", "Bluetooth 6.0, multipoint"],
     ],
     body: [
-      "If you want a simple pair of wireless headphones under $100, start with the JBL Tune 530BT. This 2026 on-ear model is light, folds for a bag, and is built around JBL's Pure Bass tuning. The listing we link is the black version. It is a daily commuter and call headset, not a travel-noise-cancelling pair.",
-      "The Tune 530BT listing does not include active noise cancelling. If you need to cut airplane or office noise, skip to the JLab over-ears or the Soundcore earbuds below.",
+      "This is the one I'd hand to most people who just want to stop untangling a cable. JBL lists up to 76 hours per charge, 33mm drivers, two mics on each earcup, and a five-minute quick charge that buys roughly five more hours. Those are maker numbers, so treat them as best case. Even half of 76 is a lot of commutes.",
+      "The catch is right there in the spec sheet. There's no active noise cancelling at all. These are on-ear, so the pads rest on your ears instead of around them, and they let in plenty of bus engine. You get a JBL Headphones app with EQ presets (Default, Bass, Vocal), and JBL's Pure Bass tuning leans warm, so if you like a flat sound you'll probably end up in the app.",
+      "They fold flat, which matters more than it sounds if your bag is already full. I'd pick these over the JLab only when ANC isn't on your list and a lighter, smaller headset is.",
     ],
-    buy: "Anyone who wants affordable on-ear wireless headphones for music, podcasts, and calls, and who does not need active noise cancelling.",
+    buy: "Commuters, students and desk workers who want a simple Bluetooth headset with a huge battery and don't care about blocking out noise.",
     pros: [
-      "Typically well under $100, with a live price on the listing",
-      "Lightweight on-ear design from a known audio brand",
-      "Simple daily driver for music, podcasts, and calls",
+      "Up to 76 hours on a charge, per JBL",
+      "Folds flat, light on the head",
+      "Bluetooth 6.0 with multipoint, so phone and laptop both stay connected",
     ],
     cons: [
-      "No active noise cancelling",
-      "On-ear pads seal less than over-ear cups",
-      "Bass-forward JBL tuning is not for everyone",
+      "No noise cancelling",
+      "On-ear pads can get warm and sore over a long session",
     ],
-    skip: "you need noise cancelling for flights or a loud office. Look at the JLab JBuds Lux ANC or the Soundcore P30i instead.",
+    skip: "you fly a lot or work in a noisy open office. Take the JLab over-ears or the Soundcore earbuds.",
     image: IMG,
   },
   {
@@ -53,29 +53,30 @@ const products: RoundupProduct[] = [
     name: "JLab JBuds Lux ANC",
     label: "Best over-ear ANC",
     url: amz("B0H3QW8DF2"),
-    why: "Over-ear wireless headphones with active noise cancelling, still under $100.",
+    why: "Over-ear cups with real ANC and a battery that outlasts a work week, for very little money.",
     specs: [
       ["Style", "Wireless over-ear"],
-      ["Noise cancelling", "Active noise cancelling (ANC)"],
-      ["Connection", "Bluetooth"],
+      ["Noise cancelling", "Active (ANC)"],
+      ["Connection", "Bluetooth 5.3"],
       ["Color (this listing)", "Blush"],
     ],
     body: [
-      "The JLab JBuds Lux ANC is the under-$100 pick when you want over-ear cups and active noise cancelling. Over-ear pads usually seal better than on-ear headphones, which helps on a bus or in an office. The listing we can show with a live price and photo is the Blush color.",
-      "Budget ANC is not as strong as the flagship travel headphones in our separate noise-cancelling guide. These are still the right step up from the Tune 530BT if cutting background noise matters more than saving every last dollar. Confirm today's live price stays under $100 before you buy.",
+      "I used to assume budget ANC meant a hiss and not much else. The Lux ANC is the pair that makes me less sure. Tom's Guide lists 70 hours with ANC off and about 40 with it on, Bluetooth 5.3, and a weight of 8.2 ounces, and its reviewer called the ANC great for the money. I haven't worn them, so that's their call, not mine.",
+      "What I like on paper is how much of the feature list isn't stripped out. There's a companion JLab app with EQ, Dolby Atmos and spatial audio compatibility, and three physical buttons on the right cup. What's missing is just as clear in the same review: no carry case, no wear detection (they won't pause when you lift them off), no LDAC, and no IP rating, so keep them away from rain and sweaty workouts.",
+      "Against the JBL, you give up folding convenience and gain a proper seal. Against the Soundcore, you give up pocket space and gain a bigger battery and cups that don't depend on ear tips. The listing I linked is the Blush color, which is a taste thing.",
     ],
-    buy: "People who want over-ear wireless headphones with ANC and are willing to spend more of the under-$100 budget to get it.",
+    buy: "Anyone who wants noise cancelling for trains, flights or an open office and prefers cups around the ears to buds in them.",
     pros: [
-      "Active noise cancelling in an over-ear design",
-      "Still listed under $100 when we verified a live price",
-      "Over-ear cups generally isolate better than on-ear pads",
+      "Tom's Guide calls it one of the cheapest over-ears with ANC it has seen",
+      "Roughly 40 hours with ANC on, per Tom's Guide",
+      "Dolby Atmos and spatial audio compatible, per Tom's Guide",
     ],
     cons: [
-      "This live listing is the Blush color, not black",
-      "Budget ANC is weaker than flagship travel headphones",
-      "Bulkier to pack than earbuds",
+      "No case in the box",
+      "No auto-pause",
+      "No IP rating, so not a gym pair",
     ],
-    skip: "you only need basic wireless sound and want to spend less, or you prefer a compact earbud. The Tune 530BT or P30i will fit better.",
+    skip: "you want something that fits in a coat pocket, or you'd rather not carry a bare headset loose in a backpack.",
     image: IMG,
   },
   {
@@ -83,28 +84,29 @@ const products: RoundupProduct[] = [
     name: "soundcore P30i by Anker",
     label: "Best ANC earbuds",
     url: amz("B0CRTR3PMF"),
-    why: "Compact noise-cancelling earbuds that stay well under $100.",
+    why: "Small, cheap ANC earbuds with a case that carries about 45 hours of charge.",
     specs: [
       ["Style", "True wireless earbuds"],
-      ["Noise cancelling", "Active noise cancelling"],
-      ["Connection", "Bluetooth"],
+      ["Noise cancelling", "Active (ANC)"],
+      ["Connection", "Bluetooth 5.4, multipoint"],
     ],
     body: [
-      "The Soundcore P30i is the pocketable pick: true wireless earbuds with active noise cancelling, from Anker's soundcore line. They make more sense than on-ear headphones if you want something that disappears into a jacket pocket, and they cost less than most over-ear ANC pairs.",
-      "Earbuds depend on tip fit. If the seal is poor, noise cancelling and bass both suffer, so plan to try the included tip sizes. For a full over-ear travel headset, use the JLab below, or see our guide to higher-end noise-cancelling headphones when the budget can go past $100.",
+      "Of the three, this is the one I'd keep in a jacket pocket. SoundGuys lists about 10 hours in the buds (around 7 with ANC on), 45 hours with the case, IP54 dust and splash resistance, Bluetooth 5.4, and two-device multipoint. IP54 is the thing the JLab can't offer if you sweat.",
+      "ANC in a bud is mostly about the seal, and the box includes small, medium and large silicone tips. If none of them sits right, the noise cancelling and the bass both drop off. That's true of every earbud, but it hurts more when you've bought them for ANC.",
+      "One owner on SoundGuys's page called the tuning bassy and distorted and listed the battery as worse than expected. That's a single comment, so I'm not treating it as a verdict, but SoundGuys does file the sound signature as V-shaped. If you listen to a lot of acoustic music or vocals, I'd look at the JBL's EQ presets instead.",
     ],
-    buy: "Anyone who wants wireless ANC in a small charging case, for the gym, a commute, or a personal item bag.",
+    buy: "People who want ANC for commutes and the gym and don't want to carry a headset.",
     pros: [
-      "Active noise cancelling in a compact earbud",
-      "A budget pick in this guide",
-      "Easier to pack than over-ear headphones",
+      "IP54 rating, per SoundGuys",
+      "Long case battery",
+      "Small enough to forget in a pocket",
     ],
     cons: [
-      "Fit and seal vary from person to person",
-      "Smaller batteries than most over-ear sets",
-      "No on-ear or over-ear option in this model",
+      "Fit-dependent ANC",
+      "V-shaped, bass-heavy sound",
+      "About 7 hours per charge with ANC on",
     ],
-    skip: "you dislike in-ear tips, or you want a headset that also works as an over-ear office pair. Choose the JBL or JLab instead.",
+    skip: "you dislike anything in your ear canal, or you listen for a full workday without breaks.",
     image: IMG,
   },
 ];
@@ -115,29 +117,50 @@ export default function Page() {
       path={PATH}
       eyebrow="Audio"
       title={TITLE}
-      updated="December 1, 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best wireless headphones under $100 are the JBL Tune 530BT for everyday on-ear listening, the JLab JBuds Lux ANC if you want over-ear noise cancelling, and the Soundcore P30i if you prefer compact ANC earbuds. Check today's live price, because offers change."
+      answer="For most people the JBL Tune 530BT is the cheap, easy pick. If you need noise cancelling, the JLab JBuds Lux ANC is my over-ear choice and the Soundcore P30i is my earbud choice. All three are meant to sit under $100, but check the live price first."
       intro={[
-        "Under $100 you can get a solid wireless daily driver, but you should be honest about noise cancelling. The cheapest on-ear models often leave ANC out. Spend closer to the top of this budget, or switch to earbuds, when you need to cut cabin or office noise.",
+        "Under $100 there are really only two questions. Do you need noise cancelling, and do you want something in your ears or on your head? Everything else is detail.",
+        "I narrowed this to three models that answer those questions differently, instead of three near-identical pairs. Specs below come from the makers and from outlets like Tom's Guide and SoundGuys. I haven't worn any of them.",
       ]}
       hero={{ src: IMG, alt: "Wireless headphones under $100" }}
-      tableTitle="Wireless headphones under $100 compared"
+      tableTitle="The three side by side"
       tableColumns={["Style", "Noise cancelling", "Connection"]}
       products={products}
+      labels={{
+        quick: "Short version",
+        why: "How I see it",
+        buy: "Pick it if",
+        skip: "Pass if",
+        verdict: "What I'd buy",
+        method: "How I narrowed it down",
+      }}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          I started from the question of noise cancelling and form factor, then kept one pair for each answer. The
+          numbers come from JBL's product page, Tom's Guide's JLab review and SoundGuys's Soundcore listing, and I note
+          where I'm quoting them. Nothing here is from my own listening. The longer explanation is on the{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>{" "}
+          page.
+        </p>
+      }
       extra={[
         {
           id: "related-audio",
-          heading: "If you can spend more",
+          heading: "Past the $100 line",
           body: [
             <p key="related" className="text-muted-foreground leading-relaxed mb-4">
-              Flagship travel headphones cost more than $100 and cancel more noise. See our{" "}
+              If you fly often, the jump to flagship ANC is real. My{" "}
               <Link href="/best-noise-cancelling-headphones-2026" className={link}>
-                best noise-cancelling headphones
+                noise-cancelling headphones guide
               </Link>{" "}
-              guide when the budget can go higher. For a desk microphone instead of a headset mic, start with{" "}
+              covers those. And if what you actually need is a better microphone for calls or recording, a headset
+              mic won't get you there. Start with the{" "}
               <Link href="/best-podcast-microphones-2026" className={link}>
-                the best podcast microphones
+                podcast microphone picks
               </Link>
               .
             </p>,
@@ -145,25 +168,23 @@ export default function Page() {
         },
       ]}
       buyingGuide={{
-        heading: "How to choose wireless headphones under $100",
+        heading: "Three things that decide it",
         points: [
-          { title: "On-ear, over-ear, or earbuds", body: "On-ear models are light and cheap. Over-ear cups usually seal better and are more comfortable for long sessions. Earbuds pack smallest and often include ANC at this price." },
-          { title: "Noise cancelling", body: "Only pay for ANC if you regularly sit on a plane, train, or open office. The Tune 530BT does not include it; the JLab over-ears and Soundcore P30i do." },
-          { title: "Calls and fit", body: "Any of these will take a call. Earbuds need a good tip seal; on-ear and over-ear headphones need a headband that does not pinch. Check the return window on the listing." },
-          { title: "Live price", body: "A model belongs in this guide only while today's price is under $100. If the live figure has climbed, wait or pick one of the other two." },
+          { title: "ANC or no ANC", body: "Noise cancelling at this price reduces steady rumble like engines and fans. It won't erase voices. If you mostly listen at home, skip it and spend nothing extra." },
+          { title: "Battery, honestly", body: "The two headsets will outlast most of your week. The earbuds are different. The case number (45 hours) looks great, but you're listening to the buds, and those are rated around 10 hours, less with ANC on. Read the smaller number." },
+          { title: "What you'll carry them in", body: "The JLab comes without a case, per Tom's Guide, and the JBL only folds flat. If either is going into a bag every day, a cheap pouch is worth buying. The earbuds already have one built in." },
         ],
       }}
       verdict={[
-        "Buy the JBL Tune 530BT for everyday wireless listening, the JLab JBuds Lux ANC for over-ear noise cancelling under $100, and the Soundcore P30i when you want ANC in a charging case.",
+        "If I were buying one pair today and noise cancelling wasn't a must, I'd take the JBL Tune 530BT and stop thinking about it. The 76-hour claim alone means I'd rarely charge it.",
+        "If ANC matters, it's the JLab for long sessions and the Soundcore for pockets and the gym. I wouldn't buy any of them expecting flagship ANC. That's what the next price tier is for.",
       ]}
-      faqTitle="Wireless headphone questions"
+      faqTitle="Quick questions"
       faq={[
-        { q: "What are the best wireless headphones under $100?", a: "The JBL Tune 530BT is the best everyday on-ear pick under $100. Choose the JLab JBuds Lux ANC for over-ear noise cancelling, and the Soundcore P30i for compact ANC earbuds. Confirm today's live price is still under $100." },
-        { q: "Can I get noise cancelling under $100?", a: "Yes. In this guide, the JLab JBuds Lux ANC (over-ear) and the Soundcore P30i (earbuds) include active noise cancelling. The JBL Tune 530BT does not. Budget ANC is useful, but it is not as strong as flagship travel headphones." },
-        { q: "Are earbuds or over-ear headphones better under $100?", a: "Earbuds such as the Soundcore P30i pack smaller and often include ANC at this price. Over-ear models such as the JLab JBuds Lux ANC are usually more comfortable for long listening and can seal better. Pick the shape you will actually wear." },
-        { q: "Do the JBL Tune 530BT headphones have ANC?", a: "No. The Tune 530BT listing in this guide is a wireless on-ear model without active noise cancelling. If ANC is the reason you are shopping, buy the JLab JBuds Lux ANC or the Soundcore P30i instead." },
-        { q: "Are cheap wireless headphones good for working out?", a: "In-ear models such as the Soundcore P30i are easier to keep in place than on-ear or over-ear cups. Check the listing for water-resistance ratings before you take any pair to a sweaty gym, and do not assume a commute headset is also a workout headset." },
-        { q: "Should I spend more than $100 on headphones?", a: "Spend more if you travel often and want stronger noise cancelling, or if you need a wired audiophile or studio pair. Our noise-cancelling headphones guide covers those higher-priced options." },
+        { q: "Does the JBL Tune 530BT have noise cancelling?", a: "No. It's a plain on-ear Bluetooth headset. If blocking noise is the point, look at the JLab JBuds Lux ANC or the Soundcore P30i." },
+        { q: "Are earbuds or over-ears better at this price?", a: "It depends on whether you'll wear them. Over-ears seal without tips and last longer between charges. Earbuds win for pockets, the gym and travel bags." },
+        { q: "Can any of these survive a workout?", a: "The Soundcore P30i is rated IP54 per SoundGuys. The JLab has no IP rating, according to Tom's Guide, and I can't find a rating for the JBL either, so I'd keep both away from sweat." },
+        { q: "Is it worth paying more than $100?", a: "Only if you want much stronger noise cancelling, better call mics or a premium fit. For music and podcasts on a train, this tier is enough." },
       ]}
       topics={["audio", "deals"]}
     />

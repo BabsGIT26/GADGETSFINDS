@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
@@ -15,23 +16,26 @@ export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
 }
 
+const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+
 const products: RoundupProduct[] = [
   {
     id: "wd-black-sn850p",
     name: "WD_BLACK SN850P 2TB NVMe SSD with heatsink (PS5 licensed)",
     label: "Best upgrade",
     url: amz("B0C47ZX1WB"),
-    why: "The licensed drive for deleting fewer games.",
+    why: "The first thing I'd buy if you keep deleting games to make room.",
     specs: [
       ["Priority", "High (original PS5 and Slim)"],
       ["What it adds", "2TB for PS5 games, 7,300 MB/s read"],
       ["Fits", "PS5, PS5 Slim, PS5 Pro"],
     ],
     body: [
-      "Storage is the first upgrade for most owners: the original PS5 leaves about 667GB for games and the Slim ships with 1TB. PS5 games cannot run from a USB drive, so an M.2 SSD in the expansion bay is the only way to play more of your library without deleting and reinstalling.",
-      "The SN850P is Western Digital's officially licensed PS5 drive, with the heatsink already fitted at 9.89mm tall, inside Sony's 11.25mm limit. The 2TB model (WDBBYV0020BNC-WRSN) is rated at up to 7,300 MB/s read and 1,200TBW, with a 5-year warranty. Installation takes about ten minutes: power off, remove the bay cover, seat the drive, screw it down, and the console formats it on first boot.",
+      "The original PS5 leaves roughly 667GB for games, and modern releases routinely take 100GB or more each. That's a handful of titles before you're deleting something. PS5 games won't run from a USB drive, so an M.2 SSD in the expansion slot is the real fix.",
+      "Sony's rules for those drives are strict. It asks for PCIe Gen4 x4, recommends 5,500 MB/s or faster reads, and caps the size with cooler at 25mm wide and 11.25mm tall. Western Digital's data for this model lists a 9.89mm heatsink, up to 7,300 MB/s, 1,200TBW and a five-year warranty, so it clears every line with room to spare. It's also PlayStation-licensed, which means you don't have to read compatibility forums to feel safe.",
+      "The slot is under a cover plate on the console. You remove the cover, seat the drive, screw it in and format it on first boot.",
     ],
-    skip: "you own a PS5 Pro with plenty of free space on its 2TB drive. Spend the money elsewhere first.",
+    skip: "you own a PS5 Pro and haven't filled its 2TB drive. That's the one person who can wait.",
     image: illustrationPath("ssd"),
   },
   {
@@ -39,17 +43,18 @@ const products: RoundupProduct[] = [
     name: "Sony DualSense Edge wireless controller",
     label: "Best controller",
     url: amz("B0BSYFB99D"),
-    why: "Back buttons, trigger stops and replaceable sticks.",
+    why: "Back buttons, trigger stops and replaceable sticks, with a battery you'll feel.",
     specs: [
       ["Priority", "Medium"],
       ["What it adds", "2 back buttons, trigger stops, swappable stick modules"],
       ["Fits", "PS5 and PS5 Pro; PC over USB or Bluetooth"],
     ],
     body: [
-      "Sony's pro controller keeps the DualSense haptics and adaptive triggers and adds two mappable back buttons (lever and half-dome sets included), three-step trigger stops, adjustable stick curves and on-controller profiles. If a stick drifts, you replace the module instead of the whole controller.",
-      "The box includes a carrying case, extra stick caps and a 9-foot braided USB-C cable with a lock. The linked listing is the white controller sold new.",
+      "Sony's own page highlights remappable buttons, adjustable stick sensitivity and dead zones, trigger dead zones, and quick profile swaps through the Fn button. Reviewers add the physical details: replaceable stick modules, two back paddles, and a case.",
+      "The downside is not subtle. Wirecutter tested the battery and found the Edge dropped about two-thirds of its charge in three and a half hours. It also weighs more, roughly 320 to 335g in different reviews against 280g for a standard DualSense. Plan on charging it every day or two, and it doesn't make much sense without a charging dock.",
+      "The stick modules are the strongest argument. Drift is the most common complaint about controllers in general, and a swap beats buying another pad. The linked listing is the white controller sold new.",
     ],
-    skip: "a standard controller already does what you need. The Edge is heavier (about 325g) and its battery runs out sooner, often after five or six hours.",
+    skip: "a normal DualSense already feels fine. The extra weight and shorter battery are real costs.",
     image: illustrationPath("controller"),
   },
   {
@@ -57,17 +62,18 @@ const products: RoundupProduct[] = [
     name: "Sony PULSE Elite wireless headset",
     label: "Best headset",
     url: amz("B0CMDH9M5W"),
-    why: "Sony's official wireless headset with planar drivers.",
+    why: "Planar magnetic drivers, PlayStation Link, and no noise cancelling.",
     specs: [
       ["Priority", "High (if you play with headphones)"],
       ["What it adds", "Planar drivers, retractable mic, about 30 hours (Sony)"],
       ["Fits", "PS5, PlayStation Portal, PC and Mac via PlayStation Link"],
     ],
     body: [
-      "TV speakers are fine until someone else is in the room or you want footsteps and voice chat in the same mix. The PULSE Elite uses planar magnetic drivers, connects through the included PlayStation Link USB adapter, and also pairs over Bluetooth. The boom mic retracts into the ear cup when you play alone.",
-      "Make sure the listing says PULSE Elite, not the older and cheaper Pulse 3D, which has different drivers and a much shorter battery.",
+      "Sony says the Elite uses planar magnetic drivers and a lossless wireless link. WIRED lists 30-plus hours of battery and likes the included charging hanger. SoundGuys lists Bluetooth 5.3, a 2.4GHz dongle and a 3.5mm wired option too.",
+      "What it doesn't have is ANC. Rtings found it's bad at blocking noise and can't reduce low rumble at all. That's fine for a quiet room, but an odd thing to pay for if you wanted something to wear on a commute.",
+      "Check the listing says PULSE Elite and not the Pulse 3D, which is an older headset with a shorter battery.",
     ],
-    skip: "you already own a comfortable headset you like, or you need active noise cancelling, which the Elite does not have.",
+    skip: "you want noise cancelling, or you've already got a comfortable headset you like.",
     image: illustrationPath("headphones"),
   },
   {
@@ -75,16 +81,16 @@ const products: RoundupProduct[] = [
     name: "Sony DualSense Charging Station (CFI-ZDS1)",
     label: "Best value",
     url: amz("B08HHFKMXB"),
-    why: "Charges two controllers without the console.",
+    why: "Two controllers on a dock instead of two cables.",
     specs: [
       ["Priority", "Medium"],
       ["What it adds", "Charges 2 controllers in about 3 hours"],
       ["Fits", "DualSense and DualSense Edge"],
     ],
     body: [
-      "Sony's official dock charges one or two controllers, including the Edge, in about three hours from empty, using its own AC adapter so your console's USB ports stay free for a headset dongle or a drive. Controllers click onto the contacts, and the light turns off when they are full.",
+      "Dull and effective. Sony lists it for DualSense and DualSense Edge controllers, two at a time, with click-in contacts. Android Central put charge time at about three hours. It runs from its own adapter, so your console's USB ports don't get used up.",
     ],
-    skip: "you play alone with one controller and already have a cable at the couch.",
+    skip: "you only use one controller and already leave a cable by the couch.",
     image: illustrationPath("controller"),
   },
   {
@@ -92,16 +98,17 @@ const products: RoundupProduct[] = [
     name: "PlayStation Vertical Stand (CFI-ZVS1)",
     label: "Best for upright setups",
     url: amz("B0CL5GJDVY"),
-    why: "Screws a Slim or Pro down so it cannot tip.",
+    why: "A small, cheap stand that stops an upright console from tipping.",
     specs: [
       ["Priority", "Low to medium"],
       ["What it adds", "A screwed-in base for vertical placement"],
       ["Fits", "Original PS5, PS5 Slim, PS5 Pro"],
     ],
     body: [
-      "The Slim and the PS5 Pro do not include a vertical stand. They can stand upright on their own, but in a home with kids, pets or a narrow shelf, Sony's chrome stand screws into the console so it stays put. It fits the original CFI-1000, the Slim CFI-2000 and CFI-2100, and the Pro.",
+      "Digital Foundry noted that the Pro ships without a stand, and Sony sells this one for PS5 and PS5 Pro consoles. The point is stability: a console standing up on a narrow shelf is easy to knock over, and a cat can do it.",
+      "If your console lies flat, you don't need it. Many people don't.",
     ],
-    skip: "your console lies flat, or you own a launch PS5 that still has the stand it came with.",
+    skip: "your console sits horizontally, or you already have the stand that came with it.",
     image: illustrationPath("console"),
   },
   {
@@ -109,16 +116,17 @@ const products: RoundupProduct[] = [
     name: "PS5 cooling station with controller charger",
     label: "Best all-in-one base",
     url: amz("B0CXSWDHM6"),
-    why: "A stand, fan and two controller docks in one base.",
+    why: "A stand, a fan and two controller docks on one base.",
     specs: [
       ["Priority", "Optional"],
       ["What it adds", "3-speed fan, 2 DualSense docks, 3 USB ports"],
       ["Fits", "Original, Slim and Pro, disc or digital (per listing)"],
     ],
     body: [
-      "A third-party vertical base that combines a stand, a fan under the console and two charging docks for standard DualSense controllers. It is worth it if you want one base instead of a separate stand and charger.",
+      "A third-party base that bundles a stand, a fan and two docks for standard DualSense controllers. It's a convenience product. I wouldn't buy it to cure overheating, because clearing space around the vents helps more than a small fan, and Sony designed the console's own cooling.",
+      "The practical hole is the Edge: according to the listing it charges standard DualSense controllers only, so Edge owners should look at Sony's dock instead.",
     ],
-    skip: "you own a DualSense Edge, which it does not charge, or you are trying to fix heat. Clear space around the vents does more than an extra fan.",
+    skip: "you own a DualSense Edge, or you're expecting a fan to fix heat problems.",
     image: illustrationPath("console"),
   },
   {
@@ -126,16 +134,18 @@ const products: RoundupProduct[] = [
     name: "Logitech G29 Driving Force racing wheel and pedals",
     label: "Best starter racing wheel",
     url: amz("B00Z0UWWYC"),
-    why: "A proven entry wheel for PS5, PS4 and PC.",
+    why: "The old reliable entry wheel, with the limits of its price class.",
     specs: [
       ["Priority", "Optional (racing games)"],
       ["What it adds", "Force feedback, 900° rotation, 3 pedals"],
       ["Fits", "PS5, PS4 and PC"],
     ],
     body: [
-      "A long-running starter wheel with dual-motor force feedback, 900 degrees of rotation, steel paddle shifters and a three-pedal set. It is gear-driven, so it feels less smooth and detailed than a modern direct-drive wheel, but it is the simplest way to start sim racing. The G920 is the Xbox version.",
+      "Logitech lists dual-motor force feedback, 900 degrees of lock-to-lock rotation, stainless steel paddle shifters, a leather-wrapped wheel and three pedals. The gearing is helical, which Logitech calls quiet, but it's still gears, so it feels coarser than a direct-drive wheel.",
+      "It's one of the most common first wheels for a reason. Whether a specific game supports it on PS5 is something to check on that game's page before you buy, since not every PS5 title does.",
+      "The G920 is the Xbox version, so don't buy that one for this console.",
     ],
-    skip: "you already know you want direct drive. Spend more once instead of upgrading later.",
+    skip: "you know you'll want direct drive eventually. Buy once, not twice.",
     image: illustrationPath("wheel"),
   },
 ];
@@ -146,53 +156,78 @@ export default function Page() {
       path={PATH}
       eyebrow="PS5"
       title={TITLE}
-      updated="November 2026"
+      updated="December 2026"
       description={DESCRIPTION}
-      answer="The best PS5 accessory for most owners is more storage: the WD_BLACK SN850P 2TB, the officially licensed SSD, lets you keep more games installed. After that, buy the PULSE Elite headset if you play with headphones, the DualSense Edge if you want back buttons and replaceable sticks, and Sony's charging station if you have two controllers."
+      answer="Storage first. If your PS5 is full, the WD_BLACK SN850P 2TB is what I'd buy before anything else. After that, the PULSE Elite if you play with headphones, the DualSense Edge if you want back buttons and replaceable sticks, and Sony's charging dock if you have two controllers."
       intro={[
-        "What you need depends on the console you own. The original PS5 leaves about 667GB for games, the Slim has 1TB, and the PS5 Pro has 2TB. Storage and audio change how the console feels every day; stands, docks and decorations are convenience. Every pick is a new listing, not renewed.",
+        "Most PS5 accessories are things you could live without. A few change how the console feels every day. I've tried to separate those two groups, and the table below is sorted by priority, not by price.",
+        <>
+          The console you own matters. The original PS5 leaves about 667GB for games, the Slim ships with 1TB, and the Pro with 2TB. If you haven't picked a console yet, start with the{" "}
+          <Link href="/best-gaming-consoles-2026" className={link}>
+            console guide
+          </Link>
+          .
+        </>,
       ]}
       hero={{ src: illustrationPath("controller"), alt: "PS5 accessories" }}
-      tableTitle="PS5 accessories compared: what to buy first"
+      tableTitle="Buy in this order"
       tableColumns={["Priority", "What it adds", "Fits"]}
       products={products}
+      labels={{
+        quick: "Short list",
+        why: "Why I'd buy it",
+        buy: "Who it's for",
+        skip: "Pass on it if",
+        verdict: "My order of operations",
+        method: "Where this comes from",
+      }}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          I haven't used any of these. Storage rules come from Sony, drive numbers from Western Digital's data, and the
+          opinions on the controller and headset lean on Wirecutter, WIRED and Rtings, which I name when I quote them.
+          Details on the method are on the{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>{" "}
+          page.
+        </p>
+      }
       extra={[
         {
           id: "dualsense",
-          heading: "Do you need a second DualSense controller?",
+          heading: "A second standard DualSense",
           body: [
-            "A standard DualSense is normal to add when the PS5 is the family TV console. Amazon mixes official Sony controllers with lookalikes, so buy one sold by Amazon or PlayStation and check that the title says DualSense. The listing we used to link is gone, so there is no button here; the DualSense Edge above is the upgrade pick.",
+            "If the PS5 is your family console, a second standard DualSense is the most useful extra. I don't have a buy button for it here because the listing I'd used is gone. Buy one sold by Amazon or PlayStation, and check the title says DualSense, as lookalike controllers show up in search results. The Edge above is the upgrade pick.",
           ],
         },
         {
           id: "skip",
-          heading: "PS5 accessories to skip",
+          heading: "Things I'd leave off the shopping list",
           body: [
-            "RGB light strips, shell plates and decorative covers change the look and nothing else, and some cover vents. Clip-on cooling fans usually add noise without fixing heat. Unbranded controllers are a worse bet against stick drift than a standard DualSense.",
-            "USB hard drives sold as PS5 storage upgrades cannot run PS5 games; use them only to store PS4 games or park installs. Never add a second heatsink to a drive that already has one, or buy an SSD whose cooler is taller than 11.25mm.",
+            "RGB light strips and shell plates change the look, and some cover vents. Clip-on cooling fans mostly add noise. Cheap third-party controllers are a gamble on drift.",
+            "USB drives can store PS4 games but can't run PS5 games. And don't stack a second heatsink on an SSD that already has one: Sony's limit is 11.25mm in height and 25mm in width, and that includes the cooler.",
           ],
         },
       ]}
       buyingGuide={{
-        heading: "How to choose PS5 accessories",
+        heading: "How I'd order the shopping",
         points: [
-          { title: "Check your storage first", body: "If you delete games to install new ones, an M.2 SSD is the upgrade that matters most. It needs PCIe Gen4 with at least 5,500 MB/s read and a heatsink no taller than 11.25mm." },
-          { title: "Audio before extras", body: "If you play with headphones, a good wireless headset improves every session. If you never use headphones, skip it." },
-          { title: "Controllers by how you play", body: "Competitive players benefit from the Edge's back buttons and trigger stops. Everyone else is fine with a standard DualSense." },
-          { title: "Buy official or known brands", body: "Sony and Western Digital listings sold by Amazon avoid lookalikes. Confirm the item is new, not renewed, and check the model number." },
+          { title: "Storage if you're full", body: "Check what's left on the console. If you're deleting games to install new ones, go M.2. If not, skip it." },
+          { title: "Audio if you use headphones", body: "A good wireless headset changes every session. If you never wear one, don't buy one." },
+          { title: "Controllers by habit", body: "The Edge is for people who'd use back buttons and trigger stops. Everyone else is fine with a regular pad." },
         ],
       }}
       verdict={[
-        "Start with the WD_BLACK SN850P 2TB if you are out of space; skip it only on a PS5 Pro with room to spare. Add the PULSE Elite if you play with headphones, and the DualSense Edge if you want back buttons and repairable sticks. The charging station and vertical stand are worthwhile conveniences, but they come after storage and audio.",
+        "SSD if you're full. Headset if you wear headphones. Charging dock if you own two controllers. Everything else, stand, wheel and cooling base, is optional and depends on your room and your games.",
+        "The DualSense Edge is the one I'd think hardest about. It's a good controller with a poor battery.",
       ]}
-      faqTitle="PS5 accessory questions"
+      faqTitle="Quick answers"
       faq={[
-        { q: "What PS5 accessory should I buy first?", a: "The WD_BLACK SN850P 2TB if you keep deleting games to install new ones. A PS5 Pro with free space can skip the SSD and start with a headset." },
-        { q: "Does a USB hard drive play PS5 games?", a: "No. USB storage can hold PS4 games and parked installs. PS5 games have to run from the internal SSD or an M.2 drive in the expansion bay." },
-        { q: "What SSD is compatible with the PS5?", a: "A PCIe Gen4 x4 M.2 NVMe SSD with at least 5,500 MB/s sequential read and a heatsink no larger than 25mm wide and 11.25mm tall. The WD_BLACK SN850P is officially licensed and ready to install." },
-        { q: "Is the DualSense Edge worth it?", a: "Only if you want back buttons, trigger stops and stick modules you can replace. Its battery is shorter than a standard DualSense." },
-        { q: "Do I need a PS5 docking station with a fan?", a: "Only for convenience. A third-party cooling stand with a fan and DualSense docks tidies the setup, but clearing space around the console vents does more for heat than an extra fan. See the cooling station section on this page." },
-        { q: "Is a PS5 cooling stand with a controller charger worth it?", a: "Yes if you want one base that stands the console, adds a fan, and charges two standard DualSense controllers. Skip it if you own a DualSense Edge, which that style of dock usually cannot charge, or if you are only trying to fix overheating." },
+        { q: "Can a USB drive run PS5 games?", a: "No. A USB drive can hold PS4 games and parked installs. PS5 games need the internal SSD or an M.2 drive in the expansion slot." },
+        { q: "What M.2 SSD works in a PS5?", a: "Sony asks for PCIe Gen4 x4, recommends 5,500 MB/s reads or better, and requires cooling. With the heatsink, the drive can't exceed 25mm in width or 11.25mm in height." },
+        { q: "Is the DualSense Edge worth it?", a: "Only if you'll use the back buttons and trigger stops. Wirecutter found it drains faster than a standard controller, and it's heavier." },
+        { q: "Does a fan stand fix an overheating PS5?", a: "Probably not. Give the vents room first. A stand with a fan is a tidy-desk accessory more than a cooling fix." },
+        { q: "Will a G29 work with my PS5 games?", a: "Logitech lists it for PS5, but support depends on the game. Check the game's page before you buy." },
       ]}
       dealBox={{ productName: "PS5 Accessories", href: `https://www.amazon.com/s?k=ps5+accessories&tag=${TAG}` }}
     />
