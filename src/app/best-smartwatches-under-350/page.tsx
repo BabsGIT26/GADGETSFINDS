@@ -3,17 +3,16 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-smartwatches-under-350";
-const SEO_TITLE = "Best Smartwatches Under $350 in 2026";
-const TITLE = "Best Smartwatches Under $350 in 2026";
+const SEO_TITLE = "Best Smartwatches in 2026: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max";
+const TITLE = "Best Smartwatches in 2026: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max";
 const DESCRIPTION =
-  "The best smartwatches under $350 in 2026: Apple Watch SE 3, Galaxy Watch 7, Garmin Forerunner 165 and Pixel Watch 3, matched to your phone. Check today's price.";
+  "Smartwatches in 2026 with long battery life: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max, compared by battery, GPS and screen. Check today's price.";
 const IMG = illustrationPath("watch");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
-
-const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "watch" });
@@ -21,87 +20,76 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const products: RoundupProduct[] = [
   {
-    id: "apple-watch-se-3",
-    name: "Apple Watch SE 3 (GPS, 40mm)",
-    label: "Best for iPhone",
-    url: amz("B0FQFW7M9H"),
-    why: "The SE finally gets an always-on screen and fast charging.",
+    id: "amazfit-t-rex-3",
+    name: "Amazfit T-Rex 3",
+    label: "Best outdoor watch",
+    asin: "AE-AMAZFIT-TREX-3",
+    url: ali("AE-AMAZFIT-TREX-3"),
+    why: "A rugged adventure watch with dual-band GPS, maps and weeks of battery.",
     specs: [
-      ["Works with", "iPhone only"],
-      ["Battery (maker rating)", "Up to 18 hours"],
-      ["GPS", "Built in"],
-      ["Case", "40mm, 26.3 g, 50m water resistant"],
+      ["Battery (Amazfit rating)", "27 days, 13 days with heavy use"],
+      ["GPS", "Dual-band, six satellite systems"],
+      ["Water resistance", "10 ATM, dive certified to 40m"],
+      ["Display", "AMOLED, Gorilla Glass"],
     ],
     body: [
-      "If you have an iPhone, this is where I'd start and probably stop. Apple's spec sheet lists the S10 chip, an always-on LTPO display at 1,000 nits, a temperature sensor, sleep apnea notifications and sleep score. The Verge's review was warm about it, and its main complaints were the thick bezels and wanting a bit more battery.",
-      "Speaking of battery, Apple rates it at 18 hours of normal use and 32 in Low Power Mode, so it's a nightly charger. What changed is how fast: Apple says 15 minutes gives about 8 hours of use, and 8 minutes covers a night of sleep tracking. That makes the charge-it-while-you-shower habit easy.",
-      "What you give up against the pricier Series is ECG and blood oxygen. The Verge argued most people get more from the sleep and cycle features than from those two. I agree, with one exception: if a doctor has told you to watch your heart rhythm, spend the extra.",
-      "The linked listing is the GPS 40mm in Midnight with the small/medium band. The 44mm and cellular versions are separate listings.",
+      "Wareable describes the T-Rex 3 as a burly adventure watch. It offers 10 ATM water protection and certification for recreational dives up to 40 metres, and Amazfit promises 27 days of battery life, dropping to 13 days with heavy use.",
+      "In Wareable's own use, daily drain without GPS was roughly 5%, and an hour of dual-frequency GPS tracking cost less than 5%. The reviewer estimated at least 20 hours of GPS tracking, perhaps 25 to 30. Always-on display pushed drain closer to 10% an hour.",
+      "Maps can be viewed during tracking, with back-to-start and off-course alerts. Wareable found GPS tracks close to those of a much pricier Garmin Fenix 8 on outdoor runs. Charging is slow: about 3 hours from flat, with no fast charging.",
+      "There is 26GB of storage for music loaded through the app, but no streaming service sync.",
     ],
-    skip: "you use Android, which can't pair with it at all, or you need ECG or SpO2.",
-    image: IMG,
+    cons: [
+      "Slow charging",
+      "Always-on display drains the battery faster",
+    ],
+    skip: "you want an app-heavy smartwatch with payments and a big app store.",
   },
   {
-    id: "galaxy-watch-7",
-    name: "Samsung Galaxy Watch 7 (40mm, Bluetooth)",
-    label: "Best for Android",
-    url: amz("B0D1YQKDML"),
-    why: "Sapphire glass, dual-frequency GPS and plenty of health sensors.",
+    id: "amazfit-t-rex-3-pro",
+    name: "Amazfit T-Rex 3 Pro",
+    label: "Best premium build",
+    asin: "AE-AMAZFIT-TREX-3-PRO",
+    url: ali("AE-AMAZFIT-TREX-3-PRO"),
+    why: "Titanium build, a sapphire lens, a 3,000-nit AMOLED screen and a built-in flashlight.",
     specs: [
-      ["Works with", "Android, best on Galaxy phones"],
-      ["Battery (maker rating)", "About 30 hours (40mm)"],
-      ["GPS", "Dual-frequency"],
-      ["Case", "40mm, 28.8 g, 5 ATM and IP68"],
+      ["Battery (Amazfit rating)", "25 days regular use, 38 hours accurate GPS"],
+      ["Display", "AMOLED, 3,000 nits, sapphire lens"],
+      ["Build", "Titanium"],
+      ["Extras", "LED flashlight, offline navigation"],
     ],
     body: [
-      "Of the four, this has the most hardware for the money. PhoneArena's spec page lists a 1.3-inch Super AMOLED with sapphire protection, an Exynos W1000 on 3nm, ECG, blood oxygen, a temperature sensor and 5 ATM plus IP68. At 28.8 g it's light.",
-      "The catch is battery. PhoneArena's review of the Watch 7 was headlined as falling short of its battery promises, and the 300mAh cell on the 40mm is small. Plan on charging every night, or at least every second day.",
-      "It's also a 2024 watch. Samsung has since released the Watch 8, and Tom's Guide said it would happily recommend either, with the newer one worth the extra only if you want things like the redesigned case. For the price cap here, the older one is the easy call.",
-      "Some Samsung Health features, like sleep apnea alerts, need a compatible Galaxy phone. The linked model is the 40mm Bluetooth version.",
+      "Wareable calls the T-Rex 3 Pro a hardware triumph with an almost unbelievable spec sheet for less than a Garmin Fenix 8. The Gorilla Glass of the original is replaced by sapphire, which the reviewer welcomed after scratching other Amazfit screens.",
+      "Amazfit claims up to 25 days of regular use, 38 hours in accurate GPS mode and 85 hours in long-life GPS mode, slightly less on the smaller 44mm size. Wareable got 18 days from one charge, including about 14 hours in accurate GPS mode, so the claim was a little optimistic but still strong.",
+      "Notebookcheck's headline highlights offline navigation.",
     ],
-    skip: "you want a week of battery, or you're on a non-Samsung Android phone and care most about the Samsung-only health features.",
-    image: IMG,
+    cons: [
+      "Battery fell short of the advertised figure in Wareable's use",
+    ],
+    skip: "you don't need titanium or sapphire and would rather save money on the T-Rex 3.",
   },
   {
-    id: "garmin-forerunner-165",
-    name: "Garmin Forerunner 165",
-    label: "Best for running",
-    url: amz("B0CT3SGHXL"),
-    why: "Days of battery and real training tools on any phone.",
+    id: "amazfit-bip-max",
+    name: "Amazfit Bip Max",
+    label: "Best budget watch",
+    asin: "AE-AMAZFIT-BIP-MAX",
+    url: ali("AE-AMAZFIT-BIP-MAX"),
+    why: "A big 2.07-inch AMOLED screen, standalone GPS with offline maps and up to 20 days of battery.",
     specs: [
-      ["Works with", "iPhone or Android"],
-      ["Battery (maker rating)", "Up to 11 days; 19 hours GPS"],
-      ["GPS", "Multi-constellation (not multiband)"],
-      ["Case", "43mm, 39 g, 5 ATM"],
+      ["Battery (Amazfit rating)", "Up to 20 days typical use"],
+      ["Display", "2.07-inch AMOLED, 432 x 514, 3,000 nits peak"],
+      ["GPS", "Standalone, offline maps"],
+      ["Battery size", "550mAh"],
     ],
     body: [
-      "This is a runner's watch that happens to tell you the time and show your texts. Garmin rates 11 days in smartwatch mode and 19 hours in GPS-only mode. DC Rainmaker's review notes it drops to roughly 4 days with the always-on display switched on, which is the number I'd plan around if you like a screen that's always lit.",
-      "It has a 1.2-inch AMOLED touchscreen, five physical buttons so you can run with wet or gloved hands, a barometric altimeter and Garmin Pay. DC Rainmaker also flagged the GPS as multi-GNSS but not multiband, so tall-building routes are where a dual-frequency watch like the Galaxy Watch 7 should do better.",
-      "The linked model is the regular 165, not the Music version, so there's no offline Spotify.",
-      "One more thing. Garmin released the Forerunner 70 and 170 in May 2026. The 165 is the older design now, which is a reason to compare live prices before you buy.",
+      "Image Matrix Tech describes the Bip Max as a capable fitness tracker with a big screen rather than a miniature smartphone on your wrist. It lists a 2.07-inch AMOLED screen rated at up to 3,000 nits, and says the screen stays legible in harsh midday sun.",
+      "Battery is the standout. Amazfit rates it at up to 20 days of typical use, and the reviewer says that holds up well in practice. The always-on display cuts battery life significantly.",
+      "It has standalone GPS with offline maps and local audio playback, with no subscription.",
     ],
-    skip: "you want to answer messages from your wrist, run apps, or use offline music. That's a different watch.",
-    image: IMG,
-  },
-  {
-    id: "pixel-watch-3",
-    name: "Google Pixel Watch 3 (41mm, Wi-Fi)",
-    label: "Best for Pixel phones",
-    url: amz("B0D912YVPQ"),
-    why: "Bright screen, Fitbit tracking and clean Wear OS.",
-    specs: [
-      ["Works with", "Android, best on Pixel"],
-      ["Battery (maker rating)", "Up to 24 hours always-on; 36 hours saver"],
-      ["GPS", "Built in"],
-      ["Case", "41mm, about 31 g, 5 ATM and IP68"],
+    cons: [
+      "Always-on display reduces battery life",
+      "Limited smart features compared with phone-brand watches",
     ],
-    body: [
-      "Google's own spec page lists a 307mAh battery, up to 24 hours with the always-on display, and a quick charger that reaches 50 percent in about 24 minutes. The display peaks at 2,000 nits. It carries ECG, SpO2, UWB and a Snapdragon W5 chip running Wear OS.",
-      "The reason to buy one is that it feels like Google's own product: Wallet, Maps and Assistant are all first-party, and the Fitbit side supplies the heart and sleep data. The reason not to is that it's two Pixel Watch generations back now, and Google has already released newer ones.",
-      "The linked listing is the 41mm Wi-Fi model, not LTE and not the 45mm.",
-    ],
-    skip: "you're on an iPhone, or you don't want to charge every night. The Forerunner outlasts it by a wide margin.",
-    image: IMG,
+    skip: "you want apps, payments and calls on your wrist.",
   },
 ];
 
@@ -113,55 +101,50 @@ export default function Page() {
       title={TITLE}
       updated="December 2026"
       description={DESCRIPTION}
-      labels={{ quick: "Short answer", why: "What I make of it", skip: "Not for you if" }}
-      answer="Your phone decides this. On iPhone, buy the Apple Watch SE 3. On Android, the Galaxy Watch 7 gives you the most hardware, and the Pixel Watch 3 makes sense if you own a Pixel. If you run, or you hate charging every night, the Garmin Forerunner 165 works with either phone and lasts days."
+      answer="For most people the Amazfit T-Rex 3 is the smartwatch to look at: rugged, with dual-band GPS, maps and weeks of battery. The T-Rex 3 Pro adds titanium, sapphire and a flashlight, and the Bip Max is the budget pick with a big AMOLED screen."
       intro={[
-        "I haven't worn any of these. What follows comes from the makers' spec sheets and from outlets that did wear them, and I name those where it matters.",
-        "Three of the four aren't the newest in their line, and that's deliberate. Under a $350 cap, last generation is often the sane buy. Apple's Series 12 came out in September 2026 and sits above this budget.",
-        <>
-          If you want recovery and sleep numbers but no screen on your wrist, my{" "}
-          <Link href="/whoop-5-mg-screenless" className={link}>
-            WHOOP 5.0 MG guide
+        "This guide used to compare the Apple Watch SE 3, Galaxy Watch 7, Garmin Forerunner 165 and Pixel Watch 3. I found no genuine brand-store listing for those on AliExpress, so it now covers Amazfit watches sold by Amazfit's own brand stores there. The web address still says under $350, but I no longer promise a price.",
+        "I haven't worn these watches. Details come from Wareable, Notebookcheck and Image Matrix Tech, and I name the source where it matters.",
+      ]}
+      hero={{ src: IMG, alt: "Smartwatches buying guide" }}
+      tableTitle="Three Amazfit watches compared"
+      tableColumns={["Battery (Amazfit rating)", "GPS", "Display"]}
+      products={products.map((product) => ({ ...product, image: IMG }))}
+      labels={{
+        quick: "The short answer",
+        why: "My read",
+        skip: "Not for you if",
+        verdict: "If I had to choose",
+        method: "Where the details come from",
+      }}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          I kept only watches sold by Amazfit's own brand stores on AliExpress. Battery figures are Amazfit's claims unless I say a reviewer measured them. All of it is desk research. More on the process is on the{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
           </Link>{" "}
-          covers that instead.
-        </>,
-      ]}
-      hero={{ src: IMG, alt: "Smartwatches under $350" }}
-      tableTitle="Smartwatches under $350 compared"
-      tableColumns={["Works with", "Battery (maker rating)", "GPS"]}
-      products={products}
-      howWePicked={false}
-      extra={[
-        {
-          id: "battery-reality",
-          heading: "Battery numbers, in plain terms",
-          body: [
-            "Three of these will want a charger every night, and one won't. The Apple, Samsung and Pixel watches are all rated in hours, not days, and both Apple and Google quote quick top-ups. If you wear a watch to sleep, the Garmin is the only one here where you don't have to choose between sleep tracking and a full battery at breakfast.",
-            "None of that matters much if you're fine with a short evening charge. It matters a lot if you're not.",
-          ],
-        },
-      ]}
+          page.
+        </p>
+      }
       buyingGuide={{
-        heading: "Choosing between them",
+        heading: "What to decide first",
         points: [
-          { title: "Phone first", body: "Apple Watch needs an iPhone. Galaxy and Pixel watches need Android and work best with their own brand's phones. The Garmin pairs with both." },
-          { title: "Health sensors", body: "ECG and sleep apnea alerts are screening features and vary by watch and phone. They're useful prompts, not diagnoses." },
-          { title: "GPS or LTE", body: "GPS-only models track a run without your phone. LTE adds calls on the wrist at the cost of a carrier plan. The ones linked here are GPS or Wi-Fi models." },
-          { title: "Fit", body: "Check case size and band length on the listing. A 40mm case sits better on a smaller wrist, and Apple lists wrist fit as 130 to 200mm for the 40mm SE 3." },
+          { title: "Outdoor or everyday?", body: "The T-Rex models are built for hiking, diving and long GPS sessions. The Bip Max is lighter on features and easier on the budget." },
+          { title: "Always-on display", body: "It is convenient, but reviewers found it drains the battery noticeably on both the T-Rex 3 and the Bip Max." },
+          { title: "Phone compatibility", body: "Check the listing and Amazfit pairing requirements for your phone before ordering." },
         ],
       }}
       verdict={[
-        "iPhone: Apple Watch SE 3, no contest at this budget. Android: Galaxy Watch 7, or the Pixel Watch 3 if you've got a Pixel and want the cleanest software.",
-        "If training matters more than apps, skip all three and buy the Forerunner 165.",
+        "The Amazfit T-Rex 3 is my default for outdoor use and long battery life.",
+        "Choose the T-Rex 3 Pro for the tougher build, and the Bip Max if you want a bright screen and long battery for less.",
       ]}
-      faqTitle="Quick questions"
+      faqTitle="Questions people ask before buying"
       faq={[
-        { q: "Can I use an Apple Watch with an Android phone?", a: "No. It only pairs with an iPhone, so Android owners should look at the other three." },
-        { q: "Which one has the best battery?", a: "The Forerunner 165, by far: Garmin rates 11 days in smartwatch mode. The other three need a charge about daily." },
-        { q: "Do I need LTE?", a: "Only if you want calls and data without your phone nearby. GPS models record runs on their own and don't need a plan." },
-        { q: "Are older models still worth buying?", a: "Often, yes, at this budget. Newer versions of the Galaxy Watch, Pixel Watch and Forerunner exist. Compare the live price before you decide." },
+        { q: "How long does the battery last?", a: "Amazfit rates the T-Rex 3 at 27 days, the T-Rex 3 Pro at 25 days of regular use and the Bip Max at up to 20 days. Real use is usually shorter." },
+        { q: "Do these watches have maps?", a: "Yes. Wareable describes maps on the T-Rex 3, and Image Matrix Tech lists offline maps on the Bip Max." },
+        { q: "Can I swim with them?", a: "The T-Rex 3 is rated 10 ATM and certified for recreational dives to 40 metres, according to Wareable. Check the listing for the other models." },
       ]}
-      dealBox={{ productName: "Smartwatches", href: `https://www.amazon.com/s?k=smartwatch&tag=${TAG}` }}
+      topics={["mobile", "travel"]}
     />
   );
 }

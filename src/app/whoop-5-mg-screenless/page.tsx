@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/whoop-5-mg-screenless";
-const URL = "https://www.amazon.com/dp/B0DY2SWV16?tag=gadgetsfindswebsite-20";
+const ASIN = "B0DY2SWV16";
+const URL = ali(ASIN);
 const SEO_TITLE = "WHOOP 5.0/MG: Who Should Buy a Screenless Tracker";
 const DESCRIPTION =
   "WHOOP 5.0/MG with a 12-month membership: who a screenless tracker suits, the difference between the 5.0 and MG bundles, and when a GPS watch is the better buy.";
@@ -53,7 +55,7 @@ export default function Page() {
       labels={{ why: "The case for it", skip: "Hard no if", bestFor: "Pick it for" }}
       answer="You're not really buying a band here. You're renting access to an app, and the band is the key. WHOOP stops working when the membership lapses, so ask yourself first whether you'd still want the daily recovery and sleep numbers a year from now. If you want a screen, maps, or a one-time purchase, a regular GPS watch will treat you better."
       image={{ src: illustrationPath("watch"), alt: "Illustration of a fitness band" }}
-      cta={{ href: URL, note: "Check which device and membership tier this listing includes before you order." }}
+      cta={{ href: URL, asin: ASIN, note: "Check which device and membership tier this listing includes before you order." }}
       bestFor="sleep and recovery trends, with no screen on your wrist"
       glance={[
         ["Screen", "None. Everything lives in the WHOOP app"],

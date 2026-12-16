@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-budget-robot-vacuums-under-300";
 const SEO_TITLE = "Best Cheap Robot Vacuums Under $300 (2026)";
 const TITLE = "Best Robot Vacuums Under $300 in 2026: Budget Picks";
 const DESCRIPTION =
   "The best cheap robot vacuums under $300 in 2026: Roborock Q7 L5 with LiDAR, eufy C10 with a self-empty dock, and the Lefant M210 Pro. Check today's price.";
 const IMG = illustrationPath("vacuum");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -24,7 +23,8 @@ const products: RoundupProduct[] = [
     id: "roborock-q7-l5",
     name: "Roborock Q7 L5",
     label: "Best overall",
-    url: amz("B0F3337BV7"),
+    asin: "B0F3337BV7",
+    url: ali("B0F3337BV7"),
     why: "Real LiDAR mapping and a mop pad at a budget price.",
     specs: [
       ["Navigation", "LiDAR, saves multiple floor maps"],
@@ -35,7 +35,7 @@ const products: RoundupProduct[] = [
     body: [
       "If you're going to spend under $300, this is the one I'd choose first. The deciding feature is the LiDAR. Roborock's page calls it PreciSense LiDAR navigation, and in practice that means a map, straight cleaning rows, room schedules and no-go zones in the app. Cheaper robots without it bump around and miss strips of floor.",
       "Roborock rates the suction at 8,000Pa and says both brushes are anti-tangle, with the side brush at 0% hair tangling in its own testing. Treat that as a marketing claim. The part I find more interesting is the combined dustbin and water tank: you empty and refill in one trip, which is convenient and also means the two jobs share a small module.",
-      "The mop is a drag pad. It wipes dust and light marks. It won't scrub dried-on spills the way a spinning mop on a pricier station does. The robot weighs 7.28 pounds and stands 3.89 inches tall, so check your furniture clearance. The listing I link is sold by Roborock and shipped by Amazon.",
+      "The mop is a drag pad. It wipes dust and light marks. It won't scrub dried-on spills the way a spinning mop on a pricier station does. The robot weighs 7.28 pounds and stands 3.89 inches tall, so check your furniture clearance.",
     ],
     skip: "emptying a bin every day or two will annoy you. There's no self-empty dock, so look at the eufy C10.",
     image: IMG,
@@ -44,7 +44,8 @@ const products: RoundupProduct[] = [
     id: "eufy-c10",
     name: "eufy C10 with self-empty station",
     label: "Best self-empty",
-    url: amz("B0GD1XTMFN"),
+    asin: "B0GD1XTMFN",
+    url: ali("B0GD1XTMFN"),
     why: "A dock that empties the robot, at a price that doesn't break $300.",
     specs: [
       ["Navigation", "Point laser and multi-infrared"],
@@ -64,7 +65,8 @@ const products: RoundupProduct[] = [
     id: "lefant-m210-pro",
     name: "Lefant M210 Pro",
     label: "Best under $100",
-    url: amz("B0CYL7273B"),
+    asin: "B0CYL7273B",
+    url: ali("B0CYL7273B"),
     why: "Cheapest robot on the page, and the slimmest at 2.99 inches.",
     specs: [
       ["Navigation", "Infrared sensors, no map"],
@@ -119,7 +121,7 @@ export default function Page() {
           id: "older-models",
           heading: "Whatever happened to the eufy G30 and Roomba 600?",
           body: [
-            "Older guides still recommend the eufy RoboVac G30 and the iRobot Roomba 600 series. Neither has LiDAR. When I looked, I couldn't find a current new listing for the G30 on Amazon, and the Roomba 600 series was mostly renewed units. For similar money, the Q7 L5 maps and mops.",
+            "Older guides still recommend the eufy RoboVac G30 and the iRobot Roomba 600 series. Neither has LiDAR. When I looked, I couldn't find a current new listing for the G30, and the Roomba 600 series was mostly renewed units. For similar money, the Q7 L5 maps and mops.",
           ],
         },
         {
@@ -159,7 +161,6 @@ export default function Page() {
         { q: "Can a robot under $300 mop?", a: "The Roborock Q7 L5 can, with a damp pad. That's enough for light work on hard floors, nothing more." },
       ]}
       topics={["home", "deals"]}
-      dealBox={{ productName: "Robot Vacuums Under $300", href: `https://www.amazon.com/s?k=robot+vacuum+under+300&tag=${TAG}` }}
     />
   );
 }

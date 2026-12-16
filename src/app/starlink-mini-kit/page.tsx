@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/starlink-mini-kit";
-const URL = "https://www.amazon.com/dp/B0DH3PLZ6N?tag=gadgetsfindswebsite-20";
+const ASIN = "B0DH3PLZ6N";
+const URL = ali(ASIN);
 const SEO_TITLE = "STARLINK Mini Kit: Who It Suits and How to Power It";
 const DESCRIPTION =
   "STARLINK Mini Kit: who it suits, how long it runs on a power station, what the service plan means, and when a Standard Starlink or home mesh Wi-Fi is the better buy.";
@@ -53,7 +55,7 @@ export default function Page() {
       labels={{ why: "Why the Mini, not the big dish", skip: "Not for you if", bestFor: "Made for" }}
       answer="The Mini is a travel dish. That's the whole pitch. It's small enough for a backpack, it has the Wi-Fi router built in, and it sips power compared with the bigger Starlink kits. If your internet needs are at a fixed address, I'd look at the Standard kit or a wired line first. And remember the kit doesn't come with service: you pay Starlink separately for a plan."
       image={{ src: illustrationPath("gadget"), alt: "Illustration of a compact satellite dish" }}
-      cta={{ href: URL, note: "Hardware only. Starlink service is bought from Starlink." }}
+      cta={{ href: URL, asin: ASIN, note: "Hardware only. Starlink service is bought from Starlink." }}
       bestFor="vans, boats, cabins and trips where nothing else gets a signal"
       glance={[
         ["Size and weight", "298.5 x 259 x 38.5 mm, 1.10 kg (1.16 kg with kickstand)"],

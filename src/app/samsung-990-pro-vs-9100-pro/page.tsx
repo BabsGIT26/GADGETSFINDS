@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { LivePrice } from "@/components/common/AmazonMedia";
+import { ali, isAliExpressUrl } from "@/lib/aliexpress";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import { CTA } from "@/lib/layout";
@@ -9,12 +9,12 @@ const PATH = "/samsung-990-pro-vs-9100-pro";
 const SEO_TITLE = "Samsung 990 PRO vs 9100 PRO in 2026";
 const TITLE = "Samsung 990 PRO vs 9100 PRO: Which SSD Should You Buy?";
 const DESCRIPTION =
-  "Samsung 990 PRO versus 9100 PRO: PCIe 4.0 vs 5.0 speeds, motherboard slots, PS5 use, and who should buy which drive. Check today's live price on Amazon.";
+  "Samsung 990 PRO versus 9100 PRO: PCIe 4.0 vs 5.0 speeds, motherboard slots, PS5 use, and who should buy which drive. See the seller's listing for the current price.";
 
 const PRO990_ASIN = "B0BHJJ9Y77";
 const PRO9100_ASIN = "B0DX2DPJZ5";
-const PRO990_URL = "https://www.amazon.com/dp/B0BHJJ9Y77?tag=gadgetsfindswebsite-20";
-const PRO9100_URL = "https://link.amazon/B0gbSX8yj";
+const PRO990_URL = ali(PRO990_ASIN);
+const PRO9100_URL = ali(PRO9100_ASIN);
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -27,11 +27,11 @@ export async function generateMetadata(): Promise<Metadata> {
 });
 }
 
-function PriceAndLink({ href, asin, label }: { href: string; asin: string; label: string }) {
+function PriceAndLink({ href, label }: { href?: string; label: string }) {
+  if (!isAliExpressUrl(href)) return null;
   return (
     <div className="my-4">
-      <LivePrice url={href} asin={asin} className="mb-3" />
-      <a href={href} rel="sponsored nofollow noopener" className={CTA}>
+      <a href={href} target="_blank" rel="sponsored nofollow noopener" className={CTA}>
         {label}
       </a>
     </div>
@@ -113,16 +113,16 @@ export default function Page() {
         {
           heading: "Capacity, model numbers and listings",
           body: [
-            "The 2TB 9100 PRO I track is model MZ-VAP2T0BW (the Amazon listing may show MZ-VAP2T0B/AM). Samsung's page for it lists a maximum 80.15 x 22.15 x 2.38 mm size and 9.0 g weight. Confirm the model number matches before you pay, because Amazon titles for SSDs are messy.",
+            "The 2TB 9100 PRO I track is model MZ-VAP2T0BW (a listing may show MZ-VAP2T0B/AM). Samsung's page for it lists a maximum 80.15 x 22.15 x 2.38 mm size and 9.0 g weight. Confirm the model number matches before you pay, because listing titles for SSDs are messy.",
             "A '2TB' drive formats to roughly 1.86TB in Windows. That's a difference in how terabytes are counted, not a defect.",
           ],
         },
         {
           heading: "Live prices",
           body: [
-            "Prices come from Amazon's data with a timestamp. If one is missing, the data is stale or wasn't returned, but the button still opens the listing.",
-            <PriceAndLink key="990" href={PRO990_URL} asin={PRO990_ASIN} label="Check the Samsung 990 PRO 2TB on Amazon" />,
-            <PriceAndLink key="9100" href={PRO9100_URL} asin={PRO9100_ASIN} label="Check the Samsung 9100 PRO 2TB on Amazon" />,
+            "I don't show prices because they change daily. The button opens the seller's listing, where you can check the price and the exact model number.",
+            <PriceAndLink key="990" href={PRO990_URL} label="Check the Samsung 990 PRO 2TB on AliExpress" />,
+            <PriceAndLink key="9100" href={PRO9100_URL} label="Check the Samsung 9100 PRO 2TB on AliExpress" />,
           ],
         },
         {

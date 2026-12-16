@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/iphone-18-pro-max";
-const URL = "https://link.amazon/B016R4EFR";
 const ASIN = "B0HJHXTRFQ";
+const URL = ali(ASIN);
 const SEO_TITLE = "iPhone 18 Pro Max 512GB Review";
 const TITLE = "iPhone 18 Pro Max (Black, 512GB, Unlocked)";
 const DESCRIPTION =

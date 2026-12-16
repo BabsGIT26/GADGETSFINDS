@@ -56,7 +56,7 @@ const UnifiedSearchInteractive = () => {
     imageAlt: 'Silver MacBook Pro laptop with glowing Apple logo',
     features: ['M4 Max Chip', '64GB RAM', '2TB SSD', 'Liquid Retina XDR'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=MacBook+Pro+16+M4+Max&tag=gadgetsfindswebsite-20',
+    affiliateLink: '',
     type: 'product'
   },
   {
@@ -68,7 +68,7 @@ const UnifiedSearchInteractive = () => {
     imageAlt: 'Sleek black iPhone with triple camera system',
     features: ['A18 Pro Chip', '8GB RAM', 'Titanium Design', 'ProMotion 120Hz'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=iPhone+16+Pro+Max&tag=gadgetsfindswebsite-20',
+    affiliateLink: '',
     type: 'product'
   },
   {
@@ -79,7 +79,7 @@ const UnifiedSearchInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_11524cc20-1772392472210.png",
     imageAlt: 'Samsung smartphone with curved edge display',
     features: ['Snapdragon 8 Gen 4', '12GB RAM', '200MP Camera', 'S Pen Support'],
-    affiliateLink: 'https://www.amazon.com/s?k=Samsung+Galaxy+S26+Ultra&tag=gadgetsfindswebsite-20',
+    affiliateLink: '',
     type: 'product'
   }];
 
@@ -139,7 +139,7 @@ const UnifiedSearchInteractive = () => {
           Unified Search
         </h1>
         <p className="text-muted-foreground text-lg">
-          Search the gadgets we cover, then check the current price on Amazon
+          Search the gadgets we cover, then open the full guide before you buy
         </p>
       </div>
 

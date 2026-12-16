@@ -3,9 +3,11 @@ import ProductArticle from "@/components/common/ProductArticle";
 import CommentSection from "@/components/comments/CommentSection";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/samsung-65-s85h-oled-article";
-const URL = "https://www.amazon.com/dp/B0GQ6YWP33?tag=gadgetsfindswebsite-20";
+const ASIN = "B0GQ6YWP33";
+const URL = ali(ASIN);
 const SEO_TITLE = "Samsung S85H 65-Inch OLED TV: Worth It?";
 const TITLE = "Samsung S85H 65-Inch OLED TV (2026): Is It Worth Buying?";
 const DESCRIPTION =
@@ -55,7 +57,7 @@ export default function Page() {
       topics={["gaming", "home"]}
       answer="Yes, with a condition: your room can't be a bright one. The S85H is Samsung's entry OLED for 2026, and in a dim or moderately lit room it gives you perfect blacks, four HDMI 2.1 ports and very low input lag. In a sunny room it struggles, and there's no Dolby Vision. If you watch mostly in the evening, it's an easy recommendation."
       image={{ src: illustrationPath("tv"), alt: "Samsung S85H 65-inch OLED TV" }}
-      cta={{ href: URL, note: "Model QN65S85HAEXZA. Check that the listing says 65-inch S85H (2026); price and stock change." }}
+      cta={{ href: URL, asin: ASIN, note: "Model QN65S85HAEXZA. Check that the listing says 65-inch S85H (2026); price and stock change." }}
       bestFor="Movies and console gaming in a dim or average room"
       glance={[
         ["Panel", "WOLED, 4K (3840 x 2160), glossy finish, 120Hz native"],

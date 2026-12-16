@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/olight-imini-2-flashlight";
-const AMAZON = "https://www.amazon.com/OLIGHT-Rechargeable-Keychain-Flashlight-Emergencies/dp/B0C54ZH8WW?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0C54ZH8WW";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/flashlight.svg",
   "category": "EDC",
   "name": "OLIGHT imini 2 Rechargeable Keychain Light",

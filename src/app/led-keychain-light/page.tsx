@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/led-keychain-light";
-const AMAZON = "https://www.amazon.com/dp/B0B74V4861?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0B74V4861";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/flashlight.svg",
   "category": "EDC",
   "name": "RovyVon Aurora A8 Keychain Flashlight (4th gen)",
@@ -69,7 +71,7 @@ const DATA: ProductGuideData = {
     ],
     [
       "Charge time",
-      "About 60 minutes (Amazon listing)"
+      "About 60 minutes (seller's listing)"
     ],
     [
       "Size and weight",
@@ -88,7 +90,7 @@ const DATA: ProductGuideData = {
       "One button, electronic lockout (5 quick clicks)"
     ]
   ],
-  "specsNote": "From RovyVon's Aurora A8 G4 page and the Amazon listing for the version linked here. Output and runtime are RovyVon's figures and vary with the sidelight configuration. I couldn't find independent runtime tests.",
+  "specsNote": "From RovyVon's Aurora A8 G4 page and the seller's listing. Output and runtime are RovyVon's figures and vary with the sidelight configuration. I couldn't find independent runtime tests.",
   "strengths": [
     [
       "Properly bright",
@@ -126,7 +128,7 @@ const DATA: ProductGuideData = {
     ],
     [
       "No cable included",
-      "Per the Amazon listing."
+      "Per the seller's listing."
     ],
     [
       "Runtime claim is the maker's",
@@ -177,7 +179,7 @@ const DATA: ProductGuideData = {
     },
     {
       "q": "Does the cable come with it?",
-      "a": "The Amazon listing says no."
+      "a": "The seller's listing says no."
     }
   ],
   "sources": [
@@ -188,7 +190,7 @@ const DATA: ProductGuideData = {
   ],
   "details": [
     "The 650 lumens won't last. A light this small can't shed the heat, so it steps down quickly. For most things you'll use Low or Medium, and High is a glance across a car park. That's normal for a 330mAh battery. The listing's momentary-on is handy: hold the button for instant high, let go and it's off.",
-    "RovyVon sells the A8 in three sidelight layouts, UV/Red/Warm, Warm/UV/Warm, and Amber/Red/Blue, and two front LEDs. The Amazon listing says red, white and UV. Check the variant on whatever listing you click. They're alternatives, not all on one unit. RovyVon also notes the high-CRI front LED is 4000K, CRI 95 or above, and less bright than the cool-white version.",
+    "RovyVon sells the A8 in three sidelight layouts, UV/Red/Warm, Warm/UV/Warm, and Amber/Red/Blue, and two front LEDs. One seller's listing says red, white and UV. Check the variant on whatever listing you click. They're alternatives, not all on one unit. RovyVon also notes the high-CRI front LED is 4000K, CRI 95 or above, and less bright than the cool-white version.",
     "Lockout is the feature I'd use first. Five quick clicks locks the button, and the light blinks twice. A key-ring light that switches on in a pocket is a flat battery by lunchtime. The listing also says that plugging in a USB-C cable unlocks it."
   ]
 };

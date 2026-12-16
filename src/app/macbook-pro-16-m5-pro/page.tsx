@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/macbook-pro-16-m5-pro";
-const URL = "https://www.amazon.com/dp/B0GR1DS3YP?tag=gadgetsfindswebsite-20";
 const ASIN = "B0GR1DS3YP";
+const URL = ali(ASIN);
 const SEO_TITLE = "MacBook Pro 16 M5 Pro 24GB";
 const TITLE = "MacBook Pro 16 M5 Pro";
 const DESCRIPTION =

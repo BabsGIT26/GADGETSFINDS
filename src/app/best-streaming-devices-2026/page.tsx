@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-streaming-devices-2026";
 const SEO_TITLE = "Best Streaming Devices (2026): Roku, Fire TV, Google, Apple";
 const TITLE = "Best Streaming Devices in 2026: Roku, Fire TV, Google TV and Apple TV Compared";
 const DESCRIPTION =
   "The best streaming devices in 2026: Roku Streaming Stick Plus for most TVs, Fire TV Stick 4K Plus and 4K Max for Alexa homes, Google TV Streamer for smart homes, the new Apple TV 4K for iPhone owners, and Roku Ultra for home theaters.";
 const IMG = illustrationPath("streaming");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -24,7 +23,8 @@ const products: RoundupProduct[] = [
     id: "roku-streaming-stick-plus",
     name: "Roku Streaming Stick Plus (2025)",
     label: "Best overall",
-    url: amz("B0DXY833HV"),
+    asin: "B0DXY833HV",
+    url: ali("B0DXY833HV"),
     why: "A finger-sized 4K HDR stick that runs off the TV's own USB port.",
     specs: [
       ["Video", "4K HDR (no Dolby Vision)"],
@@ -48,7 +48,8 @@ const products: RoundupProduct[] = [
     id: "fire-tv-stick-4k-plus",
     name: "Amazon Fire TV Stick 4K Plus",
     label: "Best value with Dolby Vision",
-    url: amz("B0F7Z4QZTT"),
+    asin: "B0F7Z4QZTT",
+    url: ali("B0F7Z4QZTT"),
     why: "Dolby Vision, HDR10+ and Atmos on Wi-Fi 6, with the older Android-based Fire OS.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
@@ -70,7 +71,8 @@ const products: RoundupProduct[] = [
     id: "fire-tv-stick-4k-max",
     name: "Amazon Fire TV Stick 4K Max (2nd gen)",
     label: "Best for Alexa homes",
-    url: amz("B0BP9SNVH9"),
+    asin: "B0BP9SNVH9",
+    url: ali("B0BP9SNVH9"),
     why: "Wi-Fi 6E, 16GB of storage and an art mode, still on Fire OS.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
@@ -90,7 +92,8 @@ const products: RoundupProduct[] = [
     id: "google-tv-streamer",
     name: "Google TV Streamer (4K)",
     label: "Best for smart homes",
-    url: amz("B0D8WJYSF9"),
+    asin: "B0D8WJYSF9",
+    url: ali("B0D8WJYSF9"),
     why: "A box with gigabit Ethernet, 32GB, Dolby Vision and a Thread border router.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+, HLG"],
@@ -114,7 +117,8 @@ const products: RoundupProduct[] = [
     id: "apple-tv-4k-4th-gen",
     name: "Apple TV 4K (4th generation, 2026)",
     label: "Best for iPhone owners",
-    url: amz("B0HMX69N2K"),
+    asin: "B0HMX69N2K",
+    url: ali("B0HMX69N2K"),
     why: "The best-regarded box here, with a clean interface, Wi-Fi 7 and 128GB.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10, HDR10+"],
@@ -136,7 +140,8 @@ const products: RoundupProduct[] = [
     id: "roku-ultra",
     name: "Roku Ultra (2024)",
     label: "Best for home theaters",
-    url: amz("B0DF44RTTP"),
+    asin: "B0DF44RTTP",
+    url: ali("B0DF44RTTP"),
     why: "Roku's top player: Dolby Vision, Atmos, Wi-Fi 6, Ethernet and a rechargeable backlit remote.",
     specs: [
       ["Video", "4K Dolby Vision, HDR10+, HLG"],
@@ -255,7 +260,6 @@ export default function Page() {
         { q: "Do I need to buy an HDMI cable?", a: "Not for the sticks or the Roku Ultra. Google says its Streamer needs an HDMI 2.1 cable sold separately, so add one." },
       ]}
       topics={["home", "gaming"]}
-      dealBox={{ productName: "Streaming Devices", href: `https://www.amazon.com/s?k=4k+streaming+device&tag=${TAG}` }}
     />
   );
 }

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 import type { Product } from './ProductCard';
+import { ALIEXPRESS_BUTTON, isAliExpressUrl } from '@/lib/aliexpress';
 
 interface ComparisonTableProps {
   products: Product[];
@@ -170,16 +171,18 @@ const ComparisonTable = ({ products, onRemove, onClear }: ComparisonTableProps) 
                   </td>
                   {products.map((product) => (
                     <td key={product.id} className="p-4">
-                      <p className="text-[11px] text-muted-foreground mb-2">
-                        Affiliate link: we may earn a commission if you buy through this link.
-                      </p>
-                      <a
-                        href={product.affiliateLink}
-                        rel="sponsored nofollow noopener"
-                        className={`block w-full px-4 py-2 rounded-md text-sm font-semibold text-center transition-colors bg-primary text-primary-foreground hover:bg-primary/90`}
-                      >
-                        Check price on Amazon · Affiliate link
-                      </a>
+                      {isAliExpressUrl(product.affiliateLink) ? (
+                        <a
+                          href={product.affiliateLink}
+                          target="_blank"
+                          rel="sponsored nofollow noopener"
+                          className={`block w-full px-4 py-2 rounded-md text-sm font-semibold text-center transition-colors bg-primary text-primary-foreground hover:bg-primary/90`}
+                        >
+                          {ALIEXPRESS_BUTTON}
+                        </a>
+                      ) : (
+                        <span className="text-xs text-muted-foreground">No store link</span>
+                      )}
                     </td>
                   ))}
                 </tr>

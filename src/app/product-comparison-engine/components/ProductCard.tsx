@@ -1,4 +1,4 @@
-import { resolveAmazonAffiliateUrl } from '@/lib/amazon-affiliate';
+import { ALIEXPRESS_BUTTON, isAliExpressUrl } from '@/lib/aliexpress';
 import AppImage from '@/components/ui/AppImage';
 import Icon from '@/components/ui/AppIcon';
 
@@ -21,7 +21,7 @@ interface ProductCardProps {
 }
 
 const ProductCard = ({ product, onCompare, isComparing }: ProductCardProps) => {
-  const affiliateHref = resolveAmazonAffiliateUrl(product.name, product.affiliateLink);
+  const hasStoreLink = isAliExpressUrl(product.affiliateLink);
 
   return (
     <div className="bg-card rounded-lg border border-border hover:shadow-lg transition-all duration-300 overflow-hidden group">
@@ -39,12 +39,14 @@ const ProductCard = ({ product, onCompare, isComparing }: ProductCardProps) => {
         </div>
         <div className="flex flex-wrap gap-1">{product.features.slice(0, 3).map((feature, index) => <span key={index} className="px-2 py-1 bg-muted text-muted-foreground text-xs rounded">{feature}</span>)}</div>
         <div className="pt-3 border-t border-border">
-          <p className="text-xs text-muted-foreground mb-2">Check the current price on Amazon.</p>
-          <p className="text-[11px] text-muted-foreground mb-2">Affiliate link: we may earn a commission if you buy through this link.</p>
           <div className="flex items-center space-x-2">
-            <a href={affiliateHref} rel="sponsored nofollow noopener" className={`flex-1 px-4 py-2 rounded-md text-sm font-semibold text-center transition-colors bg-primary text-primary-foreground hover:bg-primary/90`}>
-              Check price on Amazon · Affiliate link
-            </a>
+            {hasStoreLink ? (
+              <a href={product.affiliateLink} target="_blank" rel="sponsored nofollow noopener" className={`flex-1 px-4 py-2 rounded-md text-sm font-semibold text-center transition-colors bg-primary text-primary-foreground hover:bg-primary/90`}>
+                {ALIEXPRESS_BUTTON}
+              </a>
+            ) : (
+              <span className="flex-1 text-xs text-muted-foreground">Compare it here, then read the full guide.</span>
+            )}
             <button className="p-2 border border-border rounded-md hover:bg-muted transition-colors" aria-label="Save product"><Icon name="BookmarkIcon" size={18} variant="outline" /></button>
           </div>
         </div>

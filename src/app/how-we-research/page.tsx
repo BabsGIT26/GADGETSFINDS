@@ -6,7 +6,7 @@ import Footer from '@/app/homepage/components/Footer';
 export const metadata: Metadata = {
   title: 'How We Research and Choose Products | Gadgets Finds',
   description:
-    'How Gadgets Finds picks the gadgets in its guides: specs, Amazon listing checks, owner reviews, expert reviews, and what we do not claim to have tested.',
+    'How Gadgets Finds picks the gadgets in its guides: specs, AliExpress listing checks, owner reviews, expert reviews, and what we do not claim to have tested.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: { canonical: 'https://www.gadgets-finds.com/how-we-research' },
   openGraph: {
@@ -26,11 +26,11 @@ const STEPS = [
   },
   {
     title: '2. Read the maker’s specs',
-    body: 'We take battery, suction, screen, storage, weight, and ports from the manufacturer’s own spec pages and the Amazon listing. When the two disagree, we say so or use the more conservative number.',
+    body: 'We take battery, suction, screen, storage, weight, and ports from the manufacturer’s own spec pages and the AliExpress listing. When the two disagree, we say so or use the more conservative number.',
   },
   {
-    title: '3. Check the exact Amazon listing',
-    body: 'We link to a specific listing (ASIN), not a search, wherever one clear match exists. Before a product goes into a guide we check that the listing is sold new, is in stock, and is the model we describe. We avoid renewed or used listings unless the guide says so clearly.',
+    title: '3. Check the exact AliExpress listing',
+    body: 'We link to a specific listing, not a search, wherever one genuine match exists, and we prefer the brand’s own official store. Before a product goes into a guide we check that the listing is sold new and is the exact model we describe. When we cannot find a genuine listing of that model, we leave the button out instead of linking to a look-alike.',
   },
   {
     title: '4. Read owner and expert reviews',
@@ -53,7 +53,7 @@ export default function HowWeResearchPage() {
       <main className="container mx-auto px-4 pb-12 max-w-3xl site-pad-top">
         <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">How we research and choose products</h1>
         <p className="text-muted-foreground mb-10 text-lg leading-relaxed">
-          Gadgets Finds writes buying guides for gadgets sold on Amazon. The guides are written and edited by{' '}
+          Gadgets Finds writes buying guides for gadgets sold on AliExpress. The guides are written and edited by{' '}
           <Link href="/about-us#author" className="text-primary underline">Babacar Diop</Link>. This page explains how a
           product gets into a guide, and what we do and do not claim.
         </p>
@@ -71,14 +71,14 @@ export default function HowWeResearchPage() {
             <li>Our guides are research, not hands-on or lab tests, and we do not say a product was tested when it was not.</li>
             <li>We do not invent star ratings, test scores, or reviewer names.</li>
             <li>Many pages use simple illustrations instead of product photos. Those images are marked as illustrations.</li>
-            <li>When we show an Amazon price, it comes from Amazon's Creators API, with the time we fetched it (in UTC) and Amazon's price disclaimer. If that data is more than 24 hours old, we hide the price and leave the link to the listing.</li>
+            <li>We do not show prices. The price, shipping and stock are on the AliExpress listing, so check them there before you buy.</li>
           </ul>
         </section>
 
         <section className="mb-8">
           <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">How we make money</h2>
           <p className="text-muted-foreground leading-relaxed">
-            We earn a commission when you buy through our Amazon links, at no extra cost to you.
+            We may earn a commission when you buy through our AliExpress links, at no extra cost to you.
             Brands do not pay to be included, and commissions do not decide which product we
             recommend. Read the full <Link href="/affiliate-disclosure" className="text-primary underline">Affiliate Disclosure</Link>.
           </p>

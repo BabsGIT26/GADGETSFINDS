@@ -139,10 +139,7 @@ const Footer = () => {
                 {isHydrated ? `© ${currentYear}` : '© 2026'} Best Gadgets Finds LLC. All rights reserved.
               </p>
               <p className="text-brand-text-secondary text-xs mt-2 max-w-xl">
-                As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
-              </p>
-              <p className="text-brand-text-secondary text-xs mt-2 max-w-xl">
-                Certain content that appears on this site comes from Amazon. This content is provided &lsquo;as is&rsquo; and is subject to change or removal at any time.
+                As an AliExpress affiliate, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.
               </p>
           </div>
         </div>

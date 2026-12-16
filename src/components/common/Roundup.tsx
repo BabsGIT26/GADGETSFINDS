@@ -6,9 +6,10 @@ import GuideFaq, { type FaqItem } from "@/components/common/GuideFaq";
 import ArticleJsonLd from "@/components/common/ArticleJsonLd";
 import Byline from "@/components/common/Byline";
 import TopPicks from "@/components/common/TopPicks";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
+import AliExpressDealBox from "@/components/common/AliExpressDealBox";
+import { ALIEXPRESS_BUTTON, ALIEXPRESS_DISCLOSURE, isAliExpressUrl } from "@/lib/aliexpress";
 import { HeroImage } from "@/components/common/Media";
-import { LivePrice, PriceDisclaimer, ProductPhoto, amazonItemFor } from "@/components/common/AmazonMedia";
+import { ProductPhoto, amazonItemFor } from "@/components/common/AmazonMedia";
 import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, P, PAGE, UL } from "@/lib/layout";
 
 export type RoundupProduct = {
@@ -17,9 +18,11 @@ export type RoundupProduct = {
   name: string;
   /** "Best for" label, used in Quick picks, the table and the review. */
   label: string;
-  /** Full Amazon URL with the page's tag. Leave out when no verified listing exists. */
+  /** AliExpress item URL from ali(). Leave out when no genuine same-model listing exists. */
   url?: string;
-  /** ASIN of the exact product, used only for its Amazon photo when there is no buy link. */
+  /** Catalog ID of the product. Its saved photo is used, and the link comes from ali(asin). */
+  asin?: string;
+  /** Catalog ID used only for the photo when the product has no buy link. */
   photoAsin?: string;
   /** One line for the Quick picks box. */
   why: string;
@@ -93,10 +96,10 @@ export default async function Roundup({
   faqTitle?: string;
   description: string;
   picksNote?: string;
-  /** Optional Amazon search box at the end, e.g. for more options. */
-  dealBox?: { productName: string; href: string };
+  /** Optional store box at the end. Renders only with an AliExpress item URL. */
+  dealBox?: { productName: string; href?: string };
   topics?: Topic[];
-  /** Small gray labels instead of yellow pills that match the Amazon button. */
+  /** Small gray labels instead of yellow pills that match the store button. */
   plainLabels?: boolean;
   /** Hide the "specs from maker pages" line and the lead paragraph. */
   hideDeck?: boolean;
@@ -110,17 +113,12 @@ export default async function Roundup({
   labels?: { why?: string; buy?: string; skip?: string; verdict?: string; method?: string; quick?: string };
 }) {
   // The generic hero illustration is dropped once real product photos are on the page.
-  const items = await Promise.all(products.map((product) => amazonItemFor({ url: product.url })));
-  const photoItems = await Promise.all(products.map((product) => amazonItemFor({ asin: product.photoAsin, url: product.url })));
+  const photoItems = await Promise.all(products.map((product) => amazonItemFor({ asin: product.photoAsin ?? product.asin })));
   const photoCount = photoItems.filter((item) => item?.image).length;
-  const anyTablePrice = products.some((product, index) => {
-    const item = items[index];
-    return Boolean(product.url && item && (item.price || item.availability === "OUT_OF_STOCK"));
-  });
   const picks = products
-    .filter((product) => product.url)
+    .filter((product) => isAliExpressUrl(product.url))
     .slice(0, 3)
-    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, photoAsin: product.photoAsin, image: product.image, anchor: product.id }));
+    .map((product) => ({ label: product.label, name: product.name, why: product.why, url: product.url!, photoAsin: product.photoAsin ?? product.asin, image: product.image, anchor: product.id }));
   return (
     <>
       <Header />
@@ -129,7 +127,7 @@ export default async function Roundup({
       <article>
         <div className={CONTAINER}>
           <p className={DISCLOSURE}>
-            <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
+            <span className="text-red-600 font-semibold">Disclosure:</span> {ALIEXPRESS_DISCLOSURE}
           </p>
           <p className={EYEBROW}>{eyebrow}</p>
           <h1 className={titleClassName ?? H1}>{title}</h1>
@@ -162,7 +160,6 @@ export default async function Roundup({
                       {column}
                     </th>
                   ))}
-                  <th className="p-3 font-semibold">Price</th>
                 </tr>
               </thead>
               <tbody>
@@ -181,16 +178,12 @@ export default async function Roundup({
                           {specs[column] ?? "—"}
                         </td>
                       ))}
-                      <td className="p-3 text-muted-foreground">
-                        {product.url ? <LivePrice url={product.url} compact /> : "—"}
-                      </td>
                     </tr>
                   );
                 })}
               </tbody>
             </table>
           </div>
-          {anyTablePrice ? <PriceDisclaimer className="mt-3 mb-2" /> : null}
           <p className="text-xs text-muted-foreground mb-8">
             We did not lab-test these products and do not publish star ratings or scores. Check the live price, seller and
             stock on the listing before you buy.
@@ -202,7 +195,7 @@ export default async function Roundup({
                 {index + 1}. {product.name}
               </h2>
               <div className={CARD}>
-                <ProductPhoto url={product.url} asin={product.photoAsin} fallback={product.image} alt={product.name} />
+                <ProductPhoto asin={product.photoAsin ?? product.asin} fallback={product.image} alt={product.name} />
                 <p className="mb-4">
                   <span
                     className={
@@ -264,19 +257,19 @@ export default async function Roundup({
                   </>
                 ) : null}
                 {product.note ? <p className="text-sm text-muted-foreground italic mb-4">{product.note}</p> : null}
-                {product.url ? <LivePrice url={product.url} className="mb-3" /> : null}
-                {product.url ? (
+                {isAliExpressUrl(product.url) ? (
                   <a
-                    href={goHref(product.url)}
+                    href={goHref(product.url!)}
+                    target="_blank"
                     rel="sponsored nofollow noopener"
-                    aria-label={`Check today's price for ${product.name}`}
+                    aria-label={`Check the price of ${product.name} on AliExpress`}
                     className={`${CTA} mt-2`}
                   >
-                    Check today's price
+                    {ALIEXPRESS_BUTTON}
                   </a>
                 ) : (
                   <p className="text-sm text-muted-foreground italic">
-                    No Amazon button: we could not confirm a current new listing for this one.
+                    No store button: we could not find a genuine listing of this exact model on AliExpress.
                   </p>
                 )}
               </div>
@@ -341,7 +334,7 @@ export default async function Roundup({
 
           <GuideFaq items={faq} title={faqTitle} />
           <RelatedGuides current={path} topics={topics} />
-          {dealBox ? <AmazonDealBox productName={dealBox.productName} href={dealBox.href} /> : null}
+          {dealBox ? <AliExpressDealBox productName={dealBox.productName} href={dealBox.href} /> : null}
         </div>
       </article>
       </main>

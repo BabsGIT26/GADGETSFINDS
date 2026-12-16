@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/outlet-extender-stick";
-const AMAZON = "https://www.amazon.com/Extender-Stick-360%C2%B0-Rotating-Adjustable-Protection/dp/B0H3P79YX2?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0H3P79YX2";
+const URL = ali(ASIN);
 const SEO_TITLE = "Outlet Extender Stick for Behind a Couch";
 const TITLE = "Outlet Extender Stick for Behind a Couch: Reach Hidden Outlets";
 const DESCRIPTION =
@@ -28,7 +30,7 @@ export default function Page() {
       labels={{ why: "Why it's handy", skip: "Don't use one for", bestFor: "Good for" }}
       answer="You know the outlet: dead center behind the sofa, or pinned under a bed frame, and you've been unplugging the lamp to charge your phone because you can't be bothered to shove the furniture. An extender stick fixes that for not much money. This one telescopes from about 23 to 35 inches and puts six AC sockets and four USB ports within reach."
       image={{ src: illustrationPath("outlet"), alt: "Outlet extender stick behind a couch" }}
-      cta={{ href: AMAZON, note: "Brand on the listing is ITOFOLK. Check the seller and current stock before you order." }}
+      cta={{ href: URL, asin: ASIN, note: "Brand on the listing is ITOFOLK. Check the seller and current stock before you order." }}
       bestFor="a hidden wall outlet behind a sofa, bed or heavy desk"
       glance={[
         ["Reach", "23 to 34.8 in, adjustable (listing)"],
@@ -83,7 +85,7 @@ export default function Page() {
         { q: "Does it replace a surge protector?", a: "Not necessarily. The listing mentions overload protection, which is a different thing. If you're protecting a TV or computer, buy a proper surge protector." },
       ]}
       products={["Outlet extender stick"]}
-      dealBox={{ productName: "Outlet Extender Stick for Behind Couch", href: AMAZON }}
+      dealBox={{ productName: "Outlet Extender Stick for Behind Couch", href: URL }}
     />
   );
 }

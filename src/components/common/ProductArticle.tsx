@@ -5,8 +5,9 @@ import RelatedGuides, { type Topic } from "@/components/common/RelatedGuides";
 import GuideFaq, { type FaqItem } from "@/components/common/GuideFaq";
 import ArticleJsonLd from "@/components/common/ArticleJsonLd";
 import Byline from "@/components/common/Byline";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
-import { LivePrice, ProductPhoto } from "@/components/common/AmazonMedia";
+import AliExpressDealBox from "@/components/common/AliExpressDealBox";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
+import { ALIEXPRESS_BUTTON, ALIEXPRESS_DISCLOSURE, isAliExpressUrl } from "@/lib/aliexpress";
 import { CARD, CONTAINER, CTA, DISCLOSURE, EYEBROW, H1, H2, H3, LEAD, P, PAGE, UL } from "@/lib/layout";
 
 const go = (url: string) => url;
@@ -54,21 +55,21 @@ export default function ProductArticle({
   title: string;
   description: string;
   updated?: string;
-  /** Hide "Specs from maker pages and Amazon listings". Other articles keep it. */
+  /** Hide the "Specs from maker pages" source note. Other articles keep it. */
   showSourceNote?: boolean;
   answer: ReactNode;
   image: {
     src: string;
     alt: string;
     tight?: boolean;
-    /** Live Amazon photo for this article, without requiring a buy button. */
+    /** Catalog ID of the saved product photo for this article, without requiring a buy button. */
     asin?: string | null;
-    url?: string | null;
     caption?: string;
-    /** Two or more Amazon photos, e.g. a comparison. */
-    photos?: { asin?: string | null; url?: string | null; alt: string }[];
+    /** Two or more product photos, e.g. a comparison. */
+    photos?: { asin?: string | null; alt: string }[];
   };
-  cta?: { href: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; amountOff?: boolean; hidePrice?: boolean };
+  /** href is the AliExpress item URL from ali(); without a genuine listing no button is shown. */
+  cta?: { href?: string; label?: string; note?: string; asin?: string; percentOnly?: boolean; amountOff?: boolean; hidePrice?: boolean };
   glance?: [string, string][];
   bestFor?: string;
   why?: ReactNode[];
@@ -77,7 +78,7 @@ export default function ProductArticle({
   faq: FaqItem[];
   faqTitle?: string;
   products: string[];
-  dealBox?: { productName: string; href: string };
+  dealBox?: { productName: string; href?: string };
   disclosure?: boolean;
   topics?: Topic[];
   /** Extra block before the FAQ, e.g. comments. */
@@ -87,13 +88,10 @@ export default function ProductArticle({
   /** Per-page wording for the card sub-headings. */
   labels?: { why?: string; skip?: string; bestFor?: string };
 }) {
-  const ctaButton = cta ? (
+  const ctaButton = cta && isAliExpressUrl(cta.href) ? (
     <div className="my-6">
-      {cta.hidePrice ? null : (
-        <LivePrice url={cta.href} asin={cta.asin} percentOnly={cta.percentOnly} amountOff={cta.amountOff} className="mb-3" />
-      )}
-      <a href={go(cta.href)} rel="sponsored nofollow noopener" className={CTA}>
-        {cta.label ?? "Check price on Amazon"}
+      <a href={go(cta.href!)} target="_blank" rel="sponsored nofollow noopener" className={CTA}>
+        {cta.label ?? ALIEXPRESS_BUTTON}
       </a>
       {cta.note ? <p className="text-xs text-muted-foreground mt-2">{cta.note}</p> : null}
     </div>
@@ -107,7 +105,7 @@ export default function ProductArticle({
         <div className={CONTAINER}>
           {disclosure ? (
             <p className={DISCLOSURE}>
-              <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
+              <span className="text-red-600 font-semibold">Disclosure:</span> {ALIEXPRESS_DISCLOSURE}
             </p>
           ) : null}
           <p className={EYEBROW}>{eyebrow}</p>
@@ -119,9 +117,8 @@ export default function ProductArticle({
             <div className={`grid gap-4 ${image.photos.length > 1 ? "sm:grid-cols-2" : ""} my-6`}>
               {image.photos.map((photo) => (
                 <ProductPhoto
-                  key={photo.asin ?? photo.url ?? photo.alt}
+                  key={photo.asin ?? photo.alt}
                   asin={photo.asin}
-                  url={photo.url}
                   fallback={image.src}
                   alt={photo.alt}
                   variant="hero"
@@ -130,7 +127,7 @@ export default function ProductArticle({
               ))}
             </div>
           ) : (
-            <ProductPhoto url={image.url ?? cta?.href} asin={image.asin ?? cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
+            <ProductPhoto asin={image.asin ?? cta?.asin} fallback={image.src} alt={image.alt} variant="hero" tight={image.tight} />
           )}
           {image.caption ? <p className="text-sm text-muted-foreground -mt-2 mb-6">{image.caption}</p> : null}
 
@@ -193,7 +190,7 @@ export default function ProductArticle({
           {after}
           <GuideFaq items={faq} title={faqTitle} />
           <RelatedGuides current={path} topics={topics} />
-          {dealBox ? <AmazonDealBox productName={dealBox.productName} href={dealBox.href} /> : null}
+          {dealBox ? <AliExpressDealBox productName={dealBox.productName} href={dealBox.href} /> : null}
         </div>
       </article>
       </main>

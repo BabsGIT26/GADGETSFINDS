@@ -1,193 +1,124 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/ultra-slim-magnetic-power-bank";
-const AMAZON = "https://www.amazon.com/UGREEN-5000mAh-Ultra-Magnetic-Power/dp/B0F6NFHB31?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "AE-ORICO-KADA-MAGNETIC-PB";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
-    title: "UGREEN MagFlow Air 5000mAh Slim Power Bank",
-    description: "UGREEN MagFlow Air: an 8.6 mm, 127 g Qi2 15W magnetic power bank with 20W USB-C in and out and a trickle mode. Who it suits, key specs, drawbacks and options.",
+    title: "ORICO Kada Slim Magnetic Power Bank 5000mAh",
+    description: "ORICO Kada magnetic power bank: a slim 5,000mAh aluminium pack with 15W magnetic wireless charging and 20W USB-C, sold by ORICO's own AliExpress store. Who it suits, specs and drawbacks.",
     kind: "powerbank",
     ogImage: "https://www.gadgets-finds.com/og/card/ultra-slim-magnetic-power-bank",
-    cardTitle: "UGREEN MagFlow Air 5000mAh Slim Magnetic Power Bank",
+    cardTitle: "ORICO Kada Slim Magnetic Power Bank",
   });
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/powerbank.svg",
   "category": "Power",
-  "name": "UGREEN MagFlow Air 5000mAh Slim Magnetic Power Bank",
+  "name": "ORICO Kada Slim Magnetic Power Bank (5,000mAh)",
   "headings": {
     "whoFor": "Who this thin pack suits",
     "goodFit": "It makes sense if you",
     "skipIf": "Look elsewhere if you",
-    "specs": "Numbers from UGREEN",
-    "details": "Capacity, heat and fit",
-    "strengths": "What it does well",
+    "specs": "What the sources list",
+    "details": "Capacity and magnets",
+    "strengths": "What I like on paper",
     "drawbacks": "Where it falls short",
-    "alternatives": "Related picks on this site",
-    "tips": "Using it day to day"
+    "alternatives": "Other options on the site",
+    "tips": "Before you rely on it"
   },
-  "intro": "UGREEN's MagFlow Air is a 5,000mAh magnetic battery that is 8.6 mm thick and weighs 127 g. It snaps onto the back of a MagSafe iPhone, charges it over Qi2 at up to 15W, and has a USB-C port that takes up to 20W in or out.",
-  "short": "A thin 5,000mAh pack is a top-up tool, not a second battery. Expect it to rescue an evening, not carry you through a second day. If you regularly need a full phone charge on the road, buy a 10,000mAh pack and accept the extra weight.",
-  "whoFor": "Think of someone whose phone is at 25% by dinner and who hates carrying anything extra. The pack is thin enough that phone plus battery still goes into a jeans pocket, which is the whole argument for it. It is a bad deal if you were hoping for a lot of juice, because 5,000mAh is what it is and wireless charging loses a fair amount to heat.",
+  "intro": "This page used to cover UGREEN's MagFlow Air. I found no genuine brand-store listing for that pack on AliExpress, so it now covers a slim magnetic power bank that ORICO sells through its own store there: the ORICO Kada, a 5,000mAh pack in an aluminium shell.",
+  "short": "A thin 5,000mAh pack is a top-up tool, not a second battery. Expect it to rescue an evening, not carry you through a second day. If you regularly need a full phone charge on the road, buy a 10,000mAh or larger pack and accept the extra weight.",
+  "whoFor": "Someone whose phone is at 25% by dinner and who hates carrying anything bulky. The Kada is built to be thin and to snap onto the back of a magnetic iPhone, so phone and battery can travel as one piece. It's a poor fit if you were hoping for lots of extra power, because 5,000mAh is what it is and wireless charging loses some of that to heat.",
   "goodFit": [
-    "Use an iPhone with MagSafe, or an Android phone with a magnetic case",
-    "Want something you forget you're holding",
-    "Only need 30 to 60% extra on a bad day",
-    "Charge earbuds or a watch now and then"
+    "Use an iPhone 12 or later with magnetic charging, or a phone with a magnetic case",
+    "Want a slim pack rather than a chunky one",
+    "Only need a partial top-up on a bad day",
+    "Want to buy from the brand's own store"
   ],
   "skipIf": [
-    "Often end the day below 10%",
-    "Plan to charge a tablet or anything bigger than a phone",
-    "Own a phone with no magnet and no magnetic case"
+    "Often end the day nearly empty and need more than one top-up",
+    "Plan to charge a tablet or a laptop",
+    "Own a phone with no magnet and no magnetic case, and don't want to use a cable"
   ],
   "specs": [
-    [
-      "Capacity",
-      "5,000mAh (19.6Wh)"
-    ],
-    [
-      "Thickness",
-      "8.6 mm"
-    ],
-    [
-      "Size",
-      "104.9 × 69.7 mm"
-    ],
-    [
-      "Weight",
-      "127 g"
-    ],
-    [
-      "Wireless output",
-      "Qi2, up to 15W"
-    ],
-    [
-      "USB-C",
-      "Up to 20W input and output"
-    ],
-    [
-      "Recharge time",
-      "About 1.5 hours (UGREEN figure)"
-    ],
-    [
-      "Trickle mode",
-      "Hold the button for 3 seconds for low-current devices"
-    ],
-    [
-      "Safety",
-      "Dual NTC temperature sensors, kept under 48°C"
-    ],
-    [
-      "Cycle life",
-      "300 cycles to 80% capacity"
-    ],
-    [
-      "Colours",
-      "Space Gray, Starlight Blue, Lunar White"
-    ]
+    ["Capacity", "5,000mAh"],
+    ["Thickness", "0.37 inch (9to5Toys)"],
+    ["Shell", "Aluminium (9to5Toys)"],
+    ["Wireless output", "Up to 15W magnetic wireless charging"],
+    ["USB-C output", "Up to PD 20W"],
+    ["Wireless compatibility", "iPhone 12, 13, 14, 15 and 16 series (ORICO's listing text, via 9to5Toys)"],
+    ["In the box", "Power bank, 0.15 m USB-C to USB-C cable, manual"],
+    ["Store", "Orico Official Store"]
   ],
-  "specsNote": "All figures come from UGREEN's own product page for the MagFlow Air (5000mAh, Qi2 15W). The recharge time and cycle rating are the maker's claims, not independent measurements.",
+  "specsNote": "Capacity, outputs, compatibility and box contents come from ORICO's product text as quoted by 9to5Toys. Thickness and the aluminium shell are from 9to5Toys. These are maker figures, not independent measurements. Weight and wired input speed were not confirmed.",
   "details": [
-    "The headline number is 5,000mAh, but that is measured at the cell's internal voltage. UGREEN's own sheet works out to 19.6Wh, and that is the figure to think about. Wireless charging then throws away a chunk as heat, so what reaches the phone is noticeably less. My rough expectation from the numbers: a decent partial charge on a standard iPhone, a smaller one on a Pro Max. Plug in with a cable when you need every bit of it.",
-    "Qi2 at 15W is the useful bit. The magnets line the coils up, so the charge doesn't wander off the way it does on a flat Qi pad. UGREEN says two temperature sensors keep the pack under 48°C. That matters because a thin case has little room to shed heat, and heat is also what makes iPhones slow wireless charging down.",
-    "Then there's the trickle mode: hold the button for three seconds. Plenty of power banks cut out when an earbud case or a fitness band pulls only a tiny current. This one has a low-current setting on purpose. Small thing, but it's the sort of detail that decides whether the pack is useful with a watch.",
-    "Fit is the thing to check before ordering. One buyer on UGREEN's own store page returned it because it hung below the bottom edge of an iPhone 17 Pro. That is a single review, so take it as a prompt to compare your phone's dimensions with the 104.9 × 69.7 mm footprint, not as a verdict."
+    "The headline number is 5,000mAh, measured at the cell's internal voltage. What reaches the phone is less, and wireless charging throws away some of it as heat. My rough expectation: a useful partial charge on a standard iPhone, less on a larger Pro Max. Use the USB-C cable when you need every bit of it.",
+    "9to5Toys highlights the aluminium shell and the 0.37-inch thickness, and notes battery indicators along the side. It also says the pack can charge two devices at once, one magnetically and one over USB-C.",
+    "Magnets are the thing to check before ordering. ORICO's text, as quoted by 9to5Toys, recommends a MagSafe case or no case at all to get enough hold. A thick or non-magnetic case will weaken it."
   ],
   "strengths": [
-    [
-      "Thin and light",
-      "At 8.6 mm and 127 g you can still use the phone one-handed, which is not true of most 10,000mAh packs."
-    ],
-    [
-      "Two-way USB-C",
-      "The same port charges the pack or charges something else from it, so you can keep one cable in your bag."
-    ],
-    [
-      "Quick refill",
-      "UGREEN quotes about an hour and a half with a 20W charger."
-    ]
+    ["Slim aluminium body", "9to5Toys puts it at 0.37 inch thick, which is easy to carry with the phone."],
+    ["Two ways to charge", "Magnetic wireless up to 15W, or USB-C up to PD 20W."],
+    ["Brand store", "The listing is in ORICO's own AliExpress store."]
   ],
   "drawbacks": [
-    [
-      "Not much capacity",
-      "It will not give a full second day, and wireless charging wastes some of what it has."
-    ],
-    [
-      "Cycle life",
-      "UGREEN rates it at 300 cycles to 80%. If you drain it daily, that is under a year before it feels weaker."
-    ],
-    [
-      "No stand, no screen",
-      "Battery level is shown by LED dots. There is no kickstand for video calls or watching something."
-    ],
-    [
-      "15W only",
-      "Qi2.2 phones that can take 25W won't get it from this pack."
-    ],
-    [
-      "Phone fit",
-      "Footprint is a bit tall for smaller phones and one buyer reported overhang on an iPhone 17 Pro."
-    ]
+    ["Not much capacity", "5,000mAh won't give a full second day, and wireless charging wastes some of what it has."],
+    ["Case matters", "The magnetic hold works best with a MagSafe case or no case."],
+    ["Few sales so far", "The listing showed 49 sales when I checked, so there isn't much buyer feedback yet."],
+    ["Unconfirmed details", "I couldn't confirm the weight or how quickly the pack itself recharges."]
   ],
   "alternatives": [
     {
-      "href": "/anker-maggo-power-bank",
-      "name": "Anker MagGo Power Bank 10K",
-      "text": "twice the capacity with a screen and a fold-out stand. It's heavier, so decide whether you carry a bag."
+      "href": "/best-portable-chargers-for-travel",
+      "name": "Best portable chargers for travel",
+      "text": "bigger packs, including a 20,000mAh realme bank with a built-in cable."
     },
     {
       "href": "/ugreen-nexode-mini-30w",
       "name": "UGREEN Nexode 30W charger",
-      "text": "small enough to leave in a jacket and sufficient to refill this pack at its full 20W."
+      "text": "a small wall charger to refill a pack like this."
     },
     {
       "href": "/magnetic-phone-stand-wallet",
-      "name": "ESR magnetic wallet stand",
+      "name": "Magnetic phone stand wallet",
       "text": "a different idea: cards and a stand on the back instead of extra battery."
-    },
-    {
-      "href": "/best-portable-chargers-for-travel",
-      "name": "Best portable chargers for travel",
-      "text": "bigger packs for flights and long days out."
     }
   ],
   "tips": [
-    "Take thick or non-magnetic cases off if the connection feels weak. A case with a magnet ring is a better fix.",
-    "Charge the pack over USB-C when it is at 0%, then use the cable to top up your phone if you're in a hurry.",
+    "Take thick or non-magnetic cases off if the hold feels weak.",
+    "Use the USB-C port when you're in a hurry, since it avoids wireless losses.",
     "Keep it out of a hot car. Wireless charging is already warm work."
   ],
   "faq": [
     {
       "q": "Will it fully charge my phone?",
-      "a": "Probably not once. 19.6Wh minus wireless losses lands short of a full charge on most current iPhones. A cable gets you closer."
+      "a": "Probably not once, especially over wireless. A cable gets you closer."
     },
     {
       "q": "Does it work with Android?",
-      "a": "Yes through the USB-C port, which works with any USB-C phone. Wireless needs a phone with Qi charging plus a magnetic ring or case to hold it on."
-    },
-    {
-      "q": "How long to refill it?",
-      "a": "UGREEN says about 1.5 hours on a 20W USB-C charger. Slower chargers take longer."
+      "a": "Through the USB-C port, yes, with any USB-C phone. Magnetic charging needs a phone or case with magnets."
     },
     {
       "q": "Can it go in carry-on?",
-      "a": "At 19.6Wh it is far below the usual 100Wh airline limit. Power banks go in the cabin, not checked bags. Check your airline's rules if you're unsure."
+      "a": "A 5,000mAh pack is far below the usual 100Wh airline limit. Power banks go in the cabin, not checked bags. Check your airline's rules if you're unsure."
     },
     {
-      "q": "Does it run hot?",
-      "a": "UGREEN says two temperature sensors keep it under 48°C. Wireless charging still makes heat, so don't leave the phone and pack in a hot car."
+      "q": "Why did this page change?",
+      "a": "It used to cover the UGREEN MagFlow Air. I couldn't find a genuine brand-store listing for that pack on AliExpress, so it now covers the ORICO Kada from ORICO's own store."
     }
   ],
   "sources": [
     {
-      "label": "UGREEN: MagFlow Air magnetic power bank (5000mAh, Qi2 15W)",
-      "url": "https://us.ugreen.com/products/magflow-air-magnetic-power-bank-5000mah-qi2-15w"
+      "label": "9to5Toys: ORICO Kada slim aluminium 5,000mAh MagSafe power bank",
+      "url": "https://9to5toys.com/2025/09/19/orico-kada-slim-power-bank/"
     }
   ]
 };

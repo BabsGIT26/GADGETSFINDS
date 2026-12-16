@@ -1,186 +1,144 @@
 import type { Metadata } from "next";
-import ProductArticle from "@/components/common/ProductArticle";
-import { pageMetadata } from "@/lib/seo";
+import Link from "next/link";
+import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
+import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/smart-home-security-systems-article";
-const SEO_TITLE = "Best Smart Home Security Systems in 2026";
-const TITLE = "Best Smart Home Security Systems in 2026: DIY vs Professional";
+const SEO_TITLE = "Best Smart Home Security Cameras in 2026";
+const TITLE = "Best Smart Home Security Cameras in 2026: Indoor, Outdoor and Solar";
 const DESCRIPTION =
-  "The best smart home security systems in 2026: Ring Alarm Pro, SimpliSafe, Abode, ADT and Vivint compared on install, monitoring and contracts. Find your fit.";
+  "Smart home security cameras in 2026: the IMOU Ranger 2C Pro for indoors, the IMOU Cruiser Pano Z for outdoors, and the IMOU AOV Air solar kit. All sold by IMOU's own AliExpress store. Check today's price.";
+const IMG = illustrationPath("smart-home");
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-export const metadata: Metadata = pageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "smart-home" });
-
-const SYSTEMS: [string, string, string, string, string][] = [
-  ["Ring Alarm Pro", "DIY", "Self or paid professional", "No", "Alexa homes"],
-  ["SimpliSafe", "DIY", "Self or paid professional", "No", "Simple, flexible plans"],
-  ["Abode", "DIY", "Self or paid professional", "No", "HomeKit and tinkerers"],
-  ["ADT Command", "Professional", "Professional", "Usually", "Hands-off protection"],
-  ["Vivint", "Professional", "Professional", "Depends on how you pay", "Whole-home automation"],
-];
-
-const cell = "p-3 text-muted-foreground";
-
-const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
-
-function Table({ head, rows }: { head: string[]; rows: string[][] }) {
-  return (
-    <div className="overflow-x-auto rounded-xl border border-border my-4">
-      <table className="w-full text-sm">
-        <thead>
-          <tr className="border-b border-border bg-card">
-            {head.map((h) => (
-              <th key={h} scope="col" className="text-left font-semibold text-foreground p-3 align-top">{h}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {rows.map((r) => (
-            <tr key={r[0]} className="border-b border-border last:border-0">
-              {r.map((c, i) => (
-                <td key={i} className={i === 0 ? "p-3 align-top font-semibold text-foreground" : "p-3 align-top text-foreground/80"}>{c}</td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
+export async function generateMetadata(): Promise<Metadata> {
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "smart-home" });
 }
+
+const products: RoundupProduct[] = [
+  {
+    id: "imou-ranger-2c-pro",
+    name: "IMOU Ranger 2C Pro (3MP)",
+    label: "Best indoor camera",
+    asin: "AE-IMOU-RANGER-2C-PRO",
+    url: ali("AE-IMOU-RANGER-2C-PRO"),
+    why: "An indoor pan-and-tilt camera with a call button, two-way audio and person and pet detection.",
+    specs: [
+      ["Where it goes", "Indoors"],
+      ["Resolution", "3MP, 1296p"],
+      ["Power", "Plug-in"],
+      ["Store", "IMOU Official Store"],
+    ],
+    body: [
+      "This page used to compare alarm systems such as Ring Alarm Pro, SimpliSafe, Abode, ADT and Vivint. Those are mostly sold direct or through installers, and I found no genuine brand-store listings for them on AliExpress. So the guide now looks at security cameras from IMOU, which sells through its own store there.",
+      "Clon Geek describes the Ranger 2C Pro 3MP as a small indoor dome that records at 3MP (1296p), with colour night vision using an LED light up to 10 metres. It connects over 2.4 or 5 GHz Wi-Fi and plugs into the wall.",
+      "The feature I'd actually use is the call button. According to the same write-up, pressing it calls a contact you've set in the app, and then you can talk both ways. That's handy for checking on a child, a pet or an older relative. It also lists AI detection of people and pets, automatic tracking, and storage on a microSD card up to 512 GB, an NVR, or IMOU's cloud, which comes with a 30-day trial.",
+      "It's indoor only, and isn't waterproof. One buyer quoted there complained that it doesn't tilt down very far, which matters if you mount it high.",
+    ],
+    skip: "you need an outdoor camera, or you want one that runs without a nearby socket.",
+    image: IMG,
+  },
+  {
+    id: "imou-cruiser-pano-z",
+    name: "IMOU Cruiser Pano Z",
+    label: "Best outdoor camera",
+    asin: "AE-IMOU-CRUISER-PANO-Z",
+    url: ali("AE-IMOU-CRUISER-PANO-Z"),
+    why: "An outdoor camera that IMOU lists with four lenses, a wide panoramic view and 12x zoom.",
+    specs: [
+      ["Where it goes", "Outdoors"],
+      ["Resolution", "13MP total across its lenses (listing title)"],
+      ["Connection", "Wi-Fi 6 (listing title)"],
+      ["Store", "IMOU Official Store"],
+    ],
+    body: [
+      "The listing title in IMOU's store reads Cruiser Pano Z 13MP, with Wi-Fi 6, 12x mixed zoom, AI tracking and human and vehicle detection. IMOU's own store page describes it as an outdoor camera with four lenses and 12x zoom, and German hands-on videos describe a 158-degree panorama.",
+      "I couldn't find a written review of this exact model from a major outlet, so I'm not going to tell you how its night image looks or how reliable its tracking is. What I can say is what the maker claims, and that the listing sits in IMOU's own store.",
+      "If you want an outdoor camera with more published testing behind it, NotEnoughTech spent two months with the older Cruiser 4MP. It praised the smooth stream and colour night mode, and complained that insects close to the lens kept triggering detection. That's a different model, but it tells you what to look for in the app settings.",
+    ],
+    skip: "you only buy products with several independent written reviews, or you have no power near the mounting spot.",
+    image: IMG,
+  },
+  {
+    id: "imou-aov-air",
+    name: "IMOU AOV Air 5MP Solar Kit",
+    label: "Best where there's no socket",
+    asin: "AE-IMOU-AOV-AIR-SOLAR",
+    url: ali("AE-IMOU-AOV-AIR-SOLAR"),
+    why: "A solar camera kit with a 5,000mAh battery, for spots where running a cable is a pain.",
+    specs: [
+      ["Where it goes", "Outdoors"],
+      ["Resolution", "5MP (listing title)"],
+      ["Power", "Battery with 3W solar panel (listing title)"],
+      ["Store", "IMOU Official Store"],
+    ],
+    body: [
+      "The listing title names a 5MP Wi-Fi 6 solar kit with a 3W solar panel, a 5,000mAh battery, AI human and vehicle detection and colour night vision. It's sold by the IMOU Official Store.",
+      "Reviews I found online cover IMOU's AOV PT, which is a related but different model, so I haven't used them here. Check the listing for how the camera connects, whether it records around the clock, and what storage it uses.",
+      "Solar cameras depend on sun. If the spot is shaded most of the day, a plug-in camera like the Cruiser is the safer choice.",
+    ],
+    skip: "the mounting spot gets little sun, or you want confirmed specs from an independent review before buying.",
+    image: IMG,
+  },
+];
 
 export default function Page() {
   return (
-    <ProductArticle
+    <Roundup
       path={PATH}
       eyebrow="Smart home"
       title={TITLE}
-      description={DESCRIPTION}
       updated="December 2026"
-      topics={["home"]}
-      topCta={false}
-      disclosure={false}
-      labels={{ why: "How I'm judging these", bestFor: "Helps with" }}
-      answer="Most people should buy a DIY kit and skip the contract. Which one comes down to the phone and speaker you already own: Ring Alarm Pro if you live in Alexa and Ring, SimpliSafe if you want something you can set up on a Saturday morning, Abode if Apple Home is your world. ADT and Vivint make sense when you'd rather pay someone to do all of it."
-      image={{ src: illustrationPath("smart-home"), asin: "B08HSTJPM5", alt: "Ring Alarm Pro security kit with keypad and sensors", caption: "Ring Alarm Pro, the kit I'd start with for Alexa households." }}
-      bestFor="deciding between DIY and professionally installed alarms"
-      why={[
-        "I'm going off company documentation and what named reviewers have written, not off installing any of these. Prices and plan names move around, so I'm leaving dollar figures out. Check each brand's own site for current numbers. A couple of the reviews I lean on are a few years old, and I'll say so where it matters.",
+      description={DESCRIPTION}
+      answer="For inside the house, I'd start with the IMOU Ranger 2C Pro, which adds a call button and pet detection to a pan-and-tilt camera. For outside, the IMOU Cruiser Pano Z covers a wide area with several lenses. If there's no socket nearby, the IMOU AOV Air solar kit runs on a battery and a small panel."
+      intro={[
+        "A camera won't replace an alarm, but for most homes it's the first thing that shows you what's happening at the door, in the garden or with the dog.",
+        "These three cover the usual spots: indoors, outdoors with power, and outdoors without a socket. All are sold by IMOU's own AliExpress store.",
       ]}
-      sections={[
-        {
-          heading: "The five at a glance",
-          body: [
-            <div key="table" className="overflow-x-auto rounded-xl border border-border">
-              <table className="w-full text-sm border-collapse min-w-[560px]">
-                <thead>
-                  <tr className="bg-muted/50 text-left">
-                    {["System", "Install", "Monitoring", "Long contract", "Best for"].map((h) => (
-                      <th key={h} className="p-3 font-semibold text-foreground">{h}</th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody>
-                  {SYSTEMS.map((row) => (
-                    <tr key={row[0]} className="border-t border-border align-top">
-                      <td className="p-3 font-medium text-foreground">{row[0]}</td>
-                      {row.slice(1).map((c, i) => (
-                        <td key={i} className={cell}>{c}</td>
-                      ))}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>,
-          ],
-        },
-        {
-          id: "ring-alarm-pro",
-          heading: "1. Ring Alarm Pro: the Alexa and Ring pick",
-          sub: [
-            { heading: "What's good on paper", body: ["The base station has an eero Wi-Fi 6 router inside it, plus battery backup and a 4G cellular fallback. Android Central's 2021 review pointed out that you can store Ring camera footage locally on it, but that part sits behind a paid Ring plan. If you already own Echo speakers or Ring cameras, it's the tidiest fit."] },
-            { heading: "The catch", body: ["It doesn't support Google Home, per that same review, and you'll end up paying a Ring plan to unlock the best bits. Anyone not in Amazon's ecosystem should look at the next two."] },
-          ],
-        },
-        {
-          id: "simplisafe",
-          heading: "2. SimpliSafe: the one you can set up in an afternoon",
-          sub: [
-            { heading: "Why it's here", body: ["Wireless sensors, and SimpliSafe's support pages say its monitoring plans are paid monthly with no contracts. It has several tiers, from self-monitoring with camera recordings up to plans with 24/7 outdoor camera monitoring."] },
-            { heading: "Know before you buy", body: ["SimpliSafe says it doesn't work with Apple HomeKit. Alexa and Google can arm the system but can't disarm it by voice, on purpose, and integrations need a monitoring plan. If smart-home automation is the point of your purchase, Abode is the better choice."] },
-          ],
-        },
-        {
-          id: "abode",
-          heading: "3. Abode: for Apple Home people and tinkerers",
-          sub: [
-            { heading: "What stands out", body: ["Abode supports Apple Home, Alexa and Google, and you can run it self-monitored with no contract. 9to5Mac's long-time owner wrote in February 2026 that it exposes the door, window and motion sensors to Apple Home, which is why he still recommends it."] },
-            { heading: "The trap", body: ["Not every Abode kit does HomeKit. That same writer warned that only the iota All-in-One and the smart security gateway act as HomeKit bridges, and that the cheaper kit leaves you stuck in Abode's own app. Check the model name before you add anything to the cart."] },
-          ],
-        },
-        {
-          id: "adt-command",
-          heading: "4. ADT Command: someone else does the work",
-          sub: [
-            { heading: "The appeal", body: ["Professional installation, professional monitoring and the biggest name in the business. If you don't want to think about sensors, this is the least homework."] },
-            { heading: "The costs that aren't on the box", body: ["ADT's terms list a 36-month monitoring contract on its installed packages (24 months in California). Reviews.org's ADT Command write-up, dated 2022, noted smart-home integrations came only on the top monitoring tier. I'd read the current contract fully before signing, and I'd steer renters toward a DIY kit."] },
-          ],
-        },
-        {
-          id: "vivint",
-          heading: "5. Vivint: security plus a smart home",
-          sub: [
-            { heading: "Why you'd pick it", body: ["Vivint's Smart Hub controls the alarm and the rest of the house, and installation is done by a technician. It's the most polished system here for people who want one panel and one app."] },
-            { heading: "Check the money side", body: ["Vivint's financing page lists a month-to-month option if you pay for equipment upfront, and a financing option over 36 to 60 months. So there's more than one way to buy. Compare the total cost of each, and make sure you know whether you own the equipment."] },
-          ],
-        },
-        {
-          heading: "Four questions that settle most choices",
-          sub: [
-            { heading: "Own it or rent it?", body: ["A DIY kit moves with you. A professional system is built for one address, and it usually comes with a longer agreement."] },
-            { heading: "Who responds?", body: ["Self-monitoring just pings your phone. Professional monitoring calls you, and sends help if you don't pick up. Most DIY brands let you add it later, so you don't have to decide on day one."] },
-            { heading: "What's your ecosystem?", body: ["Alexa, Google Home or Apple Home decide this faster than any feature list. Abode and SimpliSafe differ on exactly this point."] },
-            { heading: "What happens in an outage?", body: ["Look for battery backup plus cellular. Ring Alarm Pro's cellular fallback is the clearest example here."] },
-          ],
-        },
-        {
-          heading: "Pick by situation",
-          body: [
-            <Table
-              key="situations"
-              head={["If you", "Start with", "Reason"]}
-              rows={[
-                ["Rent or move often", "SimpliSafe", "Wireless, no contract, goes in a box when you leave"],
-                ["Have Echo speakers and Ring cameras", "Ring Alarm Pro", "One app, and the base station doubles as a router"],
-                ["Live in Apple Home", "Abode (right kit)", "Native HomeKit support, but only with certain hubs"],
-                ["Want it all handled", "ADT Command", "Professional install and monitoring"],
-                ["Want locks, lights and thermostat on one panel", "Vivint", "Professional install, whole-home control"],
-              ]}
-            />,
-          ],
-        },
-        {
-          heading: "If I were starting from zero",
-          body: [
-            "I'd buy the base station, a keypad, a contact sensor for every exterior door and one motion sensor on the main walkway. That's it for month one. Add ground-floor window sensors later, and put a camera only where you actually want video, usually the front door. Extra sensors are easy to add. Paying for ones you never needed isn't.",
-          ],
-        },
-        {
-          heading: "Video and privacy, briefly",
-          bullets: [
-            "Find out whether footage lives in the company's cloud, on a local hub, or both.",
-            "Ask who can request it, and under what policy.",
-            "See if indoor cameras switch off automatically when you're home.",
-          ],
-        },
+      hero={{ src: IMG, alt: "Smart home security cameras" }}
+      tableTitle="Three cameras for three spots"
+      tableColumns={["Where it goes", "Power"]}
+      products={products}
+      labels={{
+        quick: "Picks at a glance",
+        why: "What stands out",
+        skip: "Look elsewhere if",
+        verdict: "My recommendation",
+        method: "Sources",
+      }}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          Indoor specs come from Clon Geek's write-up of the Ranger 2C Pro 3MP. For the outdoor models I relied on the
+          listing titles and IMOU's own store page, and I say so where independent reviews are missing. I haven't used
+          these cameras myself. How the site works is on the{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>{" "}
+          page.
+        </p>
+      }
+      buyingGuide={{
+        heading: "Before you mount anything",
+        points: [
+          { title: "Storage", body: "Check whether the camera records to a microSD card, and whether cloud storage needs a subscription after any trial." },
+          { title: "Wi-Fi", body: "Walk to the mounting spot with your phone and check the signal. Outdoor walls eat Wi-Fi." },
+          { title: "Privacy", body: "Point indoor cameras at entrances rather than living spaces, and use a privacy mode when you're home if the camera has one." },
+        ],
+      }}
+      verdict={[
+        "For most homes, start indoors with the Ranger 2C Pro.",
+        "Add the Cruiser Pano Z for the garden or driveway if you can get power there, or the AOV Air solar kit if you can't.",
       ]}
-      faqTitle="Home security FAQ"
+      faqTitle="Camera questions"
       faq={[
-        { q: "Which of these has no contract?", a: "Ring, SimpliSafe and Abode are all sold without long contracts. ADT's terms list a 36-month contract on installed packages, and Vivint offers both month-to-month and financed options." },
-        { q: "Does SimpliSafe work with Apple Home?", a: "SimpliSafe's support page says it does not integrate with HomeKit at this time." },
-        { q: "Is professional monitoring worth paying for?", a: "If nobody's home to check the phone, yes. If you mostly want alerts and a camera feed, self-monitoring is plenty." },
-        { q: "What if the internet goes down?", a: "Systems with cellular backup, like Ring Alarm Pro, can still reach the monitoring service. Check how each kit handles it before buying." },
+        { q: "Do these cameras need a subscription?", a: "The Ranger 2C Pro can record to a microSD card, which Clon Geek says is sold separately, and IMOU's cloud comes with a 30-day trial. Check the listing for the outdoor models." },
+        { q: "Can the Ranger 2C Pro go outside?", a: "No. Clon Geek notes it isn't waterproof." },
+        { q: "Why did this page change from alarm systems?", a: "The earlier version compared alarm systems such as Ring, SimpliSafe and ADT. I couldn't find genuine brand-store listings for those on AliExpress, so the page now covers security cameras from IMOU's own store." },
       ]}
-      products={["Ring Alarm Pro", "SimpliSafe", "Abode", "ADT Command", "Vivint"]}
+      topics={["home"]}
     />
   );
 }

@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/ugreen-nexode-mini-30w";
-const AMAZON = "https://www.amazon.com/UGREEN-Charger-Foldable-Compact-Adapter/dp/B0CBJQMC9H?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0CBJQMC9H";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -16,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/charger.svg",
   "category": "Charging",
   "name": "UGREEN Nexode 30W USB-C Charger",

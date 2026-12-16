@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-laptops-developers-2026";
 const SEO_TITLE = "Best Laptops for Programming in 2026";
 const TITLE = "Best Laptops for Programming in 2026: Developer Picks";
 const DESCRIPTION =
   "The best laptops for programming in 2026: MacBook Pro 14 M5 for most developers, MacBook Air M5 for value, and the M5 Max for big builds. Compare prices.";
 const IMG = illustrationPath("laptop");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "laptop" });
@@ -21,7 +20,8 @@ const products: RoundupProduct[] = [
     id: "macbook-pro-14-m5",
     name: "MacBook Pro 14 (M5, 16GB, 1TB)",
     label: "Best overall",
-    url: amz("B0FWD623D1"),
+    asin: "B0FWD623D1",
+    url: ali("B0FWD623D1"),
     why: "The fan, the ports and the 1TB drive are what coding actually uses.",
     specs: [
       ["Chip", "Apple M5, 10-core CPU, 10-core GPU"],
@@ -41,7 +41,8 @@ const products: RoundupProduct[] = [
     id: "macbook-air-13-m5",
     name: "MacBook Air 13 (M5, 16GB, 512GB)",
     label: "Best value",
-    url: amz("B0GR19X8DC"),
+    asin: "B0GR19X8DC",
+    url: ali("B0GR19X8DC"),
     why: "Cheapest Mac I'd code on, as long as builds stay short.",
     specs: [
       ["Chip", "Apple M5"],
@@ -60,7 +61,8 @@ const products: RoundupProduct[] = [
     id: "macbook-pro-16-m5-max",
     name: "MacBook Pro 16 (M5 Max, 36GB, 2TB)",
     label: "Most power",
-    url: amz("B0GR1F53WV"),
+    asin: "B0GR1F53WV",
+    url: ali("B0GR1F53WV"),
     why: "Treat it as a portable build server: big repos, VMs, local models.",
     specs: [
       ["Chip", "M5 Max, 18-core CPU, 32-core GPU"],
@@ -140,7 +142,6 @@ export default function Page() {
         { q: "Is there a good Linux laptop for developers in 2026?", a: "Yes, but I haven't listed one. Look at ThinkPad or Dell Pro lines with a recent AMD or Intel chip, 32GB if you can, a 1TB SSD and documented Linux support for Wi-Fi and sleep." },
         { q: "Which one keeps build times steady?", a: "The 14-inch Pro, because the fan lets it hold speed. The Air is lighter but slows down on long builds, and the 16-inch is faster but bigger." },
       ]}
-      dealBox={{ productName: "Laptops for Programming", href: `https://www.amazon.com/s?k=laptop+for+programming&tag=${TAG}` }}
     />
   );
 }

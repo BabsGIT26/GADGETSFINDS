@@ -55,15 +55,15 @@ export function pageMetadata({
 }
 
 /** Build a 150-160 character meta description from sentences, ending with a call to action. */
-export function metaDescription(parts: string[], cta = "Check today's price on Amazon.") {
-  const fillers = [cta, "See who it suits and check today's price on Amazon.", "Compare specs, then check today's Amazon price."];
+export function metaDescription(parts: string[], cta = "Check today's price on AliExpress.") {
+  const fillers = [cta, "See who it suits and check today's price on AliExpress.", "Compare specs, then check today's AliExpress price."];
   const base = parts.join(" ").replace(/\s+/g, " ").trim();
   for (const filler of fillers) {
     const text = `${base} ${filler}`;
     if (text.length >= 150 && text.length <= 160) return text;
   }
   const withCta = `${base} ${cta}`;
-  if (withCta.length < 150) return `${base} See who it suits and check today's price on Amazon.`.slice(0, 160);
+  if (withCta.length < 150) return `${base} See who it suits and check today's price on AliExpress.`.slice(0, 160);
   // Too long: trim the base at a word boundary so the CTA still fits.
   const room = 160 - cta.length - 1;
   const cut = base.slice(0, room).replace(/[\s,;:]+\S*$/, "");

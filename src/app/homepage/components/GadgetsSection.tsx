@@ -1,5 +1,4 @@
 "use client";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
 import { useState } from "react";
 import Link from "next/link";
 import { CardImage } from "@/components/common/Media";

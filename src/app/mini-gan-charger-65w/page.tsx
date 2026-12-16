@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/mini-gan-charger-65w";
-const AMAZON = "https://www.amazon.com/UGREEN-Gallium-Nitride-Charger-Black/dp/B091BGMKYS?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B091BGMKYS";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/charger.svg",
   "category": "Charging",
   "name": "UGREEN Nexode 65W 3-Port GaN Charger",

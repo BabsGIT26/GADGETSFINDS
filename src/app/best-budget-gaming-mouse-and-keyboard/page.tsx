@@ -3,89 +3,93 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-budget-gaming-mouse-and-keyboard";
-const SEO_TITLE = "Best Budget Gaming Mouse and Keyboard in 2026";
+const SEO_TITLE = "Best Budget Mouse and Keyboard in 2026: Keychron M6, B1 Pro and V6 Max";
 const TITLE = "Best Budget Gaming Mouse and Keyboard in 2026";
 const DESCRIPTION =
-  "The best budget gaming mouse and keyboard in 2026: Logitech G305 for a wireless mouse, the Corsair K55 Core TKL for a compact keyboard, and the Logitech G203 if you want a simple wired mouse. Check today's price.";
-const IMG = illustrationPath("console");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
-const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
+  "Budget mice and keyboards in 2026: the Keychron M6 wireless mouse, the slim Keychron B1 Pro and the full-size Keychron V6 Max, compared by sensor, switches and connection. Check today's price.";
+const IMG = illustrationPath("gadget");
+const link =
+  "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "console" });
+  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
 }
 
 const products: RoundupProduct[] = [
   {
-    id: "logitech-g305",
-    name: "Logitech G305 LIGHTSPEED",
-    label: "Best wireless mouse",
-    url: amz("B07CMS5Q6P"),
-    why: "Wireless, accurate and cheap, but small and not light.",
+    id: "keychron-m6",
+    name: "Keychron M6 Wireless",
+    label: "Best mouse",
+    asin: "AE-KEYCHRON-M6",
+    url: ali("AE-KEYCHRON-M6"),
+    why: "A light right-handed mouse with a 26,000 DPI PixArt sensor and three ways to connect.",
     specs: [
-      ["Type", "Wireless gaming mouse"],
-      ["Key spec", "HERO sensor, up to 12,000 DPI"],
-      ["This listing", "Black, AA battery"],
-      ["Power", "One AA battery"],
+      ["Sensor", "PixArt 3395, up to 26,000 DPI"],
+      ["Connection", "2.4GHz, Bluetooth 5.1, wired"],
+      ["Weight", "78g (2.75 oz)"],
+      ["Polling rate", "Up to 1,000Hz"],
     ],
     body: [
-      "Logitech claims 250 hours of run-to-die battery life from one AA and a HERO sensor tracking from 200 to 12,000 DPI with no smoothing or acceleration. I wouldn't care about the 12,000 number. What matters is whether tracking stays consistent at the setting you actually use, and that's what the no-smoothing claim is about.",
-      "The more useful details come from Rtings, which lists the default weight at 101.7g and calls it heavy compared with many gaming mice. It also says the mouse is small, with an ambidextrous egg shape and two buttons on the left side only. If your hand is large, or you use a palm grip, you may find it cramped. Left-handers get a symmetrical body but side buttons on the wrong side.",
-      "Rtings credits it with great click latency and a solid build, which is more than I'd expect at this price. The AA battery means no charging cable, and also no rechargeable pack, so you'll buy batteries.",
+      "PCWorld says it is hard to think of a better value gaming mouse, praising the smooth, accurate 26K optical sensor, the light chassis and tri-mode connectivity. It weighs 78g, which PCWorld calls remarkably light for a mouse with a thumb rest.",
+      "The box includes both a USB-A and a USB-C 2.4GHz receiver, which PCWorld found handy with a laptop. A button behind the wheel switches between standard and free-spinning infinite scroll.",
+      "The limit is polling rate. PCWorld notes the M6 tops out at 1,000Hz, while some competitive players now want 4K or 8K. For most games that is not a problem. The buttons use Huano switches rated for up to 80 million clicks.",
     ],
-    buy: "Someone with small to medium hands who wants a cable-free mouse without paying flagship money.",
     cons: [
-      "Heavy for a gaming mouse (101.7g per Rtings)",
-      "Small for large hands",
-      "Needs AA batteries",
+      "1,000Hz polling rate, not 4K or 8K",
+      "Right-handed shape",
     ],
-    skip: "you have large hands, you want an ultralight mouse for fast shooters, or you'd rather not buy batteries.",
-    image: IMG,
+    skip: "you are left-handed, or you play competitive shooters and want a higher polling rate.",
   },
   {
-    id: "corsair-k55-core-tkl",
-    name: "Corsair K55 Core TKL",
-    label: "Best budget keyboard",
-    url: amz("B0FG8DKV2N"),
-    why: "A quiet membrane keyboard with RGB. Not mechanical, and it doesn't pretend to be.",
+    id: "keychron-b1-pro",
+    name: "Keychron B1 Pro",
+    label: "Best slim keyboard",
+    asin: "AE-KEYCHRON-B1-PRO",
+    url: ali("AE-KEYCHRON-B1-PRO"),
+    why: "A compact, low-profile keyboard with scissor switches and a battery rated at 1,200 hours.",
     specs: [
-      ["Type", "Wired tenkeyless gaming keyboard"],
-      ["Key spec", "Membrane keys (not mechanical)"],
-      ["This listing", "QWERTY NA, black"],
-      ["Features (listing)", "8-zone RGB, quiet membrane keys, spill resistant"],
+      ["Switches", "Scissor"],
+      ["Connection", "2.4GHz, Bluetooth 5.2, USB-C wired"],
+      ["Battery (Keychron rating)", "1,200 hours"],
+      ["Backlight", "None"],
     ],
     body: [
-      "Think of this as a tidy starter board. Corsair describes the K55 Core line with rubber-dome membrane keys, wired USB, a 1,000Hz report rate and a spill-resistance claim of 300ml. The Amazon listing for this TKL says eight RGB zones. I couldn't verify the TKL-specific numbers on Corsair's page, so treat those as the listing's claims.",
-      "The tenkeyless layout is the actual gaming advantage. Dropping the number pad gives the mouse more room to swing, which matters if you play at a low sensitivity on a small desk.",
-      "What you give up is feel. Rubber domes are mushier than mechanical switches, and I wouldn't buy this if typing feel matters to you. If you want mechanical switches, you'll have to spend more and shop elsewhere. I couldn't verify a budget mechanical board for this page, so I left one out.",
+      "Tom's Guide calls the B1 Pro a cheap and low-key device with bouncy scissor-switch keys and satisfying tactile feedback. PCWorld and WIRED both highlight the battery: Keychron claims up to 1,200 hours.",
+      "It connects over 2.4GHz, Bluetooth or USB-C. Tom's Guide lists a 1,000Hz polling rate over 2.4GHz and wired, and 90Hz over Bluetooth.",
+      "The drawbacks are the lack of a backlight, which WIRED says can cause eye strain in the dark, and looks that Tom's Guide calls cheap, including the cable and the 2.4GHz dongle. It is also heavier than you might expect for an ultra-slim keyboard, at about 15 ounces.",
     ],
-    buy: "People who want a small, quiet keyboard for a small desk and don't care about switch feel.",
-    skip: "you want mechanical switches, a number pad or a wireless keyboard.",
-    image: IMG,
+    cons: [
+      "No backlight",
+      "Cheap-looking cable and dongle, per Tom's Guide",
+    ],
+    skip: "you type in the dark, or you want the feel of mechanical switches.",
   },
   {
-    id: "logitech-g203",
-    name: "Logitech G203",
-    label: "Best wired mouse",
-    url: amz("B07YN73XN6"),
-    why: "The cheap wired option. Short, small and very quick on clicks.",
+    id: "keychron-v6-max",
+    name: "Keychron V6 Max",
+    label: "Best mechanical keyboard",
+    asin: "AE-KEYCHRON-V6-MAX",
+    url: ali("AE-KEYCHRON-V6-MAX"),
+    why: "A full-size mechanical keyboard with hot-swappable switches and plenty of customisation.",
     specs: [
-      ["Type", "Wired gaming mouse"],
-      ["Key spec", "Up to 8,000 DPI"],
-      ["This listing", "White"],
-      ["Buttons", "6 programmable buttons, on-board memory"],
+      ["Switches", "Gateron Jupiter Red, Brown or Yellow, hot-swappable"],
+      ["Connection", "2.4GHz, Bluetooth, wired"],
+      ["Layout", "Full size"],
+      ["Build", "Hardened ABS plastic"],
     ],
     body: [
-      "Rtings' verdict is blunt: excellent FPS mouse, outstanding click latency, ambidextrous shape that suits a fingertip grip for any hand size. It also says the body is short, so claw and palm grippers with big hands will probably be unhappy, and the rubber cable isn't very flexible. That cable is the thing to watch if your desk is cramped.",
-      "Logitech lists sensitivity from 200 to 8,000 DPI, with up to five presets in G HUB, and six programmable buttons. That's plenty for any normal setup.",
-      "Compared with the G305, you give up wireless and gain a mouse with no battery to replace. Both are small, so neither solves a big-hand problem.",
+      "TechRadar praises the V6 Max for general typing, even at speed, and for how far it can be customised, from swapping keycaps to remapping keys in the app. It comes with a keycap and switch puller, a screwdriver and spare keys.",
+      "The body is hardened ABS plastic rather than aluminium, and TechRadar calls it heavy and not suited to portability. It is a full-size board, so it needs desk space.",
+      "Keychron claims a 1,000Hz polling rate. TechRadar says it should handle competitive gaming but is not strictly designed for it.",
     ],
-    buy: "Anyone who wants a dependable cheap mouse and doesn't mind a cable.",
-    skip: "you want wireless, or you have big hands and use a palm grip.",
-    image: IMG,
+    cons: [
+      "Heavy and large",
+      "Plastic body",
+    ],
+    skip: "you want a small keyboard or one you can carry around.",
   },
 ];
 
@@ -97,68 +101,48 @@ export default function Page() {
       title={TITLE}
       updated="December 2026"
       description={DESCRIPTION}
-      answer="Get the Logitech G305 if you want a wireless mouse, or the G203 if a cable doesn't bother you. For a keyboard, the Corsair K55 Core TKL is a quiet, compact membrane board. Neither mouse suits large hands, which matters more than any spec."
+      answer="For most people the Keychron M6 is the mouse to buy: light, accurate and able to connect three ways. Pair it with the Keychron B1 Pro if you want a slim, quiet keyboard, or the Keychron V6 Max if you want mechanical switches and a full-size layout."
       intro={[
-        "Budget gaming gear has one big trap: spec-sheet numbers that mean nothing. A mouse advertising 25,000 DPI isn't better than one at 8,000 if you play at 800.",
-        "So I picked three products from brands that publish real specs and checked them against Rtings' measurements where I could. I haven't used them. My main warning is about size, because both mice are small.",
+        "This guide used to cover the Logitech G305, Logitech G203 and Corsair K55 Core TKL. I found no genuine brand-store listing for those on AliExpress, so it now covers Keychron products sold by Keychron's own store there.",
+        "I haven't used these. Details come from PCWorld, Tom's Guide, WIRED and TechRadar, and I name the source where it matters.",
       ]}
-      hero={{ src: IMG, alt: "Budget gaming mouse and keyboard" }}
-      tableTitle="Mice and a keyboard, side by side"
-      tableColumns={["Type", "Key spec", "This listing"]}
-      products={products}
+      hero={{ src: IMG, alt: "Budget mouse and keyboard buying guide" }}
+      tableTitle="Keychron M6, B1 Pro and V6 Max compared"
+      tableColumns={["Connection"]}
+      products={products.map((product) => ({ ...product, image: IMG }))}
       labels={{
-        quick: "At a glance",
-        why: "What you need to know",
-        buy: "Fits",
-        skip: "Don't buy it if",
-        verdict: "Where I land",
-        method: "What I checked",
+        quick: "The short answer",
+        why: "My read",
+        skip: "Not for you if",
+        verdict: "If I had to choose",
+        method: "Where the details come from",
       }}
-      howWePicked={false}
-      extra={[
-        {
-          id: "related-gaming",
-          heading: "Playing on a console?",
-          body: [
-            <p key="related" className="text-muted-foreground leading-relaxed mb-4">
-              Mice and keyboards are mostly a PC thing. If you're on console, start with{" "}
-              <Link href="/best-gaming-consoles-2026" className={link}>
-                the best gaming consoles
-              </Link>{" "}
-              and{" "}
-              <Link href="/best-ps5-accessories-2026" className={link}>
-                PS5 accessories
-              </Link>
-              . If you're planning a PC, the{" "}
-              <Link href="/best-graphics-cards-2026" className={link}>
-                graphics card guide
-              </Link>{" "}
-              is the next stop. Facts here come from Logitech, Corsair and Rtings. Read the{" "}
-              <Link href="/how-we-research" className={link}>
-                how we research
-              </Link>{" "}
-              page for the process.
-            </p>,
-          ],
-        },
-      ]}
+      howWePicked={
+        <p className="text-muted-foreground leading-relaxed mb-4">
+          I kept only products sold by Keychron's own AliExpress store. Details come from the reviews named in each section. All of it is desk research. More on the process is on the{" "}
+          <Link href="/how-we-research" className={link}>
+            how we research
+          </Link>{" "}
+          page.
+        </p>
+      }
       buyingGuide={{
-        heading: "Hand size first, then everything else",
+        heading: "What to decide first",
         points: [
-          { title: "Check the size", body: "Both mice here are small. Rtings says the G305 might be too small for large hands and calls the G203 short. Measure your hand if you're unsure, or choose a larger mouse." },
-          { title: "Cable or battery", body: "A cable is free but annoying. A AA battery lasts a claimed 250 hours, then you replace it. Neither is a dealbreaker." },
-          { title: "Keyboard feel", body: "Membrane is quiet and cheap, and mechanical feels better. If you type a lot, stretch the budget." },
+          { title: "Mechanical or slim?", body: "The V6 Max has mechanical switches and a heavier feel. The B1 Pro uses scissor switches and is quieter and thinner." },
+          { title: "Desk space", body: "The V6 Max is full size. The B1 Pro is compact." },
+          { title: "Connection", body: "All three offer 2.4GHz, Bluetooth and a cable, so they work with a desktop, a laptop or a tablet." },
         ],
       }}
       verdict={[
-        "Small hands: the G305 for wireless, the G203 for a cable. Large hands: neither, I'd look at a bigger mouse. The K55 Core TKL is fine as a first keyboard, as long as you accept rubber domes.",
+        "Get the Keychron M6 as the mouse.",
+        "Add the B1 Pro for quiet typing, or the V6 Max if you want mechanical keys.",
       ]}
-      faqTitle="Things people ask"
+      faqTitle="Questions people ask before buying"
       faq={[
-        { q: "Is 12,000 DPI useful?", a: "Not really. Most players use a few hundred to a couple thousand. The point of a good sensor is consistent tracking, not the biggest number." },
-        { q: "Wired or wireless for a first gaming mouse?", a: "Either works. Wireless is cleaner on the desk. A wired mouse like the G203 has no battery to replace." },
-        { q: "Is the K55 Core TKL mechanical?", a: "No. It uses membrane keys, which are quieter and cheaper but feel softer." },
-        { q: "Do I need a tenkeyless keyboard?", a: "Only for the extra mouse space. If you use the number pad for work, buy a full-size board." },
+        { q: "Is the Keychron M6 good for gaming?", a: "PCWorld thinks it is a great value gaming mouse. It polls at up to 1,000Hz, which is fine for most players." },
+        { q: "Does the B1 Pro have a backlight?", a: "No. WIRED notes the lack of a backlight." },
+        { q: "Can I swap the switches on the V6 Max?", a: "Yes. TechRadar describes it as customisable, and it ships with a switch puller." },
       ]}
       topics={["gaming", "deals"]}
     />

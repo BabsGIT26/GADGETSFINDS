@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-laptops-under-500";
 const SEO_TITLE = "Best Laptops Under $500 in 2026";
 const TITLE = "Best Laptops Under $500 in 2026";
 const DESCRIPTION =
   "The best laptops under $500 in 2026: Lenovo IdeaPad Slim 3i for everyday Windows work, the IdeaPad Slim 3 with Ryzen 5 and 256GB storage, and the HP Chromebook 14 if ChromeOS is enough. Check today's price.";
 const IMG = illustrationPath("laptop");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -23,7 +22,8 @@ const products: RoundupProduct[] = [
     id: "ideapad-slim-3i",
     name: "Lenovo IdeaPad Slim 3i 15.6\"",
     label: "Best overall",
-    url: amz("B0GV5CHGD6"),
+    asin: "B0GV5CHGD6",
+    url: ali("B0GV5CHGD6"),
     why: "A big-screen Windows 11 laptop that stays under the cap, with real storage limits.",
     specs: [
       ["Operating system", "Windows 11"],
@@ -52,7 +52,8 @@ const products: RoundupProduct[] = [
     id: "ideapad-slim-3-ryzen",
     name: "Lenovo IdeaPad Slim 3 (Ryzen 5)",
     label: "Best Windows storage",
-    url: amz("B0H8BQYWCM"),
+    asin: "B0H8BQYWCM",
+    url: ali("B0H8BQYWCM"),
     why: "256GB of storage and a Ryzen 5, if the price is still under the cap.",
     specs: [
       ["Operating system", "Windows 11"],
@@ -73,7 +74,8 @@ const products: RoundupProduct[] = [
     id: "hp-chromebook-14",
     name: "HP Chromebook 14",
     label: "Best Chromebook",
-    url: amz("B0HD8B5P2Y"),
+    asin: "B0HD8B5P2Y",
+    url: ali("B0HD8B5P2Y"),
     why: "8GB and 128GB UFS for school and web apps, as long as you don't need Windows.",
     specs: [
       ["Operating system", "ChromeOS"],

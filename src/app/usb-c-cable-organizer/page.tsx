@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/usb-c-cable-organizer";
-const AMAZON = "https://www.amazon.com/dp/B0GGQM4V1G?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0GGQM4V1G";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -16,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/cable.svg",
   "category": "Desk",
   "name": "UGREEN Magnetic Cable Management Clips",

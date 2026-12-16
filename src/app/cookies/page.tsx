@@ -7,7 +7,7 @@ import Footer from '@/app/homepage/components/Footer';
 export const metadata: Metadata = {
   title: 'Cookie Policy | Gadgets Finds',
   description:
-    'How Gadgets Finds uses cookies and browser storage, including Amazon Associates cookies on amazon.com, Google Analytics 4, Vercel Analytics, and preferences stored on your device. How to control them in your browser.',
+    'How Gadgets Finds uses cookies and browser storage, including AliExpress affiliate cookies on aliexpress.com, Google Analytics 4, Vercel Analytics, and preferences stored on your device. How to control them in your browser.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
     canonical: 'https://www.gadgets-finds.com/cookies',
@@ -92,7 +92,7 @@ const CookiePolicyPage = () => {
             <p className={P}>
               Cookies are small text files that a site or a third party stores in your browser.
               Cookies set on gadgets-finds.com are first-party cookies. Cookies set by another
-              company on its own domain, such as Amazon cookies on amazon.com, are third-party
+              company on its own domain, such as AliExpress cookies on aliexpress.com, are third-party
               cookies from our point of view.
             </p>
             <p className={P}>
@@ -102,35 +102,14 @@ const CookiePolicyPage = () => {
             </p>
           </Section>
 
-          <Section title="Amazon Associates cookies">
+          <Section title="AliExpress affiliate cookies">
             <p className={P}>
-              Gadgets Finds is a participant in the Amazon Services LLC Associates Program. This
-              site does not set Amazon cookies on gadgets-finds.com. When you click an affiliate
-              link, you leave our site and go to amazon.com. Amazon may then set its own cookies on
-              amazon.com so that a qualifying purchase can be credited to us. Those cookies are
-              controlled by Amazon and are covered by Amazon&apos;s own policies, not by a banner on
-              this site.
-            </p>
-            <p className={P}>
-              Read Amazon&apos;s{' '}
-              <a
-                href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
-                className={A}
-                rel="noopener"
-                target="_blank"
-              >
-                Privacy Notice
-              </a>{' '}
-              and its{' '}
-              <a
-                href="https://www.amazon.com/gp/help/customer/display.html?nodeId=202135380"
-                className={A}
-                rel="noopener"
-                target="_blank"
-              >
-                Cookies and Internet Advertising
-              </a>{' '}
-              page for details.
+              Gadgets Finds is an AliExpress affiliate. This site does not set AliExpress cookies on
+              gadgets-finds.com. When you click an affiliate link, you leave our site and go to
+              aliexpress.com. AliExpress may then set its own cookies on its own domain so that a
+              qualifying purchase can be credited to us. Those cookies are controlled by AliExpress
+              and are covered by AliExpress&apos;s own privacy and cookie policies, not by a banner
+              on this site. You can read those policies on aliexpress.com.
             </p>
           </Section>
 
@@ -154,9 +133,9 @@ const CookiePolicyPage = () => {
               <strong className="text-brand-text-primary">_gid</strong> or other{' '}
               <strong className="text-brand-text-primary">_ga_*</strong> cookies as part of the same
               service. We do not send names, emails, or other personal data you type on this site to
-              Google Analytics. When you click an Amazon link, the page may record an
-              &quot;amazon_click&quot; event with the page and product link, so we know which
-              recommendations are used. We do not see what you buy on Amazon.
+              Google Analytics. When you click an AliExpress link, the page may record an
+              &quot;aliexpress_click&quot; event with the page and product link, so we know which
+              recommendations are used. We do not see what you buy on AliExpress.
             </p>
             <p className={P}>
               Google&apos;s use of this data is described in the{' '}
@@ -349,7 +328,7 @@ const CookiePolicyPage = () => {
               <Link href="/affiliate-disclosure" className={A}>
                 Affiliate Disclosure
               </Link>{' '}
-              have more detail on data use and Amazon links.
+              have more detail on data use and AliExpress links.
             </p>
           </Section>
         </div>

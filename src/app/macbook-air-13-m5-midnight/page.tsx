@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/macbook-air-13-m5-midnight";
-const URL = "https://link.amazon/B02PmnvBP";
 const ASIN = "B0GR1JTFP8";
+const URL = ali(ASIN);
 const SEO_TITLE = "MacBook Air 13 M5 Midnight";
 const TITLE = "MacBook Air 13 Midnight";
 const DESCRIPTION =

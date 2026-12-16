@@ -97,7 +97,7 @@ export default function AboutPage() {
         <section>
           <h2 className={h2}>How the site makes money</h2>
           <p className={p}>
-            Gadgets Finds is a participant in the Amazon Services LLC Associates Program. Many product buttons are affiliate
+            Gadgets Finds is an AliExpress affiliate. Many product buttons are affiliate
             links: if you buy after clicking one, the site may earn a commission at no extra cost to you. Commissions do not
             decide which product is recommended. Details are in the{' '}
             <Link href="/affiliate-disclosure" className="text-primary underline">affiliate disclosure</Link>.

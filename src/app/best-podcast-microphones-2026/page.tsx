@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-podcast-microphones-2026";
 const SEO_TITLE = "Best Podcast Microphones (2026)";
 const TITLE = "Best Podcast Microphones in 2026: USB Mics to Buy";
 const DESCRIPTION =
-  "The best podcast microphones in 2026: Audio-Technica AT2040USB for most home rooms, the official Rode NT-USB+ and DS2 arm for quieter spaces, and the Shure MV7+ if you may add an interface later. Check today's price.";
+  "The best podcast microphones in 2026: the FIFINE AmpliGame AM8, the metal FIFINE K688 and the Maono PD200X. All three are dynamic mics with USB and XLR, sold by each brand's own AliExpress store. Check today's price.";
 const IMG = illustrationPath("headphones");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -21,63 +20,68 @@ export async function generateMetadata(): Promise<Metadata> {
 
 const products: RoundupProduct[] = [
   {
-    id: "at2040usb",
-    name: "Audio-Technica AT2040USB",
-    label: "Best overall",
-    url: amz("B0C2G4PGYS"),
-    why: "A dynamic USB mic with a mute button and a headphone jack, and it doesn't hear the whole room.",
-    specs: [
-      ["Connection", "USB-C, no audio interface required"],
-      ["Capsule", "Dynamic, hypercardioid"],
-      ["Monitoring", "Headphone jack with zero-latency monitoring, mute button"],
-      ["Recording (maker)", "Up to 24-bit / 96 kHz"],
-    ],
-    body: [
-      "Start here if you've never recorded anything before. Audio-Technica built the AT2040USB as a dynamic mic with a hypercardioid pattern, which means it rejects more sound from the sides and back than a typical condenser. In a bedroom with a laptop fan and a street outside, that's worth more than any spec.",
-      "The practical bits are good too. There's a headphone jack with volume and a mix knob for blending your voice with computer audio, a capacitive mute button with a blue/red LED ring, and an integrated shock mount. A USB-C to USB-A cable and a USB-A to USB-C adapter come in the box, per Audio-Technica. Mind that this link is the mic alone, with no arm.",
-      "Dynamic mics reward close talking. Keep your mouth a few fingers from the windscreen and don't expect it to sound open from two feet away. I think that's a fair trade for most home rooms.",
-    ],
-    skip: "you already know you'll move to XLR, or you want the airy, detailed sound a condenser gives in a quiet room.",
-    image: IMG,
-  },
-  {
-    id: "rode-nt-usb-plus",
-    name: "Rode NT-USB+ with DS2 Arm",
-    label: "Best in a quiet room",
-    url: amz("B0D59VGYR7"),
-    why: "A USB condenser that rewards a quiet, soft room, sold here with Rode's own DS2 arm.",
-    specs: [
-      ["Connection", "USB-C, computer or mobile with a compatible adapter"],
-      ["Capsule", "Condenser"],
-      ["Monitoring", "Zero-latency headphone monitoring"],
-      ["In the box (this listing)", "NT-USB+ microphone and official Rode DS2 desk arm"],
-    ],
-    body: [
-      "This is a different animal. Rode describes a studio-grade condenser capsule with a tight cardioid pattern, a high-gain preamp, USB-C, a detachable pop filter, and a desktop stand in the box. The DS2 arm in this listing replaces that stand with something that holds the mic at your mouth instead of in front of the keyboard.",
-      "Condensers hear more. That's what makes voices sound open, and it's also why they pick up the neighbor's mower. I wouldn't put one in a hard-walled room without rugs, curtains or a bookshelf behind you. If your space is already quiet, it's the one I'd choose for sound.",
-      "Rode says it works with phones and tablets too, over USB-C or with the right adapter. That's handy for recording on the road.",
-    ],
-    skip: "you don't want to spend on an arm you may not need, or the room echoes. The AT2040USB is easier in a live room.",
-    image: IMG,
-  },
-  {
-    id: "shure-mv7-plus",
-    name: "Shure MV7+",
-    label: "Best to grow into",
-    url: amz("B0CTJ7PVN1"),
-    why: "One dynamic mic with both USB-C and XLR, plus a lot of onboard processing, if you'll tolerate the software.",
+    id: "fifine-am8",
+    name: "FIFINE AmpliGame AM8",
+    label: "Best first mic",
+    asin: "AE-FIFINE-AM8",
+    url: ali("AE-FIFINE-AM8"),
+    why: "A dynamic USB/XLR mic with a tap mute, a headphone jack and an RGB ring, sold by FIFINE's own store.",
     specs: [
       ["Connection", "USB-C and XLR"],
-      ["Capsule", "Dynamic, foam windscreen"],
-      ["Controls", "Touch mute with level display"],
-      ["Use", "Podcasting, streaming, and voice recording"],
+      ["Capsule", "Dynamic, cardioid"],
+      ["Recording (maker)", "16-bit, 44.1 to 48 kHz"],
+      ["Store", "FIFINE Official Store"],
     ],
     body: [
-      "On sound, reviewers are positive. MusicTech called the raw capture smoother than the original MV7 and said the new denoiser works well on hiss and room noise, though it also wrote that the control software was incomplete and that it noticed some latency when headphone volume was low. Those are the things I'd weigh before paying the extra.",
-      "The Podcast Host, which reviewed it for podcasting, found that the DSP features need Shure's desktop software and only work over USB. It also ran into trouble using a USB-A adapter or a hub, which is worth knowing if your laptop has no USB-C port. The XLR output skips the processing, so if you move to an interface, you'd be relying on that interface's preamp and your own settings.",
-      "None of that makes it a bad purchase. The pitch is that one microphone covers both worlds, and I'd lean toward it if you already talk about adding a mixer or a second guest mic.",
+      "This page used to feature Audio-Technica, Rode and Shure mics. I found no genuine brand-store listings for those on AliExpress, so the guide now covers three dynamic microphones that FIFINE and Maono sell through their own stores there.",
+      "The AM8 is the one I'd hand to a beginner. Tech4Gamers lists it as a dynamic cardioid mic with USB-C and XLR, a frequency response of 50 Hz to 16 kHz, and 16-bit recording at 44.1 or 48 kHz. It also notes the touch mute button, the headphone port and the RGB lighting.",
+      "The same review is honest about the downsides. The body is partly plastic, the reviewer found the knobs loose, the mic can't be tilted while mounted, and there is no companion software. None of that ruins a voice recording, but it's why I'd treat the AM8 as a starter mic rather than a forever one.",
+      "Its listing in the FIFINE Official Store showed more than 40,000 sales when I checked, which is a lot for any microphone.",
     ],
-    skip: "you want plug-in-and-forget simplicity. The AT2040USB has fewer settings to worry about.",
+    skip: "you want a metal body, or you like adjusting a mic's tone from an app.",
+    image: IMG,
+  },
+  {
+    id: "fifine-k688",
+    name: "FIFINE K688",
+    label: "Best for a noisy room",
+    asin: "AE-FIFINE-K688",
+    url: ali("AE-FIFINE-K688"),
+    why: "A solid metal dynamic mic with USB and XLR, separate knobs for gain and headphone volume, and a tight pickup pattern.",
+    specs: [
+      ["Connection", "USB and XLR"],
+      ["Capsule", "Dynamic, cardioid"],
+      ["Recording (maker)", "16-bit, 44.1 to 48 kHz"],
+      ["Store", "FIFINE Official Store"],
+    ],
+    body: [
+      "Soundphile Review calls the K688 well built, with a solid metal body and a semi-matte finish, and puts its weight at 323 g including the shock mount. It lists a dynamic cardioid capsule, 70 Hz to 15 kHz, and both USB and XLR. Over USB it records at 16-bit, 44.1 to 48 kHz.",
+      "The layout is practical. There's a touch mute on top, and on the back sit the USB-C and XLR ports, a headphone output and two knobs, one for mic gain and one for headphone volume. Soundphile liked that the knobs have some resistance, which makes small adjustments easier.",
+      "For a home room, the useful part is how it handles noise. Soundphile played music behind the mic at roughly the volume of the voice and found it barely audible in the recording at normal levels. Digital Reviews Network made a similar point: speak into it from about 2 to 6 inches, and a chatty child or a loud film in the same room only just came through.",
+      "The catch is the flip side of that. Digital Reviews Network says it isn't a mic for ambient sound or two people facing each other, and notes that no stand comes in the box. The shock mount takes 5/8-inch threads, so plan on an arm.",
+    ],
+    skip: "you need a stand included, or you record more than one person on one mic.",
+    image: IMG,
+  },
+  {
+    id: "maono-pd200x",
+    name: "Maono PD200X",
+    label: "Best to grow into",
+    asin: "AE-MAONO-PD200X",
+    url: ali("AE-MAONO-PD200X"),
+    why: "A metal dynamic mic with USB and XLR, 24-bit recording over USB, and Maono's own software for EQ and compression.",
+    specs: [
+      ["Connection", "USB-C and XLR"],
+      ["Capsule", "Dynamic, cardioid"],
+      ["Recording (maker)", "24-bit / 48 kHz"],
+      ["Store", "maono Official Store"],
+    ],
+    body: [
+      "The PD200X is the one with room to grow. Alitu lists it as a dynamic cardioid mic that works over USB or XLR, recording at 24-bit / 48 kHz with a 40 Hz to 16 kHz response. RadioKing describes an all-metal body and says it feels solid.",
+      "Alitu, which is part of The Podcast Host, found the voice came through well and without reverb in a normal room, and said it would use the mic for podcasting without a doubt. Its one small complaint was the single dial that switches between gain and headphone volume, with only a green or blue light to show which one you're changing.",
+      "RadioKing liked the free Maono Link software, which adds EQ presets, a limiter and compression, and noted that it only works in USB mode. It also listed the downsides: a plastic shock mount, levels shown only by the brightness of a light, and no XLR cable in the box.",
+    ],
+    skip: "you never plan to use software or an interface, and want the simplest controls. The K688 has separate knobs.",
     image: IMG,
   },
 ];
@@ -90,13 +94,13 @@ export default function Page() {
       title={TITLE}
       updated="December 2026"
       description={DESCRIPTION}
-      answer="I'd start most people on the Audio-Technica AT2040USB, a dynamic USB mic that copes with ordinary rooms. If your room is already quiet, the Rode NT-USB+ with the DS2 arm sounds more open. And if XLR is in your future, the Shure MV7+ covers both connections."
+      answer="I'd start most people on the FIFINE AmpliGame AM8, a simple dynamic USB/XLR mic. If your room is noisy or echoey, the metal FIFINE K688 holds back background sound well when you talk close to it. And if you want software control and 24-bit recording, the Maono PD200X is the one to grow into."
       intro={[
         "Your room matters more than the microphone. A modest dynamic in a carpeted bedroom will usually sound better than a pricey condenser in a kitchen.",
-        "That's the lens for all three picks below. They're all USB, so no interface is needed on day one, and I've picked them to cover three different rooms and plans, not three versions of the same mic.",
+        "All three picks below are dynamic cardioid mics with both USB and XLR, so no interface is needed on day one. Each is sold by the brand's own AliExpress store.",
       ]}
       hero={{ src: IMG, alt: "USB podcast microphones" }}
-      tableTitle="Three mics, three kinds of room"
+      tableTitle="Three dynamic mics, three reasons to pick one"
       tableColumns={["Connection", "Capsule"]}
       products={products}
       labels={{
@@ -108,9 +112,9 @@ export default function Page() {
       }}
       howWePicked={
         <p className="text-muted-foreground leading-relaxed mb-4">
-          Specs here come from Audio-Technica's and Rode's product pages. The Shure remarks come from the MusicTech and
-          The Podcast Host reviews, which I name where I quote them. I haven't recorded with any of these myself. How
-          the site works is on the{" "}
+          Specs here come from the reviews I name in each section: Tech4Gamers for the AM8, Soundphile Review and Digital
+          Reviews Network for the K688, and Alitu and RadioKing for the PD200X. Store names and sales counts come from
+          AliExpress search results. I haven't recorded with any of these myself. How the site works is on the{" "}
           <Link href="/how-we-research" className={link}>
             how we research
           </Link>{" "}
@@ -122,8 +126,8 @@ export default function Page() {
           id: "usb-vs-xlr",
           heading: "USB or XLR, in plain terms",
           body: [
-            "USB gets you from the mic to the computer on one cable. XLR needs an audio interface or mixer, but lets you add more mics and swap gear piece by piece. For a solo show, USB is the easier first step. The MV7+ is the only one here with both.",
-            "A boom arm, a shock mount and a quiet room help more than a bigger sample rate.",
+            "USB gets you from the mic to the computer on one cable. XLR needs an audio interface or mixer, but lets you add more mics and swap gear piece by piece. For a solo show, USB is the easier first step. All three mics here have both.",
+            "Over XLR, the onboard mute, headphone jack and lights generally stop working, because those features run through the USB connection. Soundphile Review notes that the K688's mute and knobs need USB power even when you use XLR.",
             <>
               Setting up a small desk? There's a short piece on the{" "}
               <Link href="/ultra-mini-webcam" className={link}>
@@ -141,24 +145,23 @@ export default function Page() {
       buyingGuide={{
         heading: "Pick by room, not by spec sheet",
         points: [
-          { title: "Noisy or echoey room", body: "Go dynamic. The AT2040USB and MV7+ pick up less of the room if you talk close to them." },
-          { title: "Quiet, soft room", body: "A condenser like the NT-USB+ will sound more open. A rug, curtains and a couch do more than any acoustic foam you can buy." },
-          { title: "Bundles", body: "The Rode link is Rode's own mic and DS2 arm combo. If a listing swaps in a no-name arm, check the reviews on the arm separately." },
+          { title: "Noisy or echoey room", body: "Talk close to a dynamic mic. The K688's tight pattern kept loud background sound low in the reviews I read." },
+          { title: "Quiet, soft room", body: "Any of these will do. A rug, curtains and a couch do more than any acoustic foam you can buy." },
+          { title: "Stands and arms", body: "None of the reviews I read mentions a desk stand in the K688 or PD200X box. Budget for a boom arm." },
         ],
       }}
       verdict={[
-        "For most people, the AT2040USB. I like that it's forgiving and plugs in without fuss.",
-        "The NT-USB+ if your room is already quiet and you want a sound closer to a studio. The MV7+ if you know XLR is coming, and you're okay spending time in the software.",
+        "For most people, the AM8. It's easy, widely bought from FIFINE's own store, and fine for a first show.",
+        "The K688 if background noise is your problem and you want a metal body. The PD200X if you want 24-bit recording and software you can shape the sound with.",
       ]}
       faqTitle="Before you buy"
       faq={[
-        { q: "Do I need an audio interface?", a: "Not for the AT2040USB or the NT-USB+, which plug straight into a computer. The Shure also works over USB. Its XLR output is for the interface you might buy later." },
+        { q: "Do I need an audio interface?", a: "Not to start. All three plug straight into a computer over USB. The XLR output is for an interface you might buy later." },
         { q: "Dynamic or condenser for a first mic?", a: "Dynamic, unless your room is genuinely quiet. Condensers hear more of everything, including the room." },
         { q: "Will these work for Zoom or streaming?", a: "Yes. Once your computer sees the USB mic as an input, call and streaming apps will use it. Wear headphones to avoid echo." },
-        { q: "Is the Shure MV7+ worth the extra?", a: "Only if you want XLR down the line or the onboard processing. Reviewers praise the sound but note software and latency quirks, so it's not the simplest option." },
+        { q: "Why did the picks change?", a: "The earlier picks were Audio-Technica, Rode and Shure mics. I couldn't find them sold by a genuine brand store on AliExpress, so this guide now uses mics from FIFINE's and Maono's own stores." },
       ]}
       topics={["audio"]}
-      dealBox={{ productName: "Podcast Microphones", href: `https://www.amazon.com/s?k=podcast+microphone&tag=${TAG}` }}
     />
   );
 }

@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/roborock-vs-roomba-2026";
 const SEO_TITLE = "Roborock vs Roomba (2026): Which Is Better?";
 const TITLE = "Roborock vs Roomba in 2026: Which Robot Vacuum Is Better?";
 const DESCRIPTION =
   "Roborock vs Roomba in 2026: Qrevo S Pro vs Combo 10 Max compared on suction, LiDAR vs camera navigation, mopping, docks and price. See which one to buy.";
 const IMG = illustrationPath("vacuum");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -24,7 +23,8 @@ const products: RoundupProduct[] = [
     id: "roborock-qrevo-s-pro",
     name: "Roborock Qrevo S Pro",
     label: "Best overall",
-    url: amz("B0GGRSMXKN"),
+    asin: "B0GGRSMXKN",
+    url: ali("B0GGRSMXKN"),
     why: "Better mopping, LiDAR maps and a dock that washes two spinning pads.",
     specs: [
       ["Suction (Roborock)", "18,500Pa"],
@@ -35,7 +35,7 @@ const products: RoundupProduct[] = [
     body: [
       "This is Roborock's current recipe in one box. The sealed dust bag in the dock holds about 2.7 liters (roughly seven to nine weeks of use, according to Roborock), the tank refills itself, and the pads get hot-washed and dried. The robot scans the room with a spinning laser, which is why a dark hallway doesn't break the map.",
       "Mopping is where it earns its place. Vacuum Wars, which bought its own unit, reported pads that lift 10 mm over carpet and a stain score of 149 against an average of 108. The weakness is hair. The same review has it collecting only 43% of pet hair and tangling on 62% of seven-inch hairs.",
-      "Don't confuse it with the older Qrevo S, which has lower suction. The link here is the black S Pro and white is a separate listing. When I looked on November 22, 2026, it was in stock and sold by Amazon.",
+      "Don't confuse it with the older Qrevo S, which has lower suction. The black S Pro and the white version are separate listings, so check the color on the listing.",
     ],
     skip: "you want the simplest app possible. Roborock's has more settings than iRobot's, and it needs 2.4GHz Wi-Fi.",
     image: IMG,
@@ -44,7 +44,8 @@ const products: RoundupProduct[] = [
     id: "roomba-combo-10-max",
     name: "iRobot Roomba Combo 10 Max",
     label: "Best Roomba",
-    url: amz("B0FQKPJMSL"),
+    asin: "B0FQKPJMSL",
+    url: ali("B0FQKPJMSL"),
     why: "The better hair picker-upper, with a camera and a mop pad that tucks away.",
     specs: [
       ["Suction", "Not published by iRobot"],
@@ -64,7 +65,8 @@ const products: RoundupProduct[] = [
     id: "roborock-q7-l5",
     name: "Roborock Q7 L5",
     label: "Best budget Roborock",
-    url: amz("B0F3337BV7"),
+    asin: "B0F3337BV7",
+    url: ali("B0F3337BV7"),
     why: "LiDAR mapping and a mop pad without paying for a dock.",
     specs: [
       ["Suction (Roborock)", "8,000Pa"],
@@ -178,7 +180,6 @@ export default function Page() {
         { q: "Is iRobot still around?", a: "Yes. It emerged from Chapter 11 in January 2026 after Picea Robotics acquired it, and the company says support continues." },
       ]}
       topics={["home"]}
-      dealBox={{ productName: "Roborock and Roomba Robot Vacuums", href: `https://www.amazon.com/s?k=roborock+roomba&tag=${TAG}` }}
     />
   );
 }

@@ -1,14 +1,16 @@
 import Link from "next/link";
 import Header from "@/components/common/Header";
 import Footer from "@/app/homepage/components/Footer";
-import AmazonDealBox from "@/components/common/AmazonDealBox";
+import AliExpressDealBox from "@/components/common/AliExpressDealBox";
 import { ProductPhoto } from "@/components/common/AmazonMedia";
+import { ALIEXPRESS_DISCLOSURE, ali } from "@/lib/aliexpress";
 import { EYEBROW, H1 } from "@/lib/layout";
 import GuideFaq, { ShortAnswer, type FaqItem } from "@/components/common/GuideFaq";
 import Byline from "@/components/common/Byline";
 
 export type ProductGuideData = {
-  amazon: string;
+  /** Catalog ID: the AliExpress link comes from ali(asin) and the saved photo from the same ID. */
+  asin: string;
   fallback: string;
   category: string;
   name: string;
@@ -35,7 +37,7 @@ export type ProductGuideData = {
 const h2 = "text-2xl md:text-3xl font-bold text-foreground mt-12 mb-4";
 const p = "text-foreground/80 leading-relaxed mb-4";
 
-/** Shared layout for single-product guides. Prices come only from the live API, with an "as of" time. */
+/** Shared layout for single-product guides. No prices are shown; the store link comes from the central AliExpress data file. */
 export default function ProductGuide({ data }: { data: ProductGuideData }) {
   const back = data.back ?? { href: "/mini-gadgets", label: "Mini Gadgets" };
   const hd = data.headings ?? {};
@@ -45,7 +47,7 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
       <article className="min-h-screen bg-background site-pad-top">
         <div className="container mx-auto px-4 pb-10 max-w-3xl">
           <p className="text-xs text-muted-foreground mb-2 leading-relaxed">
-            <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
+            <span className="text-red-600 font-semibold">Disclosure:</span> {ALIEXPRESS_DISCLOSURE}
           </p>
 
           <p className={EYEBROW}>{data.category}</p>
@@ -54,7 +56,7 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
           <p className="text-muted-foreground mb-6 leading-relaxed">{data.intro}</p>
 
           <div className="mb-10 flex justify-center">
-            <ProductPhoto url={data.amazon} fallback={data.fallback} alt={data.name} />
+            <ProductPhoto asin={data.asin} fallback={data.fallback} alt={data.name} />
           </div>
 
           <ShortAnswer>{data.short}</ShortAnswer>
@@ -122,7 +124,7 @@ export default function ProductGuide({ data }: { data: ProductGuideData }) {
             {data.tips.map((t) => <li key={t} className="leading-relaxed">{t}</li>)}
           </ul>
 
-          <AmazonDealBox productName={data.name} href={data.amazon} />
+          <AliExpressDealBox productName={data.name} href={ali(data.asin)} />
 
           <GuideFaq items={data.faq} />
 

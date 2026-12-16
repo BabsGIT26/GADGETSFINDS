@@ -139,8 +139,7 @@ export default async function Page() {
       <article className="min-h-screen bg-black text-white site-pad-top">
         <div className="container mx-auto px-4 pb-10 max-w-5xl">
           <p className="text-xs text-gray-400 mb-6">
-            <span className="text-red-500 font-semibold">Disclosure:</span> Gadgets Finds is an
-            Amazon Associate. We may earn from qualifying purchases.
+            <span className="text-red-500 font-semibold">Disclosure:</span> As an AliExpress affiliate, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.
           </p>
 
           <h1 className="text-4xl md:text-5xl font-bold mb-3">Mini Gadgets</h1>

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-graphics-cards-2026";
 const SEO_TITLE = "Best Graphics Cards 2026: RTX 5090 Guide";
 const TITLE = "Best Graphics Cards for Gaming in 2026: RTX 50 and Arc";
@@ -15,7 +15,6 @@ export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gpu" });
 }
 
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -24,7 +23,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5070-ti",
     name: "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB",
     label: "Best overall",
-    url: amz("B0DS6WTXGP"),
+    asin: "B0DS6WTXGP",
+    url: ali("B0DS6WTXGP"),
     why: "16GB of memory and enough speed for high-refresh 1440p, without the 5080 markup.",
     specs: [
       ["Memory", "16GB GDDR7"],
@@ -42,7 +42,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5060-ti",
     name: "ASUS Prime GeForce RTX 5060 Ti 16GB",
     label: "Best value",
-    url: amz("B0F4RZDFD5"),
+    asin: "B0F4RZDFD5",
+    url: ali("B0F4RZDFD5"),
     why: "The 16GB version is the one worth buying in this tier.",
     specs: [
       ["Memory", "16GB GDDR7"],
@@ -59,7 +60,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5090",
     name: "ASUS TUF Gaming GeForce RTX 5090 32GB",
     label: "Fastest",
-    url: amz("B0DS2X13PH"),
+    asin: "B0DS2X13PH",
+    url: ali("B0DS2X13PH"),
     why: "NVIDIA's flagship, with 32GB and a power supply requirement to match.",
     specs: [
       ["Memory", "32GB GDDR7"],
@@ -77,7 +79,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5080",
     name: "PNY GeForce RTX 5080 16GB Triple Fan",
     label: "Best for 4K under the 5090",
-    url: amz("B0DYRZZJZ1"),
+    asin: "B0DYRZZJZ1",
+    url: ali("B0DYRZZJZ1"),
     why: "Faster than the 5070 Ti, same 16GB, much higher markup at the moment.",
     specs: [
       ["Memory", "16GB GDDR7"],
@@ -94,7 +97,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5070",
     name: "NVIDIA GeForce RTX 5070 12GB",
     label: "Cheapest 1440p RTX 50",
-    url: amz("B0F7XHBT13"),
+    asin: "B0F7XHBT13",
+    url: ali("B0F7XHBT13"),
     why: "A capable 1440p card with only 12GB.",
     skip: "you plan to keep the card for several years at 1440p. The 16GB 5070 Ti has more headroom.",
     specs: [
@@ -108,7 +112,8 @@ const products: RoundupProduct[] = [
     id: "rtx-5060-ti-8gb",
     name: "ASUS Dual GeForce RTX 5060 Ti 8GB",
     label: "Tightest budget",
-    url: amz("B0F7W1KVT3"),
+    asin: "B0F7W1KVT3",
+    url: ali("B0F7W1KVT3"),
     why: "Only when the 16GB version costs far more.",
     skip: "the 16GB version is close in price. 8GB is already tight in new games.",
     specs: [
@@ -133,7 +138,7 @@ const products: RoundupProduct[] = [
     body: [
       "Intel's Battlemage card launched in December 2024 with 12GB, when rival budget cards had 8GB. TechSpot's October 2025 article makes that point strongly.",
       "The caveat is CPU overhead. TechSpot and others found that the B580 lost performance on older processors, and Intel drivers have since improved it. If you have a CPU from a few generations ago, read a recent benchmark with your exact chip before buying.",
-      "There's no buy button here. When I checked on November 22, 2026, the Intel Limited Edition and Sparkle B580 listings on Amazon were unavailable.",
+      "There's no store button here because I couldn't find a genuine listing of the Intel Limited Edition or the Sparkle B580.",
     ],
   },
 ];

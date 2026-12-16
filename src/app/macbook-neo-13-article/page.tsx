@@ -2,10 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/macbook-neo-13-article";
-const URL = "https://link.amazon/B05zjvyJZ";
 const ASIN = "B0GR6BVYS5";
+const URL = ali(ASIN);
 const SEO_TITLE = "MacBook Neo 13: Who Should Buy It";
 const TITLE = "MacBook Neo 13-inch: A18 Pro, 8GB Memory and Who Should Buy It";
 const DESCRIPTION =

@@ -3,14 +3,13 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-ps5-accessories-2026";
 const SEO_TITLE = "Best PS5 Accessories 2026: Cooling & SSD";
 const TITLE = "Best PS5 Accessories Worth Buying in 2026";
 const DESCRIPTION =
   "The best PS5 accessories in 2026: cooling stand with a fan dock, WD_BLACK SN850P SSD, DualSense Edge and a charger, ranked by what to buy first. Shop now.";
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
@@ -23,7 +22,8 @@ const products: RoundupProduct[] = [
     id: "wd-black-sn850p",
     name: "WD_BLACK SN850P 2TB NVMe SSD with heatsink (PS5 licensed)",
     label: "Best upgrade",
-    url: amz("B0C47ZX1WB"),
+    asin: "B0C47ZX1WB",
+    url: ali("B0C47ZX1WB"),
     why: "The first thing I'd buy if you keep deleting games to make room.",
     specs: [
       ["Priority", "High (original PS5 and Slim)"],
@@ -42,7 +42,8 @@ const products: RoundupProduct[] = [
     id: "dualsense-edge",
     name: "Sony DualSense Edge wireless controller",
     label: "Best controller",
-    url: amz("B0BSYFB99D"),
+    asin: "B0BSYFB99D",
+    url: ali("B0BSYFB99D"),
     why: "Back buttons, trigger stops and replaceable sticks, with a battery you'll feel.",
     specs: [
       ["Priority", "Medium"],
@@ -61,7 +62,8 @@ const products: RoundupProduct[] = [
     id: "pulse-elite",
     name: "Sony PULSE Elite wireless headset",
     label: "Best headset",
-    url: amz("B0CMDH9M5W"),
+    asin: "B0CMDH9M5W",
+    url: ali("B0CMDH9M5W"),
     why: "Planar magnetic drivers, PlayStation Link, and no noise cancelling.",
     specs: [
       ["Priority", "High (if you play with headphones)"],
@@ -80,7 +82,8 @@ const products: RoundupProduct[] = [
     id: "dualsense-charging-station",
     name: "Sony DualSense Charging Station (CFI-ZDS1)",
     label: "Best value",
-    url: amz("B08HHFKMXB"),
+    asin: "B08HHFKMXB",
+    url: ali("B08HHFKMXB"),
     why: "Two controllers on a dock instead of two cables.",
     specs: [
       ["Priority", "Medium"],
@@ -97,7 +100,8 @@ const products: RoundupProduct[] = [
     id: "ps5-vertical-stand",
     name: "PlayStation Vertical Stand (CFI-ZVS1)",
     label: "Best for upright setups",
-    url: amz("B0CL5GJDVY"),
+    asin: "B0CL5GJDVY",
+    url: ali("B0CL5GJDVY"),
     why: "A small, cheap stand that stops an upright console from tipping.",
     specs: [
       ["Priority", "Low to medium"],
@@ -115,7 +119,8 @@ const products: RoundupProduct[] = [
     id: "cooling-station",
     name: "PS5 cooling station with controller charger",
     label: "Best all-in-one base",
-    url: amz("B0CXSWDHM6"),
+    asin: "B0CXSWDHM6",
+    url: ali("B0CXSWDHM6"),
     why: "A stand, a fan and two controller docks on one base.",
     specs: [
       ["Priority", "Optional"],
@@ -133,7 +138,8 @@ const products: RoundupProduct[] = [
     id: "racing-wheel",
     name: "Logitech G29 Driving Force racing wheel and pedals",
     label: "Best starter racing wheel",
-    url: amz("B00Z0UWWYC"),
+    asin: "B00Z0UWWYC",
+    url: ali("B00Z0UWWYC"),
     why: "The old reliable entry wheel, with the limits of its price class.",
     specs: [
       ["Priority", "Optional (racing games)"],
@@ -197,7 +203,7 @@ export default function Page() {
           id: "dualsense",
           heading: "A second standard DualSense",
           body: [
-            "If the PS5 is your family console, a second standard DualSense is the most useful extra. I don't have a buy button for it here because the listing I'd used is gone. Buy one sold by Amazon or PlayStation, and check the title says DualSense, as lookalike controllers show up in search results. The Edge above is the upgrade pick.",
+            "If the PS5 is your family console, a second standard DualSense is the most useful extra. I don't have a buy button for it here because the listing I'd used is gone. Buy one from PlayStation's official store or an authorized seller, and check the title says DualSense, as lookalike controllers show up in search results. The Edge above is the upgrade pick.",
           ],
         },
         {
@@ -229,7 +235,6 @@ export default function Page() {
         { q: "Does a fan stand fix an overheating PS5?", a: "Probably not. Give the vents room first. A stand with a fan is a tidy-desk accessory more than a cooling fix." },
         { q: "Will a G29 work with my PS5 games?", a: "Logitech lists it for PS5, but support depends on the game. Check the game's page before you buy." },
       ]}
-      dealBox={{ productName: "PS5 Accessories", href: `https://www.amazon.com/s?k=ps5+accessories&tag=${TAG}` }}
     />
   );
 }

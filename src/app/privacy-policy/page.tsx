@@ -5,7 +5,7 @@ import Footer from '@/app/homepage/components/Footer';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy | Gadgets Finds',
-  description: 'What Gadgets Finds collects, the analytics and X pixel we use, how Amazon link clicks are tracked, cookies, and the choices you have over your own data.',
+  description: 'What Gadgets Finds collects, the analytics and X pixel we use, how AliExpress link clicks are tracked, cookies, and the choices you have over your own data.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
     canonical: 'https://www.gadgets-finds.com/privacy-policy'
@@ -67,10 +67,10 @@ const PrivacyPolicyPage = () => {
 
   },
   {
-    title: 'Click Tracking on Amazon Links',
+    title: 'Click Tracking on AliExpress Links',
     content: [
-    'Product buttons go straight to Amazon so a phone can open the Amazon app. When you click one, the page records an "amazon_click" event in Google Analytics with the page and the product link, so we know which recommendations people use. We do not see what you buy on Amazon.',
-    'We do not send your IP address, email, phone number, or user agent to X (Twitter) or any other ad platform from our server. If you arrived from an ad on X, X adds its own click ID (twclid) to the link and its pixel stores it in a first-party cookie named _twclid. In that case only, our server tells X that the ad click led to an Amazon click, using that click ID and the page address without any query string. If you did not come from an X ad, nothing is sent to X from our server.']
+    'Product buttons go straight to the AliExpress listing. When you click one, the page records an "aliexpress_click" event in Google Analytics with the page and the product link, so we know which recommendations people use. We do not see what you buy on AliExpress.',
+    'We do not send your IP address, email, phone number, or user agent to X (Twitter) or any other ad platform from our server. If you arrived from an ad on X, X adds its own click ID (twclid) to the link and its pixel stores it in a first-party cookie named _twclid. In that case only, our server tells X that the ad click led to an AliExpress click, using that click ID and the page address without any query string. If you did not come from an X ad, nothing is sent to X from our server.']
 
   },
   {
@@ -80,17 +80,17 @@ const PrivacyPolicyPage = () => {
 
   },
   {
-    title: 'Amazon Associates and Third-Party Cookies',
+    title: 'AliExpress Affiliate Links and Third-Party Cookies',
     content: [
-    'Gadgets Finds is a participant in the Amazon Services LLC Associates Program. When you follow a link to Amazon, Amazon may set its own cookies so the purchase can be credited to us. Those cookies are set by Amazon on amazon.com and are covered by Amazon’s privacy notice, not this policy. See our Affiliate Disclosure page for more on how we earn money.',
-    'Embedded or linked third-party services (for example Google, X, Amazon, and Pinterest) may set their own cookies under their own policies.']
+    'Gadgets Finds is an AliExpress affiliate. When you follow a link to AliExpress, AliExpress may set its own cookies so the purchase can be credited to us. Those cookies are set by AliExpress on its own domain and are covered by AliExpress’s privacy policy, not this policy. See our Affiliate Disclosure page for more on how we earn money.',
+    'Embedded or linked third-party services (for example Google, X, AliExpress, and Pinterest) may set their own cookies under their own policies.']
 
   },
   {
     title: 'Advertising and Third-Party Advertisers',
     content: [
-    'Our pages load Google AdSense code. Third-party vendors, including Google, and other advertisers, including Amazon, may serve content and advertisements on or through our site, collect information directly from your browser, and place or recognize cookies on your device. Their use of that information is governed by their own privacy policies, not ours.',
-    'You can choose how personalised ads are handled in Google Ads Settings (adssettings.google.com), opt out of many third-party advertisers at www.aboutads.info/choices or optout.networkadvertising.org, and manage Amazon ads in your Amazon account settings.']
+    'Our pages load Google AdSense code. Third-party vendors, including Google, and other advertisers may serve content and advertisements on or through our site, collect information directly from your browser, and place or recognize cookies on your device. Their use of that information is governed by their own privacy policies, not ours.',
+    'You can choose how personalised ads are handled in Google Ads Settings (adssettings.google.com), opt out of many third-party advertisers at www.aboutads.info/choices or optout.networkadvertising.org, and manage ads in the settings of each service you use.']
 
   },
   {

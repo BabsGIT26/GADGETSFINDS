@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/ipad-pro-13-m5";
-const URL = "https://www.amazon.com/dp/B0FWD1MS82?tag=gadgetsfindswebsite-20";
+const ASIN = "B0FWD1MS82";
+const URL = ali(ASIN);
 const SEO_TITLE = "iPad Pro 13-inch (M5, 256GB): Who Should Buy It";
 const DESCRIPTION =
-  "Who the 256GB 13-inch iPad Pro with M5 suits, what the base storage tier leaves out, and the accessories most buyers add. Check today's price on Amazon.";
+  "Who the 256GB 13-inch iPad Pro with M5 suits, what the base storage tier leaves out, and the accessories most buyers add. Check today's price on AliExpress.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tablet" });
@@ -53,7 +55,7 @@ export default function Page() {
       topics={["mobile", "computing"]}
       answer="Get this one if the screen is the whole reason you want an iPad Pro: drawing, retouching photos, reading big PDFs with a pencil in your hand. Just be clear about what 256GB means here. It's the 9-core, 12GB version of the M5, and the 10-core chip with 16GB doesn't show up until you reach 1TB. If you mostly stream and browse, I'd save the money and buy a regular iPad."
       image={{ src: illustrationPath("tablet"), alt: "Illustration of a 13-inch tablet" }}
-      cta={{ href: URL, note: "13-inch, M5, 256GB, Wi-Fi, Space Black. Check that the listing is new, not renewed." }}
+      cta={{ href: URL, asin: ASIN, note: "13-inch, M5, 256GB, Wi-Fi, Space Black. Check that the listing is new, not renewed." }}
       bestFor="Illustrators, photo editors and heavy note-takers who want the biggest iPad panel"
       glance={[
         ["Screen", "13-inch tandem OLED, 2752 x 2064 at 264 ppi, 10 to 120Hz"],

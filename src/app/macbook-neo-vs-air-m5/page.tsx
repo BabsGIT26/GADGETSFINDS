@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
-import { LivePrice } from "@/components/common/AmazonMedia";
+import { ali, isAliExpressUrl } from "@/lib/aliexpress";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import { CTA } from "@/lib/layout";
@@ -9,12 +9,12 @@ const PATH = "/macbook-neo-vs-air-m5";
 const SEO_TITLE = "MacBook Neo vs Air M5: Which to Buy";
 const TITLE = "MacBook Neo 13 vs MacBook Air 13 (M5): Which Should You Buy?";
 const DESCRIPTION =
-  "MacBook Neo 13 (A18 Pro, 8GB) versus MacBook Air 13 with M5: compare memory, ports, and display, then see who should buy which. Check today's price on Amazon.";
+  "MacBook Neo 13 (A18 Pro, 8GB) versus MacBook Air 13 with M5: compare memory, ports, and display, then see who should buy which. See the seller's listing for the current price.";
 
 const NEO_ASIN = "B0GR6BVYS5";
 const AIR_ASIN = "B0GR19X8DC";
-const NEO_URL = "https://link.amazon/B05zjvyJZ";
-const AIR_URL = "https://link.amazon/B07ZLj0pp";
+const NEO_URL = ali(NEO_ASIN);
+const AIR_URL = ali(AIR_ASIN);
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -27,11 +27,11 @@ export async function generateMetadata(): Promise<Metadata> {
 });
 }
 
-function PriceAndLink({ href, asin, label }: { href: string; asin: string; label: string }) {
+function PriceAndLink({ href, label }: { href?: string; label: string }) {
+  if (!isAliExpressUrl(href)) return null;
   return (
     <div className="my-4">
-      <LivePrice url={href} asin={asin} className="mb-3" />
-      <a href={href} rel="sponsored nofollow noopener" className={CTA}>
+      <a href={href} target="_blank" rel="sponsored nofollow noopener" className={CTA}>
         {label}
       </a>
     </div>
@@ -72,8 +72,8 @@ export default function Page() {
         ["Weight", "Both 2.7 lb"],
       ]}
       why={[
-        "Everything here comes from Apple's spec sheets and the two Amazon listings I link. I haven't had either laptop in my hands, so there are no benchmarks or battery tests, just what the numbers imply.",
-        "Live prices come from Amazon and move around, so I've left them off the text.",
+        "Everything here comes from Apple's spec sheets and the two store listings I link. I haven't had either laptop in my hands, so there are no benchmarks or battery tests, just what the numbers imply.",
+        "Prices move around, so I've left them off the text.",
       ]}
       skip={[
         "You need HDMI, an SD slot or a bright mini-LED screen. That's a MacBook Pro.",
@@ -137,8 +137,8 @@ export default function Page() {
           heading: "Prices and listings",
           body: [
             "Check the live price for each model below. If a figure is missing, the data is stale, and the button still goes to the listing.",
-            <PriceAndLink key="neo" href={NEO_URL} asin={NEO_ASIN} label="Check the MacBook Neo 13 on Amazon" />,
-            <PriceAndLink key="air" href={AIR_URL} asin={AIR_ASIN} label="Check the MacBook Air 13 (M5) on Amazon" />,
+            <PriceAndLink key="neo" href={NEO_URL} label="Check the MacBook Neo 13 on AliExpress" />,
+            <PriceAndLink key="air" href={AIR_URL} label="Check the MacBook Air 13 (M5) on AliExpress" />,
             "Match chip, memory and storage on the listing, not just the name, and pick a new unit unless you want a renewed one on purpose. Neither laptop can be upgraded later.",
           ],
         },

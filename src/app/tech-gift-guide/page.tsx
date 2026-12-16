@@ -4,11 +4,11 @@ import Footer from "@/app/homepage/components/Footer";
 import RelatedGuides from "@/components/common/RelatedGuides";
 import Byline from "@/components/common/Byline";
 import GuideFaq, { ProductListJsonLd } from "@/components/common/GuideFaq";
-import { LivePrice, PriceDisclaimer, ProductPhoto } from "@/components/common/AmazonMedia";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
 import { illustrationPath } from "@/lib/illustrations";
 import { CONTAINER, DISCLOSURE, EYEBROW, H2, P, PAGE } from "@/lib/layout";
 import { pageMetadata } from "@/lib/seo";
-import { amazonUrl } from "./deals";
+import { ALIEXPRESS_BUTTON, ALIEXPRESS_DISCLOSURE, ali } from "@/lib/aliexpress";
 
 export const revalidate = 3600;
 
@@ -16,7 +16,7 @@ const PATH = "/tech-gift-guide";
 const SEO_TITLE = "Tech Gift Guide 2026: 12 Picks and Who Each Suits";
 const TITLE = "Tech Gift Guide 2026: 12 Picks and Who Each One Suits";
 const DESCRIPTION =
-  "Twelve tech gifts for 2026, each with who it suits, who should skip it, and the guide that compares it with alternatives. Live prices come from the listing.";
+  "Twelve tech gifts for 2026, each with who it suits, who should skip it, and the guide that compares it with alternatives. The store link opens the seller's listing.";
 
 export const metadata: Metadata = pageMetadata({
   path: PATH,
@@ -38,109 +38,112 @@ type Pick = {
 
 const PICKS: Pick[] = [
   {
-    asin: "B0F7Z4QZTT",
-    name: "Fire TV Stick 4K Plus",
-    category: "TV & streaming",
-    art: "deals",
-    why: "The cheap fix for a 4K TV whose built-in apps crawl. It has Wi-Fi 6, Dolby Vision, HDR10+ and Dolby Atmos support, and Amazon's listing now pitches cloud gaming through Xbox Game Pass as well. If the router is a room away from the TV, the Wi-Fi 6 part is the useful bit.",
-    skip: "A 1080p TV gains nothing from the 4K stick, so buy a cheaper one. Anyone who is happy with their TV's own apps should get something else too.",
-  },
-  {
-    asin: "B09B8V1LZ3",
-    name: "Echo Dot (5th gen)",
-    category: "Smart home",
-    art: "smart-home",
-    why: "My default first smart speaker: timers, weather, alarms and some background music, small enough for a nightstand. If the house already has an eero router, the listing says the Dot also stretches that network by up to 1,000 square feet.",
-    skip: "It won't fill a living room with sound, and anyone who dislikes the idea of a wake-word microphone should skip it. It does have a mic-off button.",
-  },
-  {
-    asin: "B0DC8ZMR1P",
-    name: "Echo Show 8",
-    category: "Smart home",
-    art: "smart-home",
-    why: "The kitchen version of the Dot. The 8.7-inch screen shows recipes, a calendar and camera feeds, and it has an auto-framing camera for video calls. It also acts as a smart home hub, according to the listing, so it can run lights and thermostats without another box.",
-    skip: "If the person never talks to Alexa, a tablet on a stand does the screen jobs better. And it's a lot more money than the Dot for someone who just wants timers.",
-  },
-  {
-    asin: "B0DXM9Y8J1",
-    name: "Ring Indoor Cam 2K",
-    category: "Smart home",
-    art: "smart-home",
-    why: "A plug-in camera for watching a pet or an entry hall. Specs include 2K video, 6x zoom, decent colour in low light and two-way talk. It's easy to set up for someone new to this stuff.",
-    skip: "Saved video generally needs a Ring subscription, so check Ring's current terms before wrapping it. Not a good gift for someone who doesn't want a camera in the house.",
-    guide: { href: "/smart-home-security-systems-article", label: "Smart home security systems compared" },
-  },
-  {
-    asin: "B0DHLTCYWH",
-    name: "Blink Outdoor 4",
-    category: "Smart home",
-    art: "smart-home",
-    why: "Wire-free, so it works for renters or anywhere you can't run power. Blink claims up to two years from the included AA lithium batteries. Video is 1080p, with two-way talk.",
-    skip: "It records clips when it sees motion, not around the clock. The Sync Module Core that ships with it has no local storage, and person detection needs an optional plan. The title also says five-camera system, so confirm what's in the box before you buy.",
-    guide: { href: "/smart-home-security-systems-article", label: "Smart home security systems compared" },
-  },
-  {
-    asin: "B0DZHR44J9",
-    name: "Bose QuietComfort headphones",
+    asin: "AE-EDIFIER-WH950NB",
+    name: "Edifier WH950NB headphones",
     category: "Audio",
     art: "gadget",
-    why: "Comfort-first over-ear noise cancelling for commuters and flyers. Bose lists up to 24 hours per charge, a 15-minute charge that adds about 2.5 hours, multipoint pairing, and a cable for when the battery dies.",
-    skip: "They'll feel hot at the gym, and earbuds are better for running. This one is a limited-edition colour, so compare it with the regular colours before paying extra.",
+    why: "Over-ear noise cancelling for a commuter or flyer. Trusted Reviews calls it an impressive all-rounder with a smooth sound, effective noise cancelling and excellent call quality, and Edifier rates the battery at 55 hours, or 34 with noise cancelling on.",
+    skip: "It has no AAC, so an iPhone user only gets SBC. Anyone who wants earbuds for running should look elsewhere.",
     guide: { href: "/best-noise-cancelling-headphones-2026", label: "Best noise-cancelling headphones" },
   },
   {
-    asin: "B0FQFB8FMG",
-    name: "Apple AirPods Pro 3",
+    asin: "AE-EDIFIER-W830NB",
+    name: "Edifier W830NB headphones",
     category: "Audio",
     art: "gadget",
-    why: "For an iPhone user these are the easy answer. Apple says noise cancelling removes up to twice as much noise as AirPods Pro 2, and the earbuds add heart rate sensing and Live Translation, which depends on Apple Intelligence.",
-    skip: "Android owners lose most of what makes them special. If you only want something that sounds decent, there are far cheaper pairs, and Apple's own battery figure is up to 8 hours with noise cancelling on.",
+    why: "The battery pick. Edifier claims 94 hours with noise cancelling off and 54 with it on, and it supports AAC and LDAC, so it suits iPhone and Android users alike.",
+    skip: "Trusted Reviews finds the tuning lean and bright, and there is no carry case in the box.",
     guide: { href: "/best-noise-cancelling-headphones-2026", label: "Best noise-cancelling headphones" },
   },
   {
-    asin: "B0BTYCRJSS",
-    name: "Soundcore P20i",
+    asin: "AE-QCY-H3",
+    name: "QCY H3 headphones",
     category: "Audio",
     art: "gadget",
-    why: "A stocking-stuffer pair for someone who loses earbuds. Anker quotes 10 hours per charge and 30 with the case. The app has 22 EQ presets and a Find My Earbuds beep for a lost bud.",
-    skip: "No noise cancelling is mentioned anywhere, so a commuter will want a better pair.",
+    why: "A budget over-ear pair with noise cancelling. ZDNET found the sound rich and balanced for the money, and QCY rates playback at over 60 hours with noise cancelling off.",
+    skip: "I have not seen an independent test of its noise cancelling, so don't buy it expecting flagship quiet.",
     guide: { href: "/best-wireless-headphones-under-100", label: "Best wireless headphones under $100" },
   },
   {
-    asin: "B0GXF7ZQPY",
-    name: "Roborock Qrevo 2 Pro",
-    category: "Vacuums",
-    art: "vacuum",
-    why: "For a house with pets and mixed floors where cleaning is the chore everyone avoids. Roborock rates it at 20,000 Pa suction, an edge-reaching FlexiArm mop, mop lifting up to 15 mm, and a dock that empties the bin and washes and dries the mop.",
-    skip: "A small flat with one or two rooms doesn't need a mop station. A cheaper robot will do. The dock also takes real floor space.",
-    guide: { href: "/best-mid-range-robot-vacuums-2026", label: "Best mid-range robot vacuums" },
+    asin: "AE-SOUNDPEATS-AIR5-PRO",
+    name: "SoundPEATS Air5 Pro earbuds",
+    category: "Audio",
+    art: "gadget",
+    why: "Compact noise-cancelling earbuds. Tom's Guide praises an expansive sound and lists 7.5 hours from the buds and 37 with the case, plus LDAC and aptX on compatible Android phones.",
+    skip: "There is no wear detection, and multipoint has to be switched on in the app.",
+    guide: { href: "/best-wireless-headphones-under-100", label: "Best wireless headphones under $100" },
   },
   {
-    asin: "B0GD1XTMFN",
-    name: "eufy C10",
-    category: "Vacuums",
-    art: "vacuum",
-    why: "The pick for people who just hate emptying the bin. A 3 L dust bag in the station is rated by eufy for about 60 days. It's 2.85 inches tall, uses laser navigation and has an extendable side brush for corners.",
-    skip: "It vacuums but doesn't mop. The app also only supports 2.4 GHz Wi-Fi, so check the router first. Suction is rated at 4,000 Pa, which is modest.",
-    guide: { href: "/best-budget-robot-vacuums-under-300", label: "Best robot vacuums under $300" },
-  },
-  {
-    asin: "B0FLB1NJPY",
-    name: "Amazon Kids Tablet 8",
+    asin: "AE-REDMI-PAD-2",
+    name: "Redmi Pad 2",
     category: "Tablets",
     art: "tablet",
-    why: "A better idea than handing a toddler your own tablet. In the box: a soft bumper and a year of Kids+ aimed at ages 3 to 5. It has 64 GB of storage and Amazon quotes up to 14 hours of video playback.",
-    skip: "Kids+ auto-renews after the first year, so set a reminder. At that age range it's fine, but a school-age child will want a standard tablet.",
-    guide: { href: "/best-cheap-tablets-under-150", label: "Best cheap tablets under $150" },
+    why: "An 11-inch Android tablet with a 90Hz screen and a 9,000mAh battery. Tech Advisor's battery test ran about 10 hours, and there is a microSD slot.",
+    skip: "Charging is slow at 18W, and the base model has only 4GB of RAM.",
+    guide: { href: "/best-cheap-tablets-under-150", label: "Best budget Android tablets" },
   },
   {
-    asin: "B091BGMKYS",
-    name: "UGREEN Nexode 65W",
+    asin: "AE-BIGME-B6",
+    name: "Bigme B6 e-reader",
+    category: "Reading",
+    art: "tablet",
+    why: "A pocket-size 6-inch reader that runs Android with Google Play, so the Kindle app and other reading apps can be installed. TechRadar found text sharp.",
+    skip: "Battery life is far shorter than a Kindle's. TechRadar got roughly five to ten hours depending on what it displayed.",
+    guide: { href: "/best-e-readers-2026", label: "Best e-readers" },
+  },
+  {
+    asin: "AE-AMAZFIT-TREX-3",
+    name: "Amazfit T-Rex 3",
+    category: "Wearables",
+    art: "gadget",
+    why: "A rugged outdoor watch with dual-band GPS and maps. Amazfit rates the battery at 27 days, and Wareable found GPS tracks close to a much pricier Garmin.",
+    skip: "Charging takes about 3 hours, and it is not the watch for someone who wants lots of apps.",
+    guide: { href: "/best-smartwatches-under-350", label: "Best smartwatches" },
+  },
+  {
+    asin: "AE-REALME-POWERBANK-20000",
+    name: "realme TechLife 45W 20,000mAh power bank",
+    category: "Travel",
+    art: "gadget",
+    why: "A travel power bank with a built-in USB-C cable, 45W output and three outputs, according to FoneArena's launch report. It also has a display for the remaining battery.",
+    skip: "At 359g it is a bag item, not a pocket item.",
+    guide: { href: "/best-portable-chargers-for-travel", label: "Best portable chargers for travel" },
+  },
+  {
+    asin: "AE-BASEUS-45W-GAN",
+    name: "Baseus 45W GaN charger",
     category: "Phone accessories",
     art: "gadget",
-    why: "One small GaN charger with two USB-C ports and one USB-A, and a folding plug. It can replace the laptop brick and a phone charger in a travel bag. UGREEN claims a MacBook Air M3 reaches 51% in 30 minutes.",
-    skip: "A laptop that wants more than 65 W will charge slowly or not at all. Check the charger that came with it. When all three ports are in use, the 65 W gets split between them.",
-    guide: { href: "/mini-gan-charger-65w", label: "UGREEN Nexode 65W guide" },
+    why: "A small 45W USB-C charger for a phone, tablet or thin laptop, sold by Baseus's own store.",
+    skip: "Check the number of ports and the plug type on the listing.",
+    guide: { href: "/best-mini-gadgets-under-30", label: "Best mini gadgets" },
+  },
+  {
+    asin: "AE-UGREEN-UNO-6IN1-HUB",
+    name: "UGREEN Uno 6-in-1 USB-C hub",
+    category: "Laptop accessories",
+    art: "gadget",
+    why: "Adds 4K HDMI, fast USB ports and pass-through charging to a laptop. 9to5Toys lists two 10 Gbps USB-C ports and two 10 Gbps USB-A ports.",
+    skip: "It has a robot-style LED face that not everyone will like, and it has no Ethernet.",
+    guide: { href: "/best-mini-gadgets-under-30", label: "Best mini gadgets" },
+  },
+  {
+    asin: "AE-UGREEN-BT-TRACKER-IOS",
+    name: "UGREEN Smart Finder tracker",
+    category: "Tracking",
+    art: "gadget",
+    why: "A small tracker for keys or a bag that works with Apple Find My. It uses a replaceable CR2032 battery rated for about two years.",
+    skip: "It is for Apple devices only, and it has no ultra-wideband for directional finding.",
+    guide: { href: "/apple-airtag", label: "AirTag alternative guide" },
+  },
+  {
+    asin: "AE-KEYCHRON-M6",
+    name: "Keychron M6 wireless mouse",
+    category: "Computing",
+    art: "gadget",
+    why: "A light right-handed mouse with a 26,000 DPI sensor and three ways to connect. PCWorld calls it hard to beat for value.",
+    skip: "It is shaped for right-handers, and the polling rate tops out at 1,000Hz.",
+    guide: { href: "/best-budget-gaming-mouse-and-keyboard", label: "Best budget mouse and keyboard" },
   },
 ];
 
@@ -152,17 +155,17 @@ export default async function Page() {
         <article>
           <div className={CONTAINER}>
             <p className={DISCLOSURE}>
-              <span className="text-red-600 font-semibold">Disclosure:</span> As an Amazon Associate, Gadgets Finds earns from qualifying purchases if you buy through links on this page, at no extra cost to you.
+              <span className="text-red-600 font-semibold">Disclosure:</span> {ALIEXPRESS_DISCLOSURE}
             </p>
             <p className={EYEBROW}>Gift guide</p>
             <h1 className="mb-4 text-[clamp(1.25rem,0.125rem+5.55vw,1.875rem)] font-bold leading-tight text-foreground md:text-5xl">{TITLE}</h1>
-            <Byline updated="December 2026" sourceNote="Specs from maker pages and retailer listings" />
+            <Byline updated="December 2026" sourceNote="Specs from maker pages and reviews" />
             <ProductListJsonLd name={TITLE} url={PATH} products={PICKS.map((pick) => pick.name)} />
             <p className={P}>
               Twelve gifts, because a list of fifty doesn't help anyone choose. They're arranged around the people I'd actually
-              be shopping for: the person with a slow TV, a first-time smart home buyer, a commuter, a house with pets, a
-              toddler, someone who lives out of a travel bag. Everything here comes from maker specs and the listings, not
-              from handling the products. Prices load live, and a saving only shows up when the listing itself shows one.
+              be shopping for: a commuter, someone who reads, a person who travels with a laptop,
+              someone who loses their keys, and someone who lives out of a travel bag. Everything here comes from maker specs and the listings, not
+              from handling the products. The price and the seller are on the listing, so check them before you pay.
             </p>
             <div className="mt-6 space-y-6">
               {PICKS.map((pick, index) => (
@@ -180,20 +183,21 @@ export default async function Page() {
                         <a href={pick.guide.href} className="underline decoration-amber-500/80 underline-offset-4">{pick.guide.label}</a>
                       </p>
                     ) : null}
-                    <LivePrice asin={pick.asin} compact className="mt-3" />
-                    <a
-                      href={amazonUrl(pick.asin)}
-                      rel="sponsored nofollow noopener"
-                      aria-label={`Check today's price of ${pick.name}`}
-                      className="mt-3 inline-flex items-center justify-center px-4 py-2 rounded-full bg-amber-400 text-zinc-950 text-sm font-extrabold hover:bg-amber-300"
-                    >
-                      Check today&apos;s price
-                    </a>
+                    {ali(pick.asin) ? (
+                      <a
+                        href={ali(pick.asin)}
+                        target="_blank"
+                        rel="sponsored nofollow noopener"
+                        aria-label={`Check the price of ${pick.name} on AliExpress`}
+                        className="mt-3 inline-flex items-center justify-center px-4 py-2 rounded-full bg-amber-400 text-zinc-950 text-sm font-extrabold hover:bg-amber-300"
+                      >
+                        {ALIEXPRESS_BUTTON}
+                      </a>
+                    ) : null}
                   </div>
                 </section>
               ))}
             </div>
-            <PriceDisclaimer className="mt-3" />
             <h2 className={H2}>Reading a holiday deal without getting fooled</h2>
             <p className={P}>
               A big percentage off means nothing if the starting price was never real. Plenty of listings show a list price the
@@ -202,9 +206,8 @@ export default async function Page() {
             </p>
             <p className={P}>
               Matching the gift to the person matters more than the deal. Over-ear headphones suit a commuter, earbuds suit
-              someone who walks or lifts. A streaming stick is a poor present for a TV that already works. A smart display only
-              pays off for a person who'll talk to it. A self-emptying robot suits a busy house with pets, and a small flat with
-              hard floors is fine with something basic.
+              someone who walks or lifts. A tracker is a poor present for someone who doesn't lose things. An e-reader suits a regular
+              reader, and a USB-C hub suits a laptop owner who runs out of ports.
             </p>
             <p className={P}>
               Before you pay, check the version, the colour, whether it's new or renewed, and who the seller is. Two listings
@@ -218,10 +221,9 @@ export default async function Page() {
             <GuideFaq
               title="Gift guide FAQ"
               items={[
-                { q: "Is everything here discounted?", a: "No. These are gift ideas, not a deals list. A saving shows on a card only when the live listing includes one." },
+                { q: "Is everything here discounted?", a: "No. These are gift ideas, not a deals list. Any saving is on the seller's listing, so check it there." },
                 { q: "How did you choose them?", a: "I tried to cover common gift situations, then read the maker specs and the listings. I haven't lab-tested any of them. The How we research page explains the process." },
-                { q: "Does the percentage include coupons?", a: "No. It's the discount attached to the listing. Coupons you have to clip are separate." },
-              ]}
+                              ]}
             />
             <RelatedGuides current={PATH} />
           </div>

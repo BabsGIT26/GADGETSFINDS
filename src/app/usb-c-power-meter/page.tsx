@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/usb-c-power-meter";
-const AMAZON = "https://www.amazon.com/Eversame-Voltmeter-Ammeter-Voltage-Current/dp/B07MGQZHGM?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B07MGQZHGM";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -16,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/meter.svg",
   "category": "Tools",
   "name": "Eversame USB-C Power Meter",

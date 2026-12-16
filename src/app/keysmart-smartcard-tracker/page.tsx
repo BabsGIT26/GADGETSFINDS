@@ -1,195 +1,109 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/keysmart-smartcard-tracker";
-const AMAZON = "https://www.amazon.com/KeySmart-SmartCard-MFI-Certified-Compatible-Rechargeable/dp/B0G7NB2MH9?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "AE-UGREEN-FINDER-CARD";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
-    title: "KeySmart SmartCard Gen 3 Wallet Tracker",
-    description: "KeySmart SmartCard Gen 3: a 1.8 mm rechargeable wallet tracker for Apple Find My or Google Find Hub, with Qi charging and IPX8. Fit, drawbacks and tips.",
+    title: "Wallet Tracker Card: UGREEN Smart Finder Tracker Card",
+    description: "A card-shaped Bluetooth tracker for a wallet: the UGREEN Smart Finder tracker card, sold by UGREEN's own AliExpress store. What to check before buying, who it suits and alternatives.",
     kind: "tracker",
     ogImage: "https://www.gadgets-finds.com/og/card/keysmart-smartcard-tracker",
-    cardTitle: "KeySmart SmartCard Gen 3 Wallet Tracker",
+    cardTitle: "UGREEN Smart Finder Tracker Card",
   });
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/tracker.svg",
   "category": "Tracking",
-  "name": "KeySmart SmartCard Gen 3 Wallet Tracker",
+  "name": "UGREEN Smart Finder Tracker Card",
   "headings": {
     "whoFor": "Who this is for",
     "goodFit": "Why you'd want one",
     "skipIf": "Why you might not",
-    "specs": "What KeySmart claims",
-    "details": "Where it falls short, according to owners",
+    "specs": "What I could confirm",
+    "details": "What to check on the listing",
     "strengths": "What it gets right",
-    "drawbacks": "Complaints and limits",
+    "drawbacks": "Limits",
     "alternatives": "Other ways to avoid losing things",
     "tips": "Sensible habits"
   },
-  "intro": "KeySmart's SmartCard Gen 3 is a 1.8 mm tracker the size of a bank card. It slides into a wallet slot, charges on a Qi wireless pad, and reports its location through either Google's Find Hub or Apple's Find My network, depending on which version you set up.",
-  "short": "It solves a real problem, which is that a round tag won't fit in a wallet, and 1.8 mm will. But I'd go in with low expectations. Owner complaints on KeySmart's own store page keep circling the same things: false left-behind alerts, random beeping, and slow warranty support. If you can live with that, it's a smart idea. If you want the most dependable tracker, buy an AirTag and a holder.",
-  "whoFor": "Someone who loses a slim wallet, and uses either an iPhone or an Android phone, not both in the same house. Also fine for a passport holder or card case. The Amazon link on this page is the Android and Google Find Hub version. iPhone users need the Find My listing instead, so check before ordering.",
+  "intro": "This page used to be about the KeySmart SmartCard Gen 3. I found no genuine brand-store listing for that tracker on AliExpress, so it now covers a card-shaped tracker that UGREEN sells through its own store there: the UGREEN Smart Finder tracker card, listed as a dual system model.",
+  "short": "A card-shaped tracker solves the problem a round tag has, which is that it won't slide into a wallet slot. This one is sold by UGREEN's own store and has more than 10,000 sales. I could not confirm its thickness, battery or which finding networks it supports, so check those on the listing before ordering.",
+  "whoFor": "Someone who loses a slim wallet and wants a tracker that fits in a card slot. Before buying, confirm on the listing that it works with your phone.",
   "goodFit": [
     "Carry a slim wallet and want to find it",
-    "Prefer recharging twice a year to replacing coin cells",
-    "Have a Qi wireless pad already"
+    "Prefer a flat card to a round tag",
+    "Want to buy from the brand's own store"
   ],
   "skipIf": [
-    "Want the most reliable tracker on the market",
-    "Need an on-screen arrow to the item (there's no Ultra Wideband)",
-    "Don't own a Qi charger",
-    "Want left-behind alerts that don't misfire"
+    "Cannot confirm from the listing that it works with your phone",
+    "Need an on-screen arrow to the item",
+    "Want a tracker for keys or luggage, where a round tag is fine"
   ],
   "specs": [
-    [
-      "Thickness",
-      "1.8 mm"
-    ],
-    [
-      "Battery",
-      "150mAh rechargeable, up to 11 months per charge (KeySmart)"
-    ],
-    [
-      "Charging",
-      "Qi wireless pad, charger not included. KeySmart's help centre says about 4 hours"
-    ],
-    [
-      "Water resistance",
-      "IPX8"
-    ],
-    [
-      "Bluetooth range",
-      "Up to 200 ft (60 m) per KeySmart's spec sheet"
-    ],
-    [
-      "Chip",
-      "KeySmart Atlas Gen 3"
-    ],
-    [
-      "Network",
-      "Google Find Hub or Apple Find My, depending on the version set up"
-    ],
-    [
-      "Android",
-      "Android 9 or later for Find Hub versions"
-    ],
-    [
-      "Warranty",
-      "2 years (KeySmart)"
-    ],
-    [
-      "Not compatible with",
-      "Apple Watch chargers"
-    ]
+    ["Form", "Card, for a wallet"],
+    ["Store", "Ugreen Official Store"],
+    ["Listing title", "UGREEN Smart Finder Dual System Tracker Card"],
+    ["Thickness, battery, networks", "Not confirmed; check the listing"]
   ],
-  "specsNote": "From KeySmart's own SmartCard Gen 3 page and the Amazon listing for the Android version. Battery life, range and chip claims are KeySmart's. I haven't seen an independent test of them.",
+  "specsNote": "Only the listing title, store and sales count were confirmed. Thickness, battery life and supported networks were not, so check them on the listing.",
+  "details": [
+    "The listing title says dual system. That suggests it works with more than one finding network, but I could not confirm which ones, so do not assume it supports your phone until the listing says so.",
+    "For comparison, Cult of Mac and iGeeksBlog reviewed UGREEN's square Smart Finder and say it works only with Apple Find My and uses a replaceable CR2032 battery. The card may be different, so treat those details as background only.",
+    "Card trackers are usually thin, but I have not confirmed the thickness of this one. If your wallet is tight, check the dimensions on the listing."
+  ],
   "strengths": [
-    [
-      "Fits in a wallet",
-      "1.8 mm is about two credit cards thick."
-    ],
-    [
-      "No coin batteries",
-      "A pad and a few hours, a couple of times a year."
-    ],
-    [
-      "IPX8",
-      "It should survive a drop in a puddle."
-    ]
+    ["Card shape", "Fits where a round tag does not."],
+    ["Brand store", "Sold by UGREEN's own store."],
+    ["Popular listing", "More than 10,000 sales and a 4.9 rating on the listing."]
   ],
   "drawbacks": [
-    [
-      "Mixed owner reports",
-      "False alerts, odd beeping and slow support turn up in reviews on KeySmart's site."
-    ],
-    [
-      "Pick the right version",
-      "Android and iPhone versions are separate listings."
-    ],
-    [
-      "No arrow",
-      "No Ultra Wideband, so no AirTag-style direction finder."
-    ],
-    [
-      "Left-behind alerts on Android",
-      "KeySmart says Find Hub doesn't support them."
-    ],
-    [
-      "Charger sold separately",
-      "And Apple Watch chargers won't work."
-    ],
-    [
-      "Battery claim is the maker's",
-      "Also, one owner reported swelling."
-    ]
+    ["Specs not confirmed", "Thickness, battery and networks need checking."],
+    ["Phone compatibility", "Confirm it supports your phone."]
   ],
   "alternatives": [
     {
       "href": "/apple-airtag",
-      "name": "Apple AirTag (2nd generation)",
-      "text": "better for keys and bags on iPhone. Arrow, louder chime, swappable battery."
-    },
-    {
-      "href": "/magnetic-phone-stand-wallet",
-      "name": "ESR magnetic wallet stand",
-      "text": "cards that live on the phone, which you're less likely to lose than a wallet."
+      "name": "UGREEN Smart Finder for iPhone",
+      "text": "a square Find My tracker for keys and bags."
     },
     {
       "href": "/best-mini-gadgets-under-30",
-      "name": "Best mini gadgets under $30",
-      "text": "cheaper everyday carry ideas."
-    },
-    {
-      "href": "/ultra-slim-magnetic-power-bank",
-      "name": "UGREEN MagFlow Air 5000mAh",
-      "text": "a thin battery for the phone you track it with, if the phone is what dies first."
+      "name": "Best mini gadgets",
+      "text": "small chargers, hubs, cables and trackers."
     }
   ],
   "tips": [
-    "Confirm the listing matches your phone before ordering.",
-    "Charge it fully before setup.",
-    "If left-behind alerts are noisy, check which places you've marked safe. Turning the alert off defeats the purpose, though.",
-    "Keep it in the same slot so you don't mistake it for a bank card."
+    "Check the supported phones and networks on the listing.",
+    "Check the thickness if your wallet is tight.",
+    "Pair it and test the alert at home before travelling with it."
   ],
   "faq": [
     {
-      "q": "Does it work with iPhone and Android?",
-      "a": "KeySmart says one card can be set up for Find My or Find Hub. On Amazon they sell separate listings by phone. The one linked here is the Android version."
+      "q": "Does the tracker card work with Android?",
+      "a": "I could not confirm that. The listing says dual system, so check the supported networks on the listing."
     },
     {
-      "q": "How long does the battery last?",
-      "a": "KeySmart quotes up to 11 months. Ringing it often will shorten that."
-    },
-    {
-      "q": "Is it waterproof?",
-      "a": "KeySmart rates it IPX8."
-    },
-    {
-      "q": "Is it as reliable as an AirTag?",
-      "a": "I haven't found a head-to-head test. The AirTag has Apple's network, an arrow on recent iPhones and a replaceable battery. The SmartCard's advantage is the shape, and that's the reason to buy it."
+      "q": "Is it sold by UGREEN?",
+      "a": "The listing is in the Ugreen Official Store on AliExpress."
     }
   ],
   "sources": [
     {
-      "label": "KeySmart: SmartCard (Gen 3) product page",
-      "url": "https://www.getkeysmart.com/products/keysmart-smartcard"
+      "label": "Cult of Mac: UGREEN Smart Finder tracker review (square model, for background)",
+      "url": "https://www.cultofmac.com/reviews/ugreen-finetrack-smart-finder-review"
     },
     {
-      "label": "KeySmart help centre: SmartCard specs and compatibility",
-      "url": "https://keysmart.gorgias.help"
+      "label": "iGeeksBlog: UGREEN Smart Finder review (square model, for background)",
+      "url": "https://www.igeeksblog.com/ugreen-smart-finder-review/"
     }
-  ],
-  "details": [
-    "A 1.8 mm card has no room for a loud speaker or an Ultra Wideband chip, so you're finding it by map and by ringing it when you're close. That's enough for knowing whether you left the wallet at the café or in a taxi. It isn't enough for hunting through a messy flat, where an AirTag's arrow would help.",
-    "Reviews on KeySmart's store page are blunt about what goes wrong. Some owners report left-behind alerts firing a couple of times a day even with the wallet in a back pocket. A few report random beeps with no pattern. One reports a swollen battery after about six months, which is only a single report, but worth knowing about with any pouch battery in a wallet. One reviewer said Bluetooth range indoors was much shorter than the spec suggests, and a couple describe slow warranty support. These are customer posts on the maker's site, not tests, but they point the same direction.",
-    "The network question is simple once you know. KeySmart says one card can work with Find My or Find Hub, but you set it up with one network and one phone account. On Amazon, they sell separate listings by phone type. The one linked here is the Android version for Find Hub, and Google's network doesn't offer left-behind alerts, per KeySmart.",
-    "Charging is easy enough: put it on a pad for a few hours. KeySmart's quoted 11 months is its own figure. If you ring it a lot, that shrinks."
   ]
 };
 

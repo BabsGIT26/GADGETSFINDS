@@ -3,9 +3,11 @@ import ProductArticle from "@/components/common/ProductArticle";
 import CommentSection from "@/components/comments/CommentSection";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/genz-semi-automatic-slingshot-article";
-const AMAZON = "https://www.amazon.com/dp/B0HB4HCB8L?tag=gadgetsfindswebsite-20";
+const ASIN = "B0HB4HCB8L";
+const URL = ali(ASIN);
 const SEO_TITLE = "Semi-Automatic Slingshot: Is It Worth It?";
 const TITLE = "Semi-Automatic Slingshot With a 12-Round Magazine: Is It Worth It?";
 const DESCRIPTION =
@@ -55,7 +57,7 @@ export default function Page() {
       labels={{ why: "What you're paying for", skip: "I'd pass if", bestFor: "Suits" }}
       answer="Is it worth it? If you like backyard target practice and get bored picking up one steel ball at a time, yes, it's a fun toy. The magazine is the entire point. If you want power, accuracy you can count on, or a first slingshot to learn form, I'd buy a plain frame and spend the difference on ammo. And check your local law before ordering, because slingshot rules vary a lot."
       image={{ src: illustrationPath("gadget"), alt: "Semi-automatic slingshot with magazine" }}
-      cta={{ href: AMAZON, note: "The listing is by MPLERVEN. Check that it ships to your area and that steel balls are or aren't included." }}
+      cta={{ href: URL, asin: ASIN, note: "The listing is by MPLERVEN. Check that it ships to your area and that steel balls are or aren't included." }}
       bestFor="adults who want quick strings of shots at a paper or can target"
       glance={[
         ["Frame", "CNC machined aluminum (listing says aircraft-grade)"],
@@ -136,7 +138,7 @@ export default function Page() {
         { q: "Can I hunt with it?", a: "That isn't what the listing sells it for, and hunting rules vary by place. I'd treat it as a target toy." },
       ]}
       products={["Semi-automatic slingshot"]}
-      dealBox={{ productName: "Semi-Automatic Slingshot", href: AMAZON }}
+      dealBox={{ productName: "Semi-Automatic Slingshot", href: URL }}
       after={<CommentSection articleSlug="genz-semi-automatic-slingshot-article" />}
     />
   );

@@ -2,27 +2,27 @@ import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-gaming-consoles-2026";
 const SEO_TITLE = "Best Gaming Console in 2026: PS5 vs Xbox";
 const TITLE = "Best Gaming Console to Buy in 2026: PS5 vs Xbox";
 const DESCRIPTION =
-  "Which gaming console should you buy in 2026? PS5 Pro, PS5, Xbox Series X Digital and Series S compared by storage, discs and 4K. Check today's Amazon price.";
+  "Which gaming console should you buy in 2026? PS5 Pro, PS5, Xbox Series X Digital and Series S compared by storage, discs and 4K. Check today's price on AliExpress.";
 const IMG = illustrationPath("console");
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "console" });
 }
 
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 const products: RoundupProduct[] = [
   {
     id: "playstation-5-pro",
     name: "PlayStation 5 Pro (2TB)",
     label: "Best PlayStation",
-    url: amz("B0FTMY4YZ2"),
+    asin: "B0FTMY4YZ2",
+    url: ali("B0FTMY4YZ2"),
     why: "More GPU, AI upscaling and 2TB, but only worth it with a 4K TV and enhanced games.",
     specs: [
       ["Storage", "2TB SSD"],
@@ -41,7 +41,8 @@ const products: RoundupProduct[] = [
     id: "xbox-series-x-digital",
     name: "Xbox Series X Digital Edition (1TB)",
     label: "Best Xbox",
-    url: amz("B0DCD9LGHY"),
+    asin: "B0DCD9LGHY",
+    url: ali("B0DCD9LGHY"),
     why: "Full Series X performance, no disc drive, and a white case.",
     specs: [
       ["Storage", "1TB SSD"],
@@ -60,7 +61,8 @@ const products: RoundupProduct[] = [
     id: "xbox-series-s",
     name: "Xbox Series S (512GB)",
     label: "Best value",
-    url: amz("B0D932YWSZ"),
+    asin: "B0D932YWSZ",
+    url: ali("B0D932YWSZ"),
     why: "The cheapest way into current Xbox, small enough for a bedroom, with storage you'll outgrow.",
     specs: [
       ["Storage", "512GB SSD"],
@@ -80,7 +82,7 @@ const products: RoundupProduct[] = [
     name: "PlayStation 5 Ghost of Yōtei Gold Limited Edition bundle",
     label: "Best collector bundle",
     why: "A limited gold PS5 Slim made for fans of Ghost of Yōtei.",
-    note: "No buy button right now. When I checked on November 22, 2026, this limited bundle had no featured offer on Amazon. I'll add the link back if it returns.",
+    note: "No buy button right now. When I checked on November 22, 2026, I couldn't find a genuine listing of this limited bundle, so there is no store button for it. I'll add one if a listing turns up.",
     skip: "you don't care about the design. A standard PS5 plus the game you want is the cheaper way to get the same console.",
     specs: [
       ["Storage", "Check the listing"],
@@ -108,7 +110,7 @@ const products: RoundupProduct[] = [
     ],
     body: [
       "Honestly, the standard PS5 is the smarter buy for most people. The Pro is nicer but only matters on certain TVs and games. The standard console plays the same library, and it keeps the disc drive in the box.",
-      "A note about this listing: when I checked on November 22, 2026, the PS5 Digital Edition I used to link was unavailable and the PS5 listing was a renewed unit, so I took both buttons off. Buy a new one sold by Amazon or Sony. Renewed is okay only if the discount is big enough to cover a shorter warranty.",
+      "A note about this listing: when I checked on November 22, 2026, the PS5 Digital Edition I used to link was unavailable and the PS5 listing was a renewed unit, so I took both buttons off. Buy new from the maker's official store or an authorized seller. Renewed is okay only if the discount is big enough to cover a shorter warranty.",
     ],
   },
 ];
@@ -167,7 +169,7 @@ export default function Page() {
         { q: "PS5 or Xbox?", a: "Whichever your friends play on, and whichever has the exclusives you want. Game Pass is Xbox's big pull. PlayStation's pull is its first-party games." },
         { q: "Does the PS5 Pro have a disc drive?", a: "No. Sony sells one separately, so add it to the cost if you play discs." },
         { q: "Can I add a disc drive to the Xbox Series X Digital?", a: "No. The Verge reported that Microsoft offers no drive for this model." },
-        { q: "Is a renewed console a bad idea?", a: "Not always, but compare the warranty and the discount. A new one sold by Amazon or the maker is the safer pick." },
+        { q: "Is a renewed console a bad idea?", a: "Not always, but compare the warranty and the discount. A new one from the maker's official store or an authorized seller is the safer pick." },
         { q: "Is the Series S still worth it?", a: "For a second TV, a child's room or Game Pass on a budget, yes. For a 4K TV or a big library, the small drive and weaker hardware will hold you back." },
       ]}
     />

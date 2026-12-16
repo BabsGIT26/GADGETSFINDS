@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
+import { ali } from "@/lib/aliexpress";
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-macbooks-2026";
 const SEO_TITLE = "Best MacBook to Buy in 2026: Air vs Pro";
 const TITLE = "Best MacBook to Buy in 2026: Air vs Pro";
@@ -27,7 +27,8 @@ const products: RoundupProduct[] = [
     id: "macbook-air-13-m5",
     name: "MacBook Air 13-inch (M5, 16GB, 512GB)",
     label: "Best for most people",
-    url: `https://www.amazon.com/dp/B0GR19X8DC?tag=${TAG}`,
+    asin: "B0GR19X8DC",
+    url: ali("B0GR19X8DC"),
     why: "Fanless, 2.7 lb, and plenty of Mac for school and office work.",
     specs: [
       ["Chip", "Apple M5"],
@@ -47,7 +48,8 @@ const products: RoundupProduct[] = [
     id: "macbook-pro-14-m5",
     name: "MacBook Pro 14-inch (M5, 16GB, 1TB)",
     label: "Best for creators and developers",
-    url: `https://www.amazon.com/dp/B0FWD623D1?tag=${TAG}`,
+    asin: "B0FWD623D1",
+    url: ali("B0FWD623D1"),
     why: "Same chip as the Air, but with the XDR screen, HDMI, SD and a fan.",
     specs: [
       ["Chip", "Apple M5 (10-core CPU, 10-core GPU)"],
@@ -57,7 +59,7 @@ const products: RoundupProduct[] = [
       ["Battery (Apple rating)", "Up to 24 hours video, 72.4Wh"],
     ],
     body: [
-      "This one replaced the 14-inch M4 MacBook Pro. When I looked on Nov 22, 2026, the M4 version wasn't sold new on Amazon anymore, so the old model is now a used or leftover-stock question. The M5 keeps the case, display and ports and adds a Neural Accelerator to each GPU core, which mostly helps on-device AI jobs.",
+      "This one replaced the 14-inch M4 MacBook Pro. When I looked on Nov 22, 2026, I couldn't find a new M4 version from an authorized seller, so the old model is now a used or leftover-stock question. The M5 keeps the case, display and ports and adds a Neural Accelerator to each GPU core, which mostly helps on-device AI jobs.",
       "Here's my honest take: the base 14-inch Pro is not about speed. The chip is the same family as the Air's. You pay for a better screen (3024 x 1964, 1600 nits peak on HDR video), a 72.4Wh battery instead of 53.8Wh, a fan that lets it run longer, three Thunderbolt ports, HDMI and an SD slot. If a photographer or a video editor asks me which to buy, this is it. If a developer asks, I'd say it depends on whether builds run for minutes at a time.",
       "Don't jump to M5 Pro or M5 Max pricing unless you export big timelines or keep several virtual machines open. And choose storage carefully, because Apple solders it to the board.",
     ],
@@ -68,7 +70,8 @@ const products: RoundupProduct[] = [
     id: "macbook-pro-16-m5-max",
     name: "MacBook Pro 16-inch (M5 Max, 36GB, 2TB)",
     label: "Most power",
-    url: `https://www.amazon.com/dp/B0GR1F53WV?tag=${TAG}`,
+    asin: "B0GR1F53WV",
+    url: ali("B0GR1F53WV"),
     why: "The big-screen workhorse for video, 3D and local AI models.",
     specs: [
       ["Chip", "M5 Max, 18-core CPU, 32-core GPU"],
@@ -88,7 +91,8 @@ const products: RoundupProduct[] = [
     id: "macbook-pro-proled-xdr",
     name: "MacBook Pro 14-inch with PROLED XDR display (2026)",
     label: "Newest display",
-    url: `https://www.amazon.com/dp/B0HPM6QTTM?tag=${TAG}`,
+    asin: "B0HPM6QTTM",
+    url: ali("B0HPM6QTTM"),
     why: "Apple's first OLED MacBook Pro, and it has a touchscreen.",
     specs: [
       ["Chip", "M5 Pro or M5 Max, depending on the listing"],
@@ -170,7 +174,7 @@ export default function Page() {
       faq={[
         { q: "Air or Pro for a student?", a: "Air. It's the lightest Mac on this page, the battery covers a school day, and nothing in a normal course load needs a fan." },
         { q: "Is 16GB enough?", a: "For most people, yes. I'd only pay for 24GB if you run virtual machines, large builds or local models today, since you can't add memory afterwards." },
-        { q: "Should I still buy the M4 MacBook Pro?", a: "Only as a clearly discounted leftover from a seller you trust. When I looked on Nov 22, 2026, the 14-inch M4 wasn't sold new on Amazon any more." },
+        { q: "Should I still buy the M4 MacBook Pro?", a: "Only as a clearly discounted leftover from a seller you trust. When I looked on Nov 22, 2026, I couldn't find a new 14-inch M4 from an authorized seller." },
         { q: "Does the Air really match the base Pro for speed?", a: "On paper they share the M5 family and memory bandwidth, so short tasks should feel alike. The Pro's fan and bigger battery show up on long jobs, not in everyday use." },
       ]}
     />

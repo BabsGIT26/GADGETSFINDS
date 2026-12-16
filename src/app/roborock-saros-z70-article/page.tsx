@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/roborock-saros-z70-article";
-const URL = "https://www.amazon.com/dp/B0DSLBZV3F?tag=gadgetsfindswebsite-20";
+const ASIN = "B0DSLBZV3F";
+const URL = ali(ASIN);
 const SEO_TITLE = "Roborock Saros Z70: Is It Worth Buying?";
 const TITLE = "Roborock Saros Z70: Is the Robot Vacuum With an Arm Worth Buying?";
 const DESCRIPTION =
@@ -54,7 +56,7 @@ export default function Page() {
       labels={{ why: "The good part", skip: "When I'd walk away", bestFor: "Buy it if" }}
       answer="Short version: the Saros Z70 is a very good robot vacuum with an arm stapled on, and the arm is the weakest part of the package. I'd only buy it on a real discount, because the cleaning and mopping are what you'll use every day and you can get most of that from cheaper Roborock models."
       image={{ src: illustrationPath("vacuum"), alt: "Roborock Saros Z70 robot vacuum and mop" }}
-      cta={{ href: URL, note: "Listing is for the black Saros Z70. Stock and pricing change, so check the seller before you order." }}
+      cta={{ href: URL, asin: ASIN, note: "Listing is for the black Saros Z70. Stock and pricing change, so check the seller before you order." }}
       bestFor="you want the arm out of curiosity and can get the robot at a clear discount"
       glance={[
         ["Suction", "22,000 Pa (Roborock's rating)"],

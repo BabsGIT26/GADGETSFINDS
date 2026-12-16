@@ -1,0 +1,1139 @@
+{
+  "_readme": "One AliExpress link per product, keyed by the product ID the pages use. url null = no genuine same-model listing (no button is shown). Edit here only.",
+  "links": {
+    "B00Z0UWWYC": {
+      "name": "Logitech G29 Driving Force racing wheel and pedals",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only accessories and mods"
+    },
+    "B01MRUMUVZ": {
+      "name": "JOBY GripTight ONE Micro Stand",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only TelePod items"
+    },
+    "B07CMS5Q6P": {
+      "name": "Logitech G305 LIGHTSPEED",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: generic numbered trader store, 61% positive (1005010797489300)"
+    },
+    "B07MB8P28S": {
+      "name": "YTT Touchscreen Cleaner Spray and Cloth",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no YTT listing found"
+    },
+    "B07MGQZHGM": {
+      "name": "Eversame USB-C Power Meter",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only trader listing (1005011873369989)"
+    },
+    "B07YN73XN6": {
+      "name": "Logitech G203",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: generic numbered trader store (1005009777294686)"
+    },
+    "B08HHFKMXB": {
+      "name": "Sony DualSense Charging Station (CFI-ZDS1)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only third-party docks"
+    },
+    "B08ZK2BHP2": {
+      "name": "Amazon eero 6+ (3-pack)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B091BGMKYS": {
+      "name": "UGREEN Nexode 65W",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: CD244 title but unknown trader and a cable bundle; not accepted"
+    },
+    "B09B8V1LZ3": {
+      "name": "Echo Dot, 5th gen",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B09LCJPZ1P": {
+      "name": "Anker 333 USB-C to USB-C Cable, 100W, 6 ft (2-pack)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: single cable not the 6 ft 2-pack"
+    },
+    "B0B74V4861": {
+      "name": "RovyVon Aurora A8 Keychain Flashlight (4th gen)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader, possible A8U variant (1005012346658353)"
+    },
+    "B0BP9SNVH9": {
+      "name": "Amazon Fire TV Stick 4K Max (2nd gen)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0BS1QCFHX": {
+      "name": "Sony WH-CH720N",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader (1005012028313251)"
+    },
+    "B0BSYFB99D": {
+      "name": "Sony DualSense Edge wireless controller",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only third-party"
+    },
+    "B0BTD871Y3": {
+      "name": "Selore USB-C dual HDMI dock",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Selore dock listing"
+    },
+    "B0BTYCRJSS": {
+      "name": "Soundcore P20i",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no P20i listing"
+    },
+    "B0BYP2F3SG": {
+      "name": "Anker Prime Power Bank 27,650mAh 250W",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: right model but 1 sold from an unknown trader store, rejected as possible clone"
+    },
+    "B0C2G4PGYS": {
+      "name": "Audio-Technica AT2040USB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no listing"
+    },
+    "B0C47ZX1WB": {
+      "name": "WD_BLACK SN850P 2TB NVMe SSD with heatsink (PS5 licensed)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only SN850X (wrong model)"
+    },
+    "B0C54ZH8WW": {
+      "name": "OLIGHT IMINI 2",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: not brand-named; candidate 1005009936134221"
+    },
+    "B0C6R9P664": {
+      "name": "Amazon eero Pro 7 (3-pack)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0C6W3D4RM": {
+      "name": "Fire TV Stick 4K Select",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0C9D7R1B6": {
+      "name": "Anker Nano Power Bank 10,000mAh 30W",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: title matches A1259 but only third-party trader stores, no sold count or rating"
+    },
+    "B0CBJQMC9H": {
+      "name": "UGREEN Nexode 30W USB-C Charger",
+      "url": "https://www.aliexpress.com/item/1005004882391356.html",
+      "store": "UGREEN Flagship Store",
+      "match": "authorized",
+      "note": "brand-named store, not badged Official; 129 sold; rating 5.0; brand-named store, not badged Official; model not fully confirmed against the guide; pick plug variant"
+    },
+    "B0CCBXRYRC": {
+      "name": "Samsung Galaxy SmartTag2 (1 pack)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: compatible/clone risk"
+    },
+    "B0CFDQ9QH5": {
+      "name": "Anker MagGo Power Bank 10K (Qi2)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no A1654 MagGo 10K Qi2 power bank listing found; only accessories"
+    },
+    "B0CH9JN4R4": {
+      "name": "Anker 5-in-1 USB-C Hub (4K HDMI)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: listing is a different model (A8357 90W) than the one in the guide"
+    },
+    "B0CL5GJDVY": {
+      "name": "PlayStation Vertical Stand (CFI-ZVS1)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only third-party stands"
+    },
+    "B0CMDH9M5W": {
+      "name": "Sony PULSE Elite wireless headset",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only accessories"
+    },
+    "B0CRTR3PMF": {
+      "name": "Soundcore P30i",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader store, not brand store (1005007872274058)"
+    },
+    "B0CT3SGHXL": {
+      "name": "Garmin Forerunner 165",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader under 500 orders (1005011901473542)"
+    },
+    "B0CTJ7PVN1": {
+      "name": "Shure MV7+",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only a likely clone"
+    },
+    "B0CVDN4QS6": {
+      "name": "Amazon Fire HD 8 (2024)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0CX4992Z8": {
+      "name": "Anker Nano 3-in-1 Power Bank 10,000mAh 30W (USB-C)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no genuine Anker Nano 3-in-1 10K listing"
+    },
+    "B0CXDQXC3Q": {
+      "name": "Anker Power Bank 20,000mAh 87W (built-in USB-C cable)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Anker 20K 87W listing found"
+    },
+    "B0CXSWDHM6": {
+      "name": "PS5 cooling station with controller charger",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only third-party coolers"
+    },
+    "B0CYL7273B": {
+      "name": "Lefant M210 Pro",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only a Lefant M1 (different model)"
+    },
+    "B0CZXX465Z": {
+      "name": "Kobo Libra Colour",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: unknown trader, 1.0 rating (1005012245180683)"
+    },
+    "B0D1KV8J76": {
+      "name": "Kobo Clara BW",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: unknown trader (1005012336275778)"
+    },
+    "B0D1YQKDML": {
+      "name": "Samsung Galaxy Watch 7 (40mm, Bluetooth)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only straps, cases"
+    },
+    "B0D59VGYR7": {
+      "name": "Rode NT-USB+ with DS2 Arm",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: candidate 1005011565041269, ambiguous 'For RODE' title, clone risk, not accepted"
+    },
+    "B0D8WJYSF9": {
+      "name": "Google TV Streamer (4K)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: third-party store, no authorization (1005007543382026)"
+    },
+    "B0D912YVPQ": {
+      "name": "Google Pixel Watch 3 (41mm, Wi-Fi)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader (1005007554121939)"
+    },
+    "B0D932YWSZ": {
+      "name": "Xbox Series S (512GB)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0D9W7J9SK": {
+      "name": "OBSBOT Meet 2 AI 4K Webcam",
+      "url": "https://www.aliexpress.com/item/1005008041957503.html",
+      "store": "OBSBOT Official Store",
+      "match": "official",
+      "note": "171 sold; rating 4.1; store named Official; check bundle variant"
+    },
+    "B0DC8ZMR1P": {
+      "name": "Echo Show 8",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0DCD9LGHY": {
+      "name": "Xbox Series X Digital Edition (1TB)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0DF44RTTP": {
+      "name": "Roku Ultra (2024)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Roku Ultra"
+    },
+    "B0DH3PLZ6N": {
+      "name": "Starlink Mini Kit",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: candidate 1005013286773670 not checked; third-party"
+    },
+    "B0DHLTCYWH": {
+      "name": "Blink Outdoor 4",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0DJNFRXVH": {
+      "name": "ESR Magnetic Wallet Stand (5 cards)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no stand found"
+    },
+    "B0DPKRC84P": {
+      "name": "Anker Nano Charger 45W with 6 ft USB-C cable",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: different model (Smart Display, not the Nano 45W + cable) and shows it cannot ship to the buyer address (1005012864293264)"
+    },
+    "B0DQP4DNNJ": {
+      "name": "TP-Link Deco BE23 (3-pack)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only brackets"
+    },
+    "B0DRX4X7VD": {
+      "name": "ACASIS Magnetic SSD Enclosure and Dock for iPhone",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: official store, but the listing is the USB4 40Gbps enclosure, not the Magnetic SSD Enclosure and Dock for iPhone in the guide; different model (1005007907165657)"
+    },
+    "B0DS2X13PH": {
+      "name": "ASUS TUF Gaming GeForce RTX 5090 32GB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no RTX 5090 results"
+    },
+    "B0DS6WTXGP": {
+      "name": "ASUS TUF Gaming GeForce RTX 5070 Ti 16GB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: 'for ASUS' title, doubtful (1005013638940658)"
+    },
+    "B0DSLBZV3F": {
+      "name": "Roborock Saros Z70",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: unknown trader, no rating or sold count (1005012943357580)"
+    },
+    "B0DVQQGMCZ": {
+      "name": "Kindle Scribe (3rd gen, 32GB)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0DXM9Y8J1": {
+      "name": "Ring Indoor Cam",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0DXY833HV": {
+      "name": "Roku Streaming Stick Plus (2025)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no identifiable Roku Streaming Stick Plus"
+    },
+    "B0DY2SWV16": {
+      "name": "WHOOP 5.0 / MG band",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only straps"
+    },
+    "B0DYRZZJZ1": {
+      "name": "PNY GeForce RTX 5080 16GB Triple Fan",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only coolers"
+    },
+    "B0DZHR44J9": {
+      "name": "Bose QuietComfort",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only old QC models"
+    },
+    "B0F1NHSFMF": {
+      "name": "Lenovo Tab One",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only replacement screens"
+    },
+    "B0F3337BV7": {
+      "name": "Roborock Q7 L5",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only parts found"
+    },
+    "B0F3PT1VBL": {
+      "name": "Sony WH-1000XM6",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader, garbled title mentions XM5 (1005013370646194)"
+    },
+    "B0F4D7M75J": {
+      "name": "Black Shark FunCooler 5 Magnetic Phone Cooler",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: mixed listing, trader"
+    },
+    "B0F4RZDFD5": {
+      "name": "ASUS Prime GeForce RTX 5060 Ti 16GB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no ASUS Prime 16GB listing identified"
+    },
+    "B0F58ZHCX2": {
+      "name": "BOOX Go Color 7 (Gen II)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader, official BOOX store not found, listing is Gen II (1005009915884948)"
+    },
+    "B0F6NFHB31": {
+      "name": "UGREEN MagFlow Air 5000mAh Slim Magnetic Power Bank",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: cannot confirm MagFlow Air/Qi2 model, 2 sold unknown store"
+    },
+    "B0F7W1KVT3": {
+      "name": "ASUS Dual GeForce RTX 5060 Ti 8GB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: third-party trader, 79% positive (1005013162304166)"
+    },
+    "B0F7XHBT13": {
+      "name": "NVIDIA GeForce RTX 5070 12GB",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Founders Edition"
+    },
+    "B0F7Z4QZTT": {
+      "name": "Fire TV Stick 4K Plus",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0FG8DKV2N": {
+      "name": "Corsair K55 Core TKL",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only wrist rests"
+    },
+    "B0FH6PT5GC": {
+      "name": "Fanttik B10 Pro Max Electric Air Duster",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Fanttik B10 Pro Max found"
+    },
+    "B0FLB1NJPY": {
+      "name": "Amazon Kids Tablet 8",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0FQFB8FMG": {
+      "name": "Apple AirPods Pro 3",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: clone risk, not accepted"
+    },
+    "B0FQFW7M9H": {
+      "name": "Apple Watch SE 3 (GPS, 40mm)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0FQKPJMSL": {
+      "name": "iRobot Roomba Combo 10 Max",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: nothing relevant"
+    },
+    "B0FTMY4YZ2": {
+      "name": "PlayStation 5 Pro (2TB)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0FWD1MS82": {
+      "name": "Apple iPad Pro 13-inch (M5)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0FWD623D1": {
+      "name": "MacBook Pro 14 (M5, 16GB, 1TB)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0FWK41WF2": {
+      "name": "eufy C28",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no eufy C28 listing"
+    },
+    "B0FWMM4R8Q": {
+      "name": "Bose QuietComfort Ultra Headphones (2nd Gen)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: trader, model fit doubtful (1005013478116736)"
+    },
+    "B0FXJ9PGSJ": {
+      "name": "Amazon Kindle (2026, 16GB)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0G4SWDH8P": {
+      "name": "Samsung Galaxy S26 Ultra (256GB, unlocked)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0G7NB2MH9": {
+      "name": "KeySmart SmartCard Gen 3 Wallet Tracker",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only third-party cards"
+    },
+    "B0GD1XTMFN": {
+      "name": "eufy C10",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no eufy C10 listing"
+    },
+    "B0GGQM4V1G": {
+      "name": "UGREEN Magnetic Cable Management Clips",
+      "url": "https://www.aliexpress.com/item/1005008756225859.html",
+      "store": "UGREEN Direct Store",
+      "match": "authorized",
+      "note": "brand-named store, not badged Official; 98 sold; rating 4.9; brand-named store, not badged Official; pick variant matching the guide"
+    },
+    "B0GGRSMXKN": {
+      "name": "Roborock Qrevo S Pro",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only a keyword-stuffed multi-model trader listing"
+    },
+    "B0GHT5P56N": {
+      "name": "Kindle Colorsoft (2026, 16GB)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0GHTD6Q5C": {
+      "name": "Kindle Paperwhite (2026, 16GB)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0GHY4PR3N": {
+      "name": "JBL Tune 530BT",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: candidate 1005012499960748, trader store, not brand-named, so not accepted"
+    },
+    "B0GJTFXNRX": {
+      "name": "Apple AirTag (2nd generation)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GQ6YWP33": {
+      "name": "Samsung 65-inch S85H OLED TV",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no Samsung S85H TV listing"
+    },
+    "B0GR19X8DC": {
+      "name": "Apple MacBook Air 13",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GR1DS3YP": {
+      "name": "Apple MacBook Pro 16 M5 Pro",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GR1F53WV": {
+      "name": "MacBook Pro 16 (M5 Max, 36GB, 2TB)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GR1JTFP8": {
+      "name": "Apple MacBook Air 13 M5 Midnight",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GR6BVYS5": {
+      "name": "Apple MacBook Neo 13",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0GV5CHGD6": {
+      "name": "Lenovo IdeaPad Slim 3i 15.6\"",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only accessories"
+    },
+    "B0GV621HD7": {
+      "name": "Kindle Paperwhite Signature Edition (2026)",
+      "url": null,
+      "match": "none",
+      "note": "Amazon-made device: no genuine AliExpress listing from the brand"
+    },
+    "B0GXF7ZQPY": {
+      "name": "Roborock Qrevo 2 Pro",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only accessories found"
+    },
+    "B0GYQH6WFJ": {
+      "name": "Spigen Ultra Hybrid Pro for iPhone Duo",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: candidate 1005013645029763, store not confirmed as Spigen's"
+    },
+    "B0H126B3KV": {
+      "name": "Samsung Galaxy Z Fold 8",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H12KX1X4": {
+      "name": "Samsung Galaxy Z Fold 8 Ultra",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H1WCKGPX": {
+      "name": "Roborock Qrevo Edge 3 Pro",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: only accessories found"
+    },
+    "B0H3P79YX2": {
+      "name": "Outlet extender stick (see outlet-extender-stick page)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H3QW8DF2": {
+      "name": "JLab JBuds Lux",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: no JLab listing"
+    },
+    "B0H6R2NGMZ": {
+      "name": "Google Pixel 11 Pro Fold",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H7SPJHDH": {
+      "name": "Samsung Galaxy S26 FE (256GB, unlocked)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H83824JZ": {
+      "name": "Google Pixel 11 Pro XL (256GB, unlocked)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0H8BQYWCM": {
+      "name": "Lenovo IdeaPad Slim 3 (Ryzen 5)",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: not found"
+    },
+    "B0HB4HCB8L": {
+      "name": "GenZ semi-automatic slingshot (see genz-semi-automatic-slingshot-article page)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0HD8B5P2Y": {
+      "name": "HP Chromebook 14",
+      "url": null,
+      "match": "none",
+      "note": "NO MATCH: not searched; no genuine brand store route found"
+    },
+    "B0HDST6F85": {
+      "name": "FNTCASE MagSafe Case for iPhone Duo",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0HGDS2DZC": {
+      "name": "TORRAS Q3 Spin for iPhone Duo",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0HJHXTRFQ": {
+      "name": "Apple iPhone 18 Pro Max",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0HJJ2N76L": {
+      "name": "Apple iPhone Duo",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "B0HMX69N2K": {
+      "name": "Apple TV 4K (4th generation, 2026)",
+      "url": null,
+      "match": "none",
+      "note": "not searched yet"
+    },
+    "AE-EDIFIER-WH950NB": {
+      "name": "Edifier WH950NB wireless noise cancelling headphones",
+      "url": "https://www.aliexpress.com/item/1005004989019217.html",
+      "store": "Edifier Official Store",
+      "sold": "1,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-EDIFIER-W830NB": {
+      "name": "Edifier W830NB wireless noise cancelling headphones",
+      "url": "https://www.aliexpress.com/item/1005007088934202.html",
+      "store": "Edifier Official Store",
+      "sold": "1,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-QCY-H3": {
+      "name": "QCY H3 ANC Hi-Res over-ear headphones",
+      "url": "https://www.aliexpress.com/item/1005012204345276.html",
+      "store": "QCY Official Store",
+      "sold": "3,000+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-EDIFIER-W820NB-PLUS-2025": {
+      "name": "Edifier W820NB Plus (2025 version) wireless noise cancelling headphones",
+      "url": "https://www.aliexpress.com/item/1005009870146739.html",
+      "store": "Edifier Official Store",
+      "sold": "2,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-SOUNDPEATS-SPACE": {
+      "name": "SoundPEATS Space over-ear ANC headphones",
+      "url": "https://www.aliexpress.com/item/1005006307798542.html",
+      "store": "SoundPEATS Official Store",
+      "sold": "223",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-SOUNDPEATS-AIR5-PRO": {
+      "name": "SoundPEATS Air5 Pro ANC earbuds",
+      "url": "https://www.aliexpress.com/item/1005008868989146.html",
+      "store": "SoundPEATS Official Store",
+      "sold": "2,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-REDMI-PAD-2": {
+      "name": "Xiaomi Redmi Pad 2 (Global)",
+      "url": "https://www.aliexpress.com/item/1005005761361773.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "2,000+",
+      "rating": "4.9",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-REDMI-PAD-2-PRO": {
+      "name": "Xiaomi Redmi Pad 2 Pro",
+      "url": "https://www.aliexpress.com/item/1005006362425766.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "900+",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-XIAOMI-PAD-8-PRO": {
+      "name": "Xiaomi Pad 8 Pro",
+      "url": "https://www.aliexpress.com/item/1005005431554326.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "1,000+",
+      "rating": "4.6",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-BIGME-B6": {
+      "name": "Bigme B6 6-inch e-reader",
+      "url": "https://www.aliexpress.com/item/1005009645730948.html",
+      "store": "BIGME Official Store",
+      "sold": "4,000+",
+      "rating": "4.7",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Colour or black-and-white variant not confirmed from the listing. Added Dec 16 rebuild."
+    },
+    "AE-BIGME-B6-PRO": {
+      "name": "Bigme B6 Pro colour e-reader",
+      "url": "https://www.aliexpress.com/item/1005012965914980.html",
+      "store": "BIGME Official Store",
+      "sold": "82",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-BIGME-B10": {
+      "name": "Bigme B10 10.3-inch colour E Ink tablet",
+      "url": "https://www.aliexpress.com/item/1005013172943077.html",
+      "store": "BIGME Official Store",
+      "sold": "9",
+      "rating": "5.0",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-REDMI-NOTE-15-PRO-4G": {
+      "name": "Redmi Note 15 Pro 4G (Global)",
+      "url": "https://www.aliexpress.com/item/1005006503031640.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "7K+",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-POCO-F8-ULTRA": {
+      "name": "POCO F8 Ultra 5G",
+      "url": "https://www.aliexpress.com/item/1005006474270924.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "3K+",
+      "rating": "4.9",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-REALME-16-PRO-PLUS": {
+      "name": "realme 16 Pro+",
+      "url": "https://www.aliexpress.com/item/1005010708870236.html",
+      "store": "realme Official Store",
+      "sold": "not shown",
+      "rating": "not shown",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-XIAOMI-17T-PRO": {
+      "name": "Xiaomi 17T Pro (Global)",
+      "url": "https://www.aliexpress.com/item/1005006133131112.html",
+      "store": "Xiaomi Mi - Global Store",
+      "sold": "3K+",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Xiaomi's own global store on AliExpress; store name does not say Official. Added Dec 16 rebuild."
+    },
+    "AE-AMAZFIT-TREX-3": {
+      "name": "Amazfit T-Rex 3",
+      "url": "https://www.aliexpress.com/item/1005010238598488.html",
+      "store": "Amazfit Global Direct sales Store",
+      "sold": "1,000+",
+      "rating": "4.9",
+      "match": "authorized",
+      "note": "Amazfit brand-named store; not labelled Official. Added Dec 16 rebuild."
+    },
+    "AE-AMAZFIT-TREX-3-PRO": {
+      "name": "Amazfit T-Rex 3 Pro",
+      "url": "https://www.aliexpress.com/item/1005010430566927.html",
+      "store": "amazfit Brand Store",
+      "sold": "1,000+",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Amazfit brand-named store; not labelled Official. Added Dec 16 rebuild."
+    },
+    "AE-AMAZFIT-BIP-MAX": {
+      "name": "Amazfit Bip Max",
+      "url": "https://www.aliexpress.com/item/1005012336264773.html",
+      "store": "amazfit Brand Store",
+      "sold": "234",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Amazfit brand-named store; not labelled Official. Added Dec 16 rebuild."
+    },
+    "AE-KEYCHRON-M6": {
+      "name": "Keychron M6 wireless mouse",
+      "url": "https://www.aliexpress.com/item/1005009759589622.html",
+      "store": "keychron Keychron Official Store",
+      "sold": "1,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-KEYCHRON-B1-PRO": {
+      "name": "Keychron B1 Pro keyboard",
+      "url": "https://www.aliexpress.com/item/1005007102615857.html",
+      "store": "keychron Keychron Official Store",
+      "sold": "81",
+      "rating": "5.0",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-KEYCHRON-V6-MAX": {
+      "name": "Keychron V6 Max mechanical keyboard",
+      "url": "https://www.aliexpress.com/item/1005006734480706.html",
+      "store": "keychron Keychron Official Store",
+      "sold": "30",
+      "rating": "5.0",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-MOUSE-BT": {
+      "name": "UGREEN wireless mouse Bluetooth 5.0",
+      "url": "https://www.aliexpress.com/item/1005003897966457.html",
+      "store": "Ugreen Official Store",
+      "sold": "10,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Exact model number not confirmed from the listing title. Added Dec 16 rebuild."
+    },
+    "AE-TENDA-MW6": {
+      "name": "Tenda Nova MW6 mesh Wi-Fi system",
+      "url": "https://www.aliexpress.com/item/1005006329328945.html",
+      "store": "Tenda Direct Store",
+      "sold": "37",
+      "rating": "4.8",
+      "match": "authorized",
+      "note": "Tenda brand-named store; not labelled Official. Pack size not confirmed. Added Dec 16 rebuild."
+    },
+    "AE-TENDA-MX12": {
+      "name": "Tenda AX3000 MX12 mesh Wi-Fi system",
+      "url": "https://www.aliexpress.com/item/1005009921284669.html",
+      "store": "Tenda Direct Store",
+      "sold": "9",
+      "rating": "5.0",
+      "match": "authorized",
+      "note": "Tenda brand-named store; not labelled Official. Added Dec 16 rebuild."
+    },
+    "AE-TENDA-ME3-PRO": {
+      "name": "Tenda BE3600 ME3 Pro mesh Wi-Fi system",
+      "url": "https://www.aliexpress.com/item/1005009937449603.html",
+      "store": "Tenda Direct Store",
+      "sold": "14",
+      "rating": "4.7",
+      "match": "authorized",
+      "note": "Tenda brand-named store; not labelled Official. Added Dec 16 rebuild."
+    },
+    "AE-BASEUS-45W-GAN": {
+      "name": "Baseus 45W GaN charger",
+      "url": "https://www.aliexpress.com/item/1005011551096285.html",
+      "store": "BASEUS Official Store",
+      "sold": "20K+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Exact model (e.g. PicoGo) not confirmed from the listing title. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-UNO-6IN1-HUB": {
+      "name": "UGREEN Uno USB-C hub 6-in-1",
+      "url": "https://www.aliexpress.com/item/1005007398525395.html",
+      "store": "Ugreen Official Store",
+      "sold": "5,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-100W-CABLE": {
+      "name": "UGREEN PD 100W USB-C to USB-C cable",
+      "url": "https://www.aliexpress.com/item/1005006505041416.html",
+      "store": "Ugreen Official Store",
+      "sold": "not shown",
+      "rating": "not shown",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-FINDER-CARD": {
+      "name": "UGREEN Smart Finder dual system tracker card",
+      "url": "https://www.aliexpress.com/item/1005010521345133.html",
+      "store": "Ugreen Official Store",
+      "sold": "10,000+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Card form; which networks it supports not confirmed. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-BT-TRACKER-IOS": {
+      "name": "UGREEN Smart Bluetooth Tracker (iOS)",
+      "url": "https://www.aliexpress.com/item/1005008404235407.html",
+      "store": "Ugreen Official Store",
+      "sold": "5,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-65W-GAN": {
+      "name": "UGREEN 65W GaN charger",
+      "url": "https://www.aliexpress.com/item/1005003416182958.html",
+      "store": "Ugreen Official Store",
+      "sold": "10K+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Port layout not confirmed against the Nexode CD244 in the guide. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-100W-GAN": {
+      "name": "UGREEN 100W GaN charger",
+      "url": "https://www.aliexpress.com/item/1005006579895295.html",
+      "store": "Ugreen Official Store",
+      "sold": "10K+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-BASEUS-MINI-100W": {
+      "name": "Baseus Mini 100W GaN charger",
+      "url": "https://www.aliexpress.com/item/1005012159884249.html",
+      "store": "BASEUS Official Store",
+      "sold": "10K+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-REALME-POWERBANK-20000": {
+      "name": "realme TechLife 45W cabled power bank 20000mAh",
+      "url": "https://www.aliexpress.com/item/1005011697089259.html",
+      "store": "realme Official Store",
+      "sold": "170",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-ORICO-KADA-MAGNETIC-PB": {
+      "name": "ORICO Kada magnetic power bank",
+      "url": "https://www.aliexpress.com/item/1005008339393416.html",
+      "store": "Orico Official Store",
+      "sold": "49",
+      "rating": "5.0",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-NVME-ENCLOSURE-20G": {
+      "name": "UGREEN M.2 NVMe/SATA SSD enclosure 20Gbps",
+      "url": "https://www.aliexpress.com/item/1005004622441562.html",
+      "store": "Ugreen Official Store",
+      "sold": "10,000+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-BASEUS-DUAL-HDMI-10IN1": {
+      "name": "Baseus USB-C hub dual HDMI 10-in-1",
+      "url": "https://www.aliexpress.com/item/1005009206119272.html",
+      "store": "BASEUS Official Store",
+      "sold": "5,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-UGREEN-12IN1-HUB": {
+      "name": "UGREEN 12-in-1 USB hub",
+      "url": "https://www.aliexpress.com/item/1005009100871797.html",
+      "store": "Ugreen Official Store",
+      "sold": "5,000+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Added Dec 16 rebuild."
+    },
+    "AE-FIFINE-AM8": {
+      "name": "FIFINE AmpliGame AM8 USB/XLR dynamic microphone",
+      "url": "https://www.aliexpress.com/item/1005006356702381.html",
+      "store": "FIFINE Official Store",
+      "sold": "40K+",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "AE-FIFINE-K688": {
+      "name": "FIFINE K688 USB/XLR dynamic microphone",
+      "url": "https://www.aliexpress.com/item/1005004645807194.html",
+      "store": "FIFINE Official Store",
+      "sold": "769",
+      "rating": "4.9",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "AE-MAONO-PD200X": {
+      "name": "Maono PD200X USB/XLR dynamic microphone",
+      "url": "https://www.aliexpress.com/item/1005005373032877.html",
+      "store": "maono Official Store",
+      "sold": "797",
+      "rating": "4.7",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "AE-IMOU-RANGER-2C-PRO": {
+      "name": "IMOU Ranger 2C Pro 3MP indoor Wi-Fi camera",
+      "url": "https://www.aliexpress.com/item/1005009937960706.html",
+      "store": "IMOU Official Store",
+      "sold": "1K+",
+      "rating": "4.8",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "AE-IMOU-CRUISER-PANO-Z": {
+      "name": "IMOU Cruiser Pano Z 13MP outdoor Wi-Fi camera",
+      "url": "https://www.aliexpress.com/item/1005012082617749.html",
+      "store": "IMOU Official Store",
+      "sold": "582",
+      "rating": "4.7",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "AE-IMOU-AOV-AIR-SOLAR": {
+      "name": "IMOU AOV Air 5MP solar security camera kit",
+      "url": "https://www.aliexpress.com/item/1005013267771024.html",
+      "store": "IMOU Official Store",
+      "sold": "85",
+      "rating": "5.0",
+      "match": "official",
+      "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    }
+  }
+}

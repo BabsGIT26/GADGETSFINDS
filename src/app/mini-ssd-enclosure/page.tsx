@@ -1,199 +1,138 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/mini-ssd-enclosure";
-const AMAZON = "https://www.amazon.com/dp/B0DRX4X7VD?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "AE-UGREEN-NVME-ENCLOSURE-20G";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
-    title: "ACASIS Magnetic SSD Dock for iPhone: Guide",
-    description: "ACASIS magnetic 10Gbps M.2 NVMe dock for iPhone with HDMI, SD/TF readers and 100W PD. Record ProRes to an SSD. Who it suits, specs, drawbacks and tips.",
+    title: "UGREEN 20Gbps M.2 SSD Enclosure: Guide",
+    description: "UGREEN M.2 NVMe/SATA SSD enclosure 20Gbps: drive compatibility, sizes, speed and who it suits. Check today's price.",
     kind: "ssd",
     ogImage: "https://www.gadgets-finds.com/og/card/mini-ssd-enclosure",
-    cardTitle: "ACASIS Magnetic SSD Enclosure and Dock for iPhone",
+    cardTitle: "UGREEN M.2 SSD Enclosure 20Gbps",
   });
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": "AE-UGREEN-NVME-ENCLOSURE-20G",
   "fallback": "/assets/illustrations/ssd.svg",
   "category": "Storage",
-  "name": "ACASIS Magnetic SSD Enclosure and Dock for iPhone",
+  "name": "UGREEN M.2 NVMe/SATA SSD Enclosure 20Gbps",
   "headings": {
-    "whoFor": "A narrow audience",
-    "goodFit": "Worth it if you",
-    "skipIf": "Don't bother if you",
-    "specs": "ACASIS's numbers",
-    "details": "What Apple requires, and where the dock gets awkward",
-    "strengths": "Upsides",
-    "drawbacks": "Downsides",
-    "alternatives": "If you're building a rig",
-    "tips": "Before your first shoot"
+    "whoFor": "Who this is for",
+    "goodFit": "A good fit if you",
+    "skipIf": "Skip it if you",
+    "specs": "What the reviews list",
+    "details": "Speed and compatibility",
+    "strengths": "The good",
+    "drawbacks": "The catch list",
+    "alternatives": "Neighbouring picks",
+    "tips": "Getting full speed"
   },
-  "intro": "ACASIS's EC-1401 is an M.2 NVMe enclosure that doubles as a small hub and clings to the back of a MagSafe iPhone. You supply the SSD. In return you get a fast place to record ProRes video, plus HDMI, SD and microSD readers, USB-C and USB-A ports, and a 100W power-in port.",
-  "short": "This only makes sense if you shoot ProRes on an iPhone Pro, or you move large video files around a lot. Then it's neat. The drive isn't included, power rules are fussy, and Apple's recording limits matter more than the dock's. Everyone else should buy a plain portable SSD.",
-  "whoFor": "The audience is narrow: iPhone 15 Pro or newer owners recording 4K60 ProRes, who want the phone's storage free. It also suits someone who dumps SD cards from a camera to a phone or iPad and wants card readers on the same block. If you just want backup space for photos, a cheap portable SSD does the job without the fuss.",
+  "intro": "This page used to be about the ACASIS magnetic SSD enclosure and dock for iPhone. The ACASIS listing I found in ACASIS's own store was a different model, a USB4 enclosure, so this guide now covers an SSD enclosure that UGREEN sells through its own store: the UGREEN M.2 NVMe/SATA SSD enclosure rated at 20Gbps.",
+  "short": "A simple way to turn a spare M.2 SSD into an external drive. It takes both NVMe and SATA M.2 drives, and the listing is in UGREEN's own store with more than 10,000 sales. Check that your SSD is an M.2 drive and note whether it is NVMe or SATA.",
+  "whoFor": "People with a spare M.2 SSD who want portable storage, or who want to move files between computers. Also useful for backing up a laptop.",
   "goodFit": [
-    "Shoot ProRes or Log on an iPhone 15 Pro or newer",
-    "Already have a spare M.2 NVMe SSD",
-    "Like having SD, microSD and HDMI in one lump"
+    "Have a spare M.2 SSD, NVMe or SATA",
+    "Want fast portable storage",
+    "Use USB-C devices"
   ],
   "skipIf": [
-    "Own a base iPhone 15 or 16, which has USB 2.0 speeds",
-    "Want something ready to use out of the box",
-    "Only need backup space, not video recording",
-    "Plan to use a hot, power-hungry 2TB drive without external power"
+    "Have a 2.5-inch SATA drive, which needs a different enclosure",
+    "Need a magnetic dock that attaches to a phone"
   ],
   "specs": [
     [
-      "Model",
-      "ACASIS EC-1401"
+      "Interface",
+      "USB 3.2 Gen 2x2, 20Gbps"
     ],
     [
-      "Drive",
-      "M.2 NVMe SSD, sold separately"
+      "Drive types",
+      "M.2 NVMe and SATA"
     ],
     [
-      "Link speed",
-      "10Gbps"
+      "Drive sizes",
+      "2230, 2242, 2260, 2280"
     ],
     [
-      "Ports",
-      "HDMI 4K60, SD 3.0, TF 3.0, USB-C, USB-A, USB-C PD 100W in"
-    ],
-    [
-      "Mounting",
-      "Magnetic, for MagSafe iPhones"
-    ],
-    [
-      "Power rule",
-      "1TB or smaller needs no extra power on a phone. 2TB or larger (over 3.3V 1.8A) needs a supply"
-    ],
-    [
-      "Compatible with",
-      "iPhone 15 to 18 series, iPad, MacBook, Android, laptops (ACASIS)"
-    ],
-    [
-      "Warranty",
-      "2 years from delivery (ACASIS)"
-    ],
-    [
-      "Cooling fan",
-      "Mentioned on the Amazon listing, not on ACASIS's own page"
+      "Capacity",
+      "Up to 8TB (listing title)"
     ]
   ],
-  "specsNote": "From ACASIS's EC-1401 page and its FAQ, with recording rules from Apple's ProRes support page. I couldn't confirm the cooling fan on ACASIS's own page, so I've left it out of the main claims.",
+  "specsNote": "Drive sizes and compatibility are from GPCB's review of UGREEN's M.2 NVMe/SATA enclosure and from UGREEN's listing title. Check the listing for the exact model.",
   "details": [
-    "Apple, not ACASIS, sets the rules for recording. Its ProRes page says the drive must write at least 220 MB/s for 4K60, draw no more than 4.5 W, be exFAT, and not be password-encrypted. At 10Gbps, the dock's link tops out around 1,000 MB/s, which is plenty on paper. The problem is the 4.5 W ceiling.",
-    "That ceiling is why ACASIS's FAQ draws a line at 2TB. Bigger NVMe drives pull more than the phone can supply, so you attach a supply to the 100W port. So the drive you slot in matters. A lean, cool-running 1TB drive is the safer pick. A hot Gen 4 flagship may not be.",
-    "A base iPhone 15 or 16 has a USB 2.0 port, so the 10Gbps promise is moot there. And ProRes external recording is only offered on Pro models (15 Pro through 18 Pro, per Apple's list). Check which phone you own before anything else.",
-    "ACASIS's FAQ also says the cable is stiff and should be flexed a few times at the folds before use, especially with iPhone 15 series phones, and it recommends larger phones such as Pro Max or Plus models for the best fit. I'd read that as a hint that the block is heavy for small phones."
+    "GPCB explains that M.2 drives come in NVMe and SATA versions, and that UGREEN's enclosure supports both. NVMe drives are far more common and are needed to use the full bandwidth.",
+    "SSD-Tester tested the UGREEN 20Gbps NVMe enclosure and lists manufacturer speeds of 2000 MB/s for reads and writes. Real results depend on the SSD, the cable and whether your computer has a 20Gbps USB port.",
+    "If your computer only has 10Gbps USB ports, the enclosure will run at the slower speed."
   ],
   "strengths": [
     [
-      "Records straight to SSD",
-      "On supported iPhones, ProRes goes right to your own drive."
+      "NVMe and SATA support",
+      "Works with both kinds of M.2 drive."
     ],
     [
-      "Hub as well",
-      "HDMI, SD, microSD, USB-C and USB-A without a pile of adapters."
+      "Several drive sizes",
+      "2230 to 2280."
     ],
     [
-      "Pass-through power",
-      "The 100W PD port feeds a large SSD and the phone."
-    ],
-    [
-      "Not iPhone-only",
-      "ACASIS lists iPad, MacBook, Android and laptops as compatible."
+      "Brand store",
+      "Sold by UGREEN's own store."
     ]
   ],
   "drawbacks": [
     [
-      "Drive not included",
-      "Add the price of an NVMe SSD."
+      "Speed depends on the port",
+      "A 10Gbps port limits it."
     ],
     [
-      "Fussy power rules",
-      "2TB and larger need an external supply on a phone."
-    ],
-    [
-      "Heavy on the phone",
-      "A drive in a metal block is noticeable on a smaller handset. ACASIS itself recommends large phones."
-    ],
-    [
-      "Stiff cable",
-      "ACASIS says to flex it before use."
-    ],
-    [
-      "USB 2.0 phones",
-      "Base iPhone 15 and 16 can't reach the speed."
-    ],
-    [
-      "Fan unconfirmed",
-      "Only the Amazon listing mentions cooling."
+      "Not a phone dock",
+      "It is not the magnetic iPhone dock the old guide covered."
     ]
   ],
   "alternatives": [
     {
-      "href": "/samsung-990-pro-vs-9100-pro",
-      "name": "Samsung 990 Pro vs 9100 Pro",
-      "text": "if you're picking the SSD, note that the fastest isn't automatically best here because Apple caps power draw."
+      "href": "/usb-c-cable-organizer",
+      "name": "UGREEN magnetic cable clips",
+      "text": "keep the cable tidy on a desk."
     },
     {
-      "href": "/anker-maggo-power-bank",
-      "name": "Anker MagGo Power Bank 10K",
-      "text": "a magnetic battery for a long shooting day."
-    },
-    {
-      "href": "/ultra-mini-webcam",
-      "name": "OBSBOT Meet 2",
-      "text": "for the laptop side of a creator setup."
-    },
-    {
-      "href": "/mini-gan-charger-65w",
-      "name": "UGREEN Nexode 65W charger",
-      "text": "a compact charger that can feed the dock's PD port."
+      "href": "/best-mini-gadgets-under-30",
+      "name": "Best mini gadgets",
+      "text": "small chargers, hubs and cables."
     }
   ],
   "tips": [
-    "Format as exFAT. Apple requires it for ProRes recording.",
-    "Start with a 1TB or smaller drive if you want to run without a power supply.",
-    "Flex the cable at its folds before first use, like ACASIS says.",
-    "Eject in the Files app before unplugging.",
-    "Test a ten-second clip before an actual shoot to confirm the phone accepts the drive."
+    "Check whether your SSD is NVMe or SATA.",
+    "Use a 20Gbps USB-C port for full speed.",
+    "Eject the drive before unplugging it."
   ],
   "faq": [
     {
-      "q": "Does it come with an SSD?",
-      "a": "No. You buy an M.2 NVMe drive separately and install it."
+      "q": "Does it work with SATA M.2 drives?",
+      "a": "GPCB says UGREEN's M.2 NVMe/SATA enclosure supports both NVMe and SATA M.2 drives."
     },
     {
-      "q": "What does Apple require from the drive?",
-      "a": "At least 220 MB/s writes for 4K60 ProRes, power draw up to 4.5 W, exFAT, and no password encryption, per Apple's ProRes page."
+      "q": "Which drive sizes fit?",
+      "a": "2230, 2242, 2260 and 2280, according to GPCB."
     },
     {
-      "q": "Do I need extra power?",
-      "a": "ACASIS says drives of 1TB or smaller don't on a phone. 2TB or larger do. Computers don't need it."
-    },
-    {
-      "q": "Will HDMI work from my phone?",
-      "a": "Only with a full-function USB-C port. A budget Android phone may not output video."
-    },
-    {
-      "q": "Which iPhones can record ProRes to it?",
-      "a": "Apple's ProRes page lists the Pro models from iPhone 15 Pro through iPhone 18 Pro for external recording. Base models can still use it as a plain drive."
+      "q": "Will it reach 20Gbps on any computer?",
+      "a": "Only if the computer has a 20Gbps USB port. Otherwise it runs at the port's speed."
     }
   ],
   "sources": [
     {
-      "label": "ACASIS: 10Gbps Magnetic Docking Station and SSD Enclosure (EC-1401)",
-      "url": "https://www.acasis.com/products/acasis-10gbps-magnetic-docking-station-ssd-enclosure-for-iphone-16-15"
+      "label": "GPCB: Ugreen M.2 NVMe/SATA SSD enclosure review",
+      "url": "https://www.gamingpcbuilder.com/ugreen-m-2-nvme-sata-ssd-enclosure-review/"
     },
     {
-      "label": "Apple Support: About Apple ProRes on iPhone",
-      "url": "https://support.apple.com/en-us/109041"
+      "label": "SSD-Tester: UGREEN 20Gbps SSD enclosure test",
+      "url": "https://ssd-tester.com/ugreen_20gbps_enclosure.html"
     }
   ]
 };

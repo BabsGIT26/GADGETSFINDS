@@ -34,7 +34,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'MacBook Pro 16-inch with M4 Max chip featuring sleek aluminum design and Liquid Retina XDR display',
     features: ['M4 Max Chip', '64GB RAM', '2TB SSD', 'Liquid Retina XDR'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=MacBook+Pro+16+M4+Max&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '2',
@@ -44,7 +44,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_15e1f1c63-1772977582405.png",
     imageAlt: 'Modern Dell XPS 17 laptop with thin bezels displaying colorful screen on white desk',
     features: ['Intel Core Ultra 9', '32GB RAM', '1TB SSD', '4K OLED Display'],
-    affiliateLink: 'https://www.amazon.com/s?k=Dell+XPS+17&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '3',
@@ -55,7 +55,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'Official Apple iPhone 16 Pro Max in Black Titanium showing the titanium design and pro camera system',
     features: ['A18 Pro Chip', '8GB RAM', 'Titanium Design', 'ProMotion 120Hz'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=iPhone+16+Pro+Max&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '4',
@@ -65,7 +65,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1294d2923-1771486444013.png",
     imageAlt: 'Official Samsung Galaxy S25 Ultra smartphone in Titanium Black with S Pen and titanium frame design',
     features: ['Snapdragon 8 Elite', '12GB RAM', '200MP Camera', 'S Pen Support'],
-    affiliateLink: 'https://www.amazon.com/s?k=Samsung+Galaxy+S25+Ultra&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '5',
@@ -76,7 +76,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'Google Pixel 9 Pro in Porcelain color showing the rear camera bar design',
     features: ['Tensor G4', 'AI Photography', '16GB RAM', 'Pure Android'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=Google+Pixel+9+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '6',
@@ -86,7 +86,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://images.unsplash.com/photo-1631464736523-887526d95b77",
     imageAlt: 'iPad Pro 13-inch M4 with Magic Keyboard and Apple Pencil on minimalist white desk',
     features: ['M4 Chip', 'OLED Display', 'Face ID', 'Thunderbolt 4'],
-    affiliateLink: 'https://www.amazon.com/s?k=iPad+Pro+13+M4&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '7',
@@ -96,7 +96,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f9d6a982-1772126566528.png",
     imageAlt: 'Black Lenovo ThinkPad X1 Carbon Gen 12 laptop with red trackpoint on office desk',
     features: ['Intel Core Ultra 7', '16GB RAM', '512GB SSD', 'Carbon Fiber'],
-    affiliateLink: 'https://www.amazon.com/s?k=Lenovo+ThinkPad+X1+Carbon+Gen+12&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '8',
@@ -106,7 +106,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_170c6cb06-1772837119100.png",
     imageAlt: 'Silver HP Spectre x360 convertible laptop in tent mode displaying colorful graphics',
     features: ['Intel Core i7', '32GB RAM', '1TB SSD', '360° Hinge'],
-    affiliateLink: 'https://www.amazon.com/s?k=HP+Spectre+x360+16&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '9',
@@ -116,7 +116,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1c4b2e322-1768327279480.png",
     imageAlt: 'Premium black Sony WH-1000XM5 wireless headphones with noise cancellation on wooden surface',
     features: ['Active Noise Cancellation', '30hr Battery', 'LDAC Support', 'Multipoint'],
-    affiliateLink: 'https://www.amazon.com/s?k=Sony+WH-1000XM5&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '10',
@@ -126,7 +126,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_10bc08a3c-1766254612533.png",
     imageAlt: 'White Apple AirPods Pro 2 with USB-C charging case on minimalist background',
     features: ['Adaptive Audio', 'USB-C Charging', 'H2 Chip', 'Spatial Audio'],
-    affiliateLink: 'https://www.amazon.com/s?k=AirPods+Pro+2&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '11',
@@ -136,7 +136,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_10b4f6345-1773358566504.png",
     imageAlt: 'Microsoft Surface Pro 10 tablet with detachable keyboard and Surface Pen',
     features: ['Intel Core Ultra', '16GB RAM', '512GB SSD', 'Windows 11 Pro'],
-    affiliateLink: 'https://www.amazon.com/s?k=Microsoft+Surface+Pro+10&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '12',
@@ -146,7 +146,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1d0f18894-1772087077652.png",
     imageAlt: 'Samsung Galaxy Tab S10 Ultra with S Pen displaying vibrant AMOLED screen',
     features: ['Snapdragon 8 Gen 3', '12GB RAM', '14.6" AMOLED', 'S Pen Included'],
-    affiliateLink: 'https://www.amazon.com/s?k=Samsung+Galaxy+Tab+S10+Ultra&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '13',
@@ -157,7 +157,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'ASUS ROG Zephyrus G16 2024 gaming laptop in Eclipse Gray with slim aluminum chassis and Slash Lighting',
     features: ['RTX 4090', 'Intel Core i9', '32GB RAM', '240Hz Display'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=ASUS+ROG+Zephyrus+G16&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '14',
@@ -167,7 +167,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_17d636c84-1767530490600.png",
     imageAlt: 'Razer Blade 16 2024 gaming laptop with black aluminum unibody chassis and green Razer logo',
     features: ['RTX 4090', 'Intel Core i9', '32GB RAM', 'Mini-LED Display'],
-    affiliateLink: 'https://www.amazon.com/s?k=Razer+Blade+16&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '15',
@@ -177,7 +177,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f1c2baf3-1772382695096.png",
     imageAlt: 'OnePlus 12 smartphone with curved display and Hasselblad camera system',
     features: ['Snapdragon 8 Gen 3', '16GB RAM', '100W Charging', 'Hasselblad Camera'],
-    affiliateLink: 'https://www.amazon.com/s?k=OnePlus+12&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '16',
@@ -187,7 +187,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1be84acf1-1765620864263.png",
     imageAlt: 'Nothing Phone 2 with transparent back design and Glyph Interface lighting',
     features: ['Snapdragon 8+ Gen 1', '12GB RAM', 'Glyph Interface', 'Nothing OS 2.5'],
-    affiliateLink: 'https://www.amazon.com/s?k=Nothing+Phone+2&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '17',
@@ -197,7 +197,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e392164d-1772127394733.png",
     imageAlt: 'Apple Watch Ultra 2 with titanium case and orange Alpine Loop band on wrist',
     features: ['S9 Chip', '60hr Battery', 'Precision GPS', 'Titanium Case'],
-    affiliateLink: 'https://www.amazon.com/s?k=Apple+Watch+Ultra+2&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '18',
@@ -207,7 +207,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1a6225d4e-1772058626574.png",
     imageAlt: 'Samsung Galaxy Watch 7 with round display and stainless steel bezel on dark background',
     features: ['Exynos W1000', 'BioActive Sensor', '40hr Battery', 'Sapphire Crystal'],
-    affiliateLink: 'https://www.amazon.com/s?k=Samsung+Galaxy+Watch+7&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '19',
@@ -217,7 +217,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1fc52244a-1772282555800.png",
     imageAlt: 'Garmin Fenix 8 Solar rugged smartwatch with solar charging bezel and sport band',
     features: ['Solar Charging', '28-Day Battery', 'Multi-Band GPS', 'Dive Computer'],
-    affiliateLink: 'https://www.amazon.com/s?k=Garmin+Fenix+8+Solar&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '20',
@@ -228,7 +228,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'Sony PlayStation 5 Pro console in white and black design standing upright on entertainment center',
     features: ['Custom AMD GPU', '2TB SSD', '8K Support', 'Ray Tracing'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=Sony+PlayStation+5+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '21',
@@ -238,7 +238,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://images.unsplash.com/photo-1620815023653-f65690227267",
     imageAlt: 'Xbox Series X gaming console tower with controller on dark gaming setup',
     features: ['Custom AMD Zen 2', '1TB NVMe SSD', 'Game Pass Ultimate', '120fps Gaming'],
-    affiliateLink: 'https://www.amazon.com/s?k=Xbox+Series+X&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '22',
@@ -249,7 +249,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'Nintendo Switch 2 handheld gaming console with detachable Joy-Con controllers',
     features: ['NVIDIA Custom Chip', '4K Docked', 'Mouse Joy-Con', '9hr Battery'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=Nintendo+Switch+2&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '23',
@@ -259,7 +259,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_14097d5f9-1771889912474.png",
     imageAlt: 'DJI Mavic 3 Pro drone in flight over scenic mountain landscape with triple camera gimbal',
     features: ['Hasselblad Camera', '43-Min Flight', 'Omnidirectional Obstacle', '4K/120fps'],
-    affiliateLink: 'https://www.amazon.com/s?k=DJI+Mavic+3+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '24',
@@ -269,7 +269,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_15f8de671-1771673198897.png",
     imageAlt: 'Small compact DJI Mini 4K drone with folded arms on white background',
     features: ['4K/60fps', '34-Min Flight', 'Under 249g', 'Level 5 Wind Resistance'],
-    affiliateLink: 'https://www.amazon.com/s?k=DJI+Mini+4K&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '25',
@@ -279,7 +279,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_13429e37a-1770708158611.png",
     imageAlt: 'Sony A7R V mirrorless camera with large lens on photographer studio table',
     features: ['61MP Full-Frame', '8K Video', 'AI Autofocus', 'In-Body Stabilization'],
-    affiliateLink: 'https://www.amazon.com/s?k=Sony+A7R+V&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '26',
@@ -289,7 +289,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://images.unsplash.com/photo-1603778509452-a8f8fd963357",
     imageAlt: 'Canon EOS R6 Mark II mirrorless camera with 24-70mm lens on wooden surface',
     features: ['40MP Sensor', '40fps Burst', 'Dual Pixel AF', '6K RAW Video'],
-    affiliateLink: 'https://www.amazon.com/s?k=Canon+EOS+R6+Mark+II&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '27',
@@ -299,7 +299,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://images.unsplash.com/photo-1660100970983-645655a09b3e",
     imageAlt: 'Meta Quest 3 VR headset with controllers on white background showing mixed reality capabilities',
     features: ['Snapdragon XR2 Gen 2', '4K+ Display', 'Mixed Reality', '2.2hr Battery'],
-    affiliateLink: 'https://www.amazon.com/s?k=Meta+Quest+3&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '28',
@@ -309,7 +309,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://images.unsplash.com/photo-1724076109458-e83ddbe9ae64",
     imageAlt: 'Apple Vision Pro spatial computing headset with EyeSight display on clean surface',
     features: ['M2 + R1 Chip', 'Micro-OLED', 'EyeSight Display', 'visionOS 2'],
-    affiliateLink: 'https://www.amazon.com/s?k=Apple+Vision+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '29',
@@ -319,7 +319,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1fb4a2ed9-1773063761224.png",
     imageAlt: 'Amazon Echo Hub smart home control panel with touchscreen display on kitchen counter',
     features: ['8" Touchscreen', 'Matter Support', 'Alexa Built-In', 'Smart Home Control'],
-    affiliateLink: 'https://www.amazon.com/s?k=Amazon+Echo+Hub&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '30',
@@ -329,7 +329,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_15976b73c-1772455024194.png",
     imageAlt: 'Google Nest Hub Max smart display with Google Assistant showing weather on screen',
     features: ['10" HD Display', 'Face Match', 'Google Assistant', 'Nest Cam Built-In'],
-    affiliateLink: 'https://www.amazon.com/s?k=Google+Nest+Hub+Max&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '31',
@@ -339,7 +339,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_1557d5265-1772058625496.png",
     imageAlt: 'Bose QuietComfort Ultra headphones with premium cushioned ear cups on white background',
     features: ['World-Class ANC', 'Immersive Audio', '24hr Battery', 'CustomTune Tech'],
-    affiliateLink: 'https://www.amazon.com/s?k=Bose+QuietComfort+Ultra&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '32',
@@ -350,7 +350,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'Samsung Galaxy Buds 3 Pro earbuds with charging case on gradient background',
     features: ['Blade Design', 'Intelligent ANC', '30hr Total Battery', 'Hi-Fi Sound'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=Samsung+Galaxy+Buds+3+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '33',
@@ -360,7 +360,7 @@ const ComparisonEngineInteractive = () => {
     image: "https://img.rocket.new/generatedImages/rocket_gen_img_100bce9a0-1765181023079.png",
     imageAlt: 'NVIDIA Shield TV Pro streaming device with remote control on entertainment setup',
     features: ['Tegra X1+ Chip', '4K HDR AI Upscaling', 'GeForce NOW', 'Dolby Vision'],
-    affiliateLink: 'https://www.amazon.com/s?k=NVIDIA+Shield+TV+Pro&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '34',
@@ -371,7 +371,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'GoPro Hero 13 Black action camera mounted on helmet showing rugged waterproof design',
     features: ['5.3K/60fps', 'HyperSmooth 7.0', 'Waterproof 33ft', 'Enduro Battery'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=GoPro+Hero+13+Black&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   },
   {
     id: '35',
@@ -382,7 +382,7 @@ const ComparisonEngineInteractive = () => {
     imageAlt: 'ASUS ROG Ally X handheld gaming PC with RGB accents and game on screen',
     features: ['AMD Ryzen Z1 Extreme', '24GB RAM', '1TB SSD', '7" 120Hz Display'],
     isNew: true,
-    affiliateLink: 'https://www.amazon.com/s?k=Asus+ROG+Ally+X&tag=gadgetsfindswebsite-20'
+    affiliateLink: ''
   }];
 
 
@@ -453,7 +453,7 @@ const ComparisonEngineInteractive = () => {
               Product Comparison Engine
             </h1>
             <p className="text-lg text-muted-foreground">
-              Compare key features side by side, then check the current price on Amazon
+              Compare key features side by side, then read the full guide before you buy
             </p>
           </div>
         </div>

@@ -2,13 +2,11 @@ import Script from "next/script";
 import React from 'react';
 import type { Metadata, Viewport } from 'next';
 import '../styles/index.css';
-import AmazonDisclosureGate from '@/components/common/AmazonDisclosureGate';
-import AmazonClickTracker from '@/components/common/AmazonClickTracker';
+import AffiliateClickTracker from '@/components/common/AffiliateClickTracker';
 import { Analytics } from "@vercel/analytics/next";
 import BreadcrumbJsonLd from '@/components/common/BreadcrumbJsonLd';
 
-// Re-render every page at most hourly (ISR) so live Amazon prices stay under 24h old
-// without new deploys. Pages that set their own revalidate keep the lower value.
+// Re-render every page at most hourly (ISR). Pages that set their own revalidate keep the lower value.
 export const revalidate = 3600;
 
 export const viewport: Viewport = {
@@ -116,8 +114,7 @@ export default function RootLayout({
         />
       </head>
       <body>
-        <AmazonDisclosureGate />
-        <AmazonClickTracker />
+        <AffiliateClickTracker />
         <Analytics />
         <BreadcrumbJsonLd />
         {children}

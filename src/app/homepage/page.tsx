@@ -11,6 +11,7 @@ import MiniGadgetsSection from './components/MiniGadgetsSection';
 import { isHolidaySeason, isSaleSeason } from '@/lib/sale-season';
 import { PHOTO_ROUTES, photosForRoutes } from '@/lib/amazon/route-photos';
 import { illustrationPath } from '@/lib/illustrations';
+import { ALIEXPRESS_DISCLOSURE, ali } from '@/lib/aliexpress';
 
 // Re-render hourly so seasonal homepage titles and the holiday banner can switch.
 export const revalidate = 3600;
@@ -69,8 +70,8 @@ function HolidayTechDealsBanner() {
       <p className="text-xs font-bold uppercase tracking-widest text-amber-200 mb-2">Holiday 2026</p>
       <h2 className="text-xl md:text-2xl font-bold text-white mb-2">Holiday tech deals and gifts</h2>
       <p className="text-sm md:text-base text-white leading-relaxed mb-3">
-        Headphones, TVs, tablets, smart home, and vacuums, gathered as gift ideas for the season. Check today&apos;s
-        live price on each card. A markdown appears only when the listing itself shows one.
+        Headphones, TVs, tablets, smart home, and vacuums, gathered as gift ideas for the season. Open the
+        seller's listing from each card to check the current price, shipping and stock.
       </p>
       <p className="text-sm text-white mb-4">Brands do not pay to be included in our guides.</p>
       <div className="flex flex-col sm:flex-row flex-wrap gap-2">
@@ -100,12 +101,12 @@ export default async function Homepage() {
             <div className="max-w-4xl mx-auto mt-10 md:mt-14">
               <TopPicks
                 title="Top picks from our guides"
-                note="Brands do not pay to be included in our guides. Check today’s live price; a markdown appears only when the listing itself shows one."
-                disclosure="As an Amazon Associate we earn from qualifying purchases. Prices and availability can change."
+                note="Brands do not pay to be included in our guides. Check the seller's listing for the current price, shipping and stock."
+                disclosure={ALIEXPRESS_DISCLOSURE}
                 picks={[
-                  { label: 'Best travel power bank', name: 'Anker 20,000mAh 87W (built-in cable)', why: 'From our travel chargers guide.', url: 'https://www.amazon.com/dp/B0CXDQXC3Q?tag=gadgetsfindswebsite-20', image: illustrationPath('powerbank') },
-                  { label: 'Best value streaming', name: 'Fire TV Stick 4K Select', why: 'From our Amazon deals guide.', url: 'https://www.amazon.com/dp/B0C6W3D4RM?tag=gadgetsfindswebsite-20', image: illustrationPath('streaming') },
-                  { label: 'Best robot vacuum value', name: 'Roborock Q7 L5', why: 'From our robot vacuums under $300 guide.', url: 'https://www.amazon.com/dp/B0F3337BV7?tag=gadgetsfindswebsite-20', image: illustrationPath('vacuum') },
+                  { label: 'Best travel power bank', name: 'realme TechLife 45W 20,000mAh power bank', why: 'From our travel chargers guide.', url: ali('AE-REALME-POWERBANK-20000'), image: illustrationPath('powerbank') },
+                  { label: 'Best noise-cancelling headphones', name: 'Edifier WH950NB', why: 'From our noise-cancelling headphones guide.', url: ali('AE-EDIFIER-WH950NB'), image: illustrationPath('headphones') },
+                  { label: 'Best budget tablet', name: 'Redmi Pad 2', why: 'From our budget Android tablets guide.', url: ali('AE-REDMI-PAD-2'), image: illustrationPath('tablet') },
                 ]}
               />
               <HolidayTechDealsBanner />
@@ -124,7 +125,7 @@ export default async function Homepage() {
               </h1>
               <p className="text-base md:text-xl text-brand-text-secondary max-w-3xl mx-auto px-4">
                 {holiday || sale
-                  ? 'Robot vacuums, headphones, tablets, and small gear to give this season. Check today’s live price; a markdown appears only when the listing itself shows one.'
+                  ? 'Robot vacuums, headphones, tablets, and small gear to give this season. Open the seller’s listing to check the current price.'
                   : 'Robot vacuums, PS5 accessories, tablets, chargers, smartwatches, and small gear. Prices and limits, not a sales pitch.'}
               </p>
             </div>

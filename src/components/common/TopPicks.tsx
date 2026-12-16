@@ -1,4 +1,5 @@
-import { LivePrice, PriceDisclaimer, ProductPhoto, amazonItemFor } from "@/components/common/AmazonMedia";
+import { ProductPhoto } from "@/components/common/AmazonMedia";
+import { ALIEXPRESS_BUTTON, isAliExpressUrl } from "@/lib/aliexpress";
 
 export type TopPick = {
   /** Short label such as "Best overall" or "Best value". */
@@ -7,10 +8,11 @@ export type TopPick = {
   name: string;
   /** One honest line on who it is for. */
   why: string;
-  /** Full Amazon product URL, already carrying the page's own tag. */
-  url: string;
+  /** AliExpress item URL from ali(). No button without one. */
+  url?: string;
+  /** Catalog ID for the saved product photo. */
   photoAsin?: string;
-  /** Illustration used when no Amazon photo is available. */
+  /** Illustration used when no product photo is available. */
   image?: string;
   /** Section id on the same page. With buttons={false}, the name links here instead of to the store. */
   anchor?: string;
@@ -39,11 +41,9 @@ export default async function TopPicks({
   disclosure?: string;
   plainLabels?: boolean;
   compactMobile?: boolean;
-  /** False drops the store buttons and prices from this box (articles keep them further down). */
+  /** False drops the store buttons from this box (articles keep them further down). */
   buttons?: boolean;
 }) {
-  const items = buttons ? await Promise.all(picks.map((pick) => amazonItemFor({ url: pick.url }))) : [];
-  const anyPrice = items.some((item) => item && (item.price || item.availability === "OUT_OF_STOCK"));
   return (
     <aside
       aria-label={title}
@@ -71,7 +71,7 @@ export default async function TopPicks({
             }
           >
             <div className="flex min-w-0 items-center gap-3">
-              <ProductPhoto url={pick.url} asin={pick.photoAsin} fallback={pick.image} alt={pick.name} variant="thumb" />
+              <ProductPhoto asin={pick.photoAsin} fallback={pick.image} alt={pick.name} variant="thumb" />
               <div className="min-w-0">
                 <span
                   className={
@@ -90,28 +90,27 @@ export default async function TopPicks({
                   )}
                 </p>
                 <p className={compactMobile ? "text-[13px] text-foreground/80 leading-snug md:text-sm" : "text-sm text-foreground/80 leading-snug"}>{pick.why}</p>
-                {buttons ? <LivePrice url={pick.url} compact className="mt-1" /> : null}
               </div>
             </div>
-            {buttons ? (
+            {buttons && isAliExpressUrl(pick.url) ? (
             <a
-              href={goHref(pick.url)}
+              href={goHref(pick.url!)}
+              target="_blank"
               rel="sponsored nofollow noopener"
-              aria-label={`Check today's price for ${pick.name}`}
+              aria-label={`Check the price of ${pick.name} on AliExpress`}
               className={
                 compactMobile
                   ? "inline-flex shrink-0 items-center justify-center rounded-full bg-amber-400 px-4 py-2 text-[13px] font-extrabold text-zinc-950 hover:bg-amber-300 transition-colors md:px-5 md:py-2.5 md:text-sm"
                   : "inline-flex shrink-0 items-center justify-center rounded-full bg-amber-400 px-5 py-2.5 text-sm font-extrabold text-zinc-950 hover:bg-amber-300 transition-colors"
               }
             >
-              Check today&apos;s price
+              {ALIEXPRESS_BUTTON}
             </a>
             ) : null}
           </li>
         ))}
       </ol>
       {note ? <p className="mt-3 text-xs text-muted-foreground leading-relaxed">{note}</p> : null}
-      {anyPrice ? <PriceDisclaimer className="mt-2" /> : null}
     </aside>
   );
 }

@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/mini-electric-air-duster";
-const AMAZON = "https://www.amazon.com/dp/B0FH6PT5GC?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0FH6PT5GC";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/gadget.svg",
   "category": "Desk",
   "name": "Fanttik B10 Pro Max Electric Air Duster",

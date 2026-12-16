@@ -3,15 +3,14 @@ import Link from "next/link";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-mid-range-robot-vacuums-2026";
 const SEO_TITLE = "Best Mid-Range Robot Vacuums (2026)";
 const TITLE = "Best Mid-Range Robot Vacuums in 2026 ($300 to $600)";
 const DESCRIPTION =
   "The best mid-range robot vacuums in 2026: Roborock Qrevo S Pro, Qrevo 2 Pro, and eufy C28. These are the docked mopping robots above our under-$300 guide. Check today's price.";
 const IMG = illustrationPath("vacuum");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
@@ -24,7 +23,8 @@ const products: RoundupProduct[] = [
     id: "qrevo-s-pro",
     name: "Roborock Qrevo S Pro",
     label: "Best overall",
-    url: amz("B0GGRSMXKN"),
+    asin: "B0GGRSMXKN",
+    url: ali("B0GGRSMXKN"),
     why: "Great at mopping with a proper washing dock. Weaker on pet hair.",
     specs: [
       ["Navigation", "LiDAR, Reactive structured-light avoidance"],
@@ -48,7 +48,8 @@ const products: RoundupProduct[] = [
     id: "qrevo-2-pro",
     name: "Roborock Qrevo 2 Pro",
     label: "Best edge mopping",
-    url: amz("B0GXF7ZQPY"),
+    asin: "B0GXF7ZQPY",
+    url: ali("B0GXF7ZQPY"),
     why: "Adds the FlexiArm edge mop and a bigger dock to the S Pro idea.",
     specs: [
       ["Navigation", "LiDAR, Reactive obstacle avoidance"],
@@ -74,7 +75,8 @@ const products: RoundupProduct[] = [
     id: "eufy-c28",
     name: "eufy C28",
     label: "Best for pet hair",
-    url: amz("B0FWK41WF2"),
+    asin: "B0FWK41WF2",
+    url: ali("B0FWK41WF2"),
     why: "Roller mop, compact dock, and a brush designed to not tangle.",
     specs: [
       ["Navigation", "eufy iPath 2.0"],
@@ -173,7 +175,6 @@ export default function Page() {
         { q: "Do I need a flagship?", a: "Not for most homes. These three already vacuum, mop, empty and wash pads. Flagships add obstacle avoidance and arms. Buy them only if you know you need those." },
       ]}
       topics={["home", "deals"]}
-      dealBox={{ productName: "Mid-Range Robot Vacuums", href: `https://www.amazon.com/s?k=robot+vacuum+and+mop+self+empty&tag=${TAG}` }}
     />
   );
 }

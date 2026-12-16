@@ -2,11 +2,12 @@ import type { Metadata } from 'next';
 import Header from '@/components/common/Header';
 import ComparisonEngineInteractive from './components/ComparisonEngineInteractive';
 import Footer from '@/app/homepage/components/Footer';
+import { ALIEXPRESS_DISCLOSURE } from '@/lib/aliexpress';
 
 export const metadata: Metadata = {
   robots: { index: false, follow: true },
   title: 'Compare Gadgets — Compare Tech Products — Gadgets Finds',
-  description: 'Compare tech products side-by-side by category, brand, and key features before you open the Amazon listing.',
+  description: 'Compare tech products side-by-side by category, brand, and key features before you read the full guide.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
     canonical: 'https://www.gadgets-finds.com/product-comparison-engine'
@@ -41,7 +42,7 @@ export default function ProductComparisonEngine() {
       <Header />
       <main>
         <p className="mx-auto max-w-7xl border-b border-border bg-muted/40 px-4 py-3 text-center text-sm text-muted-foreground">
-          As an Amazon Associate, Gadgets Finds earns from qualifying purchases.
+          {ALIEXPRESS_DISCLOSURE}
         </p>
         <ComparisonEngineInteractive />
       </main>

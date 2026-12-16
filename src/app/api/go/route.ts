@@ -5,14 +5,12 @@ const HOME = "https://www.gadgets-finds.com";
 
 export async function GET(req: NextRequest) {
   const url = req.nextUrl.searchParams.get("url");
-  const isAmazon =
-    !!url &&
-    (url.startsWith("https://www.amazon.com") || url.startsWith("https://link.amazon/"));
+  const isAliExpress = !!url && /^https:\/\/(?:[a-z0-9-]+\.)?aliexpress\.(?:com|us)\//i.test(url);
   const ping = req.nextUrl.searchParams.get("ping") === "1";
 
-  // Report the Amazon click to X only when the visitor arrived from an X ad.
+  // Report the outbound click to X only when the visitor arrived from an X ad.
   // No IP address, user agent, or other personal data is sent; see /privacy-policy.
-  if (isAmazon) {
+  if (isAliExpress) {
     const twclid = readTwclid(req);
     if (twclid) {
       await Promise.race([
@@ -26,8 +24,8 @@ export async function GET(req: NextRequest) {
     }
   }
 
-  // The page itself opens Amazon. This request only records the click.
-  // Never 307 to Amazon — that would be a redirecting link under Associates rules.
+  // The page itself opens the store. This request only records the click.
+  // Never 307 to the store: that would be a redirecting affiliate link.
   if (ping) return new NextResponse(null, { status: 204 });
 
   return NextResponse.redirect(HOME);

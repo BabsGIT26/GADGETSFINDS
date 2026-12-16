@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/roborock-qrevo-edge-3-pro";
-const URL = "https://www.amazon.com/dp/B0H1WCKGPX?tag=gadgetsfindswebsite-20";
+const ASIN = "B0H1WCKGPX";
+const URL = ali(ASIN);
 const SEO_TITLE = "Roborock Qrevo Edge 3 Pro: Who Needs It";
 const DESCRIPTION =
   "Roborock Qrevo Edge 3 Pro: which homes actually need its threshold climbing and slim retractable LiDAR, how it compares with the Saros Z70, and what to check first.";
@@ -53,7 +55,7 @@ export default function Page() {
       labels={{ why: "What it fixes", skip: "Who should look elsewhere", bestFor: "Fits" }}
       answer="Most people shopping for a flagship robot vacuum don't have a suction problem. They have a doorway problem. The Qrevo Edge 3 Pro is built around that: a chassis that lifts over raised thresholds and a low profile that slips under furniture. If your floors are flat and your sofa sits on tall legs, I'd save the money and buy a cheaper docked Roborock."
       image={{ src: illustrationPath("vacuum"), alt: "Illustration of a robot vacuum on its dock" }}
-      cta={{ href: URL, note: "Make sure the listing says Qrevo Edge 3 Pro and not an older Qrevo model." }}
+      cta={{ href: URL, asin: ASIN, note: "Make sure the listing says Qrevo Edge 3 Pro and not an older Qrevo model." }}
       bestFor="Homes with raised door tracks, stepped room dividers or low sofas"
       glance={[
         ["Suction", "36,000 Pa (Roborock's rating, asterisked on its page)"],
@@ -115,7 +117,7 @@ export default function Page() {
         {
           heading: "Before you order",
           bullets: [
-            "Confirm the product name on the listing, and that it ships new from Roborock or Amazon.",
+            "Confirm the product name on the listing, and that it ships new from Roborock's official store or an authorized seller.",
             "The dock is about 40 by 49 cm and 45 cm tall. Find the wall space and an outlet first.",
             "Look up the cost of dust bags and mop cloths. Roborock doesn't tell you here, and it adds up over a few years.",
             "It's a fresh model. Wait for a few months of owner posts on r/roborock if you can, particularly about app bugs and docking.",

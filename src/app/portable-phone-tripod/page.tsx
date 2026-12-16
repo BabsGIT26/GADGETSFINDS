@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/portable-phone-tripod";
-const AMAZON = "https://www.amazon.com/dp/B01MRUMUVZ?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B01MRUMUVZ";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -16,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/tripod.svg",
   "category": "Photo",
   "name": "JOBY GripTight ONE Micro Stand",

@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsmediavid-20";
 const PATH = "/iphone-duo-cases";
 const SEO_TITLE = "Best iPhone Duo Cases in 2026";
 const TITLE = "Best iPhone Duo Cases in 2026: Clear, Rugged and MagSafe";
 const DESCRIPTION =
   "The best iPhone Duo cases in 2026: FNTCASE, TORRAS Q3 Spin, Spigen clear, OtterBox Defender, Pitaka aramid and Apple's case, compared on hinge cover. Shop now.";
 const IMG = illustrationPath("foldable");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "foldable" });
@@ -21,7 +20,8 @@ const products: RoundupProduct[] = [
     id: "fntcase-magsafe",
     name: "FNTCASE MagSafe Case for iPhone Duo",
     label: "Best value",
-    url: amz("B0HDST6F85"),
+    asin: "B0HDST6F85",
+    url: ali("B0HDST6F85"),
     why: "Hinge cover, magnets and a glass screen protector at the low end.",
     specs: [
       ["Style", "Translucent matte, black"],
@@ -39,7 +39,8 @@ const products: RoundupProduct[] = [
     id: "torras-q3-spin",
     name: "TORRAS Q3 Spin for iPhone Duo",
     label: "Best with stand",
-    url: amz("B0HGDS2DZC"),
+    asin: "B0HGDS2DZC",
+    url: ali("B0HGDS2DZC"),
     why: "A rotating aluminum ring stand and hinge protection.",
     specs: [
       ["Style", "Dark"],
@@ -57,7 +58,8 @@ const products: RoundupProduct[] = [
     id: "spigen-ultra-hybrid-pro",
     name: "Spigen Ultra Hybrid Pro for iPhone Duo",
     label: "Best clear",
-    url: amz("B0GYQH6WFJ"),
+    asin: "B0GYQH6WFJ",
+    url: ali("B0GYQH6WFJ"),
     why: "Lets the phone's color through and still guards the hinge.",
     specs: [
       ["Style", "Crystal clear"],
@@ -75,7 +77,8 @@ const products: RoundupProduct[] = [
     id: "apple-iphone-duo-case",
     name: "Apple iPhone Duo Case",
     label: "Best fit",
-    url: "https://www.amazon.com/Apple-iPhone-Duo-Case-complement/dp/B0HJBCCRYD?tag=gadgetsfindswebsmediavid-20",
+    asin: "B0HJBCCRYD",
+    url: ali("B0HJBCCRYD"),
     why: "Apple's own thin, light two-piece case with built-in magnets.",
     specs: [
       ["Style", "Navy Blue"],
@@ -93,7 +96,8 @@ const products: RoundupProduct[] = [
     id: "otterbox-defender",
     name: "OtterBox Defender Series Pro XT for iPhone Duo",
     label: "Most rugged",
-    url: "https://www.amazon.com/OtterBox-Foldable-iPhone-Defender-Case/dp/B0HGNPW2NG?tag=gadgetsfindswebsmediavid-20",
+    asin: "B0HGNPW2NG",
+    url: ali("B0HGNPW2NG"),
     why: "Articulating hinge guard, port covers and the heaviest build.",
     specs: [
       ["Style", "Black"],
@@ -111,7 +115,8 @@ const products: RoundupProduct[] = [
     id: "pitaka-aramid",
     name: "Pitaka Aramid Case for iPhone Duo",
     label: "Thinnest",
-    url: "https://www.amazon.com/dp/B0HGLHGRST?tag=gadgetsfindswebsmediavid-20",
+    asin: "B0HGLHGRST",
+    url: ali("B0HGLHGRST"),
     why: "A 1mm aramid shell that adds almost nothing.",
     specs: [
       ["Style", "Black/grey aramid"],
@@ -191,7 +196,6 @@ export default function Page() {
         { q: "Can I put a screen protector on the inner screen?", a: "I wouldn't. Pitaka says rigid glass doesn't belong there. Stick to the outer display." },
       ]}
       topics={["mobile"]}
-      dealBox={{ productName: "iPhone Duo Cases", href: `https://www.amazon.com/s?k=iPhone+Duo+case&tag=${TAG}` }}
     />
   );
 }

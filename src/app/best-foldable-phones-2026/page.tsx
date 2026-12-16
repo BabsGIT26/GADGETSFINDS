@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import Roundup, { type RoundupProduct } from "@/components/common/Roundup";
 import { amazonPageMetadata } from "@/lib/seo";
 import { illustrationPath } from "@/lib/illustrations";
+import { ali } from "@/lib/aliexpress";
 
-const TAG = "gadgetsfindswebsite-20";
 const PATH = "/best-foldable-phones-2026";
 const SEO_TITLE = "Best Foldable Phones of 2026, Compared";
 const TITLE = "Best Foldable Phones of 2026: Pixel, Galaxy Z Fold 8 and iPhone Duo";
 const DESCRIPTION =
   "The best foldable phones of 2026: Pixel 11 Pro Fold, Galaxy Z Fold 8, Z Fold 8 Ultra and iPhone Duo compared by weight, screens, zoom and durability. Shop now.";
 const IMG = illustrationPath("foldable");
-const amz = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${TAG}`;
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "foldable" });
@@ -21,7 +20,8 @@ const products: RoundupProduct[] = [
     id: "pixel-11-pro-fold",
     name: "Google Pixel 11 Pro Fold",
     label: "Best overall",
-    url: amz("B0H6R2NGMZ"),
+    asin: "B0H6R2NGMZ",
+    url: ali("B0H6R2NGMZ"),
     why: "The only fold here with IP68 and a 5x telephoto.",
     specs: [
       ["Inner / cover screen", "8.0 in / 6.5 in"],
@@ -39,7 +39,8 @@ const products: RoundupProduct[] = [
     id: "galaxy-z-fold-8",
     name: "Samsung Galaxy Z Fold 8",
     label: "Best for everyday use",
-    url: amz("B0H126B3KV"),
+    asin: "B0H126B3KV",
+    url: ali("B0H126B3KV"),
     why: "The lightest here, with a wide cover screen.",
     specs: [
       ["Inner / cover screen", "7.6 in / 5.5 in"],
@@ -57,7 +58,8 @@ const products: RoundupProduct[] = [
     id: "galaxy-z-fold-8-ultra",
     name: "Samsung Galaxy Z Fold 8 Ultra",
     label: "Biggest screen",
-    url: amz("B0H12KX1X4"),
+    asin: "B0H12KX1X4",
+    url: ali("B0H12KX1X4"),
     why: "8-inch inner screen and a 200MP main camera.",
     specs: [
       ["Inner / cover screen", "8.0 in / 6.5 in"],
@@ -75,7 +77,8 @@ const products: RoundupProduct[] = [
     id: "iphone-duo",
     name: "Apple iPhone Duo",
     label: "Best for iPhone users",
-    url: amz("B0HJJ2N76L"),
+    asin: "B0HJJ2N76L",
+    url: ali("B0HJJ2N76L"),
     why: "Apple's first foldable, built for people staying on iOS.",
     specs: [
       ["Inner / cover screen", "7.6 in / 5.4 in"],
@@ -173,7 +176,6 @@ export default function Page() {
         { q: "Is it worth paying more for a foldable?", a: "If you read, multitask or watch video on your phone a lot, yes. If you mostly message and take photos, a regular flagship zooms better and costs less." },
         { q: "Is there a foldable iPhone?", a: "Yes. The iPhone Duo is Apple's first foldable, with a 7.6-inch inner display and a 5.4-inch cover screen. The iPhone Duo cases guide covers protection, and the best phones guide covers regular flagships." },
       ]}
-      dealBox={{ productName: "Top Foldable Phones 2026", href: `https://www.amazon.com/s?k=foldable+phones&tag=${TAG}` }}
     />
   );
 }

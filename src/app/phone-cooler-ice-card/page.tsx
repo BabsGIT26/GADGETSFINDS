@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { amazonPageMetadata } from "@/lib/seo";
 import ProductGuide, { type ProductGuideData } from "@/components/common/ProductGuide";
+import { ali } from "@/lib/aliexpress";
 
 const PATH = "/phone-cooler-ice-card";
-const AMAZON = "https://www.amazon.com/dp/B0F4D7M75J?tag=gadgetsfindswebsmediavid-20";
+const ASIN = "B0F4D7M75J";
+const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -17,7 +19,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const DATA: ProductGuideData = {
-  "amazon": AMAZON,
+  "asin": ASIN,
   "fallback": "/assets/illustrations/gadget.svg",
   "category": "Cooling",
   "name": "Black Shark FunCooler 5 Magnetic Phone Cooler",

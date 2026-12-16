@@ -2,7 +2,7 @@
 
 Gadgets Finds (https://www.gadgets-finds.com) publishes independent buying guides for consumer tech: tablets, laptops, phones, headphones, robot vacuums, smartwatches, mesh Wi-Fi, e-readers, streaming devices, and gaming accessories.
 
-We research manufacturer specifications and independent reviews. We do not hands-on test every product. Prices come from a live retailer API and include an as-of time; we do not invent ratings or hard-code sale prices. Some links are affiliate links and may earn a commission.
+We research manufacturer specifications and independent reviews. We do not hands-on test every product. We do not show prices, invent ratings or hard-code sale prices. Some links are AliExpress affiliate links and may earn a commission.
 
 How we research: https://www.gadgets-finds.com/how-we-research
 Affiliate disclosure: https://www.gadgets-finds.com/affiliate-disclosure
