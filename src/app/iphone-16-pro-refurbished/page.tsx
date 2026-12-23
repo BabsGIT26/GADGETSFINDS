@@ -9,7 +9,7 @@ const URL = ali(KEY);
 const SEO_TITLE = "iPhone 16 Pro Deal";
 const TITLE = "iPhone 16 Pro Deal";
 const DESCRIPTION =
-  "iPhone 16 Pro, with the A18 Pro and a 48MP camera that zooms to 5x. The button opens the listing.";
+  "The iPhone 16 Pro keeps a 48MP camera and 5x zoom in a phone you can use one-handed. A18 Pro, titanium, and a 6.3-inch 120Hz screen.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -31,7 +31,7 @@ export default function Page() {
       updated="December 2026"
       showSourceNote={false}
       topics={["mobile"]}
-      answer="iPhone 16 Pro, with the A18 Pro and a 48MP camera that zooms to 5x. The button opens the listing."
+      answer="The iPhone 16 Pro is the smaller Pro, and it still has the camera that matters. A 48MP main camera, 5x optical zoom, the A18 Pro chip, and a 6.3-inch 120Hz screen in a titanium frame."
       image={{ src: "/photos/iphone-16-pro.jpg", alt: "Apple iPhone 16 Pro, front and back", tight: true }}
       cta={{ href: URL, hidePrice: true }}
       bestFor="Someone who wants the smaller Pro iPhone, with a 48MP camera and 5x zoom"
