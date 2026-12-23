@@ -30,8 +30,8 @@ export default function AffiliateDisclosurePage() {
         <section className="mb-8">
           <h2 className="text-xl md:text-2xl font-bold text-foreground mb-3">AliExpress affiliate program</h2>
           <p className="text-muted-foreground leading-relaxed">
-            Gadgets Finds is written by{' '}
-            <Link href="/about-us#author" className="text-primary underline">Babacar Diop</Link> and published under the
+            Gadgets Finds is written by the{' '}
+            <Link href="/about-us#author" className="text-primary underline">Gadgets Finds editorial team</Link> and published under the
             name Best Gadgets Finds LLC.{' '}
             <strong>As an AliExpress affiliate, we may earn a commission from qualifying purchases made through links on this site, at no extra cost to you.</strong>
           </p>

@@ -53,8 +53,8 @@ export default function HowWeResearchPage() {
       <main className="container mx-auto px-4 pb-12 max-w-3xl site-pad-top">
         <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-4">How we research and choose products</h1>
         <p className="text-muted-foreground mb-10 text-lg leading-relaxed">
-          Gadgets Finds writes buying guides for gadgets sold on AliExpress. The guides are written and edited by{' '}
-          <Link href="/about-us#author" className="text-primary underline">Babacar Diop</Link>. This page explains how a
+          Gadgets Finds writes buying guides for gadgets sold on AliExpress. The guides are written and edited by the{' '}
+          <Link href="/about-us#author" className="text-primary underline">Gadgets Finds editorial team</Link>. This page explains how a
           product gets into a guide, and what we do and do not claim.
         </p>
 

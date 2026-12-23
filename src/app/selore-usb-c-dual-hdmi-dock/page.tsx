@@ -59,7 +59,7 @@ export default function Page() {
           <h1 className="text-3xl md:text-5xl font-bold text-foreground mb-2">
             {TITLE}
           </h1>
-          <p className="text-sm text-muted-foreground mb-8">By <a href="/about-us#author" className="underline">Babacar Diop</a></p>
+          <p className="text-sm text-muted-foreground mb-8">By <a href="/about-us#author" className="underline">Gadgets Finds Editorial Team</a></p>
 
           <p className="text-muted-foreground mb-4">
             This page used to cover the Selore USB-C dual HDMI dock. I found no Selore listing from a genuine

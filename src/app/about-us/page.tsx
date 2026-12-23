@@ -4,8 +4,8 @@ import Header from '@/components/common/Header';
 import Footer from '@/app/homepage/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'About Gadgets Finds and Its Author, Babacar Diop',
-  description: 'Gadgets Finds is written by Babacar Diop. How the site researches products, what it does not claim, and how it earns money through affiliate links.',
+  title: 'About Gadgets Finds',
+  description: 'Gadgets Finds is written by the Gadgets Finds editorial team. How the site researches products, what it does not claim, and how it earns money through affiliate links.',
   metadataBase: new URL('https://www.gadgets-finds.com'),
   alternates: {
     canonical: 'https://www.gadgets-finds.com/about-us'
@@ -32,9 +32,9 @@ const personJsonLd = {
   '@type': 'AboutPage',
   url: 'https://www.gadgets-finds.com/about-us',
   mainEntity: {
-    '@type': 'Person',
+    '@type': 'Organization',
     '@id': 'https://www.gadgets-finds.com/about-us#author',
-    name: 'Babacar Diop',
+    name: 'Gadgets Finds',
     url: 'https://www.gadgets-finds.com/about-us#author',
     sameAs: ['https://x.com/Gadgets_finds']
   }
@@ -59,11 +59,11 @@ export default function AboutPage() {
         <section id="author" className="scroll-mt-28">
           <h2 className={h2}>Who writes Gadgets Finds</h2>
           <p className={p}>
-            Gadgets Finds is written and edited by <strong className="text-foreground">Babacar Diop</strong>. Bylines on
+            Gadgets Finds is written and edited by the <strong className="text-foreground">Gadgets Finds editorial team</strong>. Bylines on
             the guides link to this page. The site is published under the name Best Gadgets Finds LLC.
           </p>
           <p className={p}>
-            You can reach Babacar at{' '}
+            You can reach the editorial team at{' '}
             <a href="mailto:info@gadgets-finds.com" className="text-primary underline">info@gadgets-finds.com</a>, through
             the <Link href="/contact-us" className="text-primary underline">contact page</Link>, or on X at{' '}
             <a href="https://x.com/Gadgets_finds" className="text-primary underline" rel="noopener" target="_blank">@Gadgets_finds</a>.
