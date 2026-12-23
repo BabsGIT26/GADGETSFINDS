@@ -6,8 +6,8 @@ import { ali } from "@/lib/aliexpress";
 const PATH = "/i9-10980hk-laptop";
 const KEY = "3256812554799996";
 const URL = ali(KEY);
-const SEO_TITLE = "15.6-inch i9 Laptop";
-const TITLE = "15.6-inch i9 Laptop";
+const SEO_TITLE = "Intel Core i9-10980HK, 16GB, 1TB";
+const TITLE = "Intel Core i9-10980HK, 16GB, 1TB";
 const DESCRIPTION =
   "A 15.6-inch Windows 11 laptop with an 8-core Intel Core i9-10980HK, 16GB of memory, and a 1TB or 2TB SSD.";
 
