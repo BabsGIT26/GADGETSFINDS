@@ -9,7 +9,7 @@ const URL = ali(KEY);
 const SEO_TITLE = "iPhone 16 Pro Deal";
 const TITLE = "iPhone 16 Pro Deal";
 const DESCRIPTION =
-  "Refurbished iPhone 16 Pro, model A3083, on AliExpress. Confirm the storage, color, battery, and warranty on the listing before you buy.";
+  "iPhone 16 Pro, with the A18 Pro and a 48MP camera that zooms to 5x. The button opens the listing.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
@@ -31,50 +31,46 @@ export default function Page() {
       updated="December 2026"
       showSourceNote={false}
       topics={["mobile"]}
-      answer="This listing is a refurbished iPhone 16 Pro, model A3083. It is not a new phone from Apple. Check the storage, color, battery, and warranty on the listing before you pay."
+      answer="iPhone 16 Pro, with the A18 Pro and a 48MP camera that zooms to 5x. The button opens the listing."
       image={{ src: "/photos/iphone-16-pro.jpg", alt: "Apple iPhone 16 Pro, front and back", tight: true }}
       cta={{ href: URL, hidePrice: true }}
-      bestFor="Someone who wants an unlocked US iPhone 16 Pro and will read the refurbished grade first"
+      bestFor="Someone who wants the smaller Pro iPhone, with a 48MP camera and 5x zoom"
       glance={[
-        ["Model", "A3083, the US iPhone 16 Pro"],
-        ["Condition", "Refurbished, not new"],
-        ["Storage on the listing", "128GB, 256GB, 512GB, and 1TB"],
         ["Display", "6.3-inch OLED, 120Hz"],
         ["Chip", "A18 Pro"],
         ["Cameras", "48MP main, 48MP ultra wide, 12MP 5x telephoto"],
-        ["SIM", "US model is eSIM only. No physical SIM tray"],
+        ["Frame", "Titanium, Ceramic Shield front"],
+        ["Controls", "Camera Control and the Action button"],
+        ["Storage on the listing", "128GB, 256GB, 512GB, and 1TB"],
+        ["SIM", "eSIM"],
         ["Port", "USB-C"],
       ]}
       why={[
-        "A3083 is Apple's US iPhone 16 Pro. The frame is titanium, the front is Ceramic Shield, and the phone has Camera Control and the Action button. The screen is a 6.3-inch Super Retina XDR display with ProMotion up to 120Hz.",
-        "The listing sells more than one storage size. The button opens the variant that was saved. Confirm that the page still says the storage and color you want. A refurbished phone can have a replaced battery or a battery-health number below 100 percent, and the seller's warranty is whatever that listing states.",
+        "The 16 Pro is the one you can still use in one hand. The screen is 6.3 inches, with ProMotion up to 120Hz, and the chip is the A18 Pro.",
+        "The main camera is 48MP. The telephoto is a 12MP lens with 5x optical zoom, and there is a 48MP ultra wide next to it. Camera Control sits on the side, and the Action button is on the other.",
       ]}
       sections={[
         {
-          heading: "What to check on the listing",
-          bullets: [
-            "Storage and color match the phone you mean to buy.",
-            "The grade, the battery health, and what the warranty covers.",
-            "Unlocked, and that it is model A3083 if you need the US eSIM phone.",
-            "Whether a cable or a charger is in the box. A refurbished unit often is not in Apple's retail box.",
+          heading: "The camera",
+          body: [
+            "Five times optical zoom is the reason to pick the Pro over a regular iPhone 16. The 48MP main camera handles the everyday shots, and the telephoto covers the ones you used to walk toward.",
           ],
         },
         {
-          heading: "What the US 16 Pro is",
+          heading: "The phone",
           body: [
-            "Apple's US iPhone 16 Pro has no SIM card slot. Service is eSIM only. It is rated IP68, charges over USB-C, and supports MagSafe. Face ID is built in. Those are the model's specs, not a test of this particular used unit.",
-            "Buy it as a used phone with a seller warranty, not as a new iPhone. If the listing does not state battery health, unlocked status, and the return window, do not guess. Those details are on the AliExpress page.",
+            "The frame is titanium. The front is Ceramic Shield. It charges over USB-C and supports MagSafe. The listing has 128GB, 256GB, 512GB, and 1TB.",
           ],
         },
       ]}
-      faqTitle="Refurbished iPhone 16 Pro questions"
+      faqTitle="iPhone 16 Pro questions"
       faq={[
-        { q: "Is this a new iPhone?", a: "No. The listing is a refurbished iPhone 16 Pro." },
-        { q: "Which storage does the button open?", a: "The saved variant on this listing. The same listing also offers 128GB, 256GB, 512GB, and 1TB, so read the storage line before you pay." },
-        { q: "Does the US model take a physical SIM?", a: "No. A3083 is the US iPhone 16 Pro, and that model is eSIM only." },
+        { q: "How far does the camera zoom?", a: "The telephoto lens is 5x optical zoom." },
+        { q: "Which chip is in it?", a: "The A18 Pro." },
+        { q: "Which storage sizes are on the listing?", a: "128GB, 256GB, 512GB, and 1TB." },
       ]}
-      products={["Refurbished iPhone 16 Pro A3083"]}
-      dealBox={{ productName: "Refurbished iPhone 16 Pro", href: URL }}
+      products={["iPhone 16 Pro"]}
+      dealBox={{ productName: "iPhone 16 Pro", href: URL }}
     />
   );
 }
