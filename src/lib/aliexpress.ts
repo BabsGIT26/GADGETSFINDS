@@ -46,7 +46,7 @@ export function ali(key: string): string | undefined {
 }
 
 export function isAliExpressUrl(href?: string | null): boolean {
-  return !!href && /^https:\/\/(?:[a-z0-9-]+\.)?aliexpress\.(?:com|us)\//i.test(href);
+  return !!href && (/^https:\/\/(?:[a-z0-9-]+\.)*aliexpress\.(?:com|us)\//i.test(href) || href.includes("s.click.aliexpress.com"));
 }
 
 /** All product keys that currently have a link, for the audit script. */
