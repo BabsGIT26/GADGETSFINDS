@@ -68,7 +68,7 @@ export default function Page() {
         { q: "What screen size is it?", a: "15.6 inches." },
       ]}
       products={["Intel Core i9-10980HK laptop"]}
-      dealBox={{ productName: "15.6-inch i9 laptop", href: URL }}
+      dealBox={{ productName: "Intel Core i9-10980HK laptop", href: URL }}
     />
   );
 }
