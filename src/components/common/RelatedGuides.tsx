@@ -10,7 +10,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/best-mid-range-robot-vacuums-2026", title: "Best mid-range robot vacuums", topics: ["home", "deals"] },
   { href: "/roborock-vs-roomba-2026", title: "Roborock vs Roomba: which to buy", topics: ["home"] },
   { href: "/best-cheap-tablets-under-150", title: "Best cheap tablets under $150", topics: ["mobile", "deals"] },
-  { href: "/i9-10980hk-laptop", title: "15.6-inch i9 Laptop", topics: ["computing"] },
+  { href: "/i9-10980hk-laptop", title: "Intel Core i9-10980HK, 16GB, 1TB", topics: ["computing"] },
   { href: "/best-laptops-under-500", title: "Best laptops under $500", topics: ["computing", "deals"] },
   { href: "/best-wireless-headphones-under-100", title: "Best wireless headphones under $100", topics: ["audio", "deals"] },
   { href: "/best-budget-gaming-mouse-and-keyboard", title: "Best budget gaming mouse and keyboard", topics: ["gaming", "deals"] },
