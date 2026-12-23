@@ -6,8 +6,8 @@ import { ali } from "@/lib/aliexpress";
 const PATH = "/iphone-16-pro-refurbished";
 const KEY = "3256813324217211";
 const URL = ali(KEY);
-const SEO_TITLE = "Refurbished iPhone 16 Pro A3083";
-const TITLE = "iPhone 16 Pro Refurbished";
+const SEO_TITLE = "iPhone 16 Pro Deal";
+const TITLE = "iPhone 16 Pro Deal";
 const DESCRIPTION =
   "Refurbished iPhone 16 Pro, model A3083, on AliExpress. Confirm the storage, color, battery, and warranty on the listing before you buy.";
 
