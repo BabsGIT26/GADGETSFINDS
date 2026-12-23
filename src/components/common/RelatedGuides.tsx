@@ -14,6 +14,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/best-wireless-headphones-under-100", title: "Best wireless headphones under $100", topics: ["audio", "deals"] },
   { href: "/best-budget-gaming-mouse-and-keyboard", title: "Best budget gaming mouse and keyboard", topics: ["gaming", "deals"] },
   { href: "/best-phones-2026", title: "Best phones of 2026", topics: ["mobile"] },
+  { href: "/iphone-16-pro-refurbished", title: "iPhone 16 Pro Refurbished", topics: ["mobile"] },
   { href: "/iphone-18-pro-max", title: "iPhone 18 Pro Max 512GB guide", topics: ["mobile"] },
   { href: "/best-foldable-phones-2026", title: "Best foldable phones of 2026", topics: ["mobile"] },
   { href: "/best-smartwatches-under-350", title: "Best smartwatches under $350", topics: ["mobile", "audio"] },
