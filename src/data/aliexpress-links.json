@@ -1134,6 +1134,12 @@
       "rating": "5.0",
       "match": "official",
       "note": "Brand's own store, listed as Official Store. Store read from AliExpress search results data. Added Dec 16 rebuild."
+    },
+    "3256813324217211": {
+      "name": "Refurbished Apple iPhone 16 Pro A3083",
+      "url": "https://www.aliexpress.us/item/3256813324217211.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000061391666832%22%7D&sourceType=1&gatewayAdapt=glo2usa4itemAdapt",
+      "match": "unverified",
+      "note": "Refurbished listing. Button opens saved SKU 12000061391666832."
     }
   }
 }
