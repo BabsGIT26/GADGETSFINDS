@@ -3,6 +3,7 @@ import LINKS from "@/data/aliexpress-links.json";
 /**
  * Every AliExpress product link on the site lives in src/data/aliexpress-links.json,
  * keyed by the product's catalog ID (the same ID the page uses for its product photo).
+ * Until the AliExpress API is connected, article photos are product images from the internet, not the site illustrations.
  * Pages and components call ali(key) and never write an AliExpress URL by hand.
  *
  * When the AliExpress affiliate account and API (App Key, App Secret, tracking ID) are ready,
