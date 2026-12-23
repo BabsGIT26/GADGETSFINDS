@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import ProductArticle from "@/components/common/ProductArticle";
 import { amazonPageMetadata } from "@/lib/seo";
-import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/iphone-16-pro-refurbished";
@@ -18,6 +17,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: SEO_TITLE,
     description: DESCRIPTION,
     kind: "phone",
+    ogImage: "https://www.gadgets-finds.com/photos/iphone-16-pro-og.jpg",
   });
 }
 
@@ -32,7 +32,7 @@ export default function Page() {
       showSourceNote={false}
       topics={["mobile"]}
       answer="This listing is a refurbished iPhone 16 Pro, model A3083. It is not a new phone from Apple. Check the storage, color, battery, and warranty on the listing before you pay."
-      image={{ src: illustrationPath("phone"), alt: "Refurbished Apple iPhone 16 Pro", tight: true }}
+      image={{ src: "/photos/iphone-16-pro.jpg", alt: "Apple iPhone 16 Pro, front and back", tight: true }}
       cta={{ href: URL, hidePrice: true }}
       bestFor="Someone who wants an unlocked US iPhone 16 Pro and will read the refurbished grade first"
       glance={[
