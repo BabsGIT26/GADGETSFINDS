@@ -12,7 +12,7 @@ const DESCRIPTION =
 const IMG = illustrationPath("foldable");
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "foldable" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "foldable" })), robots: { index: false, follow: true } };
 }
 
 const products: RoundupProduct[] = [
@@ -134,11 +134,7 @@ export default function Page() {
           heading: "If you're going with the iPhone Duo",
           body: [
             <>
-              Because the Duo opens and closes constantly, case choice matters more than on a normal phone. I put together a separate{" "}
-              <a href="/iphone-duo-cases" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
-                iPhone Duo cases guide
-              </a>
-              . And if you decide a foldable isn't for you, the{" "}
+              Because the Duo opens and closes constantly, case choice matters more than on a normal phone. If you decide a foldable isn't for you, the{" "}
               <a href="/best-phones-2026" className="underline underline-offset-4 decoration-amber-500/80 hover:text-foreground">
                 best phones of 2026
               </a>{" "}

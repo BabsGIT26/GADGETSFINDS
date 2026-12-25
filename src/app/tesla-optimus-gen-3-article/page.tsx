@@ -10,12 +10,12 @@ const TITLE = "Tesla Optimus Gen 3: What Is Confirmed as of December 2026";
 const DESCRIPTION =
   "Tesla has not publicly unveiled Optimus Gen 3 as of mid-December 2026. Here is what it has said about production, a demo and sales, and what is still unconfirmed.";
 
-export const metadata: Metadata = pageMetadata({
+export const metadata: Metadata = { robots: { index: false, follow: true }, ...pageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "gadget",
-});
+}) };
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

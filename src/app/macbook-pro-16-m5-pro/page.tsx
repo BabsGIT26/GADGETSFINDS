@@ -13,13 +13,13 @@ const DESCRIPTION =
   "16.2-inch MacBook Pro with the M5 Pro, 24GB of memory, and a 1TB SSD in Silver. Liquid Retina XDR, not the touch PROLED. Who it suits, how it compares, and what to check before you buy.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
     kind: "laptop",
     asin: ASIN,
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

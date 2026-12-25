@@ -39,7 +39,7 @@ const gadgets: Gadget[] = [
     badgeColor: "bg-zinc-800 text-white",
     image: "/assets/illustrations/tablet.svg",
     alt: "Space Black 13-inch iPad Pro",
-    href: "/ipad-pro-13-m5",
+    href: "/best-cheap-tablets-under-150",
     highlights: ["M5", "13-inch OLED", "256GB"],
     contain: true,
   },

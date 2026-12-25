@@ -93,7 +93,6 @@ const FEATURED_ORDER = [
   '/best-gaming-consoles-2026',
   '/best-phones-2026',
   '/best-foldable-phones-2026',
-  '/iphone-duo-cases',
   '/best-noise-cancelling-headphones-2026',
 ];
 

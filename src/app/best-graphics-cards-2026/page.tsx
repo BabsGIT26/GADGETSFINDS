@@ -12,7 +12,7 @@ const DESCRIPTION =
 const IMG = illustrationPath("gpu");
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gpu" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gpu" })), robots: { index: false, follow: true } };
 }
 
 

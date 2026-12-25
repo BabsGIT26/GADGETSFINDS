@@ -244,6 +244,19 @@ for (const file of walk(APP).filter((f) => !f.endsWith('page.tsx') && !f.endsWit
   }
 }
 
+// Pages permanently redirected in next.config.mjs (Dec 25 2026 SEO cleanup) stay out of search and the latest feed.
+const REDIRECTED = new Set([
+  '/anker-maggo-power-bank',
+  '/ipad-pro-13-m5',
+  '/iphone-18-pro-max',
+  '/iphone-duo-cases',
+  '/samsung-990-pro-vs-9100-pro',
+  '/mini-gan-charger-65w',
+]);
+const isRedirected = (href) => REDIRECTED.has(String(href || '').split('#')[0]);
+for (let i = pages.length - 1; i >= 0; i--) if (isRedirected(pages[i].href)) pages.splice(i, 1);
+for (let i = products.length - 1; i >= 0; i--) if (isRedirected(products[i].href)) products.splice(i, 1);
+
 const productPages = pages.filter((p) => p.type === 'product');
 
 function scoreHref(name, href) {

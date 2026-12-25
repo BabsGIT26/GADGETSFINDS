@@ -15,7 +15,7 @@ const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "streaming" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "streaming" })), robots: { index: false, follow: true } };
 }
 
 const products: RoundupProduct[] = [

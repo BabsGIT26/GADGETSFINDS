@@ -53,7 +53,7 @@ const gadgets = [
   },
   {
     title: "Mini GaN Charger 65W",
-    href: "/mini-gan-charger-65w",
+    href: "/ugreen-nexode-mini-30w",
     image: "/assets/illustrations/charger.svg",
     excerpt: "Compact GaN charger with multiple ports for phones and laptops.",
   },
@@ -71,7 +71,7 @@ const gadgets = [
   },
   {
     title: "Anker MagGo Power Bank",
-    href: "/anker-maggo-power-bank",
+    href: "/ultra-slim-magnetic-power-bank",
     image: "/assets/illustrations/powerbank.svg",
     excerpt: "Qi2 MagSafe power bank with smart display and foldable stand.",
   },

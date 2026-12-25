@@ -13,13 +13,13 @@ const DESCRIPTION =
   "MacBook Neo 13-inch with the A18 Pro, 8GB memory, and a 256GB SSD: display, ports, battery, and when a MacBook Air is the better buy. Check today's price.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
     kind: 'laptop',
     asin: ASIN,
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

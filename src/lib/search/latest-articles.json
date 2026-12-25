@@ -2,20 +2,18 @@
   "generatedAt": "2026-12-23T16:01:30.066Z",
   "articles": [
     {
-      "title": "iPhone 16 Pro Refurbished",
+      "title": "Intel Core i9-10980HK, 16GB, 1TB",
+      "href": "/i9-10980hk-laptop",
+      "publishedAt": "2026-12-23T17:35:35.000Z",
+      "excerpt": "A 15.6-inch Windows 11 laptop with an 8-core Intel Core i9-10980HK, 16GB of memory, and a 1TB or 2TB SSD.",
+      "category": "Review"
+    },
+    {
+      "title": "iPhone 16 Pro Deal",
       "href": "/iphone-16-pro-refurbished",
       "publishedAt": "2026-12-23T15:34:39.000Z",
       "excerpt": "Refurbished iPhone 16 Pro, model A3083, on AliExpress. Confirm the storage, color, battery, and warranty on the listing before you buy.",
       "category": "Review"
-    },
-    {
-      "title": "Anker MagGo Power Bank 10K: Specs and Tips",
-      "href": "/anker-maggo-power-bank",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-12-05T00:00:00.000Z",
-      "excerpt": "Anker MagGo Power Bank 10K (A1654): Qi2 15W magnetic charging, a 27W USB-C port, a smart display and a fold-out stand. Who it suits, drawbacks and options.",
-      "category": "Review",
-      "image": "/assets/illustrations/powerbank.svg"
     },
     {
       "title": "AirTag Alternative: UGREEN Smart Finder Tracker for iPhone",
@@ -252,33 +250,6 @@
       "image": "/assets/illustrations/tv.svg"
     },
     {
-      "title": "iPad Pro 13-inch (M5, 256GB): Who Should Buy It",
-      "href": "/ipad-pro-13-m5",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-12-08T00:00:00.000Z",
-      "excerpt": "Who the 256GB 13-inch iPad Pro with M5 suits, what the base storage tier leaves out, and the accessories most buyers add. Check today's price on AliExpress.",
-      "category": "Review",
-      "image": "/assets/illustrations/tablet.svg"
-    },
-    {
-      "title": "iPhone 18 Pro Max (Black, 512GB, Unlocked)",
-      "href": "/iphone-18-pro-max",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-11-27T00:00:00.000Z",
-      "excerpt": "Apple iPhone 18 Pro Max in Black, 512GB, unlocked: variable-aperture camera, A20 Pro and a 6.9-inch display. Who should buy it. Check today's price.",
-      "category": "Review",
-      "image": "/assets/illustrations/phone.svg"
-    },
-    {
-      "title": "Best iPhone Duo Cases in 2026: Clear, Rugged and MagSafe",
-      "href": "/iphone-duo-cases",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-11-22T00:00:00.000Z",
-      "excerpt": "The best iPhone Duo cases in 2026: FNTCASE, TORRAS Q3 Spin, Spigen clear, OtterBox Defender, Pitaka aramid and Apple's case, compared on hinge cover. Shop now.",
-      "category": "Buying Guide",
-      "image": "/assets/illustrations/foldable.svg"
-    },
-    {
       "title": "Wallet Tracker Card: UGREEN Smart Finder Tracker Card",
       "href": "/keysmart-smartcard-tracker",
       "publishedAt": "2026-12-13T21:06:33.000Z",
@@ -366,15 +337,6 @@
       "excerpt": "Small useful gadgets for everyday carry. Screen cleaners, tools, and compact accessories.",
       "category": "Guide",
       "image": "/assets/illustrations/cleaner.svg"
-    },
-    {
-      "title": "UGREEN Nexode 65W 3-Port GaN Charger Guide",
-      "href": "/mini-gan-charger-65w",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-12-05T00:00:00.000Z",
-      "excerpt": "UGREEN Nexode 65W GaN charger: two USB-C ports and one USB-A, a foldable plug, and enough power for a laptop. How the power splits, who it suits, drawbacks.",
-      "category": "Review",
-      "image": "/assets/illustrations/charger.svg"
     },
     {
       "title": "UGREEN 20Gbps M.2 SSD Enclosure: Guide",
@@ -465,15 +427,6 @@
       "excerpt": "Samsung S85H 65-inch OLED TV (2026): Samsung's entry OLED with 4K 120Hz gaming, NQ4 AI Gen2 processor and HDR10+. Who it suits, who should skip it. See price.",
       "category": "Review",
       "image": "/assets/illustrations/tv.svg"
-    },
-    {
-      "title": "Samsung 990 PRO vs 9100 PRO: Which SSD Should You Buy?",
-      "href": "/samsung-990-pro-vs-9100-pro",
-      "publishedAt": "2026-12-13T21:06:33.000Z",
-      "updatedAt": "2026-12-08T00:00:00.000Z",
-      "excerpt": "Samsung 990 PRO versus 9100 PRO: PCIe 4.0 vs 5.0 speeds, motherboard slots, PS5 use, and who should buy which drive. See the seller's listing for the current price.",
-      "category": "Comparison",
-      "image": "/assets/illustrations/ssd.svg"
     },
     {
       "title": "Samsung Galaxy S26 Ultra Review",

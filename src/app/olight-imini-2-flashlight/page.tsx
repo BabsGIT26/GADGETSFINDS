@@ -8,14 +8,14 @@ const ASIN = "B0C54ZH8WW";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "OLIGHT imini 2 Keychain Light: Specs, Tips",
     description: "OLIGHT imini 2: a tiny 50-lumen rechargeable keychain light that switches on when pulled from its magnetic cap and charges by USB-A plug. Fit and drawbacks.",
     kind: "flashlight",
     ogImage: "https://www.gadgets-finds.com/og/card/olight-imini-2-flashlight",
     cardTitle: "OLIGHT imini 2 Rechargeable Keychain Light",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {

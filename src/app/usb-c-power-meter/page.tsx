@@ -8,13 +8,13 @@ const ASIN = "B07MGQZHGM";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "USB-C Power Meter: What It Shows and Tips",
     description: "Eversame USB-C power meter: an inline tester with a color screen showing volts, amps and watts from 4.5 to 24V and 0 to 3A. Who needs one, limits and how to use it.",
     kind: "meter",
     cardTitle: "Eversame USB-C Power Meter",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {
@@ -132,7 +132,7 @@ const DATA: ProductGuideData = {
   ],
   "alternatives": [
     {
-      "href": "/mini-gan-charger-65w",
+      "href": "/ugreen-nexode-mini-30w",
       "name": "UGREEN Nexode 65W 3-port charger",
       "text": "the obvious thing to test. Plug two devices in and watch how the power splits."
     },

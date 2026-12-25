@@ -14,7 +14,7 @@ const DESCRIPTION =
   "Samsung S85H 65-inch OLED TV (2026): Samsung's entry OLED with 4K 120Hz gaming, NQ4 AI Gen2 processor and HDR10+. Who it suits, who should skip it. See price.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tv" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "tv" })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

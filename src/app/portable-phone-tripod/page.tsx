@@ -8,13 +8,13 @@ const ASIN = "B01MRUMUVZ";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "JOBY GripTight ONE Micro Stand: Guide",
     description: "JOBY GripTight ONE Micro Stand: a pocket phone clamp with fold-out mini tripod legs and a standard 1/4-20 thread. Who it suits, key specs, drawbacks and tips.",
     kind: "tripod",
     cardTitle: "JOBY GripTight ONE Micro Stand",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {
@@ -138,7 +138,7 @@ const DATA: ProductGuideData = {
       "text": "a kickstand and card slot on the back of a MagSafe iPhone, with nothing else to carry."
     },
     {
-      "href": "/anker-maggo-power-bank",
+      "href": "/ultra-slim-magnetic-power-bank",
       "name": "Anker MagGo Power Bank 10K",
       "text": "a battery with a stand built in, for watching video."
     },

@@ -125,7 +125,7 @@ const DATA: ProductGuideData = {
   ],
   "alternatives": [
     {
-      "href": "/mini-gan-charger-65w",
+      "href": "/ugreen-nexode-mini-30w",
       "name": "UGREEN Nexode 65W 3-port charger",
       "text": "three devices off one plug means fewer cables to clip in the first place."
     },

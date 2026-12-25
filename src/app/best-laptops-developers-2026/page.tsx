@@ -12,7 +12,7 @@ const DESCRIPTION =
 const IMG = illustrationPath("laptop");
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "laptop" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "laptop" })), robots: { index: false, follow: true } };
 }
 
 const products: RoundupProduct[] = [

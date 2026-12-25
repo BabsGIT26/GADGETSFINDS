@@ -12,7 +12,7 @@ const DESCRIPTION =
   "The best PS5 accessories in 2026: cooling stand with a fan dock, WD_BLACK SN850P SSD, DualSense Edge and a charger, ranked by what to buy first. Shop now.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "controller" })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

@@ -12,7 +12,7 @@ const DESCRIPTION =
   "STARLINK Mini Kit: who it suits, how long it runs on a power station, what the service plan means, and when a Standard Starlink or home mesh Wi-Fi is the better buy.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" });
+  return { ...(await amazonPageMetadata({ path: PATH, title: SEO_TITLE, description: DESCRIPTION, kind: "gadget" })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

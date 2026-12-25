@@ -8,14 +8,14 @@ const ASIN = "B0F4D7M75J";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "Black Shark FunCooler 5 Phone Cooler Guide",
     description: "Black Shark FunCooler 5: a magnetic 20W Peltier phone cooler with a 6,500 RPM fan, clips for non-magnetic phones and RGB lights. Who it suits, specs, drawbacks.",
     kind: "gadget",
     ogImage: "https://www.gadgets-finds.com/og/card/phone-cooler-ice-card",
     cardTitle: "Black Shark FunCooler 5 Magnetic Phone Cooler",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {
@@ -135,12 +135,12 @@ const DATA: ProductGuideData = {
   ],
   "alternatives": [
     {
-      "href": "/anker-maggo-power-bank",
+      "href": "/ultra-slim-magnetic-power-bank",
       "name": "Anker MagGo Power Bank 10K",
       "text": "for playing away from a wall socket. Though a Peltier plate will drain it quickly."
     },
     {
-      "href": "/mini-gan-charger-65w",
+      "href": "/ugreen-nexode-mini-30w",
       "name": "UGREEN Nexode 65W charger",
       "text": "one plug can run the cooler and charge a laptop or a second device."
     },

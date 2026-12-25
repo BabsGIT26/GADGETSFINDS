@@ -13,7 +13,7 @@ const DESCRIPTION =
   "Midnight 13.6-inch MacBook Air with M5, 16GB, and 512GB. Liquid Retina, Touch ID, and Wi-Fi 7. Who it suits, how it compares, and what to check before you buy.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: SEO_TITLE,
     description: DESCRIPTION,
@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
     ogImage: "https://i.ibb.co/JWQ1nJ3x/air-og.jpg",
     ogWidth: 1200,
     ogHeight: 630,
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

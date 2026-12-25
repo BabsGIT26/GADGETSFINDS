@@ -10,12 +10,12 @@ const TITLE = "Apple Vision Pro 2: Has Apple Announced It?";
 const DESCRIPTION =
   "Apple has not announced a Vision Pro 2. The current model is Vision Pro with the M5 chip. What is official, what is rumor, and what that means if you buy.";
 
-export const metadata: Metadata = pageMetadata({
+export const metadata: Metadata = { robots: { index: false, follow: true }, ...pageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "vr",
-});
+}) };
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

@@ -8,14 +8,14 @@ const ASIN = "B0FH6PT5GC";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "Fanttik B10 Pro Max Electric Air Duster",
     description: "Fanttik B10 Pro Max: a cordless air duster with a 130,000 RPM motor, six speeds, a light and a power-bank port. Who it suits, specs, drawbacks and tips.",
     kind: "gadget",
     ogImage: "https://www.gadgets-finds.com/og/card/mini-electric-air-duster",
     cardTitle: "Fanttik B10 Pro Max Electric Air Duster",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {

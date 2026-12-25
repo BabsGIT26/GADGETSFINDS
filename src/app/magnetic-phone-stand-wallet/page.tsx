@@ -8,14 +8,14 @@ const ASIN = "B0DJNFRXVH";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "ESR Magnetic Wallet Stand: Fit and Tips",
     description: "ESR's magnetic wallet stand holds up to five cards on a MagSafe iPhone and folds into a kickstand. Who it suits, key specs, drawbacks and options.",
     kind: "phone-stand",
     ogImage: "https://www.gadgets-finds.com/og/card/magnetic-phone-stand-wallet",
     cardTitle: "ESR Magnetic Wallet Stand (5 cards)",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {
@@ -132,7 +132,7 @@ const DATA: ProductGuideData = {
       "text": "a proper clamp and tripod if you want a steady stand for video."
     },
     {
-      "href": "/anker-maggo-power-bank",
+      "href": "/ultra-slim-magnetic-power-bank",
       "name": "Anker MagGo Power Bank 10K",
       "text": "a magnetic battery with its own stand. Charging matters more than cards."
     },

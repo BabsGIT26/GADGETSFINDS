@@ -19,12 +19,12 @@ const AIR_URL = ali(AIR_ASIN);
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "laptop",
-});
+})), robots: { index: false, follow: true } };
 }
 
 function PriceAndLink({ href, label }: { href?: string; label: string }) {

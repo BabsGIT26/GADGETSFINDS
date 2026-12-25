@@ -125,9 +125,9 @@ const DATA: ProductGuideData = {
   ],
   "alternatives": [
     {
-      "href": "/mini-gan-charger-65w",
-      "name": "UGREEN Nexode 65W 3-port charger",
-      "text": "the bigger sibling. Better for iPhone 17 and 18 Pro owners, and it handles a laptop."
+      "href": "/best-mini-gadgets-under-30",
+      "name": "Best tech gadgets under $30",
+      "text": "small chargers, hubs and cables, if you want to compare a few more options."
     },
     {
       "href": "/usb-c-power-meter",

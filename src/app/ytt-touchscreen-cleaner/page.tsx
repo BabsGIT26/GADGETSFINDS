@@ -8,13 +8,13 @@ const ASIN = "B07MB8P28S";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "YTT Touchscreen Cleaner Spray: How to Use It",
     description: "YTT touchscreen cleaner: a pocket spray with a built-in microfiber cloth for phone, tablet, laptop and car screens. Who it suits, safe cleaning tips, limits.",
     kind: "cleaner",
     cardTitle: "YTT Touchscreen Cleaner Spray and Cloth",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {

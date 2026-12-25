@@ -11,12 +11,12 @@ const DESCRIPTION =
   "6G is not a commercial service in 2026. This explainer covers the 3GPP Release 21 and ITU IMT-2030 timeline, trials, and when the first networks are expected.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
   path: PATH,
   title: SEO_TITLE,
   description: DESCRIPTION,
   kind: "gadget",
-});
+})), robots: { index: false, follow: true } };
 }
 
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

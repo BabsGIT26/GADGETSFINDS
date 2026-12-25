@@ -157,10 +157,17 @@ const nextConfig = {
     { source: '/black-friday-gaming-pc', destination: '/best-graphics-cards-2026', statusCode: 301 },
     { source: '/amazon-outlet-guide', destination: '/tech-gift-guide', statusCode: 301 },
     { source: '/hp-67-black-tri-color-ink', destination: '/', statusCode: 301 },
-    { source: '/samsung-990-pro-4tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
-    { source: '/samsung-9100-pro-2tb-article', destination: '/samsung-990-pro-vs-9100-pro', statusCode: 301 },
+    { source: '/samsung-990-pro-4tb-article', destination: '/mini-ssd-enclosure', statusCode: 301 },
+    { source: '/samsung-9100-pro-2tb-article', destination: '/mini-ssd-enclosure', statusCode: 301 },
     { source: '/macbook-pro-16-proled-xdr-m5-pro', destination: '/best-macbooks-2026#macbook-pro-proled-xdr', statusCode: 301 },
     { source: '/best-amazon-deals-this-week', destination: '/tech-gift-guide', statusCode: 301 },
+    // Dec 25 2026 SEO cleanup: pages with no AliExpress product merged into the closest active guide.
+    { source: '/anker-maggo-power-bank', destination: '/ultra-slim-magnetic-power-bank', statusCode: 301 },
+    { source: '/ipad-pro-13-m5', destination: '/best-cheap-tablets-under-150', statusCode: 301 },
+    { source: '/iphone-18-pro-max', destination: '/best-phones-2026', statusCode: 301 },
+    { source: '/iphone-duo-cases', destination: '/best-phones-2026', statusCode: 301 },
+    { source: '/samsung-990-pro-vs-9100-pro', destination: '/mini-ssd-enclosure', statusCode: 301 },
+    { source: '/mini-gan-charger-65w', destination: '/ugreen-nexode-mini-30w', statusCode: 301 },
   ];
 },
 };

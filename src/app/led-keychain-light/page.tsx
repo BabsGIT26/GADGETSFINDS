@@ -8,14 +8,14 @@ const ASIN = "B0B74V4861";
 const URL = ali(ASIN);
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
+  return { ...(await amazonPageMetadata({
     path: PATH,
     title: "RovyVon Aurora A8 Keychain Light Guide",
     description: "RovyVon Aurora A8 4th gen: a 650-lumen USB-C keychain flashlight with coloured sidelights and a pocket clip. Who it suits, key specs, drawbacks and tips.",
     kind: "flashlight",
     ogImage: "https://www.gadgets-finds.com/og/card/led-keychain-light",
     cardTitle: "RovyVon Aurora A8 Keychain Flashlight (4th gen)",
-  });
+  })), robots: { index: false, follow: true } };
 }
 
 const DATA: ProductGuideData = {
