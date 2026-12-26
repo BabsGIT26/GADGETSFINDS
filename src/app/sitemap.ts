@@ -32,6 +32,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tech-gift-guide',
     '/best-phones-2026',
     '/best-noise-cancelling-headphones-2026',
+    '/best-mini-pcs-2026',
+    '/best-portable-projectors-2026',
+    '/best-4k-laser-projectors-2026',
   ];
 
   const productPages = [
@@ -52,7 +55,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/ultra-slim-magnetic-power-bank',
     '/usb-c-cable-organizer',
     '/iphone-16-pro-refurbished',
-    '/i9-10980hk-laptop',
   ];
 
   const allPages = [...staticPages, ...buyingGuides, ...productPages, ...articlePages];

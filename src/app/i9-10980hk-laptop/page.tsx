@@ -12,13 +12,17 @@ const DESCRIPTION =
   "A 15.6-inch Windows 11 laptop with an 8-core Intel Core i9-10980HK, 16GB of memory, and a 1TB or 2TB SSD.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  return amazonPageMetadata({
-    path: PATH,
-    title: SEO_TITLE,
-    description: DESCRIPTION,
-    kind: "laptop",
-    ogImage: "https://www.gadgets-finds.com/photos/i9-10980hk-laptop-og.jpg",
-  });
+  return {
+    ...(await amazonPageMetadata({
+      path: PATH,
+      title: SEO_TITLE,
+      description: DESCRIPTION,
+      kind: "laptop",
+      ogImage: "https://www.gadgets-finds.com/photos/i9-10980hk-laptop-og.jpg",
+    })),
+    // Dec 26 2026: unbranded listing from an unverified seller. Kept live for visitors, hidden from Google.
+    robots: { index: false, follow: true },
+  };
 }
 
 export default function Page() {

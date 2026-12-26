@@ -9,7 +9,7 @@ const PATH = "/smart-home-security-systems-article";
 const SEO_TITLE = "Best Smart Home Security Cameras in 2026";
 const TITLE = "Best Smart Home Security Cameras in 2026: Indoor, Outdoor and Solar";
 const DESCRIPTION =
-  "Smart home security cameras in 2026: the IMOU Ranger 2C Pro for indoors, the IMOU Cruiser Pano Z for outdoors, and the IMOU AOV Air solar kit. All sold by IMOU's own AliExpress store. Check today's price.";
+  "Smart home security cameras in 2026: the IMOU Ranger 2C Pro for indoors, the Cruiser Pano Z for outdoors and the AOV Air solar kit, from IMOU's own store.";
 const IMG = illustrationPath("smart-home");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

@@ -6,10 +6,10 @@ import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/best-podcast-microphones-2026";
-const SEO_TITLE = "Best Podcast Microphones (2026)";
+const SEO_TITLE = "Best Podcast Microphones 2026: USB and XLR";
 const TITLE = "Best Podcast Microphones in 2026: USB Mics to Buy";
 const DESCRIPTION =
-  "The best podcast microphones in 2026: the FIFINE AmpliGame AM8, the metal FIFINE K688 and the Maono PD200X. All three are dynamic mics with USB and XLR, sold by each brand's own AliExpress store. Check today's price.";
+  "Best podcast microphones in 2026: the FIFINE AmpliGame AM8, the metal FIFINE K688 and the Maono PD200X, three dynamic USB/XLR mics from brand stores.";
 const IMG = illustrationPath("headphones");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

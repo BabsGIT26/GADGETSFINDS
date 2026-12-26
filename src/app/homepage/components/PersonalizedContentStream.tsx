@@ -73,6 +73,9 @@ const HOMEPAGE_CARD_PHOTOS: Record<string, string> = {
 // Dec 2026: lead with the best, longest buying guides (ordered by body word count,
 // guides ahead of comparisons, deals, single-product reviews and news).
 const FEATURED_ORDER = [
+  '/best-mini-pcs-2026',
+  '/best-portable-projectors-2026',
+  '/best-4k-laser-projectors-2026',
   '/best-e-readers-2026',
   '/best-streaming-devices-2026',
   '/best-cheap-tablets-under-150',
@@ -120,14 +123,23 @@ function byHref(a: FeedArticle, b: FeedArticle): number {
 //   1. featured buying guides, in FEATURED_ORDER
 //   2. the other non-held cards, alphabetical
 //   3. held cards, alphabetical, at the end of the grid
-const ALPHABETICAL = [...ALL_ARTICLES].sort(byHref);
-const ON_HOMEPAGE = ALPHABETICAL.slice(0, PAGE_SIZE);
+// Dec 26 2026: new high-ticket guides are pinned to the front of the grid, and the
+// unbranded i9 laptop page (now noindex) is left off the homepage. The alphabetical
+// window skips both, so the cards that were already on the homepage stay on it.
+const PINNED_NEW = new Set(['/best-mini-pcs-2026', '/best-portable-projectors-2026', '/best-4k-laser-projectors-2026']);
+const OFF_GRID = new Set(['/i9-10980hk-laptop']);
+const PINNED_ARTICLES = ALL_ARTICLES.filter((a) => PINNED_NEW.has(a.href)).sort(
+  (a, b) => FEATURED_ORDER.indexOf(a.href) - FEATURED_ORDER.indexOf(b.href),
+);
+const ALPHABETICAL = [...ALL_ARTICLES].filter((a) => !PINNED_NEW.has(a.href)).sort(byHref);
+const ON_HOMEPAGE = ALPHABETICAL.slice(0, PAGE_SIZE).filter((a) => !OFF_GRID.has(a.href));
 const OFF_HOMEPAGE = ALPHABETICAL.slice(PAGE_SIZE);
 const featuredRank = (a: FeedArticle) => {
   const i = FEATURED_ORDER.indexOf(a.href);
   return i === -1 ? FEATURED_ORDER.length : i;
 };
 const HOMEPAGE_ORDERED = [
+  ...PINNED_ARTICLES,
   ...ON_HOMEPAGE.filter((a) => !HELD_ARTICLES.has(a.href)).sort(
     (a, b) => featuredRank(a) - featuredRank(b) || byHref(a, b),
   ),
@@ -157,7 +169,7 @@ const PersonalizedContentStream = ({ photos = {} }: { photos?: Record<string, st
       default:
         return NEWEST_ARTICLES;
     }
-  })().slice(0, PAGE_SIZE);
+  })().slice(0, HOMEPAGE_ORDERED.length);
 
   return (
     <div className="space-y-6">

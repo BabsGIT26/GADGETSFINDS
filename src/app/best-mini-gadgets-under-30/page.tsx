@@ -6,10 +6,10 @@ import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/best-mini-gadgets-under-30";
-const SEO_TITLE = "Best Mini Gadgets in 2026: Chargers, Hubs, Cables and Trackers";
+const SEO_TITLE = "Best Mini Gadgets 2026: Chargers, Hubs and Trackers";
 const TITLE = "Best Mini Gadgets in 2026";
 const DESCRIPTION =
-  "Small tech gadgets worth buying in 2026: a Baseus 45W GaN charger, the UGREEN Uno 6-in-1 hub, a UGREEN 100W USB-C cable and a UGREEN tracker card. Check today's price.";
+  "Small tech gadgets worth buying in 2026: a Baseus 45W GaN charger, the UGREEN Uno 6-in-1 hub, a 100W USB-C cable and a UGREEN tracker. See who each suits.";
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

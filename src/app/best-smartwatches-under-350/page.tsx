@@ -6,7 +6,7 @@ import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/best-smartwatches-under-350";
-const SEO_TITLE = "Best Smartwatches in 2026: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max";
+const SEO_TITLE = "Best Smartwatches 2026: Amazfit T-Rex 3 and Bip Max";
 const TITLE = "Best Smartwatches in 2026: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max";
 const DESCRIPTION =
   "Smartwatches in 2026 with long battery life: Amazfit T-Rex 3, T-Rex 3 Pro and Bip Max, compared by battery, GPS and screen. Check today's price.";

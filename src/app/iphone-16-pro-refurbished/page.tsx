@@ -6,10 +6,10 @@ import { ali } from "@/lib/aliexpress";
 const PATH = "/iphone-16-pro-refurbished";
 const KEY = "3256813324217211";
 const URL = ali(KEY);
-const SEO_TITLE = "iPhone 16 Pro Deal";
+const SEO_TITLE = "Refurbished iPhone 16 Pro Deal on AliExpress";
 const TITLE = "iPhone 16 Pro Deal";
 const DESCRIPTION =
-  "The iPhone 16 Pro keeps a 48MP camera and 5x zoom in a phone you can use one-handed. A18 Pro, titanium, and a 6.3-inch 120Hz screen.";
+  "Refurbished iPhone 16 Pro on AliExpress: A18 Pro, titanium, 48MP camera with 5x zoom and a 6.3-inch 120Hz screen. What to check before you buy.";
 
 export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({

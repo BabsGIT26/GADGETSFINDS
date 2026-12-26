@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return amazonPageMetadata({
     path: PATH,
     title: "UGREEN 20Gbps M.2 SSD Enclosure: Guide",
-    description: "UGREEN M.2 NVMe/SATA SSD enclosure 20Gbps: drive compatibility, sizes, speed and who it suits. Check today's price.",
+    description: "UGREEN M.2 NVMe/SATA SSD enclosure 20Gbps: which drives fit, supported sizes, real-world speed limits and who it suits. Check today's price on AliExpress.",
     kind: "ssd",
     ogImage: "https://www.gadgets-finds.com/og/card/mini-ssd-enclosure",
     cardTitle: "UGREEN M.2 SSD Enclosure 20Gbps",

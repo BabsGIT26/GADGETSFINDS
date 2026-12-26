@@ -6,10 +6,10 @@ import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/best-budget-gaming-mouse-and-keyboard";
-const SEO_TITLE = "Best Budget Mouse and Keyboard in 2026: Keychron M6, B1 Pro and V6 Max";
+const SEO_TITLE = "Best Budget Mouse and Keyboard 2026: Keychron Picks";
 const TITLE = "Best Budget Gaming Mouse and Keyboard in 2026";
 const DESCRIPTION =
-  "Budget mice and keyboards in 2026: the Keychron M6 wireless mouse, the slim Keychron B1 Pro and the full-size Keychron V6 Max, compared by sensor, switches and connection. Check today's price.";
+  "Budget mice and keyboards in 2026: the Keychron M6 mouse, the slim B1 Pro and the V6 Max, compared by sensor, switches and connection. Check today's price.";
 const IMG = illustrationPath("gadget");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

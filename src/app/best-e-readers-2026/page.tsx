@@ -9,7 +9,7 @@ const PATH = "/best-e-readers-2026";
 const SEO_TITLE = "Best E-Readers (2026): Bigme B6, B6 Pro and B10 Compared";
 const TITLE = "Best E-Readers in 2026: Bigme B6, B6 Pro and B10 Compared";
 const DESCRIPTION =
-  "E-readers in 2026 that run Android with Google Play: the Bigme B6, the pen-ready B6 Pro and the 10.3-inch B10, compared by screen, battery and software. Check today's price.";
+  "E-readers in 2026 that run Android with Google Play: the Bigme B6, the pen-ready B6 Pro and the 10.3-inch B10, compared by screen, battery and software.";
 const IMG = illustrationPath("tablet");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

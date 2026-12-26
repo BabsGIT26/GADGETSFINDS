@@ -9,7 +9,7 @@ const PATH = "/best-noise-cancelling-headphones-2026";
 const SEO_TITLE = "Best ANC Headphones 2026: Edifier vs QCY";
 const TITLE = "Best Noise-Cancelling Headphones in 2026";
 const DESCRIPTION =
-  "Noise-cancelling headphones worth buying in 2026: Edifier WH950NB, Edifier W830NB and QCY H3, compared by battery, codecs and what reviewers say about sound. Check today's price.";
+  "Noise-cancelling headphones in 2026: Edifier WH950NB, Edifier W830NB and QCY H3, compared by battery, codecs and what reviewers say about sound.";
 const IMG = illustrationPath("headphones");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

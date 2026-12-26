@@ -13,9 +13,9 @@ const PATH = "/selore-usb-c-dual-hdmi-dock";
 const ASIN = "AE-BASEUS-DUAL-HDMI-10IN1";
 const URL = ali(ASIN);
 
-const TITLE = "Baseus Dual HDMI 10-in-1 USB-C Hub: Ports, Displays and Limits";
+const TITLE = "Baseus Dual HDMI 10-in-1 USB-C Hub: Ports and Limits";
 const DESCRIPTION =
-  "Baseus USB-C hub with dual HDMI, gigabit Ethernet, 100W charging, USB and SD slots. What it connects, which computers can drive two screens, and where it falls short. Check today's price on AliExpress.";
+  "Baseus USB-C hub with dual HDMI, gigabit Ethernet, 100W charging, USB and SD slots. What it connects, which computers drive two screens, and its limits.";
 
 const FAQ = [
   {

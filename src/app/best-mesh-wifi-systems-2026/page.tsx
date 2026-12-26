@@ -6,10 +6,10 @@ import { illustrationPath } from "@/lib/illustrations";
 import { ali } from "@/lib/aliexpress";
 
 const PATH = "/best-mesh-wifi-systems-2026";
-const SEO_TITLE = "Best Mesh Wi-Fi Systems 2026: Tenda Nova MW6, MX12 and ME3 Pro";
+const SEO_TITLE = "Best Mesh Wi-Fi Systems 2026: Tenda Nova MW6 to ME3 Pro";
 const TITLE = "Best Mesh Wi-Fi Systems in 2026";
 const DESCRIPTION =
-  "Mesh Wi-Fi systems in 2026 from Tenda: the Nova MW6, the Wi-Fi 6 MX12 and the Wi-Fi 7 ME3 Pro, compared by Wi-Fi generation, coverage claims and ports. Check today's price.";
+  "Mesh Wi-Fi in 2026 from Tenda: the Nova MW6, the Wi-Fi 6 MX12 and the Wi-Fi 7 ME3 Pro, compared by Wi-Fi generation, coverage claims and ports.";
 const IMG = illustrationPath("smart-home");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";

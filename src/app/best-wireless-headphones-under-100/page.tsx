@@ -9,7 +9,7 @@ const PATH = "/best-wireless-headphones-under-100";
 const SEO_TITLE = "Best Wireless Headphones Under $100 in 2026";
 const TITLE = "Best Wireless Headphones Under $100 in 2026";
 const DESCRIPTION =
-  "Budget wireless headphones and earbuds in 2026: QCY H3 and SoundPEATS Space over-ear noise cancelling, plus SoundPEATS Air5 Pro earbuds. Compared by battery, codecs and fit. Check today's price.";
+  "Budget wireless headphones in 2026: QCY H3 and SoundPEATS Space over-ear, plus SoundPEATS Air5 Pro earbuds, compared by battery life and codecs.";
 const IMG = illustrationPath("headphones");
 const link = "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
 

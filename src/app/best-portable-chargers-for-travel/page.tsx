@@ -8,7 +8,7 @@ const PATH = "/best-portable-chargers-for-travel";
 const SEO_TITLE = "Best Portable Chargers for Travel in 2026";
 const TITLE = "Best Portable Chargers for Travel in 2026";
 const DESCRIPTION =
-  "Portable chargers for travel in 2026: the realme TechLife 45W 20,000mAh cabled power bank and the ORICO Kada magnetic power bank, compared by capacity, output and airline carry-on limits. Check today's price.";
+  "Travel chargers in 2026: realme TechLife 45W 20,000mAh and ORICO Kada magnetic power banks, compared by capacity, output and airline flight rules.";
 const IMG = illustrationPath("powerbank");
 
 export async function generateMetadata(): Promise<Metadata> {

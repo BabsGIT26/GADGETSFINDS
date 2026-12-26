@@ -9,7 +9,7 @@ const PATH = "/best-phones-2026";
 const SEO_TITLE = "Best Phones 2026: Redmi, POCO, realme and Xiaomi Compared";
 const TITLE = "Best Phones to Buy in 2026: Redmi, POCO, realme and Xiaomi";
 const DESCRIPTION =
-  "Phones worth buying in 2026 from Xiaomi, POCO and realme: Redmi Note 15 Pro 4G, POCO F8 Ultra, realme 16 Pro+ and Xiaomi 17T Pro, compared by battery, camera and chip. Check today's price.";
+  "Best phones in 2026: Redmi Note 15 Pro 4G, POCO F8 Ultra, realme 16 Pro+ and Xiaomi 17T Pro, compared by battery, camera and chip. See which suits you.";
 const IMG = illustrationPath("phone");
 const link =
   "underline decoration-amber-500/80 underline-offset-4 hover:text-foreground";
