@@ -40,6 +40,7 @@ function guides(): { href: string; title: string; topics: Topic[] }[] {
   { href: "/best-laptops-developers-2026", title: "Best laptops for programming", topics: ["computing"] },
   { href: "/best-graphics-cards-2026", title: "Best graphics cards of 2026", topics: ["computing", "gaming"] },
   { href: "/mini-ssd-enclosure", title: "UGREEN 20Gbps M.2 SSD enclosure guide", topics: ["computing", "gaming"] },
+  { href: "/nintendo-switch-2", title: "Nintendo Switch 2", topics: ["gaming"] },
   { href: "/best-gaming-consoles-2026", title: "Best gaming consoles of 2026", topics: ["gaming"] },
   { href: "/best-ps5-accessories-2026", title: "Best PS5 accessories", topics: ["gaming", "audio"] },
   { href: "/best-mesh-wifi-systems-2026", title: "Best mesh Wi-Fi systems", topics: ["home", "computing"] },
